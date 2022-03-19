@@ -582,5 +582,3 @@ FILM: INTO THE WILD
 
 19
 20
-
-
