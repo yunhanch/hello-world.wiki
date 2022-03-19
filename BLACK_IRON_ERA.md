@@ -53,7 +53,6 @@ Big hero 6 - immortals
 Heavy metal never dies
 古刹晚钟
 
-=======================================================
 R: rigid, elegant, qc:quality control, qq
 python: flexible, smart, machine learning, gwas
 java: topological, graphical, molecular modeling[cdk, chemaxon]
@@ -63,7 +62,6 @@ biology: genetics, psychiatric or mental disorders, cellulose
 power: biomass, hydrogen, carbon membrane
 molegear: chemistry, topology, molecular modeling
 genegear: mathematics, statistics, genetics, gwas
-=======================================================
 
 chess: cn ca no
 sudo: cn tw jp
