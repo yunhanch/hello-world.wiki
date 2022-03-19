@@ -1,0 +1,259 @@
+证悟空性 (IMAGINE WHITE)
+2022.02.29 (12pages 3176words 20873letters)
+Copyright (R) yunhan chu, 2022 - 2042
+_________________________________________________________________________________
+google - don't do evil
+Google 和 QQ文档经常被躲在暗处的鬼篡改，没有时间一一过目
+ 
+证悟空性 洞察本质: 明空 悟空 证空 破空
+copyright (R): b c m p r s t u v x y z da la na men car to 0 1 2 3 4 5 6 7 8 9
+_________________________________________________________________________________
+I love you, I just can’t deal with you - pizza
+I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen
+ 
+你说我是错的 那你最好证明你是对的 - king of pop
+
+ 
+1) 逻辑 (logic)
+错与对 不能说得那么绝对 无所谓但也有所谓
+既然你认同我说你是错的 我可以证明你是错的 你要证明你是对的
+我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
+I don’t worry u do, I only worry u dare not to do - logic issue of god (pop apple)
+ 
+2) 选择 (choice)
+王(W, K) or 丰(F, H) or 汪(W)
+child or mentor god or ghost
+3 star or 3 gold or 3 golden
+美國 or 丽国
+ 
+3) 命运 (destiny: books, stories)
+M: male F: female
+a) 红楼梦(stonebook, steinbok, 羊|yang)
+G (hunt): 陈荷 (3 mothers: H C C)
+叶(F) <- holmen(M): jostein(M,1st), turid(F)(姑, 2nd)
+陈(F) & holmen:jostein(M): oddgeir(M, G, 1st), sister(F, 2nd)
+C(su)：朱周
+林(F) -> (储)朱(M)(兽医): (顾)朱(M)
+(顾)朱(M) & 周(F): (储)朱(F, C)
+ 
+Far til (储)朱(M) (brother) -> C
+Mo til 叶(F) (sister) -> G
+近亲结婚的智商问题(C父的父母是表亲, C and G has similar problem)
+结论: C G*** (container - 3 daughters) != stonebook (舅舅或姨母家的故事)
+ 
+b) 神雕侠侣 (杨|yang(M) -> 龙(F)) 
+杨: student(学)
+龙: mentor(师)
+李(li): child (25/02)
+chemistry: 化学
+卧虎藏龙(李(M) -> 龙(F))
+李(li): mentor(师)
+龙: student(学)
+结论: child or mentor, can child be mentor? F !-> M
+总结: the history is not destiny, the artificial reality is not coincidence, and emphatically not truth
+ 
+国籍 (nationality)
+norway immigration (udi) allowed dual citizenship(国籍) from 2020, G (25/02/1979) must have single citizenship(国籍) as norwegian, as his family is important for norway, his father won knight award for his significant contribution to the country in genetic area referring to establishment of biobank, which is of high national security level, this means he is norwegian, he cannot be a king of england, his role and his family background decide that he cannot change nationality(国籍)
+ 
+4) 线索 (threads)
+有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
+ 
+阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 上帝偏爱疯子(或者是有才华的人) 抑郁症 耶稣的妹妹  尔东陈 陶冬妹 仲培鑫 陶华碧
+ 
+中国这么大一个国家为什么出不了天才(genius)? – 钱学森
+intelligence manufacture, made in china
+ 
+a) 伍尔夫·弗吉尼亚(Virginia Woolf, 1882.01.25－1941.03.28)[意识流, stream of consciousness] [u have a history 2]
+斯蒂芬·阿德琳·弗吉尼亚（Stephen Adeline Virginia）
+Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
+[https://www.youtube.com/watch?v=jYySvYKGong&list=PLrScLNvDqA-an3mEvadEDCE4WIQd96rVn&index=1]
+ 
+b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [宇宙学 时间简史: 从大爆炸到黑洞, 奇点 singularity]
+[https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
+霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose, 1931.08.08-, 2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
+黑洞悖論：由於黑洞發射霍金輻射的頻譜如同理想熱輻射，當黑洞因霍金輻射而最終消失之時，所有信息也会不可逆地遺失
+《上帝创造整數》2006年出版的选集 收录了數学史上最重要数学论文之中的31篇论文
+父亲是法兰克·霍金(1905-1986), 母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300週年
+霍金与洁恩維持了几乎25年的婚姻  最伟大的100名英國人中第25名
+肌萎縮性脊髓側索硬化症(amyotrophic lateral sclerosis) 渐冻症
+伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
+艾萨克·牛顿 (Isaac Newton, 1643.01.04 - 1727.03.31）[牛顿三大定律] [公式之美]
+阿尔伯特·爱因斯坦(Albert Einstein; 1879.03.14 - 1955.04.18) [相对论] [质能方程] [Imagination is more important than knowledge] [不相信上帝是个左撇子]1921年诺贝尔物理学奖(Nobelpriset i fysik)
+马克斯·普朗克 (Max Karl Ernst Ludwig Planck, 1858.04.23 - 1947.10.04) 量子力学, 普朗克常数，1918年诺贝尔物理学奖)
+玛丽·居里 (Maria Skłodowska-Curie, 1867.11.07 - 1934.07.04) 1903年诺贝尔物理学奖[镭],1911年诺贝尔化学奖, Radioactivity (1935) [Solvay_conference_1927 電子和光子] 
+ 
+c) 杜普雷·杰奎琳(Jacqueline Mary du Pré, 1945.01.26－1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
+「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏, 恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
+42岁去世, 失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century
+ 
+d) 爱德华·蒙克(Edvard Munch, 1863.12.12－1944.01.23) [呐喊]
+文森特·威廉·梵高（Vincent Willem van Gogh, 1853.03.30－1890.07.29) [鸦群飞过麦田]
+纳什·福布斯·约翰(John Forbes Nash，1928.06.13－2015.05.23) [博弈论 美丽心灵]
+[https://zh.wikipedia.org/wiki/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98]
+纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel, Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana, Princess of Wales, 1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
+天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
+ 
+5) 解码 (Decode)
+Decode of gwascatalogue
+One womon's cross manifest
+ 
+Probability 相对论
+a. 2 outstanding british historical figures after same surname: Stephen(斯蒂芬)
+b. 2 persons (1M, 1F) ever sitting besides you having same name: 李涛
+c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
+d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
+ 
+改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾|根龙水珍|大明连芳 林洙|朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
+        2) 叶 -> 仲 七仙女 宿舍老八的姓 朱丽叶
+ 
+两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任|壬(9)]
+西岐[jew 武] 东华[east 王]
+(周氏三兄弟 朱安 鲁氏)
+张爱玲(2nd姑) 陈懋平|三毛(1st送) 张盈盈
+林徽因 朱松山 [顾城:林朱] [(顾李)朱李] [顾巧珍:(顾曾)朱巩] [巩周]
+金庸|查良镛 朱玫(2nd姑)|朱英(1st姑) 查海生|顾巧珍
+小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
+杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
+ 
+中国的脊梁: 苏武 鲁迅 梁启超 李叔同
+ 
+Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
+echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
+gwas (covariate, phenotype|phsyical property): sex or gender, scientific spirit or surface polite
+huang -> purple -> zi -> odd (3: nardo, kiwi, gtiit) -> singularity
+ 
+radio: solberg (see you), zara (sweden, china), mo mo mo …
+laric: ooh brightest blue (politics)
+kommune: olavhallen, violin, position, mari(3), ila, chorus
+Mcdonald’s: supergirl, close
+lenovo: bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
+piolet(2), posten(ingen kjenner norge bedre), allocation(2), chancellor(2), letter: å,ø,æ,Q
+apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
+du er ikke do, du er you, do er toilet
+pop apple
+google zoom
+Only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
+ 
+grey <-> gray,  F 夫
+se -> ze
+modelling -> modeling
+木 -> 禾 -> 朱
+土 -> 士 -> 壬
+田 -> 苗 -> 猫
+闻 问
+國 国
+国 团
+员 圆 
+元 园
+回 田
+雷 田
+雲 云
+ 
+6) 方法 (method)
+你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母（大多是英文字母，汉字是通过拼音进行了转换），然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
+一些单词的含义出现了错位的现象，比如，“得罪”与“冒犯”， 魔鬼喜欢用“得罪”
+一些单词出现了多重没有关联的含义，比如letter(字母，信), character(字母，性格), piolet（飞行员, 中试），它们的含义因此会在一些不恰当的场合被作为恶意的置换利用(e.g., 车上印着的‘piolet’到底是什么含义，e.g. 印着'posten - ingen kjenner norge bedre'的邮车在住宅区频繁地出现，e.g., hoeggen教堂被贴着'HENT'标语的钢管栏杆圈起来）比如SAS，既然是一个航空公司的简称，就不应该把它用作一个袭卷全球的病毒的简称，比如Turkey明明是一个国家名称，美国感恩节居然把火鸡也命名为turkey，这不是霸权是什么
+既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了（e.g., 'k o pp' or 'pop'), 而且每一个字母(letter)必须要有明确的含义, for instance, what does 'king' mean, for instance, 'i da' 和 ‘i dia'应该是两个不同的含义，不能混淆
+ 
+大西洋路(no) kristiansund eide: 脸谱, 3 girls, oil station: 屌丝(35-40)
+2个: 长江|香港(john/johan/yunhan 翰林院), moon
+天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
+梦中幻景: 巩章赵, MH&周, Hunting 龙华站, 八月初四 八月初五, 魔童降世, 两只凤凰就这样没了:根龙水珍,大明连芳, 小鸡奄奄一息, oc(oslo), arne, 地下室的灯(关与不关 都有辐射) landlord’s cat: 我知道你们要杀我 但是杀我不是那么容易的
+金刚经 军鼓(民防) 窗外大风 地下室 游泳馆(wave tide venus cupid) 到灯塔去(2)
+声学 高速公路 roundabout fly
+Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculpture of the building, names on the tombstone, chorus on the square
+ 
+品 来自丈夫用火柴棒摆的一个测试题 于是想起了在IPE的课堂上的一个关于发散思维的测试 延长一条线 于是又想起了小时候看过的一个智力测试 一个人带着一只羊，一只鸡和一只狼过河 于是我又想起了在coop超市的那一幕 我拎着一堆东西放到车的后备箱 然后又把一些认为重要的拧了回去 又买了一些东西 倒是我认为不重要的可乐有2罐放在冰箱里 其中有1罐夜里在冰箱里爆炸了 我一想到将它取出来 它就在冰箱里爆炸 于是我将整盒~20易拉罐可乐(该产品来源比较可疑 看上去级别很高)全都洒在雪地里 可乐不再可乐 神女应无恙 (水调歌头) 
+ 
+历史事件: 辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291)
+                二战(1931-1945)(population size) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
+                2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
+                2004.03.11 马德里311连环爆炸案
+                2005.07.07 伦敦七七爆炸案
+                2011.07.22 奥斯陆爆炸和于特岛枪击事件(枪手不赞成外来移民 放过了一个3岁的孩子)
+                2011.07.23 温州动车追尾事件(D301 -> D3115)
+                2014.03.01 301昆明火车站暴力恐怖袭击事件
+                2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)
+               2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
+话语权与说话权
+1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
+2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
+26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'),  however, symmetric shapes were invented in uppercase as much as possible (e.g. A,  H,  I,  M,  O, T, U, V,  W,  X, Y),  and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
+'I' represents 'I', while 'i' is not seen with the meaning 'I', 'i' represents 'in' in norsk, thus 'in' means 'inn' eller 'inne', 'm' was shaped in a symbol of two doors of house, while they preferred one door represented by 'n', with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left, 's' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of  'pl.' - it's fine to use abbreviation, but it's important to add a '.', they took the latter, snake and satan also have 's', c(C), o(O), s(S), v(V), z(Z) were kept in same shapes in uppercase, it's not easy to find more suitable symbol for each of them
+they imposed additional marks (Åå, Øø, Ää, Öö) on the letters they had used to pollute other languages, especially chinese, norsk, svensk, nevertheless, the chinese pinyin is in lowercase, so it's good to pronounce 26 english letters with uppercase in regular english way, thus 'Rr' is 'R',  'Bb' is 'B', 'Jj' is 'J', 'Pp' is 'P'
+norsk bokmål is a combination of dansk and english, english could initially use en/ei/et/den/det as articles but switch to a/an/the latter, which become more flexible but lose certain accuracy and add more redundancy, such as 'posten' sounds more accurate and looks more compact than 'post office' as 'post' self is not able to express the meaning of 'posten', english also introduced some words from norsk, such as 'ski', shanghai/hurt is also a word of interest
+3) 字(word) and 词(term): the expression of single word of chinese looks compact telling stories in details, however,  the language sentences of chinese are built upon units of terms as the inaccurate combinations of unassociated words that introduce in confused expressions of things and conceptions, such as, 魔鬼, 魔幻 vs. 魔术, 魔方, leading to conflicts of understanding, on the contrary, the character languages, such as english is build upon single words more independent and abstract that help to reduce redundancy and vagueness
+4) language highly determines the degree of the complexity of human thoughts and influence the culture of a country a lot, the more complicated the language, the more detailed the human thoughts, while devils are good at capturing mind, they prefer chinese better because chinese is easier for sensing feeling and describing psychology as it is complicated and detailed, it's easier for them to detect their psychology and absorb their feeling, because they are cold-blood and greedy, they don't have their own sense, they want to be parasitic on human to obtain their feeling through consciousness and take them as their own experience, that is also the reason that chinese are more susceptible, it has be polluted to contain a lot of dirty words, devils are thirsty for sex, but it's not easy for them acquire sex sense, they rely on dirty words to gain the sex experience -  you can take them as patients and refer their symptom to disease, however the degree of their evil and harm cannot be underestimated and ignored, they use dirty words to attack human, human behavior is dominated by language, that's also part of the reason the environment of east is worse than west, english is a good language to create distance and boundaries between human and ghost, devils are bad at character-wise languages, they draw consciousness much faster in chinsese than in english, suppose they migrate to europe, they can force people there to learn chinese, as they used to use language to read, drive and attack mind besides physical drive
+susceptibility doesn't distinguish between races, but scientific language does make sense, suppose chinese started to speak english long time it may avoid many tragedies, though a powerful mind is more important to defeat devils, devils is not good at science, they are not used to rational, abstract, regular and logic thinking, they love leisure and hate labour, english is an accurate and concise language useful for scientific expression to beat devils, as they are not good at grammar, they prefer language with loose structure, they prefer obscure expression, they hate to be graceful and elegant, chinese poems especially traditional poems have more rigid structure with restrict rhythms, music and poem are useful tools to beat the hearts of devils, on the other side, to encode your thinking to make it more abstract is very important
+devils are snobbish and deceitful, they use use colorful glass to watch people through the gap of door, they have no exact idea of science, their mind are full of illusion, but they know that science can be borrowed to beat their enemies especially people who master it well, that's why they worship people who have leadership to manage and control doing their best to please their needs, they are easy to pass pessimistic mood to human to influence their emotion
+scientific and logic language helps to purify mind and limit human to do evil, simple and concise languages fasten the conceptions of democracy, freedom, human right come true, as the consequence, the politic systems are facilitated to allocate the power in rational ways, however, some character-wise languages (e.g., english, pinyin) have been polluted by the entering of dirty definitions of words of some other languages, they polluted chinese first by defining and attaching dirty meanings to available chinese words, then they corresponded the dirty meanings of the dirty words to characters with approximate pronunciations, such as b, p, r, caucasian american are sons of bitches, they occupy best resources and tools, but they trade with devils and did worst things
+many languages are in need of cleaning and purification, dirty meanings must be removed from being attached to words with original clean meaning, words cannot be defined with completely different meanings, such as, piolet(pilot), additional words should not to be added to dictionary - especially according to informal stories - for available meanings which have been explained by available words unless they are more suitable to replace, for instance, wc or toilet. It's not recommended to learn chinese unless devils are completely eliminated
+ 
+心理与心术
+善不容易战胜恶 美不容易战胜俗 音乐不一定能战胜声音(such as, 蛊惑，审问，指点) 因为后者作为一种厚黑的干扰成本比较低而且攻击力度切实有效 因为前者注重的是真理和心理而后者侧重是心术 前者注重客观事实和策略 后者是侧重的是阴谋诡计, 你对它们必须要有通透的理解 并做好持久战的准备 它们在攻击你的心理弱点，such as, 红与黑忧与惧爱与恨情与仇 它像一种魔力 乍一看不起眼不值一提 但是因为它的厚颜无耻不服输一遍遍卷土重来软硬兼施软磨硬泡 (跟魔鬼打赌魔鬼是不会认输的 因为它们认为它们的手段有效) 它会将你的注意力不由自主地吸过去 将你的耐心一点点地耗光 它们甚至可以将善将转成恶 将高雅转成浅薄 所以前者是脆弱的易碎的 但它的确有一种真善美的力量在那里 只不过没有后者强大雄厚霸道 你只有努力将你的意志朝着你所在意的方向凝聚 才能从中获得真正的来自内心的强大力量 大道至简 大道无形 归根到底 所有的文都是字 所有的声都是音 所有的彩都是色 所有的图都是像 所有的形都是状 所有的物都是质 所有的能都是量
+ 
+行为与动机
+同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色”Five”的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
+什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质
+ 
+真实与幻象
+云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
+太阳 我眼里的颜色跟刚看的时候不一样 是我自己对于光的一种反应 他们看到的和我看到的不一定一样
+大烟囱的冒出来的滚滚浓烟(smoke)是动态的，我的眼睛是可以化，天上的云烟，我也可以化，大烟囱往外冒烟，是真实的，不是我想让它冒，它就冒，我不想，它就不冒，大烟囱的烟不是一直在冒，它在冒的时候，它就在冒，它不冒的时候，就不冒，它是一种真实的物理存在，假如天上的云烟(cloud smoke)是幻象，我不能化得了大烟囱冒出来的浓烟，我既能化得了浓烟，就说明我能化的不是我脑子里的幻象，天上的云烟(cloud smoke)被我化了，说明它不是幻象，而是一种真实的存在
+天上的云烟，是魔鬼布的景，里面包含着很强的人工辐射，它会对人脑起反应，让人处于一种迷幻状态，这样魔鬼容易去御他们做它们想让他们做的事，辐射无处不在，天空有，地上也有，GTIIT校园花园的地面设施会发出蛇一样吱吱的声音，外面的路上有许多车辆发出来的机器模拟出来的声音(超声波)，路上，到处都是车和灯，好像用不完的能源，在特隆赫姆，这些也都有，包括邻居的强辐射外灯，这些都是辐射，它们不光是针对我，对于普通人都是一样的，坏人和魔鬼就是通过这些途径去暗算他人的
+ 
+中国人为什么喜欢武侠
+武当 峨嵋 崆峒 嵩山 华山
+ 
+传奇: 人物与历史
+1. 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
+3. 威尔士王妃戴安娜(Diana Frances Spencer, 1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
+4. 查尔斯·罗伯特·达尔文(Charles Robert Darwin, 1809.02.12 - 1882.04.19) 自然学家、自然選擇與演化論的創立者《物種起源》作者
+24. 女王伊麗莎白二世(Elizabeth II, 1926.04.21 - ) 英國女王，1952年2月6日繼承其父乔治六世成为英國君主
+25. 斯蒂芬·霍金(1942－2018)：理論物理學家
+41. 查尔斯·約翰·赫芬姆·狄更斯(Charles John Huffam Dickens，1812.02.07 - 1870.06.09), 英國19世紀中期(維多利亞時代)作家 《雾都孤儿》(Oliver Twist)
+51. 亞瑟王(King Arthur) 傳說中的凱爾特人的國王
+ 
+达芙妮·杜·穆里埃(Daphne du Maurier, 1907.05.13－1989.04.19), 1938 蝴蝶梦 (1997)
+莎拉·布萊曼 (Sarah Brightman, 1960.08.14 - ）音乐家, 告别的时刻 歌剧魅影 猫 You and me 今夜无人入睡 爱丽丝漫游仙境
+阿嘉莎·克里斯蒂 (Agatha Christie) 1890.09.15 - 1976.01.12) 英國女偵探小説家, 劇作家, 推理文學宗師 波洛 东方快车谋杀案, 尼罗河上的惨案
+乔安娜.罗琳 (Joanne Rowling, 1965.07.31-) 哈利·波特(Harry Potter) 于1997～2007年所著的魔幻文学系列小说。其中前六部以霍格沃茨魔法学校 (Hogwarts School of Witchcraft and Wizardry) 为主要舞台
+拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte, 1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
+维克多·雨果(Victor Hugo, 1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
+马塞尔普·鲁斯特(Marcel Proust, 1871.07.10－1922.11.18) 意识流作家, 1913-1927, 追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
+让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词“他人，就是地狱”) Huis-clos NO EXIT, 1964年诺贝尔文学奖,  1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
+阿尔伯特·加缪(Albert Camus, 1913.11.07 - 1960.01.04) 作家, 哲学家, 存在主义文学, 1957年诺贝尔文学奖, 1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落, 1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
+勒内·笛卡尔 (René Descartes, 1596.03.31 - 1650.02.11) 哲学家, 数学家, 解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
+ 
+伯特兰·亚瑟·威廉·罗素 (Bertrand Arthur William Russell, 3rd Earl Russell, 1872.05.18－1970.02.02) 哲学家，数学家，逻辑学家, 1901 罗素悖论(数理逻辑), 1913 数学原理, 1945 西方哲学史, 1950年诺贝尔文学奖, 在數學哲學上採取戈特洛布·弗雷格(Friedrich Ludwig Gottlob Frege, 1848.11.08 - 1925.07.26, 数理逻辑, 分析哲学, 语言分析, 1897 概念文字)的逻輯主義立場，認為數學是邏輯的延伸，邏輯是數學的原型，哲學可以像逻輯一樣形式系統化，主張逻輯原子論 路德维希·维特根斯坦 (Ludwig Josef Johann Wittgenstein, 1889.04.26－1951.04.29) 1921 逻辑哲学论
+1948年10月2日，搭小飞机坠毁，机上19人伤亡，罗素竟完好无伤
+1954年氢弹爆破成功，罗素进一步意识到核武器将可能给人类带来的灾难
+1954年4月，罗素發表了著名的《罗素—爱因斯坦宣言》，“号召世界各政府体会并公开宣布它们的目的不能发展成世界大战，而我们号召它们，因此在解决它们之间的任何争执应该用和平手段”。除了爱因斯坦在临终前數天签了字外，汤川秀树和萊納斯·鮑林(Linus Carl Pauling；1901.02.28－1994.08.19, 1954年诺贝尔化学奖(化学键), 电负度、共振论、价键理论、混成軌域、蛋白质二級结构), 1962年诺贝尔和平奖, 等多位科学家也都在宣言上签字
+在肯尼迪遇刺事件发生后，罗素是最早几个对官方的事件版本提出异议的人之一，并罗列出了案件的16个疑点。他反对越南战争，和让-保罗·萨特一起于1967年5月成立了一个民间法庭（后來称为“罗素法庭”），揭露美国的战争罪行
+西方哲学史通常分为三大时期：古代(柏拉图 苏格拉底 亚里斯多德)、中世纪、和近代。古代时期到罗马陷落为止，包括希腊哲学家比如柏拉图。中世纪大致到十五世纪晚期和文艺复兴为止。近代大约指从十六世纪晚期至十九世纪早期。当代哲学包括自十九世纪后半叶、二十世纪以来的哲学。
+德谟克利特（希腊语：Δημόκριτος ，前460年 - 前370年或前356年，英語：Democritus）來自古希臘愛琴海北部海岸的自然派哲學家, “原子论”的創始者，由原子论入手，建立了认识论
+愛因斯坦於1922年曾兩次途經上海，停留不足3天。1920年代，他應日本「改造社」邀請，赴日本講學。他乘日本船「北野丸」號出發的途中曾於1922年11月13日上午10時抵達上海。那日，瑞典駐上海總領事正式通知愛因斯坦，他獲得了1921年諾貝爾物理學獎
+ 
+乔治·奥威尔 [卯]（George Orwell, 1903.06.25－1950.01.21, 埃里克·亚瑟·布莱尔 Eric Arthur Blair)，英国左翼作家，新闻记者和社会评论家。他的作品以清晰的散文、尖锐的社会批评、反对極權主義和直言不讳地支持民主社会主义为特点
+《动物庄园》和《一九八四》為奥威尔的传世作品，他在书中以辛辣的笔触讽刺泯灭人性的极权主义社会和追逐权力者；而小说中对极权主义政权的预言在之后的五十年中也不断地与历史相印证，所以两部作品堪称世界文坛政治讽喻小说的经典之作，其影响绝不仅仅局限于文学界。
+1948年，奥威尔写成了他的传世名著《一九八四》。在这部作品中，奥威尔描绘了一个极权主义达到顶峰的可怕的社会，在这个社会中思想自由是一种死罪，独立自主的个人被消灭干净，每一个人的思想都受到严密的控制，掌握权力的人们以追逐权力为终极目标并对权力顶礼膜拜。《一九八四》出版之后奥威尔在给朋友的信中曾经提到过他撰写这本书的初衷：“我并不相信我在书中所描述的社会必定会到来，但是，我相信某些与其相似的事情可能会发生。还相信，极权主义思想已经在每一个地方的知识分子心中扎下了根，我试图从这些极权主义思想出发，通过逻辑推理，引出其发展下去的必然结果。”《一九八四》耗尽了奥威尔的全部精力，在1949年该书出版后不久，1950年一月，奥威尔去世于伦敦大学医院。
+1984(子 mari)， 云南 西双版纳 文山 (Apple 恩恩合影 沱茶 果茶) 
+1984年，首台麥金塔電腦推出，蘋果公司打出電視廣告《1984》，廣告模仿乔治·奥威尔的著作《一九八四》(Nineteen Eighty-Four, George Orwellian 乔治·奥威尔) 史蒂夫·乔布斯(史蒂夫·保罗·賈伯斯 Steven Paul Jobs, 1955.02.24 - 2011.10.05)
+1984年, 微軟和IBM開始合作開發一款不同以往的作業系統OS/2。1985年11月20日，微軟推出了首款Microsoft Windows的零售版 (冲出你的窗口 朴树) 盖茨 西雅图 湖滨中学 波特兰的信息科学公司 俄勒冈州(旧译柯利近州 欢乐数学 井字棋(Tic–Tac-Toe) 碳中和
+Intel C8008是比較珍貴的紫色陶瓷鍍金接腳版本 (AMD) 中关村
+2020年2月新型冠狀病毒疫情防控期間，盖茨基金会決定捐助500萬美金緊急款項支持中國政府防疫作戰與醫護人員，並後續投資一億美金支援長期藥物研發，同時比尔·盖茨親筆信給中國領導人表達對其行動的支持。2月22日習近平親自回信感謝盖茨夫妇
+ 
+尼古拉·哥白尼(拉丁語: Nicolaus Copernicus, 波兰語: Mikołaj Kopernik, 1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
+ 
+列维·艾希科尔 （Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬,  列维·什科尔尼克, 1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
+伊扎克·拉宾 (Yitzhak Rabin, 希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理（1974 -1977, 1992-1995）
+奧斯陆协议(Oslo I Accord，Oslo-avtalen，阿拉伯语：اتفاقية أوسلو‎)，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奧斯陆秘密会面后达成的和平協議
+沙特阿拉伯政府于2018年6月起允许女性驾车，并希望借此决策改善国家形象，同时促进经济发展
+古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典, 被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为“苏拉”，节句則被称为“阿亚”
+ 
+凯尔特人(Celt)，或譯為塞尔特人、居尔特人、蓋尔特人、克尔特人等。是公元前2000年活动在西欧的一些有着共同的文化和语言（凯尔特语）特质的有亲缘关系的民族的统称，血缘上属于地中海人种的一支。今天凯尔特人主要指海岛凯尔特人，即不列颠群岛西北部分和法国布列塔尼地区在语言和文化上与古代大陆凯尔特人存在共同点的族群，比如苏格兰人、爱尔兰人、威尔士人和曼岛人
+ 
+歷史學家比德認為盎格鲁-撒克逊人是日耳曼人中最強大的三個部族的后裔——来自日德蘭半島东南部（现今德国石勒苏益格-荷尔斯泰因北部）盎格恩半岛的盎格魯人（Angles）、來自北德低地老萨克森地区（现今德国下薩克森、威斯特法伦、荷尔斯泰因和萨克森-安哈尔特西部）的撒克遜人（Saxons）、以及来自弗里西亚和莱茵河三角洲附近的朱特人（Jutes）
+ 
+罗姆人（罗姆語：Roma），也稱為吉普賽人或吉卜賽人，为起源于印度北部，散居全世界的流浪民族。在现代汉语中，“吉普赛”和“吉卜赛”二词是由欧洲人对罗姆人起源的误解性命名，以及后来汉语地区采用了它作英汉音译取名的过程形成的。罗姆人初到欧洲时，本地人认为罗姆人来自埃及，于是英语地区以“Egyptian”（意為埃及人）称呼，而英语的“Gypsy”便是该词之音变。汉语中常用的“吉卜赛/吉普赛”，正是由英词语“Gypsy”音译所得。不少人认为“Gypsy”這個名称有歧视意义而避免使用
+其他地区对羅姆人的称呼众多。这些名字的现代漢语译音有：波希米亚人（法国）、黑塔诺/黑塔娜（西班牙）、茨冈人（俄罗斯）、埃弗吉特人（阿尔巴尼亚）、罗里人（伊朗）、阿金加诺人（希腊）、阿什卡利人與辛提人等等。羅姆人称自己为“Rom(罗姆语)”；汉语译音为“罗姆”）。敘利亞和波斯吉卜賽人语言里的“Dorn”(汉语作「多姆人」)，在梵文對應的是「Doma」，現代印地語中则为「Dom」，意思皆是「靠歌舞為生的下等人」，在歐洲羅姆语中，“Rom”的原意是“人”
