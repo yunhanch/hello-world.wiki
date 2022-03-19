@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.02.29 (16pages 2447words 12441letters)
+2022.02.29 (16pages 2451words 12357letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -49,9 +49,12 @@ let her go
 let it go
 The troubles, volcano
 独角戏
+传奇(Legend)
+黑色柳丁
+古刹晚钟
 Big hero 6 - immortals
 Heavy metal never dies
-古刹晚钟
+Megatropolis
 
 R: rigid, elegant, qc:quality control, qq
 python: flexible, smart, machine learning, gwas
