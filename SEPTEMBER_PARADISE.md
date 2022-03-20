@@ -1,0 +1,218 @@
+九月天堂 (SEPTEMBER PARADISE)
+2022.03.21 (8pages 1377words 6907letters)
+Copyright (R) yunhan chu, 2022 - 2042
+_________________________________________________________________________________
+九月, 天堂 (12rows)
+September, paradise
+秋天的芒草长得最美丽，在长亭外，古道边
+Miscanthus of autumn grows the most beautiful in wildness, outside the long pavilion, beside the ancient road,
+远在远方的风比远方的北京更远
+The remote wind far away is farther than beijing far in remoteness,
+从埃菲尔铁塔到凯旋门穿过香榭丽舍大街伊丽莎白神秘园的繁花似锦
+From eiffel tower to arc de triomphe through blooming elizabeth secret garden of avenue des champs elysees,
+从塞纳河边的田园印象风景到巴黎圣母院触目的万圣节穿过金色大桥女神的熠熠生辉
+From idyllic landscape of seine to striking halloween of notre dame through the shining goddesses on the pillars of pont alexandre III,
+从罗浮宫到迪斯尼公园穿过普罗旺斯薰衣草花海蒙娜丽莎甜蜜的微笑
+From louvre museum to disney park through the smile of mona lisa on the provence sea of lavender flowers,
+记忆总是昏昏沉沉，仿佛纵横错乱的查令84号十字街道
+Memory is always groggy which seems to be a chaotic charling 84 cross street,
+穿过每个华丽街区和大脑皮层，看见青淡的天，还有无以名状的距离，
+Cross each magnificent block and cerebral cortex, see the blue sky, and the indescribable mahalanobis distance,
+未完的文字等待一个真实的结局，一些叙述的细枝末节不了了之
+Unfinished text waiting for a true ending, some details of the narrative were left alone,
+期望中的生动也许需要一次超现实的梵高佐证，也许正沿着塞纳河的左岸朝相反的方向去了
+The expected vividness may need a surreal van gogh proof, or maybe it has been already running in the opposite direction along the left bank of seine,
+关于一些陈年旧事，您特来告诉我，您觉得现在的我比年轻在西贡时更美 — 感谢这被时光摧毁的容颜
+About some old things, you are specially here to tell me that you think I am more beautiful than when I was younger in saigon — thanks to this damn ravaged appearance by time,
+所谓纽约客的生活，所谓加利福利亚故事的情节，不过是甲壳虫般生如夏花的惊鸿一瞥，只有卡米拉的爱是不能忘记的
+The so-called newyork life, so-called california scenarios of stories, is nothing more than the glimpse of a beatle’s life like a summer flower, only camilla’s love cannot be forgotten.
+在扬子江的南岸 (8rows)
+By the south side of yangtze river
+沃尔沃汽车穿过起伏的贝蒂娜.阿尔卑斯.雪1号山峦
+Volvo crosses through the vy bettina alps snow-1 mountain,
+童年的星星璀璨在遥远的天边，有一颗是绿色的，像夏天那么温柔
+Stars of childhood twinkle in the depth of remote galaxy, one in green as gentle as summer,
+在富饶的扬子江南岸，二月点着芙蓉镇紫砂茶壶里茫茫的太湖水面而过
+On the flourishing south side of yangtze river, february flits the surface of the alfred lake in the purple clay teapot of hibiscus town,
+逆流的绵密的悲伤顺着复活节的飓风穿过善卷洞
+Dense countercurrent sadness was blown through the curvy cave with easter hurricane
+野径，雨，模糊了渐行渐远的脚印
+Wild trail, rain, blurred with tapering off footprints,
+一些细细碎碎的浅绿，湿润了遥远的荒芜
+Some small pieces of light green moisted with distant barren,
+破旧的楼房在晩风中伫立着，只比昨日更瘦
+The old buildings standing in the evening breeze, only poorer than yesterday.
+Autumn wind blows through central part of norway (9rows)
+In autumn, crow drinks cola, frog writes poem,
+Everywhere the autumn is the same,
+Always autumn wind blows and sweeps,
+Always fruits from midsummer hanging on the forking branches as if synapses of dreams sticking out of the body of reality,
+The perfume of the fall as a rare, dear mixture of love, grace, wit, words like a miracle spreads from the chest of a plum tree,
+With the leaves falling over the south hillside, with the wave of the sentiment continuously tumbling inside,
+Until the full courtyard is filled, until the end of the world is reached,
+In the remote central pgc part of norway, the dolphin’s sky leaves no erc trace, and the wild swan geese of tracked number have already flown.
+Virginia Bot (5rows)
+People have no meaning to her, she has no answer for them.
+She is rather restless with pitting of sex against sex, of quality against quality; claiming of superiority and imputing of inferiority, arriving at some conception of the meaning of all things — could sit up all night, sleep only while the moon covers herself for an instant with a thin veil, and by day traipse the vineyards.
+She wants the concentration and the romance, and the worlds all glued together, fused, glowing: have no time to waste any more on prose.
+There is no Shakespeare, there is no Beethoven; certainly and emphatically there is no god; we are the words; we are the music; we are the thing itself.
+But she does adore vita — every part from heel to hair — the flowers have come, adorable, dusky, tortured, passionate like her, the corner of the sofa is haunted by her presence, the air is filled with the smell of perfume from her, the whole flat seems full of her, her charming hair, her pleasant voice, her naughty white, her lovely yellow, her equal marks and symmetric symbols — every detail about her and every look in her eyes.
+She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
+ 
+东部是一首辽远苍茫的诗 (154rows)
+东南形胜 江吴都会 大海 生我养我的故乡
+朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
+纤云异巧 飞星传恨 故垒西边 名成八阵图
+乌衣巷口 斜月清照 窗映西岭 落日故人情
+植物园 牡丹盛开在潮湿的空气里 國色芳华欲滴
+水云间 二月的水仙独自散发着 淡淡雅雅的芬芳
+岁月的青丝 沈园 圆月弯刀 朦胧的曲巷群鸦唤不醒
+田野的风吹来绿草的清香 故乡的情给你泥土的芬芳
+诗歌 童年时代的一颗星 人海 你对命运所知甚少
+雨 是灵魂物质 随风潜入夜 轻描淡写 不着痕迹
+南方有嘉木 曼生十八式 狮峰 龙井 趵突 云栖 虎跑
+魔戒现身 天空泊着永恒的云 蜻蜓在漫天飞舞
+青春已逝 潮水斑驳 水气浮 浮草丛生 鸡鸭成群
+旧欢如梦 春山清寂 地气沉 渐远了一个王朝的背影
+东风未老 桃花依旧 云珊小雅 杨柳依依
+你的心是小小的寂寞顾城 面朝大海 春暖花开
+撑着油纸伞 穿过悠长又寂寥的雨巷
+看风景的人 依然在蜗居的楼上看你
+仿佛又回到了从前 落英缤纷芳草鲜美的梦境
+爱琴海浪 美的沉思 流年似水经过 阿芙萝狄浪花里浮现
+在曼珠沙华的梦里 一切都可以重新开始
+绿杨烟外 风中的拥抱 花雨飞过秋千 春衫薄
+她的美 她的甜蜜 她的典雅 她的细微 她的体察
+电影笔记 风中远去的树木遮住了告别时哀伤的眼神
+爱在西元前 神话 征战 弓箭 矩阵 苏美女神的思念
+纯甄与湘雅 易初莲花 博弈论 洛神赋 森林联想曲
+伯牙与子期 津门渡口 金陵十二钗 二月 石评梅
+莫言与苏童 高密三叔 妻妾成群 相思的债
+侍书与入画 名门之秀 红袖善舞 只记今朝笑
+香港与传奇 风生水起 惊鸿照影 似是故人来
+黑色玄武岩 元素周期表 美索不达米亚平原
+立春 陌上花开 山坡羊 青山妩媚 灰尘也干净
+清明 寒食时节 杨柳岸 花样年华 梨花冷浸溶溶月
+谷雨 苏堤春晓 忆江南 春风十里 五道口 海棠依旧
+端午 雷声隆隆 佩容又见风华 江南甄敏 浮城往事细说
+立夏 小楼一夜 最美年少时的梦 黄昏更著风和雨
+芒种 一川烟草 满城风絮 陆林芳芳 凌波不过横塘
+夏至 明月清风 稻花香里说丰年 听取蛙声一片
+立秋 诗路新雨 小桥流水人家 古道西风瘦马
+白露 绿草苍苍 七八个星天外 潇湘夜雨婉青
+秋分 庭院深深 月朦胧鸟朦胧 留得竹荷听雨声
+寒露 秋风秋雨 落红归处 风流总被雨打风吹去
+冬至 暗香疏影 22年的雪在泛黄的记忆里铺陈漫卷
+东部 是一幅扑朔迷离的清明上河图
+ 
+相遇 三生三世 十里桃花
+西岐 汐辰恋 花千骨 江小鱼 花无缺
+东华 情深深 雨蒙蒙 山无棱 天地合
+武林外传 护花铃 楚留香
+雪山飞狐 铁心兰 霍青桐
+子小维世 陈圆圆 柳如是
+呼啸山庄 夏洛蒂 艾米莉
+风舞九天 玉娇龙 春雪瓶
+上海滩 龙虎门 戏说乾隆 伪装者 潜伏 魔域桃源 极花
+苏州河 人间四月天 孔雀蓝 琅琊榜 忘忧草 风声 飘摇
+幽灵山庄 天外来客 哪吒 天眼 飞碟 风火连天 白鹿原
+告密者 暗算 东风雨 春江花月夜 游园惊梦 林冲夜奔
+空心菜 解密 连城诀 钱塘望海潮 大江东去 人淡如菊
+北京 华星 失眠的夜 滴答 听说爱情曾来过 故里允文
+漫长的夏夜 忽至深林深处 黑暗之花 穿透烟雾的记忆
+沙漠 仿佛古红色的幡 辽远成无边无际的海
+芙蓉 连同街道荒芜的山脉 仿佛遥远的梦境
+斯卡布罗集市 卡萨布兰卡 霍格沃茨魔法学校 镜花缘
+磨坊 拾穗者 撑洋伞的女人 印象日出 通天塔 创世纪
+故都的秋 新街口 卷珠帘筛进的淡斜阳 小轩窗 正梳妆
+西西里的美丽传说 灵山雪莱 即兴街 长恨歌 伤怀之美
+新龙门客栈 屋檐下的风铃 无弦琴 雾里探花 滚滚红尘
+苏乞 在梁山监狱修炼爱情 笔耕不辍 武松 你记得也好
+雅法 耶路撒冷 胡狼嗥叫的地方 爱与黑暗 重新计算爱情
+卢恩算法 周易 维度叠拓 地动仪 圆周率 汕头大学
+库本美格 素描本 青蒿素 一颗开花的树 罗曼罗兰
+海的女儿 意识流 漂流瓶 西游记 白龙马 降魔伏妖篇
+神雕侠侣 卧虎藏龙 萍踪侠影 七巧板 弹指神通
+天龙八部 笑傲江湖 武穆遗书 五子棋 围魏救赵
+异度空间 变形金刚 东方快车 声纳网 品绘格局
+黑客帝国 统计分析 语言解析 启示录 模式识别
+分子轨道 量子引力 七色彩虹 感知器 空间缩放
+霓裳羽衣 泛舟西里 青冥宝剑 九连环 证悟空性
+十面埋伏 双城奇兵 虎口脱险 一线天 天马行空
+大光明境 天龙喷火 红光漫天 风火轮 漫天光华
+西部狂野 风吹麦浪 大河之舞 梦工厂 一份守望
+智慧树 龙卷风 魔方杠杆莱因 三叶结 田忌赛马
+分子模拟 海森矩阵 电子云 化学键 密度泛函
+数理逻辑 分析哲学 原子论 纵贯线 语义分析
+人工智能 机器学习 方法论 区块链 排列组合
+解析几何 矩阵 概率分布 影评 分类预测心理
+离子液体 生物质 纤维素 微积分 固定载体膜
+白发魔女传 七剑下天山 红花紫金圈 七尺混天绫
+倚天屠龙记 白马啸西风 紫霞风火轮 轩辕乾坤弓
+书剑恩仇录 射雕英雄传 紫焰火尖枪 九龙金钟罩
+太平天國 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
+士兵突击 相对论 宇宙学 时间简史 从大爆炸到奇点
+风云 大地 海阔天空 张李 文曲 又见飞刀 云栖汕头
+圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
+一九八四 半生缘 末世情 看朱成碧 追忆似水年华
+三叉口 桔子红了 石楠花 简爱 我是不是该安静地走开
+木樨地 金色的大道 春晚 为你读诗 今宵多珍重
+树荫下的默想 沉默如谜的沧浪之水 步履不停
+夜航西飞 波光艳影里的秦淮河 隔江尤唱后庭花
+周渔的火车 千里之外 远情 菊花台 霸王别姬
+魂断蓝桥 病中的姐姐 活着 原来生活可以更美的
+午后红茶 水木清华 曾经最美 情人 爱的代价
+再回首 厦门 凝望深渊 鲁冰花 风暴眼 永远有多远
+蜀山传 峨嵋 青城 窗外小白 人散去 一弯新月天如水
+灰先生潜藏在树的影子里 废墟上开出了时间花
+爱那么重 伤痕 越过山丘 光阴的故事 往事并不如烟
+吻别 情网 花开花落 来生缘 梦里共醉 甜蜜蜜
+蝴蝶飞不过沧海 有谁忍心责怪 妈妈再爱你一次
+夜未央 圣母颂 如果爱 雅卫路 我去听你的演唱会
+江湖行 姑苏城外 一曲新词 霜叶红于二月花
+流星雨 武曌则天 智巧美雅 爱胭脂更爱乾坤
+东部 是一部跌宕起伏的贞观长歌
+ 
+青玉案 一曲金缕成绝响 半生寂寞抚琴弦
+凤栖梧 初闻不知曲中意 再闻已是曲中人
+蝶恋花 曾经沧海难为水 除却巫山不是云
+碧云深 人生如雾亦如梦 缘生缘灭还自在
+少年不识愁滋味 浣溪沙 为赋新词 雁字回时 月满西楼
+中年听雨客舟中 寒烟翠 江阔云低 天接海浪 星参北斗
+妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
+苏武牧云 珠穆拉玛 香山射鼓 茉莉花白
+汉宫秋月 寒鸦戏水 梅花三弄 禅院钟声
+古刹晚钟 渔舟唱晚 武又明空 二泉映月
+念去去 云涵艾雅 苏彤 千里烟波 暮霭沉沉楚天阔
+冬季 鸟巢 心情 鸿雁从南方来 水立方 筑草为城
+知春路 那些未曾言说的事 在岁月深处独自寂寞
+渺万里层云 千山暮雪 问世间情为何物 一往而深
+圆明园内 鹧鸪声声 断井颓垣 原来姹紫嫣红开遍
+夕阳无限好 总是梦开始的地方 沙漠 前世的乡愁
+文化苦旅 阳关雪 道士塔 莫高窟 春城 雅舍 美庐
+穹顶之上 十五的月亮在教科书里读历史的沉痛
+东方明珠 血染的风采在南海春天的故事里画圈
+秋风忽起 礼物 领悟 火烧红莲寺 呐喊 鸦群飞过麦田
+太平山下 乱世风云 逐浪随波非伍所愿
+烟花绚烂 转瞬即逝 只因她比烟花寂寞
+芦苇 野茫茫的一片 顺着风 像心头难以消散的烟愁
+空虚而寒冷的乡村 三重门 你想一叶扁舟随波逐流
+誓鸟 爱的奉献 听雨的夜晚 你哭了一夜 酒干倘卖无
+故宫 我是一朵柳絮 人生若只如初见 等闲变却故人心
+长城 风筝的梦想 悄悄是离别的笙箫 月光照在左手上
+霍营 存在与虚无 钢筋水泥在电子空气中飘来飘去
+龙华 倔强与美丽 漂亮的手表活在语言的魅力里
+苏枕书 沈树枝 翰林院 武林事 京都景物略
+朱约翰 非虚构 关于音乐的记忆碎片 老式电车在旋转
+三十里铺 苍天在上 曾经的你 恋恋风尘
+岁月悠悠 一无所有 那些花儿 再见青春
+昨夜星辰 映照黄花 翡翠白菜 万山千水走过
+小叶清风 易县三思 夜明珠 梦里花落知多少
+桑梓田外 梦工厂 高速公路像剑一样刺向远方
+石头记事 父亲推着小车 与狗消失于衰草斜阳
+红楼梦中 香山层林尽染 南朝烟雨 伏笔千里
+东山顶上 星星点灯 在人间 古月依旧照今尘
+山河故事 天空高远 平凡的世界 多少辛酸话因果
+境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
+太虚幻境 因风吹过蔷薇 江南一叶绝色倾城
+东部 是一首辽远苍茫的诗
