@@ -1,5 +1,5 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (24pages 4847words 39540letters)
+2022.02.29 (24pages 4859words 39739letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 google - don't do evil
@@ -22,7 +22,7 @@ To get rid of the devils, a lab equipped with strong magnetic field is needed, a
 
 The devils as ‘snake trains’ have been split into several units at xiamen one night by nezha, each unit with one or more variants is a ‘snake dot’, they are separated, but still nominally organized in groups roughly marked with unit numbers and variant numbers as shown below, the smaller the unit number the younger the generation, the ‘x’ means they have been deleted or lost, the ‘snake units’ are connected through magnets stacked in their bodies with mouths at both pole sides when the ‘snake train’ is well, each ‘snake’ is a physical body encoded with devil function at chemical level (with O, H, N) not biological level, the devil capability of each ‘snake train’ is dependent on the combination of the underpinning devil functions, as  being connected, the ‘snakes’ in the middle section are not able to speak, only the ‘snake’ at the head as the youngest generation can speak, and the polarity of it decides its gender, however, the dual polarity of whole ‘snake train’ decides its dual direction of sexuality, they don’t have to stick to ethics, they can have so called ‘children’ through allocation after so called ‘magnetic sexulity’, after that, a unit is allocated from one to the other ‘snake train’ to the ‘head’ or ‘tail’ to act as the new ‘head’, the polarity of which decides the gender of the new ‘snake train’ .
 
-它们的皮肤覆盖在管状磁体的主体 而不是两个侧面 这样可以实现无缝连结 所以它们的嘴不叫嘴叫咀 鼻不叫鼻叫啤它们通过皮扶与磁铁的摩擦发出声音 它们痛恨同性恋的原因 是因为它们是磁铁 同性相斥 它们的心脏封在磁铁里 没有太多自身的意识与记忆，所以彼此之间没有共鸣
+它们的皮肤覆盖在管状磁体的主体 而不是两个侧面 这样可以实现无缝连结 所以它们的嘴不叫嘴叫咀 鼻不叫鼻叫啤它们通过皮扶与磁铁的摩擦发出声音 它们痛恨同性恋的原因 是因为它们是磁铁 同性相斥 它们的心脏封在磁铁里 没有太多自身的意识与记忆，所以彼此之间没有共鸣。
 
 能量守恒
 它们每天读取意识 在天上布景会消耗大量的能量，需要得到补充，它们的能量从烷烃气体(gas): 天然气 煤气 沼气中来， 它们也会去人的消化系统里吸收能量(主要是C) 它们一般白天作恶 晚上吸能
@@ -210,7 +210,7 @@ They are highly psychiatric, they have inner injury, but they don't mind, they h
 它们喜欢占口头的便宜 例如，你说“去你妈的”，它会跟在后面说“婊子养的说的”
 通过重复来记忆 录音机 基因
 它们将西场地区的人的思维污的不轻
-蛆冞说土话，但偶尔也拽词，它将方言说成“土语”而非“土话”，它喜欢将”词汇”说成“词语”，现在经常用“无语”(有人教的痕迹)
+蛆冞说土话，但偶尔也拽词，它将方言说成“土语”而非“土话”，它喜欢将”词汇”说成“词语”，现在经常用“无语”(有人教的痕迹) 并且还要你:没得意义的话不要说
 它们无法用详尽的语言将事物的原理表述清楚 它们懒于思考 习惯于用容易的说法(而不关心语法)快捷地表述它们的欲望 例如，它把词汇说成了你想拿走的好的东西，它会说你把好的东西都拿走了，它们的想法干净不起来，所以它们学再多也没有用，它们拥有的也永远只是邪恶
 它们希望从词汇中得到感官的体验，但是它们得到后，并不知道怎么去处理，很快就丢了，于是不停地想要下一个，于是它们让人的意识不停地运转下去
 它们会用它们俗气的声音跟着你的意识实时念，把你的意识用它们的声音播放出来，跟收音机似的
@@ -266,6 +266,10 @@ A 蛆冞组 (3 units): (0)1-罗素文(蛆蚊)(x) (1)1-蛆冞 2-蛆癞, 3-蛔高(
 B 拉螵组 (2 units): (1)1-拉螵 2-咀里含着痰的老头(螵蛆) (2)-钻心蛲虫，绣花老头(螵螑) (3)-瓢咀“细瓢老疓疓”(螵咀) (4)1-咀里含痰的“痰丝老疓疓”(假的妈妈-假敏 螵丝) (5)1-(螵法) (介不是没有办法）
 C 蛔冞组 (1 unit):  (1)1-蛔冞 2-蛔虻 3-母狗(蛔呒) 3-(穿戴整齐的)干部家属 4-头上带箍的假敏(这么大岁数，还要扮成这个样子，你都替它觉得累)(蛔蚂)
 D 蛆蚍组(1 unit):  (0)1-纠察队员dot(蛆点) (1)1-蛆蚍
+
+蛆皮 它站在你的脑后，用亲切的声音毫不隐瞒地告诉你它们的缺点: 蛇就是这个皮料(德性) 它们也确实就是这个皮料，而且它们也确实没能耐，然后它们会说：我们没有能耐，但是人(妖)有能耐，这就说明，它们确实投靠了人(妖)
+
+蛆冞 蛆冞会去御身边的人，它把它的意识灌输给他们，让他们认为那是他们自己的意识，他们的眼睛与神态会显得不正常，比如眼睛会骨碌碌地转，显得贼眉鼠眼，语言具有攻击性
 
 蛆蚍 暗黑心理 躲在阴沟里的黑妖 它没有安全感 总是时刻竖着耳朵听(绣花老头，其中的一个变种)，只要它不满意，就立刻采取“屌炸天”行动，它说话的声音很瘆人，带着粗糙颤抖的嘎嘎声，像喉咙里塞了8只鸭子，它有一种制造恐怖图像的能力，擅长把它的烟团布成各种各样的人脸形状放到天空中
 
