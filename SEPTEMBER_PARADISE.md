@@ -1,6 +1,7 @@
 九月天堂 (SEPTEMBER PARADISE)
-2022.03.21 (8pages 1377words 6907letters)
+2022.03.21 (10pages 1377words 6907letters)
 Copyright (R) yunhan chu, 2022 - 2042
+[Image](https://photos.app.goo.gl/8WUSCEnTHKydMty6A)
 _________________________________________________________________________________
 九月, 天堂 (12rows)
 September, paradise
@@ -91,7 +92,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 侍书与入画 名门之秀 红袖善舞 只记今朝笑
 香港与传奇 风生水起 惊鸿照影 似是故人来
 黑色玄武岩 元素周期表 美索不达米亚平原
-立春 陌上花开 山坡羊 青山妩媚 灰尘也干净
+立春 陌上花开 山坡羊 吴越山青 尘埃也干净
 清明 寒食时节 杨柳岸 花样年华 梨花冷浸溶溶月
 谷雨 苏堤春晓 忆江南 春风十里 五道口 海棠依旧
 端午 雷声隆隆 佩容又见风华 江南甄敏 浮城往事细说
