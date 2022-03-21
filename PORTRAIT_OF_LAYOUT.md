@@ -1,5 +1,5 @@
 品绘格局 (PORTRAIT OF LAYOUT)
-2022.03.21 (13pages 3700words 14300letters 10screens 17endrows)
+2022.03.21 (13pages 3700words 14390letters 10screens 17endrows)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
