@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (12pages 3155words 20570letters)
+2022.02.29 (12pages 3159words 20778letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -175,6 +175,12 @@ Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculptu
                 2014.03.01 301昆明火车站暴力恐怖袭击事件
                 2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)
                2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
+ 
+ 
+关于切诺贝利和日本核泄漏
+它们把自己想得或者假装想得很娇贵，经常说它们吓得溜掉了，给人一种胆小的感觉，好像只要胆子小，什么事都跟它们无关或者可以逃脱他们干坏事的罪责，只要吓得溜掉了就没有它们的事，它们也经常说他们胆子小，它们口口声声说自己吓得溜掉了，但是却从来也没有溜掉
+它们承认是它们干的，但是人把它们带过去的，它们或者自己或者御人去干，但是如何做是需要人事先告诉它们,它们一般情况下是会让那里的人发生不正常而导致失误
+ 
 话语权与说话权
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
 2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
