@@ -7,21 +7,21 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 叶陈东西 各表一枝 普天之下 莫非龙土
 一战告捷 王者归来 奥林匹克 非我所愿
-二战当时 前路漫漫 何时出关 尚未知晓
+二战当时 如日中天 何时出关 尚未知晓
 天下形势 观其大略 我中有你 你中有我
 田忌赛马 以小博大 十面埋伏 天马行空
 
 黑铁时代 乱象丛生 魔道猖獗 世风日下 物欲横流
 金银铜已成过往 民智尚未启 文字已污染 生灵遭涂炭 日月亦无光
 中 欧 美 三叶结: 魔方|木马|YQ|QC 杠杆|跷板|QQ 莱因|滑梯|BQ
-美國的茁壮史是世界的黑暗史 也是中國与犹太人的血泪史
+美國的茁壮史是世界的黑暗史 也是中國与世界人的血泪史
 
 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌
 夜观星象 紫微偏西北 北斗行天下 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动王者
 
-煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 笑傲江湖 智慧启迪 崇文宣武 平定天下的过程是一个龙争虎斗, 平乱定匪, 克敌制胜的过程, 也是一个善克制恶, 雅战胜俗, 正压倒邪的过程
+煌煌巨著 开篇布局 天下为明 笑傲江湖 东方明珠 漫天光华 智慧启迪 崇文宣武 平定天下的过程是一个龙争虎斗, 平乱定匪的过程, 也是一个善制约恶, 雅战胜俗, 正压倒邪克敌制胜的过程
 三十年河东 三十年河西 得道多助 失道寡助 世界的奇妙在于而今的天下魔鬼成了奴才, 拼命地表现, 人妖成了主子, 幕后垂帘听政, 躺着也中枪
-易初莲花盛世开 愿这盛景如我所愿 开创一个辉煌的世界一统, 学贯中西的太平大英雄帝國
+易初莲花盛世开 愿这盛景如我所愿 开创一个辉煌的世界大统, 学贯中西的大太平帝國
 From east to west, coop[库本] and mega[美格]
 彼此不相欠 才能彼此相忘
 
@@ -34,10 +34,11 @@ no.9 bus drives to moholt as an alternative to no.5, cross the flyover, pass the
 she is not good at literature and music, she starts with letters and sounds, decoding the words and decomposing the terms, perhaps this is a more proper drug for treatment of the evils hiding in life, she prefers more direct and effective ways to reach her destination in this black iron era, and she believes it’s not always herself fighting with the devils
 
 人文历史 民族性格
+ZARA - UNCOVER
 雍正王朝 人间四月天
-千里之外 菊花台 一剪梅
-笑傲江湖 神雕侠侣 琴箫合奏
-挪威的森林 太阳以南 國境以西
+一剪梅 千里之外 菊花台
+挪威的森林
+笑傲江湖琴箫合奏曲
 The last emperor
 heart beating
 To be by your side
@@ -47,9 +48,9 @@ hot n cold
 I am your man
 any man of mine
 feeling good
-uncover
+brightest blue
 like me like you do
-hey brother
+avicii - hey brother
 飘洋过海来看你
 穿过大半个中國去睡你
 Friday forest walk
@@ -60,7 +61,7 @@ let it go
 千千阙歌
 The sea of human
 The troubles, volcano
-安和桥北 斑马 斑马
+安和桥北 - 斑马 斑马
 爱你如同爱生命
 A time for us
 I see a boat on the river
@@ -70,7 +71,7 @@ Rivers of babylon
 黑色柳丁
 荒野生存(Into the wild)
 幻爱(反移情)
-菊石(鱼龙 ammonites)
+鱼龙 ammonites
 后翼弃兵(the queen’s gambit)
 燃烧的女子肖像
 可可西里
@@ -78,6 +79,8 @@ Rivers of babylon
 钢琴家 钢琴课 海上钢琴师(1900)
 看不见的客人
 遗传厄运
+阿姐鼓
+solberg - see you
 古刹晚钟
 Big hero 6 - immortals
 Heavy metal never dies
