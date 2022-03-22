@@ -1,5 +1,5 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (26pages 4950words 41950letters)
+2022.02.29 (26pages 4950words 42030letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 google - don't do evil
@@ -63,6 +63,12 @@ Plant-based biomass (cellulose. lignin) can be dissolved through green chemistry
 它们一问三不知 却喜欢不懂装懂 用俗气的土话插科打诨
 在西边的时候，拉螵在天空里布的烟很脏，充满了色欲
 它们会用客气的话来威胁你，比方你在担心某件事的时候，它会嬉皮笑脸地跟你说：没得事，没得事，这个你放心，但是呢(后面的话它让你来想)。。。，这是它们从他们那里学来的一种模式，因为它们是低等化学物种，而且不会进化，不可能一开始就掌握人的这种心理暗示的技巧
+
+魔鬼不愿意中國人过得好 
+它们一方面笑你没有工作没有交易做，一方面说你总喜欢把好的东西留给自己 不知道美國人是不是这样的
+它们的虚伪在于你即使把它们的画皮剥下来 它们还在那里叫
+
+They are not human, they are not animal, but beast
 
 it cannot influence my long term memory
 it influence short term memory
