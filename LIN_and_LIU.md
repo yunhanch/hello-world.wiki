@@ -1,5 +1,5 @@
 小雅如是 (LIN and LIU)
-2022.03.21 (19pages 970words 7500letters)
+2022.03.21 (19pages 970words 7600letters)
 Copyright (R) yunhan chu, 2022 - 2042
 [Image](https://photos.app.goo.gl/QxD52zfUkCadtQrU8)
 _________________________________________________________________________________
@@ -83,13 +83,10 @@ ________________________________________________________________________________
 一个叫木头 一个叫马尾
 一个叫木头 一个叫马尾
 
-
-
-
 墙上的弗吉尼亚姐姐也会常常面带微笑着说：她还是我的菜呢，她想不清楚某些事情的时候也会挠一下头，有时也会托着下巴，当她摸着前额的某一刻，她忽然从她身上看到了戴安娜的影子
 
 
-她于是觉得某个瞬间她也拥有了弗吉尼亚姐姐年轻时像布娃娃一样向上努起的嘴唇，她记得在挪威地下室照镜子时，也曾经拥有过这样略带弧线的嘴唇，觉得自己也似乎拥有了她的表情，天上的群星璀璨，她们和他们都曾为她而来 she can sense their facial features at a certain moment
+她于是觉得某个瞬间她也拥有了弗吉尼亚姐姐年轻时像布娃娃一样向上努起的嘴唇，她记得在挪威地下室照镜子时，也曾经拥有过这样略带弧线的嘴唇，觉得自己也似乎拥有了她天真的表情和不屈的精神，天上的群星璀璨，她们和他们都曾为她而来 she can sense their facial features at a certain moment
 
 she wrote the pieces of books and threw to the earth from sky, human on the ground received inspiration from her and started to write the books, 江南三部曲 - 人面桃花，茶人三部曲 - 南方有嘉木
 she painted virginia's portrait from different angles which can be used for either the fourth or the eighth star, she may spend too much time on it since it's the most proud face by her creation, later the eighth star took the 2-circle face, the fourth star took virginia's face and created woolf's appearance on the earth, the main difference was woolf had an upward mouth like her mother which makes her look always like a maid
