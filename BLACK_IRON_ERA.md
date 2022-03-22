@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2540words 12730letters)
+2022.03.21 (17pages 2580words 12970letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -13,7 +13,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 黑铁时代 乱象丛生 魔道猖獗 世风日下 物欲横流
 金银铜已成过往 民智尚未启 文字已污染 生灵遭涂炭 日月亦无光
-中 欧 美 三叶结: 魔方|木马|YQ|QC 杠杆|跷板|QQ 莱因|滑梯|BQ
+中 欧 美 三叶结: 魔方|木马|YQ|QC 杠杆|跷板|QQ 莱因|滑梯|BQ|LiftOver
 美國的茁壮史是世界的黑暗史 也是中國与世界人的血泪史
 
 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌
@@ -107,8 +107,9 @@ ellipse: cn ru au uk
 square: uk cn[g口口gle] no
 shell: cn no uk
 cup: cz[lid] es[10th wcce, barcelona] de[berlin] us[acs] [bayes]
-bell: fi[nokia]
+bell: us fi[nokia]
 cloud: cn se no us br
+football: br[ronaldo] pt[ronaldo] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
 shuffle: ru[python] cn[java]
 computer: apple[macbook air, 苹果, 智慧树] lenovo[thinkbook, 联想] asus[华硕]
@@ -133,7 +134,7 @@ qq: de cn au ua
 红 forest fruit tea, google, all bright with hibiscus[uk]
 黄 omega-3, lemon tea
 黑 blackcurrant tea[nl be se fi dk no]
-银 apple, spotify[pop de us se], quicktime, zither[cn de]
+银 apple, spotify[de], quicktime, zither[cn de]
 紫 triple age renewal with purple orchid[uk], mood[cn uk]
 
 五子棋 [GOBANG]
@@ -155,11 +156,11 @@ T [TR]
 美國
 美國(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin，在短期内迅速集结形成几个中心(centers)，并以辨识度较大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
 
-[M 01 New hampshire 新罕布什州(常春藤) Pennsylvania 宾夕法尼亚州(常春藤) 02 Michigan 密西根州 03 Massachusetts 马萨诸塞州(harvard boston mit broad) 04 Rhode Island 罗德岛州(brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(bell laboratory) 10 New York 纽约州(IBM) 14 California 加利福尼亚州 20 Washington 华盛顿州(seattle)]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc ucsc berkeley lawrence) 20 Washington 华盛顿州(seattle)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
-[G 03 North Carolina 北卡罗来纳州 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州]
+[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州]
 
 M | 民主
 01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
