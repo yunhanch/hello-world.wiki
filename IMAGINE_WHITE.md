@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (13pages 3230words 21380letters)
+2022.02.29 (13pages 3220words 21340letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -130,8 +130,7 @@ lenovo: bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and 
 piolet(2), posten(ingen kjenner norge bedre), allocation(2), chancellor(2), letter: å,ø,æ,Q
 apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
 du er ikke do, du er you, do er toilet
-pop apple
-google zoom
+pop apple | google zoom | gooogle (note) happy2ooo (youtube)
 only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
  
 grey <-> gray,  F 夫
