@@ -1,9 +1,9 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (13pages 3170words 20910letters)
+2022.02.29 (13pages 3230words 21310letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
-Google 和 QQ文档经常被躲在暗处的鬼篡改，没有时间一一过目
+qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
  
 证悟空性 洞察本质: 明空 悟空 证空 破空
 copyright (R): b c m p r s t u v x y z da la na men car to 0 1 2 3 4 5 6 7 8 9
@@ -25,6 +25,7 @@ I don’t worry u do, I only worry u dare not to do - logic issue of god (pop ap
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
 美國 or 丽国
+沉香屑 or 尘埃
  
 3) 命运 (destiny: books, stories)
 M: male F: female
@@ -166,7 +167,7 @@ Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculptu
 品 来自丈夫用火柴棒摆的一个测试题 于是想起了在IPE的课堂上的一个关于发散思维的测试 延长一条线 于是又想起了小时候看过的一个智力测试 一个人带着一只羊，一只鸡和一只狼过河 于是我又想起了在coop超市的那一幕 我拎着一堆东西放到车的后备箱 然后又把一些认为重要的拧了回去 又买了一些东西 倒是我认为不重要的可乐有2罐放在冰箱里 其中有1罐夜里在冰箱里爆炸了 我一想到将它取出来 它就在冰箱里爆炸 于是我将整盒~20易拉罐可乐(该产品来源比较可疑 看上去级别很高)全都洒在雪地里 可乐不再可乐 神女应无恙 (水调歌头) 
  
 历史事件
-辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291)
+辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291) 纽伦堡审判 东京审判
 二战(1931-1945)(population size) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
 2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
 2004.03.11 马德里311连环爆炸案
@@ -215,6 +216,16 @@ many languages are in need of cleaning and purification, dirty meanings must be 
  
 中国人为什么喜欢武侠
 武当 峨嵋 崆峒 嵩山 华山
+月亮当你不看它的时候它是否还在
+文化与心理
+生活的摧残对于不同的人有不同的影响，人情与世俗，社会的世俗化对人的外在影响很大，中外的对比很鲜明，同样是被摧残，在一个懂美的社会，美不容易陨灭，杰奎琳 伍尔夫 勃兰特三姐妹，这一串串的响亮的名字 精神面貌很重要
+张爱玲 萧红 陈平 她们的容貌并不突出 反而有所成就
+东西文化的对于女性的审美差异 东方 美丽大方 善解人意 西方 个性张扬 精神气质
+魔鬼喜欢评价你长得好看不好看(你长得难看啊 你看看你那个形象) 东方人也特别看重外表美 他们是从魔鬼的角度看问题 魔鬼喜欢看人屈服
+她们年轻的时候容颜美丽大方 善解人意，但是越往后越落于平庸
+他们年轻的时候也许血性方刚，后来也慢慢没了棱角
+西方文化对于个性的包容 即使活得不好 也不太容易失去体面
+人到中年方显铮铮铁骨的其实不多
  
 传奇: 人物与历史
 1. 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
