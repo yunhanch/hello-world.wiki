@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2510words 12590letters)
+2022.03.21 (16pages 2540words 12700letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -68,6 +68,16 @@ Rivers of babylon
 独角戏
 传奇(Legend)
 黑色柳丁
+荒野生存(Into the wild)
+幻爱(反移情)
+菊石(鱼龙 ammonites)
+后翼弃兵(the queen’s gambit)
+燃烧的女子肖像
+可可西里
+西西里的美丽传说
+钢琴家 钢琴课 海上钢琴师(1900)
+看不见的客人
+遗传厄运
 古刹晚钟
 Big hero 6 - immortals
 Heavy metal never dies
