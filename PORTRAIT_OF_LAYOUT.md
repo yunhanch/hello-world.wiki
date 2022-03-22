@@ -1,5 +1,5 @@
 品绘格局 (PORTRAIT OF LAYOUT)
-2022.03.21 (13pages 3750words 14480letters 10screens 17endrows)
+2022.03.21 (14pages 3750words 14490letters 10screens 17endrows)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -20,6 +20,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 明居正 马西屏 曲洋 凝观 凤凰传奇
 年代向钱看 档案 解密 无码看中國
 gooogle (note) happy2ooo (youtube)
+社保: 社会愿意保你
 _________________________________________________________________________________
 模式之美
 [魔方] 左小鱼 (上右下右上右右下) 右小鱼 (上左下左上左左下)
