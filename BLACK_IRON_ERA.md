@@ -1,9 +1,9 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2451words 12357letters)
+2022.03.21 (16pages 2510words 12590letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
-Google 和 QQ文档经常被躲在暗处的鬼篡改，没有时间一一过目
+qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
 叶陈东西 各表一枝 普天之下 莫非龙土
 一战告捷 王者归来 奥林匹克 非我所愿
@@ -34,20 +34,37 @@ no.9 bus drives to moholt as an alternative to no.5, cross the flyover, pass the
 she is not good at literature and music, she starts with letters and sounds, decoding the words and decomposing the terms, perhaps this is a more proper drug for treatment of the evils hiding in life, she prefers more direct and effective ways to reach her destination in this black iron era, and she believes it’s not always herself fighting with the devils
 
 人文历史 民族性格
-人间四月天
-千里之外 菊花台
+雍正王朝 人间四月天
+千里之外 菊花台 一剪梅
+笑傲江湖 神雕侠侣 琴箫合奏
+挪威的森林 太阳以南 國境以西
 The last emperor
-笑傲江湖琴箫合奏
 heart beating
+To be by your side
+500 miles
+Learning on the everlasting arm
+hot n cold
 I am your man
 any man of mine
 feeling good
+uncover
+like me like you do
 hey brother
-hot n cold
-Learning on the everlasting arm
+飘洋过海来看你
+穿过大半个中國去睡你
+Friday forest walk
+新贵妃醉酒
 let her go
 let it go
+庭院深深
+千千阙歌
+The sea of human
 The troubles, volcano
+安和桥北 斑马 斑马
+爱你如同爱生命
+A time for us
+I see a boat on the river
+Rivers of babylon
 独角戏
 传奇(Legend)
 黑色柳丁
