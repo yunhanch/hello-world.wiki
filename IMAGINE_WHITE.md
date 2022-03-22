@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (13pages 3230words 21310letters)
+2022.02.29 (13pages 3230words 21380letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -226,7 +226,7 @@ many languages are in need of cleaning and purification, dirty meanings must be 
 他们年轻的时候也许血性方刚，后来也慢慢没了棱角
 西方文化对于个性的包容 即使活得不好 也不太容易失去体面
 人到中年方显铮铮铁骨的其实不多
- 
+中國人不容易天真，他们容易早熟，因为魔鬼在中國，外國人主要是人在害，魔鬼不容易害他们的主要的原因是语言不通，所以他们反而能够保持天真的状态
 传奇: 人物与历史
 1. 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
 3. 威尔士王妃戴安娜(Diana Frances Spencer, 1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
