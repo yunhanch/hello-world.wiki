@@ -123,8 +123,7 @@ echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
 gwas (covariate, phenotype|phsyical property): sex or gender, scientific spirit or surface polite
 huang -> purple -> zi -> odd (3: nardo, kiwi, gtiit) -> singularity
  
-radio: solberg (see you), zara (sweden, china), mo mo mo …
-laric: ooh brightest blue (politics)
+radio: mo mo mo …
 kommune: olavhallen, violin, position, mari(3), ila, chorus
 Mcdonald’s: supergirl, close
 lenovo: bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
