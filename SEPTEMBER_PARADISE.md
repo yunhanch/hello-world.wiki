@@ -1,5 +1,5 @@
 九月天堂 (SEPTEMBER PARADISE)
-2022.03.21 (10pages 1380words 6960letters)
+2022.03.21 (11pages 1415words 7070letters)
 Copyright (R) yunhan chu, 2022 - 2042
 [Image](https://photos.app.goo.gl/8WUSCEnTHKydMty6A)
 _________________________________________________________________________________
@@ -60,7 +60,7 @@ There is no Shakespeare, there is no Beethoven; certainly and emphatically there
 But she does adore vita — every part from heel to hair — the flowers have come, adorable, dusky, tortured, passionate like her, the corner of the sofa is haunted by her presence, the air is filled with the smell of perfume from her, the whole flat seems full of her, her charming hair, her pleasant voice, her naughty white, her lovely yellow, her equal marks and symmetric symbols — every detail about her and every look in her eyes.
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
  
-东部是一首辽远苍茫的诗 (154rows)
+东部是一首辽远苍茫的诗 (159rows)
 东南形胜 江吴都会 大海 生我养我的故乡
 朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
 纤云异巧 飞星传恨 故垒西边 名成八阵图
@@ -72,7 +72,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 诗歌 童年时代的一颗星 人海 你对命运所知甚少
 雨 是灵魂物质 随风潜入夜 轻描淡写 不着痕迹
 南方有嘉木 曼生十八式 狮峰 龙井 趵突 云栖 虎跑
-魔戒现身 天空泊着永恒的云 蜻蜓在漫天飞舞
+天空泊着永恒的云 魔戒现身 蜻蜓在漫天飞舞
 青春已逝 潮水斑驳 水气浮 浮草丛生 鸡鸭成群
 旧欢如梦 春山清寂 地气沉 渐远了一个王朝的背影
 东风未老 桃花依旧 云珊小雅 杨柳依依
@@ -88,7 +88,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 爱在西元前 神话 征战 弓箭 矩阵 苏美女神的思念
 纯甄与湘雅 易初莲花 博弈论 洛神赋 森林联想曲
 伯牙与子期 津门渡口 金陵十二钗 二月 石评梅
-莫言与苏童 高密三叔 妻妾成群 相思的债
+莫言与苏童 高密三叔 妻妾成群 摩西 相思的债
 侍书与入画 名门之秀 红袖善舞 只记今朝笑
 香港与传奇 风生水起 惊鸿照影 似是故人来
 黑色玄武岩 元素周期表 美索不达米亚平原
@@ -120,18 +120,23 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 告密者 暗算 东风雨 春江花月夜 游园惊梦 林冲夜奔
 空心菜 解密 连城诀 钱塘望海潮 大江东去 人淡如菊
 北京 华星 失眠的夜 滴答 听说爱情曾来过 故里允文
+南方周末 今晚报 读者 新浪 星星诗刊 收获 人民文学
 漫长的夏夜 忽至深林深处 黑暗之花 穿透烟雾的记忆
 沙漠 仿佛古红色的幡 辽远成无边无际的海
 芙蓉 连同街道荒芜的山脉 仿佛遥远的梦境
 斯卡布罗集市 卡萨布兰卡 霍格沃茨魔法学校 镜花缘
+尼罗河 出埃及记 金字塔 地中海 锡安 答案在风中飘
 磨坊 拾穗者 撑洋伞的女人 印象日出 通天塔 创世纪
 故都的秋 新街口 卷珠帘筛进的淡斜阳 小轩窗 正梳妆
-西西里的美丽传说 灵山雪莱 即兴街 长恨歌 伤怀之美
 新龙门客栈 屋檐下的风铃 无弦琴 雾里探花 滚滚红尘
+西风烈 雪莱灵山 胡笳十八拍 微信 数独 白板 九宫格
+西西里的美丽传说 即兴街 长恨歌 乱世佳人 伤怀之美
+南山南 阆苑仙葩 越秀清远 北海北 泰坦尼克 我心永恒
+静静的顿河 战争与和平 扶桑记事 生命中不能承受之轻
 苏乞 在梁山监狱修炼爱情 笔耕不辍 武松 你记得也好
-雅法 耶路撒冷 胡狼嗥叫的地方 爱与黑暗 重新计算爱情
-卢恩算法 周易 维度叠拓 地动仪 圆周率 汕头大学
-库本美格 素描本 青蒿素 一颗开花的树 罗曼罗兰
+雅法 耶路撒冷 胡狼嗥叫的地方 从头计算法 爱与黑暗
+汕头大学 卢恩周易 圆周率 地动仪 素描本 维度 叠拓
+库本美格 一颗开花的树 罗曼罗兰 青蒿素 内涵与外延
 海的女儿 意识流 漂流瓶 西游记 白龙马 降魔伏妖篇
 神雕侠侣 卧虎藏龙 萍踪侠影 七巧板 弹指神通
 天龙八部 笑傲江湖 武穆遗书 五子棋 围魏救赵
@@ -188,7 +193,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 冬季 鸟巢 心情 鸿雁从南方来 水立方 筑草为城
 知春路 那些未曾言说的事 在岁月深处独自寂寞
 渺万里层云 千山暮雪 问世间情为何物 一往而深
-圆明园内 鹧鸪声声 断井颓垣 原来姹紫嫣红开遍
+圆明园内 鹧鸪声里 断井颓垣 原来姹紫嫣红开遍
 夕阳无限好 总是梦开始的地方 沙漠 前世的乡愁
 文化苦旅 阳关雪 道士塔 莫高窟 春城 雅舍 美庐
 穹顶之上 十五的月亮在教科书里读历史的沉痛
@@ -214,6 +219,6 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 红楼梦中 香山层林尽染 南朝烟雨 伏笔千里
 东山顶上 星星点灯 在人间 古月依旧照今尘
 山河故事 天空高远 平凡的世界 多少辛酸话因果
-境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
 太虚幻境 因风吹过蔷薇 江南一叶绝色倾城
+境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
 东部 是一首辽远苍茫的诗
