@@ -344,8 +344,4 @@ ZENTEL Albendazole Tablets
 中美天津史克制药有限公司
 天津市东丽区程林庄道澄州路口
 sino-american tianjin smithkline and french lab., Ltd.
-
-
-
-
  
