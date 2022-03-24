@@ -1,5 +1,5 @@
 品绘格局 (PORTRAIT OF LAYOUT)
-2022.03.21 (14pages 3940words 14970letters 10screens 17endrows)
+2022.03.21 (14pages 4030words 15290letters 10screens 17endrows)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -345,3 +345,4 @@ ZENTEL Albendazole Tablets
 中美天津史克制药有限公司
 天津市东丽区程林庄道澄州路口
 sino-american tianjin smithkline and french lab., Ltd.
+ 
