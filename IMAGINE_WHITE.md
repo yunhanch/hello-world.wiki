@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (13pages 3220words 21340letters)
+2022.02.29 (14pages 3730words 23820letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -165,8 +165,14 @@ Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculptu
 品 来自丈夫用火柴棒摆的一个测试题 于是想起了在IPE的课堂上的一个关于发散思维的测试 延长一条线 于是又想起了小时候看过的一个智力测试 一个人带着一只羊，一只鸡和一只狼过河 于是我又想起了在coop超市的那一幕 我拎着一堆东西放到车的后备箱 然后又把一些认为重要的拧了回去 又买了一些东西 倒是我认为不重要的可乐有2罐放在冰箱里 其中有1罐夜里在冰箱里爆炸了 我一想到将它取出来 它就在冰箱里爆炸 于是我将整盒~20易拉罐可乐(该产品来源比较可疑 看上去级别很高)全都洒在雪地里 可乐不再可乐 神女应无恙 (水调歌头) 
  
 历史事件
+二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
+They used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan, they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou, nanjing to the middle of jiangsu mainly haian, because snake devils speak dialect, it’s not easy to pollute large area, also it’s easier for them to do evil secretly in small remote places, similarly taiwan, gran canaria, norway, new zealand, singapore, they used first chinese civil war (1927-1937) to make unrest of china, and second chinese civil war (1945-1950) to politically separate taiwan from mainland, they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish, they used revolution to bend the backbone of chinese intellectuals ans scholars
+They used nature communication and other journals to bribe academic groups ruled under communist government, they used fame and fortune to lure, corrupt and stain people’s soul
+They used fake currency underpinned with strong military power to open the economic door of china through cities along southeast coast to corrupt the soul of human
+They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth, they let children of chinese high officials to study abroad to further control the power of china
+They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan, economic threats and personal safety were applied to some important people, they hired a batches of media people and scholars to prettify their face, they hired a bathes of web worms to make fake news and abuse people they hate on internet
+ 
 辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291) 纽伦堡审判 东京审判
-二战(1931-1945)(population size) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
 2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
 2004.03.11 马德里311连环爆炸案
 2005.07.07 伦敦七七爆炸案
@@ -179,7 +185,7 @@ Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculptu
 切诺贝利和日本核泄漏
 核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突，导致操作方面的失误
  
-天才的陨落与大家的离世
+天才的陨落与大师的离世
 梵高 蒙克 伍尔夫 杜普雷 霍金 纳什 奥威尔 顾城 海子 王小波 苇岸 金庸(1924-2018) 钱学森(1911-2009)
 21世纪的第二个十年，可以说是以色列文学遭受重创的十年。期间，十余位不同时代希伯来语犹太作家的领军人物离开人世
  
@@ -203,9 +209,8 @@ many languages are in need of cleaning and purification, dirty meanings must be 
 行为与动机
 同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色”Five”的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
 什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质
- 
 配音的原理
- 
+Snakes read my consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people but some talent people who are located in one or more close sites which can be inside same or neighbour building, sometime they use exhaust fan and machines around on construction sites to amplify their voices, they pronounce all what they hear in order to carry up with their steps, which will be recorded, the goblin human are listening online and giving feedback through exhibition of malicious pictures and making notification noise on family members’ computers, cellphone, ipad and home devices such as fridge, geothermal buttons and heater, they do editing(cutting) and dubbing afterwards and send them to people who they want to share (such as “draft”), snakes used a lot of dirty, evil and threat words to abuse me and other individuals or some countries and put the blame on me, sometimes, you just think of one word, they attach a long string of dirty words, it’s not easy for the people who do dubbing to distinguish whose mind are those words from.
 真实与幻象
 云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
 太阳 我眼里的颜色跟刚看的时候不一样 是我自己对于光的一种反应 他们看到的和我看到的不一定一样
