@@ -1,5 +1,5 @@
 小雅如是 (LIN and LIU)
-2022.03.21 (19pages 970words 7600letters)
+2022.03.21 (19pages 980words 7620letters)
 Copyright (R) yunhan chu, 2022 - 2042
 [Image](https://photos.app.goo.gl/QxD52zfUkCadtQrU8)
 _________________________________________________________________________________
