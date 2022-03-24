@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (17pages 2610words 13140letters)
+2022.03.21 (16pages 2610words 13150letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -22,7 +22,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 煌煌巨著 开篇布局 天下为明 笑傲江湖 东方明珠 漫天光华 智慧启迪 崇文宣武 平定天下的过程是一个龙争虎斗, 平乱定匪的过程, 也是一个善制约恶, 雅战胜俗, 正压倒邪克敌制胜的过程
 三十年河东 三十年河西 得道多助 失道寡助 世界的奇妙在于而今的天下魔鬼成了奴才, 拼命地表现, 人妖成了主子, 幕后垂帘听政, 躺着也中枪
-易初莲花盛世开 愿这盛景如我所愿 开创一个辉煌的世界大统, 学贯中西的大太平帝國
+易初莲花盛世开 愿这盛景如我所愿 开创一个辉煌的世界大统, 学贯中西的大太平理想国
 From east to west, coop[库本] and mega[美格]
 彼此不相欠 才能彼此相忘
 
@@ -53,7 +53,7 @@ brightest blue
 like me like you do
 avicii - hey brother
 飘洋过海来看你
-穿过大半个中國去睡你
+穿过大半个中国去睡你
 Friday forest walk
 let her go
 let it go
@@ -138,7 +138,7 @@ qq: de cn au ua
 AU EU CA UK NO
 
 欧盟
-欧洲诸國可能会因为民族问题和价值取向的不同出现分化现象，从而使中心区出现某种程度的偏移，或许还会有一些国家退出欧盟区，而又有另外的一些國家加入，从而导致欧盟的版图重新定义
+欧洲诸国可能会因为民族问题和价值取向的不同出现分化现象，从而使中心区出现某种程度的偏移，或许还会有一些国家退出欧盟区，而又有另外的一些国家加入，从而导致欧盟的版图重新定义
 欧盟(1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
 H [UK IE FR NL BE LU]
@@ -150,8 +150,8 @@ T [TR]
 
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
 
-美國
-美國(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin，在短期内迅速集结形成几个中心(centers)，并以辨识度较大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
+美国
+美国(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin，在短期内迅速集结形成几个中心(centers)，并以辨识度较大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc ucsc berkeley lawrence) 20 Washington 华盛顿州(seattle)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州]
@@ -231,11 +231,11 @@ G | 共和
 24 Kansas 堪萨斯州 (G) Hawaii 夏威夷州 (G)
 25 Georgia 乔治亚州 (G) Oklahoma 俄克拉荷马州 (G)
 
-中國
-陈兵百万 屯兵千里 从广东省开始 进而扩向全中国 将美國人妖势力从中国的领土彻底清除出去 我拟做如下打算:
-1) 拿到广东以色列理工学院(GTIIT)的校长位置
-2) 将汕头大学并入广东以色列理工学院
-3) 拿到广东省省长位置和广东军区的军权，广东省一切大小事务尽归我管
+中国
+陈兵百万 屯兵千里 从广东开始 进而向全中国推进 将美國人妖势力从中国的领土彻底清除出去 我作如下计划:
+1) 获得广东以色列理工学院(GTIIT)和汕头大学(STU)的校长位置
+2) 将广东以色列理工学院和汕头大学合并为云汕大学
+3) 获得广东州长位置和广东军区的军权，广东州大小事务尽归我管
 4) 后续计划
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里] 辽宁[沈阳 大连] 黑龙江[哈尔滨:黄金时代,闯关东] 陕西[西安富平 秦岭]
