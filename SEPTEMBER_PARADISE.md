@@ -1,5 +1,5 @@
 九月天堂 (SEPTEMBER PARADISE)
-2022.03.21 (11pages 1415words 7070letters)
+2022.03.21 (11pages 1410words 7070letters)
 Copyright (R) yunhan chu, 2022 - 2042
 [Image](https://photos.app.goo.gl/8WUSCEnTHKydMty6A)
 _________________________________________________________________________________
@@ -65,7 +65,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
 纤云异巧 飞星传恨 故垒西边 名成八阵图
 乌衣巷口 斜月清照 窗映西岭 落日故人情
-植物园 牡丹盛开在潮湿的空气里 國色芳华欲滴
+植物园 牡丹盛开在潮湿的空气里 国色芳华欲滴
 水云间 二月的水仙独自散发着 淡淡雅雅的芬芳
 岁月的青丝 沈园 圆月弯刀 朦胧的曲巷群鸦唤不醒
 田野的风吹来绿草的清香 故乡的情给你泥土的芬芳
@@ -156,7 +156,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 白发魔女传 七剑下天山 红花紫金圈 七尺混天绫
 倚天屠龙记 白马啸西风 紫霞风火轮 轩辕乾坤弓
 书剑恩仇录 射雕英雄传 紫焰火尖枪 九龙金钟罩
-太平天國 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
+太平天国 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
 士兵突击 相对论 宇宙学 时间简史 从大爆炸到奇点
 风云 大地 海阔天空 张李 文曲 又见飞刀 云栖汕头
 圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
