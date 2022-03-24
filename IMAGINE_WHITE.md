@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (14pages 3730words 23820letters)
+2022.02.29 (14pages 3730words 23960letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -211,6 +211,8 @@ many languages are in need of cleaning and purification, dirty meanings must be 
 什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质
 配音的原理
 Snakes read my consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people but some talent people who are located in one or more close sites which can be inside same or neighbour building, sometime they use exhaust fan and machines around on construction sites to amplify their voices, they pronounce all what they hear in order to carry up with their steps, which will be recorded, the goblin human are listening online and giving feedback through exhibition of malicious pictures and making notification noise on family members’ computers, cellphone, ipad and home devices such as fridge, geothermal buttons and heater, they do editing(cutting) and dubbing afterwards and send them to people who they want to share (such as “draft”), snakes used a lot of dirty, evil and threat words to abuse me and other individuals or some countries and put the blame on me, sometimes, you just think of one word, they attach a long string of dirty words, it’s not easy for the people who do dubbing to distinguish whose mind are those words from.
+空间维度
+如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
 真实与幻象
 云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
 太阳 我眼里的颜色跟刚看的时候不一样 是我自己对于光的一种反应 他们看到的和我看到的不一定一样
