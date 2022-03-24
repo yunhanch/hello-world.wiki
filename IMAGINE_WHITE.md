@@ -24,7 +24,7 @@ I don’t worry u do, I only worry u dare not to do - logic issue of god (pop ap
 王(W, K) or 丰(F, H) or 汪(W)
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
-美國 or 丽国
+美國, 丽國 or 美国
 沉香屑 or 尘埃
  
 3) 命运 (destiny: books, stories)
