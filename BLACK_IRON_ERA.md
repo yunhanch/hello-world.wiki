@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (17pages 2600words 13130letters)
+2022.03.21 (17pages 2610words 13140letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -35,7 +35,7 @@ no.9 bus drives to moholt as an alternative to no.5, cross the flyover, pass the
 she is not good at literature and music, she starts with letters and sounds, decoding the words and decomposing the terms, perhaps this is a more proper drug for treatment of the evils hiding in life, she prefers more direct and effective ways to reach her destination in this black iron era, and she believes it’s not always herself fighting with the devils
 
 人文历史 民族性格
-ZARA - UNCOVER
+ZARA - uncover 阿姐鼓
 雍正王朝 人间四月天
 一剪梅 千里之外 菊花台
 挪威的森林
@@ -44,7 +44,7 @@ The last emperor
 heart beating
 To be by your side
 500 miles
-Learning on the everlasting arm
+Learning on everlasting arm
 hot n cold
 I am your man
 any man of mine
@@ -57,17 +57,15 @@ avicii - hey brother
 Friday forest walk
 let her go
 let it go
-庭院深深
-千千阙歌
+庭院深深 千千阙歌
 The sea of human
 The troubles, volcano
-安和桥北 - 斑马 斑马
-爱你如同爱生命
+安和桥北 - 斑马 爱你如同爱生命
 A time for us
 I see a boat on the river
 Rivers of babylon
 独角戏
-传奇(Legend)
+传奇(legend)
 黑色柳丁
 荒野生存(Into the wild)
 幻爱(反移情)
@@ -79,12 +77,11 @@ Rivers of babylon
 钢琴家 钢琴课 海上钢琴师(1900)
 看不见的客人
 遗传厄运
-阿姐鼓
 solberg - see you
 古刹晚钟
-Big hero 6 - immortals
 Heavy metal never dies
 Megatropolis
+Big hero 6 - immortals(i am mo, r ta list)
 
 R: rigid, elegant, qc:quality control, qq
 python: flexible, smart, machine learning, gwas
