@@ -210,9 +210,11 @@ many languages are in need of cleaning and purification, dirty meanings must be 
 同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色”Five”的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
 什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质
 配音的原理
-Snakes read my consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people but some talent people who are located in one or more close sites which can be inside same or neighbour building, sometime they use exhaust fan, air condition and machines around on construction sites to amplify their sounds, their skin can sense the airflow and heat, they pronounce all what they hear in order to carry up with their steps, which will be recorded, the goblin human are listening online and giving feedback through exhibition of malicious pictures and making notification noise on family members’ computers, cellphone, ipad and home devices such as fridge, geothermal buttons and heaters (they don’t know when they are monitoring and doing evil on others’ machines, their own machines are controlled and monitored by others), they do editing(cutting) and dubbing afterwards and send them to people who they want to share (such as “draft”), snakes used a lot of dirty, evil and threat words to abuse me and other individuals or some countries and put the blame on me, sometimes, you just think of one word, they attach a long string of dirty words, it’s not easy for the people who do dubbing to distinguish whose mind are those words from.
+Snakes read my consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people but some talent people who are located in one or more close sites which can be inside same or neighbour building, sometime they use exhaust fan, air condition and machines around on construction sites to amplify their sounds, their skin can sense the airflow and heat, they pronounce all what they hear in order to carry up with their steps, which will be recorded, the goblin human are listening online and giving feedback through exhibition of malicious pictures and making notification noise on family members’ computers, cellphone, ipad and home devices such as fridge, geothermal buttons and heaters (they don’t know when they are monitoring and doing evil on others’ machines, their own machines are controlled and monitored by others), they do editing(cutting) and dubbing afterwards and send them to people who they want to share (such as “draft”), snakes used a lot of dirty, evil and threat words to abuse me and other individuals or some countries and put the blame on me, sometimes, you just think of one word, they attach a long string of dirty words, it’s not easy for the people who do dubbing to distinguish whose mind are those words from
 空间维度
 如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
+在四维或更高维空间存活必须具备该空间的形态
+三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
 真实与幻象
 云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
 太阳 我眼里的颜色跟刚看的时候不一样 是我自己对于光的一种反应 他们看到的和我看到的不一定一样
@@ -231,12 +233,12 @@ Snakes read my consciousness through sense and speak them out at real time using
 他们年轻的时候也许血性方刚，后来也慢慢没了棱角
 西方文化对于个性的包容 即使活得不好 也不太容易失去体面
 人到中年方显铮铮铁骨的其实不多
-中國人不容易天真，他们容易早熟，因为魔鬼在中國，外國人主要是人在害，魔鬼不容易害他们的主要的原因是语言不通，所以他们反而能够保持天真的状态
+中国人不容易天真，他们容易早熟，因为魔鬼在中国，外国人主要是人在害，魔鬼不容易害他们的主要的原因是语言不通，所以他们反而能够保持天真的状态
 传奇: 人物与历史
 1. 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
 3. 威尔士王妃戴安娜(Diana Frances Spencer, 1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
 4. 查尔斯·罗伯特·达尔文(Charles Robert Darwin, 1809.02.12 - 1882.04.19) 自然学家、自然選擇與演化論的創立者《物種起源》作者
-24. 女王伊麗莎白二世(Elizabeth II, 1926.04.21 - ) 英國女王，1952年2月6日繼承其父乔治六世成为英國君主
+24. 女王伊麗莎白二世(Elizabeth II, 1926.04.21 - ) 英國女王，1952年2月6日继承其父乔治六世成为英國君主
 25. 斯蒂芬·霍金(1942－2018)：理論物理學家
 41. 查尔斯·約翰·赫芬姆·狄更斯(Charles John Huffam Dickens，1812.02.07 - 1870.06.09), 英國19世紀中期(維多利亞時代)作家 《雾都孤儿》(Oliver Twist)
 51. 亞瑟王(King Arthur) 傳說中的凱爾特人的國王
