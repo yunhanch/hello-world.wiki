@@ -27,7 +27,7 @@ child or mentor god or ghost
 美國, 丽國 or 美国
 沉香屑 or 尘埃
  
-3) 命运 (destiny: books, stories)
+3) 命运 (destiny, books, stories)
 M: male F: female
 a) 红楼梦(stonebook, steinbok, 羊|yang)
 G (hunt): 陈荷 (3 mothers: H C C)
@@ -53,8 +53,8 @@ chemistry: 化学
 结论: child or mentor, can child be mentor? F !-> M
 总结: the history is not destiny, the artificial reality is not coincidence, and emphatically not truth
  
-国籍 (nationality)
-norway immigration (udi) allowed dual citizenship(国籍) from 2020, G (25/02/1979) must have single citizenship(国籍) as norwegian, as his family is important for norway, his father won knight award for his significant contribution to the country in genetic area referring to establishment of biobank, which is of high national security level, this means he is norwegian, he cannot be a king of england, his role and his family background decide that he cannot change nationality(国籍)
+c) 国籍 (nationality)
+norway immigration (udi) allowed dual citizenship(国籍) from 2020, G (25/02/1979) must have single citizenship(国籍) as norwegian, as his family is important for norway, his father won knight award for his significant contribution to the country in genetic field referring to establishment of biobank, which is of high national security level, this means he is norwegian, he cannot be a king of england, his role and his family background decide that he cannot change nationality(国籍)
  
 4) 线索 (threads)
 有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
@@ -292,4 +292,5 @@ Intel C8008是比較珍貴的紫色陶瓷鍍金接腳版本 (AMD) 中关村
  
 歷史學家比德認為盎格鲁-撒克逊人是日耳曼人中最強大的三個部族的后裔——来自日德蘭半島东南部（现今德国石勒苏益格-荷尔斯泰因北部）盎格恩半岛的盎格魯人（Angles）、來自北德低地老萨克森地区（现今德国下薩克森、威斯特法伦、荷尔斯泰因和萨克森-安哈尔特西部）的撒克遜人（Saxons）、以及来自弗里西亚和莱茵河三角洲附近的朱特人（Jutes）
  
-罗姆人（罗姆語：Roma），也稱為吉普賽人或吉卜賽人，为起源于印度北部，散居全世界的流浪民族。在现代汉语中，以及后来汉语地区采用了它作英汉音译取名的过程形成的。罗姆人初到欧洲时，本地人认为罗姆人来自埃及，于是英语地区以“Egyptian”（意為埃及人）称呼，汉语中常用的“吉卜赛/吉普赛”，正是由英词语“Gypsy”音译所得 
+罗姆人（罗姆語：Roma），也稱為吉普賽人或吉卜賽人，为起源于印度北部，散居全世界的流浪民族。在现代汉语中，以及后来汉语地区采用了它作英汉音译取名的过程形成的。罗姆人初到欧洲时，本地人认为罗姆人来自埃及，于是英语地区以“Egyptian”（意為埃及人）称呼，汉语中常用的“吉卜赛/吉普赛”，正是由英词语“Gypsy”音译所得
+ 
