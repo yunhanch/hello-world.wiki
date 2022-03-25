@@ -1,13 +1,12 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (28pages 5160words 44150letters)
+2022.02.29 (28pages 5150words 43950letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
 除魔的工具
-实验室: 磁场 吸铁石 塑料瓶 显微镜 射电筒 抽风机 纳米笼
-
+实验室: 磁场 塑料 吸铁石 显微镜 射电筒 抽风机 电蚊网 纳米笼
 I can hear their voice at low volume, usually their voice is low, even they speak aloud, normal people are difficult to hear, and they don’t dare to speak aloud before multiple people, hereby usually when they are around, they can speak as low as possible as long as I can hear, when they are out, they can speak within their maximum volume within the distance that I can hear and normal people cannot hear which can be tested by themselves, and they can adjust their voice automatically without being aware of their own freq.
 
 It started from norway, trondheim, 17 december 2022, in the basement of home through plastic bag, as they used electric radiation, thus I used plastic bag to protect head, the devils start to knock the bag to make simple voice, then their own voice became more and more clear, they kept attacking my brain with the assistance of machine, …
@@ -333,11 +332,8 @@ D 蛆蚍组(1 unit):  (0)1-纠察队员dot(蛆点) (1)1-蛆蚍
 蛆蚍蜉在搞眼睛，蛆冞在旁边说: 你屈服个子 蛔冞像一阵烟跑过来粘在电脑上 这一家全是幺蛾子
 
 23.03.2022
-棉毛衫 一直呆在脑子里 好像好被化掉
+棉毛衫 一直呆在脑子里 好像要被化掉
 它们知道它是拉螵组的 但是不知道它叫什么名字
-
-24.03.2022
-拉螵布的景有雨 疑似有干冰的吸入 而非拉螵边布边吸热
  
 它们彼此之间从来没有对话 它们能感知彼此的想法 所以不需要对话 它们没有方位与距离的判断 我让它们对话
 蛆冞：痰丝老疓疓 你在哪里啊
@@ -477,8 +473,6 @@ However, they can only convert the sentence they understand into energy, so thin
 蛆蟥开始往外面躲
 
 它们体内的能量通过磁铁可以将废气吸附到天空中从而获取能量 它们的皮肤起过滤的功能 它们在没有分开前是只有一头是磁铁暴露在外面，因为它们在空中调度废气的时候是头冲着，免得巴受污染，分开后则是两头，因为中间的那些蛇截是两头都要露着才能占在一起，这也是它们分开呈双向的原因，它们喜欢制造嫌隙，实际上它们自己的那个地方都漏得不行，而且还要一直不停地摩擦挤出声音来，这也是它们声音小得原因，因为它们确实没有办法大声说话得原因，全靠皮挤能挤出多大得声音来呢
- 
-蛆蚍御了一个晚上的蚊子，又去污月亮，刚开始，我认为月亮到我的距离比它御的烟团远，它或许也认为它在下面，只有这样它才能去污，而它并没有被它遮住，它以为它在下面的时候它其实是在上面，它以为它在上面的时候它其实是在下面，它自己也搞不清楚它自己究竟在上面还是下面，当我再仔细看月亮的时候，在化尽的烟圈里，它又显得更远一些 (17.03.2022)
  
 红光绿光比白光容易被污染，南校区北窗对面的可切换的红灯绿灯的灯光颜色看上去很不正常，充满了蛇性，找到是谁安装的，就能追查下去
 它们喜欢从气的热量中获取能量，而非冷光，红光没有白光的强度强
