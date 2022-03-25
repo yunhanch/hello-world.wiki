@@ -1,12 +1,12 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (15pages 4210words 26260letters)
+2022.02.29 (15pages 4220words 26370letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
  
 证悟空性 洞察本质: 明空 悟空 证空 破空
-copyright (R): b c m p r s t u v x y z da la na men car to 0 1 2 3 4 5 6 7 8 9
+copyright (R): b c m p r s t u v x y z da la na mo men car to 0 1 2 3 4 5 6 7 8 9
 _________________________________________________________________________________
 I love you, I just can’t deal with you - pizza boss
  
@@ -189,7 +189,10 @@ They used salary and fake good environment to restrict a large number of talent 
 梵高 蒙克 伍尔夫 杜普雷 霍金 纳什 奥威尔 顾城 海子 王小波 苇岸 金庸(1924-2018) 钱学森(1911-2009)
 21世纪的第二个十年，可以说是以色列文学遭受重创的十年。期间，十余位不同时代希伯来语犹太作家的领军人物离开人世
  
-话语权与说话权
+语言, 话语权与说话权
+语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如“國” 所以繁体字能不用 尽量不要用 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 
+ 
+ 
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
 2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
 26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'),  however, symmetric shapes were invented in uppercase as much as possible (e.g. A,  H,  I,  M,  O, T, U, V,  W,  X, Y),  and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
