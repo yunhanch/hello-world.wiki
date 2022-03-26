@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (15pages 4240words 26470letters)
+2022.02.29 (15pages 4250words 26480letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -26,9 +26,11 @@ child or mentor god or ghost
  
 美國 or 丽國
 米 or 十
+毛 or 笔
 王(W, K) or 丰(F, H) or 汪(W)
+需 or 儒 or 糯
 丁 or 订 or 钉
-沉香屑 or 尘埃
+沉香 or 尘埃
  
 3) 命运 (destiny, books, stories)
 M: male F: female
