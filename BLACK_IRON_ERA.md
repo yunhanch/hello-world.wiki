@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2610words 13170letters)
+2022.03.21 (16pages 2610words 13180letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -57,7 +57,8 @@ avicii - hey brother
 Friday forest walk
 let her go
 let it go
-庭院深深 千千阙歌
+悲伤逆流成河
+庭院深深 飘雪
 The sea of human
 The troubles, volcano
 安和桥北 - 斑马 爱你如同爱生命
@@ -77,8 +78,9 @@ Rivers of babylon
 钢琴家 钢琴课 海上钢琴师(1900)
 看不见的客人
 遗传厄运
+我心永恒
 solberg - see you
-[spotify] 森林狂想曲
+[spotify] 森林联想曲
 古刹晚钟
 Heavy metal never dies
 Megatropolis
