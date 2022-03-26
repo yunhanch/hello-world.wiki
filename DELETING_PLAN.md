@@ -1,5 +1,5 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (28pages 5150words 43950letters)
+2022.02.29 (28pages 5290words 45030letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 google - don't do evil
@@ -71,6 +71,8 @@ Plant-based biomass (cellulose. lignin) can be dissolved through green chemistry
 它们一方面笑你没有工作没有交易做，一方面说你总喜欢把好的东西留给自己 不知道美國人是不是这样的
 它们的虚伪在于你即使把它们的画皮剥下来 它们还在那里叫
 
+它们觉得它们只要坚持不懈叫人去死 人就会去死
+
 They are not human, they are not animal, but beast
 
 it cannot influence my long term memory
@@ -94,6 +96,10 @@ second language norsk words are more complicated, so ikke lett for devil to husk
 so many years of experience and lessons
 拉螵was separated since norway, because nezha was strong during night, when I am sleep, they are not easy to attract mind
 蛇 showed up earlier, at holland airport is it's mo
+
+they don't need language at the beginning without human, they are able to sense each other, whe ye showed up, he used simple chinese, he thought in mandarin, but snakes' language ability is not strong, there are total 5 generations the 1st generation is not able to talk, the 2nd can drive things to make noise,
+the 3th(蛆冞,蛆蚍) can speak dialect, 4th(蛔冞) is slightly better, the 5th can speak mandarin， traditional chinese was used in china
+
 
 compare the age
 拉螵 want zi and mo,  拉螵can not represent zi itself, 蛆蚍cannot take me as mo, if it's zi and zi, then 蛆蚍 must not be at me
@@ -315,6 +321,25 @@ D 蛆蚍组(1 unit):  (0)1-纠察队员dot(蛆点) (1)1-蛆蚍
 蛆蚍 暗黑心理 躲在阴沟里的黑妖 它没有安全感 总是时刻竖着耳朵听(绣花老头，其中的一个变种)，只要它不满意，就立刻采取“屌炸天”行动，它说话的声音很瘆人，带着粗糙颤抖的嘎嘎声，像喉咙里塞了8只鸭子，它有一种制造恐怖图像的能力，擅长把它的烟团(暗物质)布成各种各样的人脸形状放到天空中
 
 拉螵: 我是拉螵 我的咀脏啊没得命啊 像含着一咀的胶水，粘咧煞的
+
+这一家子一天到晚无所事事 游手好闲 好逸恶劳
+
+蛇会很贴切地潜入到人的意识里去不知不觉地影响人的思维，这是人容易中招的原因，也是它们阴险的地方
+1 他们不高兴
+2 你太不像话 你不像搞子
+3 这也是你狡猾的地方
+4 他怎么怎么样 是因为你没有怎么怎么样。。。
+5 他癞啊。。。（它们把自己弄成了帮凶 并且没得办法可怜兮兮的样子，多少在粉饰它们的罪行，但是这种做法也很可恶，因为它们也在利用他们，它们自己也会经常说这样压力也就小了）
+6 它们会跟着你的话后面 问所以呢 不断地吸取你的意识 即使你听不到它们的声音 你也会沿着这个意念想下去 这是它们最可怕的地方 所以语言确实是一道空门 它们身体结构的磁性与邪性决定了它们在语言攻击方面的强项 
+7 它的可笑与可怕之处在于你说了它一通坏话 它游过来问你可错 它们的身上体现的是一种典型的兽性 无论它们以面目出现是亲切地问候还是恶毒的诅咒 你都要将它们看成兽 哪怕它们会以各种方式说人话 千万不要把它们当成灵
+8 它会为你不去做无用功着急 痛心疾首 并且理直气壮地跟你说: 你啊 不去做无用功啊 你啊 总是把好的东西留给自己
+
+蛇知道自己不讲道理 蛮野 它知道好人应该是什么样 但是它缺省地认为自己可以对你进行评判，指手画脚，按照它意思来，很少有人会这么想(有人会比如李敖)因为它知道自己身体的邪性和磁性会让他们的话对人的大脑起作用
+它们和他们是互相利用 蛇没有付出成本 它们日夜读意识 不是为了他们 而是出于自身贪婪的需要 它们是躲在暗处坐享其成的一群
+
+在没有人出现之前的大荒山无稽崖时代 它们是有自己的意识的 只是看不见 听不见 那时世界很安静 它们倒也能感知自己的存在 但是它们一旦知道什么比它们更好 它们就会去想方设法地去占有 
+
+蛇的可恶在于它们没有手脚，它们利用人的手去做
 
 这一家子之所以肆无忌惮地干坏事的原因，就是它们觉得可以把一切的罪过推到蛆蚍头上
 蛆蚍被做出来之前，蛆冞已经存在了，它见证了蛆蚍的制造方案与过程，这就是它觉得它资格老的原因，它连蛔冞都不当回事，这个家的主心骨是拉螵，它让蛆冞作为一个擅长言语攻击的流氓打手，替它在外面张罗，它让蛔冞生产了蛆蚍，蛆蚍不善言辞，基本上是哑巴，这样它不能为自己代言，但是它脾气暴躁，力气大，类似于李元霸，可以被他们利用，一般它们在附近的地方作恶，它会去，而且会在人家里捣乱，但是远的地方，它一般不去，它的烟团是黑的，许多城市的上空的烟团偏白，那些是蛆冞弄的
