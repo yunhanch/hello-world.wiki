@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (15pages 4230words 26420letters)
+2022.02.29 (15pages 4230words 26460letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -103,6 +103,10 @@ a. 2 outstanding british historical figures after same surname: Stephen(斯蒂�
 b. 2 persons (1M, 1F) ever sitting besides you having same name: 李涛
 c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
 d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
+ 
+湘云(红楼梦) –> 陆芳芳(字) – –> 林芳芳
+                     | 
+                     – – – – – > 陆小曼(画)
  
 改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾|根龙水珍|大明连芳 林洙|朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
         2) 叶 -> 仲 七仙女 宿舍老八的姓 朱丽叶
