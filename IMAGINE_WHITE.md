@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (15pages 4230words 26460letters)
+2022.02.29 (15pages 4240words 26470letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -21,10 +21,13 @@ I can deal with you, I just can't love you, you can hate me, you don't have to d
 I don’t worry u do, I only worry u dare not to do - logic issue of god (pop apple)
  
 2) 选择 (choice)
-王(W, K) or 丰(F, H) or 汪(W)
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
-美國, 丽國 or 美国
+ 
+美國 or 丽國
+米 or 十
+王(W, K) or 丰(F, H) or 汪(W)
+丁 or 订 or 钉
 沉香屑 or 尘埃
  
 3) 命运 (destiny, books, stories)
