@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2610words 13150letters)
+2022.03.21 (16pages 2610words 13170letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -40,8 +40,8 @@ ZARA - uncover 阿姐鼓
 一剪梅 千里之外 菊花台
 挪威的森林
 笑傲江湖琴箫合奏曲
-The last emperor
 heart beating
+The last emperor
 To be by your side
 500 miles
 Learning on everlasting arm
@@ -78,10 +78,11 @@ Rivers of babylon
 看不见的客人
 遗传厄运
 solberg - see you
+[spotify] 森林狂想曲
 古刹晚钟
 Heavy metal never dies
 Megatropolis
-Big hero 6 - immortals(i am mo, r ta list)
+[youtube] big hero 6 - immortals(i am mo, r ta list)
 
 R: rigid, elegant, qc:quality control, qq
 python: flexible, smart, machine learning, gwas
