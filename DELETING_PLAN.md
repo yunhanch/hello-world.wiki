@@ -1,5 +1,5 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (28pages 5290words 45030letters)
+2022.02.29 (29pages 5300words 45060letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 google - don't do evil
@@ -37,24 +37,26 @@ Plant-based biomass (cellulose. lignin) can be dissolved through green chemistry
 
 拉螵 避其硬 挑其软肋
 蛆蚍 先刮黑毛 再剥皮
-蛆冞  蛇形刁手
+蛆刁  蛇形刁手
 
 撒也转录
 蛇把它们的声音发给他们: 这样的话，我们就把你害杀嘎，这是你脑子里自个儿的个声音
 他们以为他们是白，其实他们是黑，因为蛆蚍是黑的，蛔冞只是把自己刮白了，它的脸呈现一种不自然的白，上面全是虚的泥塘儿
 
 魔鬼的家史
+它们是一群“俗气蛇”
+
 1) 蛇 (1螵2婊2蚍: 原罪)
 拉旱(真蛇("贾赦"(抱养)), 吐拉罕) -> 拉螵(蛇)(7/10) (totem: 狮身人面(斯芬克斯) -> 拉螵(雄)(罪)(Y金）
 女米(女粱, 吐拉罕) -> 女米(蛇)(6/10) (totem: 猫头鹰) -> 蛔冞(雌) -> 蛔蚂(罪)(E电)
-拉旱(蛇)(3/10) -> 彼米 -> 撒米(罪) -> 蛆冞(雌)|老草狗 -> 蛆蚂(罪)(卐火)
+拉旱(蛇)(3/10) -> 彼米 -> 撒米(罪) -> 蛆刁(雌)|老草狗 -> 蛆蚂(罪)(卐火)
 女米(蛇)(3/10) -> 彼得 -> 撒旦(罪) -> 蛆蚍(雄)|老公猪 -> 蛆蟥(罪)($刀)
 女米(蛇)(1/10) -> 撒高(私) -> 蛔高(雄)(罪)(♀丁)
 
-蛆蚍比蛆冞大，蛆冞产于戌年 蛆蚍产于戌亥交替(2月) 它的身上体现了“活”猪(惰 笨) 赖皮狗(脏 臭) 蝮蛇(凶残 暴躁 自私 嫉妒 彻底的绝望)
+蛆蚍比蛆刁大，蛆刁产于戌年 蛆蚍产于戌亥交替(2月) 它的身上体现了“活”猪(惰 笨) 赖皮狗(脏 臭) 蝮蛇(凶残 暴躁 自私 嫉妒 彻底的绝望)
 
 蛇的表征
-它们是来自宇宙某处的一种邪恶的外来物种，它们是蛇，它们的身体结构类似于蚯蚓，它们是一节一节的蛇的组合，每一个都有一个心脏，现在是处于被打散的状态，它们的性格和行为各异 (蜈蚣，蚂蟥，蠕虫，苍蝇，蚊子，蝗虫，蛀虫) 分开后可以形成多个化身，它们之间可以合并，蛆冞，拉螵和蛔冞是多个单元(unit)的捆绑，可以扮演多个角色，蛆蚍(和蛔高)疑似是单个，它们的出处可以往上代回溯，它们当前呈分裂状态，但是还是将它们归在这几个名下，拉螵擅于幻术和大脑攻击，蛆蚍擅于身体攻击，蛆冞擅于言语攻击，蛆冞和蛔冞都擅长言语纠查，蛔冞擅于躲在暗处捕捉机会，它们都已经习惯了雄尊雌卑心理，袒护它们的"父"和"夫"，它们的大脑似乎被植入了一些关键汉字信息包括拼音，而它们的认知并没有随着时间的推移而进化，它们的观念充满的是荒诞的集权主义观念，不讲逻辑，规则和道理，像中國的60-70年代，它们不在乎人类社会的法则，它们会不停地说"你的问题大的啊","他们很生气","她不相信她不相信的东西"它们能听得懂中國话，表达能力停留在会说话的层次，最大的问题是它们没有自己的想法，它们需要靠寄生，从人身上获取意识，当作它们自己的意识
+它们是来自宇宙某处的一种邪恶的外来物种，它们是蛇，它们的身体结构类似于蚯蚓，它们是一节一节的蛇的组合，每一个都有一个心脏，现在是处于被打散的状态，它们的性格和行为各异 (蜈蚣，蚂蟥，蠕虫，苍蝇，蚊子，蝗虫，蛀虫) 分开后可以形成多个化身，它们之间可以合并，蛆刁，拉螵和蛔冞是多个单元(unit)的捆绑，可以扮演多个角色，蛆蚍(和蛔高)疑似是单个，它们的出处可以往上代回溯，它们当前呈分裂状态，但是还是将它们归在这几个名下，拉螵擅于幻术和大脑攻击，蛆蚍擅于身体攻击，蛆刁擅于言语攻击，蛆刁和蛔冞都擅长言语纠查，蛔冞擅于躲在暗处捕捉机会，它们都已经习惯了雄尊雌卑心理，袒护它们的"父"和"夫"，它们的大脑似乎被植入了一些关键汉字信息包括拼音，而它们的认知并没有随着时间的推移而进化，它们的观念充满的是荒诞的集权主义观念，不讲逻辑，规则和道理，像中國的60-70年代，它们不在乎人类社会的法则，它们会不停地说"你的问题大的啊","他们很生气","她不相信她不相信的东西"它们能听得懂中國话，表达能力停留在会说话的层次，最大的问题是它们没有自己的想法，它们需要靠寄生，从人身上获取意识，当作它们自己的意识
 
 它们会通过不断练习来记住它们想要记住的单词，比如基因，它们会时不时的说，如果一段时间不说，就会忘记
 它们会出去吸取热量，它们不需要睡觉，它们可以短期不读意识
@@ -63,7 +65,7 @@ Plant-based biomass (cellulose. lignin) can be dissolved through green chemistry
 在西边的时候，拉螵在天空里布的烟很脏，充满了色欲
 它们会用客气的话来威胁你，比方你在担心某件事的时候，它会嬉皮笑脸地跟你说：没得事，没得事，这个你放心，但是呢(后面的话它让你来想)。。。，这是它们从他们那里学来的一种模式，因为它们是低等化学物种，而且不会进化，不可能一开始就掌握人的这种心理暗示的技巧
 
-蛆冞为了让你往下说，采用“同时呢”的句法，用一句对你有利的话来换取对你不利的话，它说对你有利的话，然后让你来说对你不利的话，比方说：人(妖)喜欢你的同时呢? 这是一种变态的做法
+蛆刁为了让你往下说，采用“同时呢”的句法，用一句对你有利的话来换取对你不利的话，它说对你有利的话，然后让你来说对你不利的话，比方说：人(妖)喜欢你的同时呢? 这是一种变态的做法
 
 它们不知道是蛔高在接受它们发送的意识 蛔高才是他们重点培养的对象 而它们只是他们利用的工具 它们不相信他们欺骗了它们 蛔高的一两句话就可以将它们打发去继续干活 它们不停读意识的另一个原因是它们有严重的焦虑感 好像不这样干下去 就没有前途 
 
@@ -83,14 +85,14 @@ they know the meaning of some sentence if it is not abstract enough or simple, b
 second language norsk words are more complicated, so ikke lett for devil to husk, det er en upgrade, so do tysk, that's are also why they hate tysk
 它们说 是你自己脑子里的声音
 你连呼吸一下 它都要问一下什么意思
-蛆冞扮演的蛔高 它说你早已超负荷
+蛆刁扮演的蛔高 它说你早已超负荷
 
 它们把你要去某个地方说成了逃逸
 
-1）假妈妈是蛆冞扮的 姑娘嗳 蛔冞也会扮 什的意思 transition state 2)你还真的疓(蛆疓) 老蛄疓疓(蛆蛄) 3）老疓疓 because呢 只不过呢
+1）假妈妈是蛆刁扮的 姑娘嗳 蛔冞也会扮 什的意思 transition state 2)你还真的疓(蛆疓) 老蛄疓疓(蛆蛄) 3）老疓疓 because呢 只不过呢
 
-罗素文 is made by 拉螵和蛆冞 it became a new one (they can decide how many units they allocate to it, but at least one）, it is attached to mo, so 蛆冞becomes small, the youngest represents the whole 'snake chain', when 罗素文 is dissolved, it became 蛆冞（it escaped early, so it is not desolved completed, it can be three or more, 拉螵can be two or more, 蛔冞can be two or more， the more the younger)拉螵is older than 蛆冞 
-蛆点 是蛆冞跟蛆蚍生的 它脏话说得少一些 蛆冞自己有性欲，蛔冞却是为蛆蚍着想(所以它们确实就是“母子”关系)
+罗素文 is made by 拉螵和蛆刁 it became a new one (they can decide how many units they allocate to it, but at least one）, it is attached to mo, so 蛆刁becomes small, the youngest represents the whole 'snake chain', when 罗素文 is dissolved, it became 蛆刁（it escaped early, so it is not desolved completed, it can be three or more, 拉螵can be two or more, 蛔冞can be two or more， the more the younger)拉螵is older than 蛆刁 
+蛆点 是蛆刁跟蛆蚍生的 它脏话说得少一些 蛆刁自己有性欲，蛔冞却是为蛆蚍着想(所以它们确实就是“母子”关系)
 你也可能会因为
 
 so many years of experience and lessons
@@ -98,7 +100,7 @@ so many years of experience and lessons
 蛇 showed up earlier, at holland airport is it's mo
 
 they don't need language at the beginning without human, they are able to sense each other, whe ye showed up, he used simple chinese, he thought in mandarin, but snakes' language ability is not strong, there are total 5 generations the 1st generation is not able to talk, the 2nd can drive things to make noise,
-the 3th(蛆冞,蛆蚍) can speak dialect, 4th(蛔冞) is slightly better, the 5th can speak mandarin， traditional chinese was used in china
+the 3th(蛆刁,蛆蚍) can speak dialect, 4th(蛔冞) is slightly better, the 5th can speak mandarin， traditional chinese was used in china
 
 
 compare the age
@@ -108,15 +110,15 @@ compare the age
 没得意义的话不要诉
 它们把害人当成理所当然 生来野蛮 生来具有侵略性
 它们把没有本事害你也当成了一个理所当然的话来说:他们不曾想到 他们害怕
-拉螵没有把语言能力完全给蛆冞 它说的不多 但是会御人说，比如pappa
-蛆冞气若游丝地跟在后面
+拉螵没有把语言能力完全给蛆刁 它说的不多 但是会御人说，比如pappa
+蛆刁气若游丝地跟在后面
 
 罗素文的语言的能力要强一些 它存在过的原因是它也会说脏话，我当时把它想象成一个黑足昆虫 它扮演过小时候的星星，还跟灵做好朋友，灵在逻辑方面反驳了它一次
 弗吉尼亚 它们被送到"关管所" 撒米说好 chat session
 纠察队员 不怎么说脏话 一是年龄 二是经历 三是个体
 
 吐气的蛇不在了 它能说 疯癫有点像 但不是很能说 口音不太像
-蛆冞的心理 它看你过得不好 就有成功的希望 一看你过得好，它就不爽
+蛆刁的心理 它看你过得不好 就有成功的希望 一看你过得好，它就不爽
 它们有一点机会就像疯狗一样扑上来 钻到你的包里，柜子里，尤其是在你找不着东西的时候，你不那样想，它们非要你那么想
 
 they said a lot of dirty words 我说的它们的脏话会被录进去，它们害怕了，于是蛔高出现 它用英文跟我说hello 梦里出现了蛇 它出现的目的是为了安抚它们
@@ -161,7 +163,7 @@ xx另一种可能是，它们活在三维空间里，它们对于时间没有感
 
 蛇是不可能给人以尊重的，你哪怕再聪明，再有魅力，它(他)们也不可能把你当回事，它(他)们还要剥你的皮呢，它(他)们充其量也就只能剥剥自己的皮
 
-美啯把它们送到中國来的原因，一是来害你，而是来污染中國，它们不一定需要固定跟某个人，蛆冞就是一个例子，它没有一直跟一个人
+美啯把它们送到中國来的原因，一是来害你，而是来污染中國，它们不一定需要固定跟某个人，蛆刁就是一个例子，它没有一直跟一个人
 拉螵之前是能造一个假的太阳，只是被一打就开始不停地抖，现在只能造一个很细的弯弯儿假的月亮
 
 它们白天去吸收能量而非晚上因为工厂晚上不会开，热量会转化成能量， 蛋白质释放出来的能量远比淀粉和糖类高，它们喜欢油炸食品，它们喜欢食物释放出来的热量多于天然气烟道气燃烧释放出的热量，主要是它们想通过人的视觉和味觉来感知食物，它们需要吞噬大量的能量，不可能挨家挨户的钻，而且它们看不见，不熟悉路线，所以过去文革大集体，学校住宿，工厂集体食堂，现在它们主要去大烟囱，
@@ -186,12 +188,12 @@ xx另一种可能是，它们活在三维空间里，它们对于时间没有感
 当它们说错话的时候，它们会加一个"这个话我不敢说"
 
 它们是会讲人话的兽类
-它(他)们 嫉妒心强心胸狭隘逞强好斗 特别喜欢占口头的便宜 尤其在性方面 它(物)们对于物的占有非常强烈，而且对于鸡毛蒜皮的东西，意思和含义斤斤计较 每天盯着你的吃喝拉撒, 它们也一直在问是什么东西，是什么意思，是什么含义，你哪怕哼口气，它们也要一直问哼是什么东西，同时它(他)们很害怕被孤立 这就是他们不停造势的原因 他们也知道他们没有朋友 但是他们会在他人之间制造嫌隙 让他们彼此对立 这样他们就有机可乘 它(他)们的嫉妒心不仅表现在对于他人，而且对于自己的家庭成员与亲戚也一样，蛆冞在这方面表现得很强烈，例如，它不愿意其它的蛇被定的罪比它轻一些或者形象上稍微好一些，包括名字，它不大介意它的名字不好听，但是它不容易接受其它蛇的名字比它的好听点, 所以，蛔冞经常不得不表现得跟它差不多，虽然它的内在同样的龌龊，这就是它(他)们喜欢连坐连带的原因，它(他)们追求的不是真正的好，而是同样的坏，但是它(他)们对自己的形象和行为一点也不了解，根本看不到自己肮脏与缺陷，它们经常说:你把我们说成这样子，好像你还冤枉了它们，跟它们自己心目中的形象相去甚远，它们也会说:你把他们说成这个样子，人不喜欢你的原因是什么? 它们在讨好他们，这里的“人”主要是指他们，但是它们会把所有的人都拉进来，他们在它们的心里是一种惯宝儿的形象(蛆蚍)，但是，它们并不在乎毁他们的形象，因为它们是代表着他们而来，自然也就代表他们的形象，他们自己也不在乎自己掩耳盗铃的形象，它们也会护短，它们跑到你这里来闹事，从早到晚围着你，却跟你说:你太不像话，你把他们逼得没有路走
+它(他)们 嫉妒心强心胸狭隘逞强好斗 特别喜欢占口头的便宜 尤其在性方面 它(物)们对于物的占有非常强烈，而且对于鸡毛蒜皮的东西，意思和含义斤斤计较 每天盯着你的吃喝拉撒, 它们也一直在问是什么东西，是什么意思，是什么含义，你哪怕哼口气，它们也要一直问哼是什么东西，同时它(他)们很害怕被孤立 这就是他们不停造势的原因 他们也知道他们没有朋友 但是他们会在他人之间制造嫌隙 让他们彼此对立 这样他们就有机可乘 它(他)们的嫉妒心不仅表现在对于他人，而且对于自己的家庭成员与亲戚也一样，蛆刁在这方面表现得很强烈，例如，它不愿意其它的蛇被定的罪比它轻一些或者形象上稍微好一些，包括名字，它不大介意它的名字不好听，但是它不容易接受其它蛇的名字比它的好听点, 所以，蛔冞经常不得不表现得跟它差不多，虽然它的内在同样的龌龊，这就是它(他)们喜欢连坐连带的原因，它(他)们追求的不是真正的好，而是同样的坏，但是它(他)们对自己的形象和行为一点也不了解，根本看不到自己肮脏与缺陷，它们经常说:你把我们说成这样子，好像你还冤枉了它们，跟它们自己心目中的形象相去甚远，它们也会说:你把他们说成这个样子，人不喜欢你的原因是什么? 它们在讨好他们，这里的“人”主要是指他们，但是它们会把所有的人都拉进来，他们在它们的心里是一种惯宝儿的形象(蛆蚍)，但是，它们并不在乎毁他们的形象，因为它们是代表着他们而来，自然也就代表他们的形象，他们自己也不在乎自己掩耳盗铃的形象，它们也会护短，它们跑到你这里来闹事，从早到晚围着你，却跟你说:你太不像话，你把他们逼得没有路走
 
-蛇的蛊惑对于人的影响非常的强烈，蛇在性方面有很强的欲望，如果免疫力不强，很容易中它们的蛊，着迷于它们带来的幻觉与感官上的刺激，由此衍生出方方面面的问题，比如，暴力与歧视，因为蛇有很明显的流氓特征，不分公母，它们是双性，蛆冞和蛔冞有对于雄性的臣服心理，但是对于女性有一种很强的占有欲和毁坏欲
-它(他)们有典型的喜新厌旧心理，蛆冞在词语方面有这方面的倾向，它不断地要好词语，它不能忍受重复，它不断地逐新，它(他)们都是这样的，当它(他)们觉得你好的时候，它(他)们想利用并占有你，让你沦为它(他)们的奴隶，当你被它(他)们毁得差不多的时候，它(他)们会嫌弃你，尤其是外表方面，哪怕它们自己是两头裸露着的粘皮包裹着的吸铁石，哪怕他们自己胖得跟猪似的，皮干巴巴得像猪肝的颜色，眼睛白得像死鱼眼，他们也要把你嘲讽成他们心中想象的样子，只是因为他们觉得他们在钱与权的虚假的外表掩盖下不需要穿底裤，它(他)们只配吃食堂，却喜欢侵占酒店，侵占了酒店还不让你吃食堂， 一个巴掌大的大学食堂甚至厕所马桶，它(他)们都在乎得不得了，他们即使住在酒店，脑子里想的也永远都是食堂的事，它们即使自己没有嘴，也要在你吃饭的跑到你的碗盘里捣乱，跑到你嘴里讲话，从嘴巴到(肛门)到处是它们的声音，它(他)没有基因，只有零件，没有整十，只有零头
+蛇的蛊惑对于人的影响非常的强烈，蛇在性方面有很强的欲望，如果免疫力不强，很容易中它们的蛊，着迷于它们带来的幻觉与感官上的刺激，由此衍生出方方面面的问题，比如，暴力与歧视，因为蛇有很明显的流氓特征，不分公母，它们是双性，蛆刁和蛔冞有对于雄性的臣服心理，但是对于女性有一种很强的占有欲和毁坏欲
+它(他)们有典型的喜新厌旧心理，蛆刁在词语方面有这方面的倾向，它不断地要好词语，它不能忍受重复，它不断地逐新，它(他)们都是这样的，当它(他)们觉得你好的时候，它(他)们想利用并占有你，让你沦为它(他)们的奴隶，当你被它(他)们毁得差不多的时候，它(他)们会嫌弃你，尤其是外表方面，哪怕它们自己是两头裸露着的粘皮包裹着的吸铁石，哪怕他们自己胖得跟猪似的，皮干巴巴得像猪肝的颜色，眼睛白得像死鱼眼，他们也要把你嘲讽成他们心中想象的样子，只是因为他们觉得他们在钱与权的虚假的外表掩盖下不需要穿底裤，它(他)们只配吃食堂，却喜欢侵占酒店，侵占了酒店还不让你吃食堂， 一个巴掌大的大学食堂甚至厕所马桶，它(他)们都在乎得不得了，他们即使住在酒店，脑子里想的也永远都是食堂的事，它们即使自己没有嘴，也要在你吃饭的跑到你的碗盘里捣乱，跑到你嘴里讲话，从嘴巴到(肛门)到处是它们的声音，它(他)没有基因，只有零件，没有整十，只有零头
 
-蛆冞会摆出一副虚假的友好的面孔，一直问：可错？
+蛆刁会摆出一副虚假的友好的面孔，一直问：可错？
 
 它们会把它们在意的东西背下来，一直说，要不然过一段时间就会忘记
 
@@ -205,7 +207,7 @@ xx另一种可能是，它们活在三维空间里，它们对于时间没有感
 
 他们有钱和权，可以买断娱乐业，可以让艺人为他们表演，但是其实他们欣赏不了，他们只是要一种凌驾于人上的感觉，可是又像娘娘腔 既不能唱 又不能说 心里极度阴暗 永远也硬不起了
 
-蛆冞
+蛆刁
 “某某某死了，某某某又救活嘎”这样的一家话，它可以反复说，之前是取决于你的态度，现在是一概不论，当然后面还可以加一个“又死掉啊”
 
 1) 客气老疓疓
@@ -225,13 +227,13 @@ xx另一种可能是，它们活在三维空间里，它们对于时间没有感
 
 They have physical bodies, not soul, they can be understood as 'snakes' from higher dimensional world, while in three-dimensional world they can be as small as transparent caterpillars, they have hair around their bodies, when they touch electricity, it flashes with light, they may hit electric outlets or radiators times by times to make troubles or let you believe that there are problems with those facilities. They are more physical than biological, because they are deficient, they lack a lot of info in their genetic code, they are genetically encoded with snake feature which is inheritable: greedy, dodgy, evil, ferocious, selfish, snobbish, jealous, possessive, as such, they want to plunder others' properties, and use others as their slaves, they are revengeful, but they are more afraid of being revenged, their sensitive nature makes them have strong sense of crisis, that's why they want to always operate and control, they don't have or discarded some body components they think not important, such as hands, feet, five sense organs but mouth - that's why they believe they can do evil because they think they have fewer body organs than other species and don't have to suffer from the pain when being punished, they are blind, they cannot see things, they don't have brain, they don't have blood, they use heart to sense, they are highly sensitive, but they cannot see and listen because they don't have eyes and ears, they can only get the view (and sounds) of the world through human's eyes and ears, which is reflected in their mind, that's the main reason they followed human so tightly and they rely on a batch of evil people to help because their intelligence are low, they are thirsty for reading mind, they want a fixed ancestry for them to reside so they can learn and get experience of life from generation to generation, they don't care the huge pain they cause to human, they just want to use them one by one, afterwards, they want them to die, however, so far they have been on the earth thousands of years following many people, their intelligence are still low, they followed without being able to learn anything from their experiences (language, idea, science), as the experiences and memories don't belong to them but that person. moreover, their memory are poor, after his death, they lose all his experiences, then they start a new journey, they don't mind the pass of the past, they just want to watch fun, they don't think they have brought extreme misfortune and disaster to the earth, they even use human's contributions and efforts fighting with them to prettify the evil and crime they committed, in other words, if they didn't do the evil, they were not able to achieve anything, they assume that they have the power to decide anyone's life and use it to threaten the one they want to threaten blaming that he doesn't take their lives as lives, they don't think the more direct way to take their lives as lives is to release their own dirty and criminal “hands”.
 
-Given the ability to sense, their hearts have the potential to be organized in a stringed metal net as perceptors, they like tasting and sucking - that's why 蛆冞 keeps asking for good words for eating, however, they don't eat and they don't have digestion system, otherwise, they are visible in the air with food, and cannot easily enter into the room when the door and windows are close and shift from one place to another quickly, not all of them have teeth since they don't eat and teeth adds weight, 蛔冞 and 蛆蚍 can bite - they are 100% snake, the teeth of 蛆蚍 is ugly, 蛆冞 can only speak dialect, it has problem to pronounce '儿', their mouth are dirty and throat are sticky which produces dirty voice, they enjoy residing in the digestion system of human and do evil, but they are not able to endure food with strong smell, such as garlic, chilly, they hate trees, they harmed trees a lot, because trees produce clean oxygen, they don't need to breath as it will be a burden for it limits their activities, and they don't have lung, but they envy human can breath, that's why they operate and harm their lungs a lot through different ways (bacteria, viruses, etc.) especially against those talent people, their hairs (毛 mao) contain O, H, their hearts (心 xin) contain N, H, their bodies (身 shen) with extendable skin can be made up of O, H, N which makes their body and mind dirty, they don't have C, they are afraid of coldness, they want to make O=C=O for green house which is a main cause of global warming, their bodies consist of one or more sections of hollow tubes like train units stacked with strong magnet, repulsive with same direction but attractive with different direction containing a heart associated with dense evil functions - cheating and inducing, making illusion, sensing, driving, attacking, there is 'mouth' at each side since they are hollow and their skin is extendable which enables them to make voice, their marriage is a nominal combination of the sections of bodies, they can be organized in different ways (merge, embed), and their property of magnet decides that each unit is dual sex, 它们是蛇，既可以衔尾, 也可以响尾, 还可以交尾，they don't have to follow ethics, 拉螵 combined with 蛔冞, they are brother and sister sharing same mother, they took out some sections to generate 蛆冞 and 蛆蚍, however, they have small size of population with limited number units of functions, no matter how they are combined, the number of total units of functions are fixed (~10 蛆冞:4, 拉螵:4, 蛔冞:2, 蛆蚍:1), they are good at bluff but their intelligence are low. 蛆蚍 is a “snake train” consisting of multiple units with one heart associate with magnet at the head unit, the other units are empty with magnet door at the tail for 拉螵 and 蛔冞 to live, it has to be single sex otherwise the rest of its body will be lost, they met a fire one time, some of units with weak functions were burned, some was hardly hurt and their attacking abilities become weaker along time, the empty units of 蛆蚍 were also burned, they are not able to combine with each other without gap, basically they do evil separately, 蛆冞 'snake train' is organized better than 拉螵 'snake train', it has a 'head' as the representative of the total units, the most time it's it doing mind attack, it is very sly, it can switch to different roles in different voices, it has committed severe crime in second war - it can urge human to do evil, and it has harmed many talent people - it is vital that they always can hear devils' voice, it always takes its ulterior motives in first place, attempting to impose its wishful thinking on people to decide their behaviour.
+Given the ability to sense, their hearts have the potential to be organized in a stringed metal net as perceptors, they like tasting and sucking - that's why 蛆刁 keeps asking for good words for eating, however, they don't eat and they don't have digestion system, otherwise, they are visible in the air with food, and cannot easily enter into the room when the door and windows are close and shift from one place to another quickly, not all of them have teeth since they don't eat and teeth adds weight, 蛔冞 and 蛆蚍 can bite - they are 100% snake, the teeth of 蛆蚍 is ugly, 蛆刁 can only speak dialect, it has problem to pronounce '儿', their mouth are dirty and throat are sticky which produces dirty voice, they enjoy residing in the digestion system of human and do evil, but they are not able to endure food with strong smell, such as garlic, chilly, they hate trees, they harmed trees a lot, because trees produce clean oxygen, they don't need to breath as it will be a burden for it limits their activities, and they don't have lung, but they envy human can breath, that's why they operate and harm their lungs a lot through different ways (bacteria, viruses, etc.) especially against those talent people, their hairs (毛 mao) contain O, H, their hearts (心 xin) contain N, H, their bodies (身 shen) with extendable skin can be made up of O, H, N which makes their body and mind dirty, they don't have C, they are afraid of coldness, they want to make O=C=O for green house which is a main cause of global warming, their bodies consist of one or more sections of hollow tubes like train units stacked with strong magnet, repulsive with same direction but attractive with different direction containing a heart associated with dense evil functions - cheating and inducing, making illusion, sensing, driving, attacking, there is 'mouth' at each side since they are hollow and their skin is extendable which enables them to make voice, their marriage is a nominal combination of the sections of bodies, they can be organized in different ways (merge, embed), and their property of magnet decides that each unit is dual sex, 它们是蛇，既可以衔尾, 也可以响尾, 还可以交尾，they don't have to follow ethics, 拉螵 combined with 蛔冞, they are brother and sister sharing same mother, they took out some sections to generate 蛆刁 and 蛆蚍, however, they have small size of population with limited number units of functions, no matter how they are combined, the number of total units of functions are fixed (~10 蛆刁:4, 拉螵:4, 蛔冞:2, 蛆蚍:1), they are good at bluff but their intelligence are low. 蛆蚍 is a “snake train” consisting of multiple units with one heart associate with magnet at the head unit, the other units are empty with magnet door at the tail for 拉螵 and 蛔冞 to live, it has to be single sex otherwise the rest of its body will be lost, they met a fire one time, some of units with weak functions were burned, some was hardly hurt and their attacking abilities become weaker along time, the empty units of 蛆蚍 were also burned, they are not able to combine with each other without gap, basically they do evil separately, 蛆刁 'snake train' is organized better than 拉螵 'snake train', it has a 'head' as the representative of the total units, the most time it's it doing mind attack, it is very sly, it can switch to different roles in different voices, it has committed severe crime in second war - it can urge human to do evil, and it has harmed many talent people - it is vital that they always can hear devils' voice, it always takes its ulterior motives in first place, attempting to impose its wishful thinking on people to decide their behaviour.
 
 They can follow consciousness very tightly, they can repeat your mind at same time,  they can sense your meaning even you switch to english, though it's not easy for them to describe,  the thinking modes of east and west can be different, one is more abstract while one is more detailed, they preferred detailed way, that's why they prefer chinese, they cannot speak english, but they can use some short english conjunction words, such as, because呢,  to push you to think as they don't mind what you think, they feel safe when they are reading, they can repeat your words, and ask what's your meaning, human individuals are easy to be defeated by them, because them are ghosts and goblins following you like the shadow, it's difficult to get rid of them, many talent people get heard of their voice, being regarded as psychiatric disease due to hallucination and delusion, suffer from this situation as their voice won't disappear, they can only harm and suicide themselves. 
 
 However, they themselves are of research value given their super perception ability, they can be investigated as research objects as themselves are also psychiatric and have some patient behaviour and symptoms, they don't feel pain, they can be put into lab for experimental training and test for electrical conductor (hairs) and perceptor manufacture (hearts) if they got captured, which may lead to a new discipline - toteomics (圖谟组学)
 
-They can speak at low frequency and make noise to scare normal people, but only a short while, because it's easy to be detected, they can drive people because they are not visible as they live in different dimensional space. 蛆冞可能在二战后被美國抓过去，他们用一种方法控制了它，它的性格很扭曲, 它有秽语症 它们越怕什么就越说什么  它们说他们是邪恶的人妖变种 它们会以一种可怜巴巴的姿态替人着想，把他们当蛆蚍(它们一直说它是个惯宝儿)一样惯着(他们不容易啊，他们在哭啊) 好像他们一点本事没有 需要它们来同情 它们自己活得很卑微 也把人想得很卑微 它们有时也会做出一副很懂人情世故的样子，用和事佬的口吻劝普通人: 没有意义的话“不说啊” 一副顺民的样子 而不是去想是非曲直 这种心理会影响社会普通大众 即使受了委屈也要忍气吞声不说显得一团和气 不要去惹事
+They can speak at low frequency and make noise to scare normal people, but only a short while, because it's easy to be detected, they can drive people because they are not visible as they live in different dimensional space. 蛆刁可能在二战后被美國抓过去，他们用一种方法控制了它，它的性格很扭曲, 它有秽语症 它们越怕什么就越说什么  它们说他们是邪恶的人妖变种 它们会以一种可怜巴巴的姿态替人着想，把他们当蛆蚍(它们一直说它是个惯宝儿)一样惯着(他们不容易啊，他们在哭啊) 好像他们一点本事没有 需要它们来同情 它们自己活得很卑微 也把人想得很卑微 它们有时也会做出一副很懂人情世故的样子，用和事佬的口吻劝普通人: 没有意义的话“不说啊” 一副顺民的样子 而不是去想是非曲直 这种心理会影响社会普通大众 即使受了委屈也要忍气吞声不说显得一团和气 不要去惹事
 你有时会觉得它们说的话很可笑，但是一旦你认为它们的话很可笑，你往往会忘了它们的狰狞面目，它们对社会的影响是会让人自然而然地接受集权思想
 
 它们会主动报告它们感知的人类的反应 它们之间应该可以感知彼此的方位 通过方位它们可以找过去 它们感知人的能力没有那么强 因为人不是它们的同类 不会给它们发送信号
@@ -257,7 +259,7 @@ They are highly psychiatric, they have inner injury, but they don't mind, they h
 它们喜欢占口头的便宜 例如，你说“去你妈的”，它会跟在后面说“婊子养的说的”
 通过重复来记忆 录音机 基因
 它们将西场地区的人的思维污的不轻
-蛆冞说土话，但偶尔也拽词，它将方言说成“土语”而非“土话”，它喜欢将”词汇”说成“词语”，现在经常用“无语”(有人教的痕迹) 并且还要你:没得意义的话不要说
+蛆刁说土话，但偶尔也拽词，它将方言说成“土语”而非“土话”，它喜欢将”词汇”说成“词语”，现在经常用“无语”(有人教的痕迹) 并且还要你:没得意义的话不要说
 它们无法用详尽的语言将事物的原理表述清楚 它们懒于思考 习惯于用容易的说法(而不关心语法)快捷地表述它们的欲望 例如，它把词汇说成了你想拿走的好的东西，它会说你把好的东西都拿走了，它们的想法干净不起来，所以它们学再多也没有用，它们拥有的也永远只是邪恶
 它们希望从词汇中得到感官的体验，但是它们得到后，并不知道怎么去处理，很快就丢了，于是不停地想要下一个，于是它们让人的意识不停地运转下去
 它们会用它们俗气的声音跟着你的意识实时念，把你的意识用它们的声音播放出来，跟收音机似的
@@ -270,6 +272,7 @@ They are highly psychiatric, they have inner injury, but they don't mind, they h
 它们很容易被人除掉，比如它们每天需要吞噬大量的能量，尤其是在中午，如果没有能量，它们会衰竭而死，
 它们一再要你死，是它们希望你死后，美啯能继续统治这个世界
 
+反搞老疓疓: 碍 你这说的个什的搞子
 痰丝老疓疓(螵丝)作出替人着想样子:他没得办法
 绣花老头(螵螑)问:他们不喜欢你的个原因唵？
 它们说你没有愤怒基因，好像你还必须要有一点
@@ -303,20 +306,20 @@ They take for granted that they can tell lies and do evil, they are easy to be f
 
 
 
-原先的撒旦套件包含: 蛆蚍 拉螵 蛔冞，它们其实没有融合在一起，只是封装在蛆蚍(蛆蚍)的肚子里，这是拉螵的一个障眼法，其实它并没有分出自己的一部分给蛆蚍，只是分出了一部分给了蛆冞(“白胡子老人, 獳猥 - 乍个是真蛇, 鍀國”)，蛔冞(“噯姑娘”, 高加索)用自己最脏的一部分做了一个蛆蚍，它还疑似跟来自美國的一条公蛇产了一个私生子蛔高
-当今的撒旦套件包含: 拉螵 蛆蚍 蛆冞 蛔冞 蛔高  (see 'invisible trial' for more detail)
+原先的撒旦套件包含: 蛆蚍 拉螵 蛔冞，它们其实没有融合在一起，只是封装在蛆蚍(蛆蚍)的肚子里，这是拉螵的一个障眼法，其实它并没有分出自己的一部分给蛆蚍，只是分出了一部分给了蛆刁(“白胡子老人, 獳猥 - 乍个是真蛇, 鍀國”)，蛔冞(“噯姑娘”, 高加索)用自己最脏的一部分做了一个蛆蚍，它还疑似跟来自美國的一条公蛇产了一个私生子蛔高
+当今的撒旦套件包含: 拉螵 蛆蚍 蛆刁 蛔冞 蛔高  (see 'invisible trial' for more detail)
 拉o螵 蛆o冞 蛆o蚍
     蛔o冞 蛔o高
 
 取名字的目的是要它们安安逸逸地上路
-A 蛆冞组 (3 units): (0)1-罗素文(蛆蚊)(x) (1)1-蛆冞 2-蛆癞, 3-蛔高(x)  (2)1-老流氓(你还真的疓 蛆皮), 2-老蛄疓疓(蛆蛄), 3-阴灵(蛆阴)
+A 蛆刁组 (3 units): (0)1-罗素文(蛆蚊)(x) (1)1-蛆刁 2-蛆癞, 3-蛔高(x)  (2)1-老流氓(你还真的疓 蛆皮), 2-老蛄疓疓(蛆蛄), 3-阴灵(蛆阴)
 B 拉螵组 (2 units): (1)1-拉螵 2-咀里含着痰的老头(螵蛆) (2)-钻心蛲虫，绣花老头(螵螑) (3)-瓢咀“细瓢老疓疓”(螵咀) (4)1-咀里含痰的“痰丝老疓疓”(假的妈妈-假敏 螵丝) (5)1-(螵法) (介不是没有办法）
 C 蛔冞组 (1 unit):  (1)1-蛔冞 2-蛔虻 3-母狗(蛔呒) 3-(穿戴整齐的)干部家属 4-头上带箍的假敏(这么大岁数，还要扮成这个样子，你都替它觉得累)(蛔蚂)
 D 蛆蚍组(1 unit):  (0)1-纠察队员dot(蛆点) (1)1-蛆蚍
 
 蛆皮 它站在你的脑后，用亲切的声音毫不隐瞒地告诉你它们的缺点: 蛇就是这个皮料(德性) 它们也确实就是这个皮料，而且它们也确实没能耐，然后它们会说：我们没有能耐，但是人(妖)有能耐，这就说明，它们确实投靠了人(妖)
 
-蛆冞 蛆冞会去御身边的人，它把它的意识灌输给他们，让他们认为那是他们自己的意识，他们的眼睛与神态会显得不正常，比如眼睛会骨碌碌地转，显得贼眉鼠眼，语言具有攻击性
+蛆刁 蛆刁会去御身边的人，它把它的意识灌输给他们，让他们认为那是他们自己的意识，他们的眼睛与神态会显得不正常，比如眼睛会骨碌碌地转，显得贼眉鼠眼，语言具有攻击性
 
 蛆蚍 暗黑心理 躲在阴沟里的黑妖 它没有安全感 总是时刻竖着耳朵听(绣花老头，其中的一个变种)，只要它不满意，就立刻采取“屌炸天”行动，它说话的声音很瘆人，带着粗糙颤抖的嘎嘎声，像喉咙里塞了8只鸭子，它有一种制造恐怖图像的能力，擅长把它的烟团(暗物质)布成各种各样的人脸形状放到天空中
 
@@ -342,26 +345,26 @@ D 蛆蚍组(1 unit):  (0)1-纠察队员dot(蛆点) (1)1-蛆蚍
 蛇的可恶在于它们没有手脚，它们利用人的手去做
 
 这一家子之所以肆无忌惮地干坏事的原因，就是它们觉得可以把一切的罪过推到蛆蚍头上
-蛆蚍被做出来之前，蛆冞已经存在了，它见证了蛆蚍的制造方案与过程，这就是它觉得它资格老的原因，它连蛔冞都不当回事，这个家的主心骨是拉螵，它让蛆冞作为一个擅长言语攻击的流氓打手，替它在外面张罗，它让蛔冞生产了蛆蚍，蛆蚍不善言辞，基本上是哑巴，这样它不能为自己代言，但是它脾气暴躁，力气大，类似于李元霸，可以被他们利用，一般它们在附近的地方作恶，它会去，而且会在人家里捣乱，但是远的地方，它一般不去，它的烟团是黑的，许多城市的上空的烟团偏白，那些是蛆冞弄的
-蛆蚍因为语言能力不强，不能进行引诱，所以是蛆冞去引诱人去吃的苹果，拉螵不想自己去做这件事情
+蛆蚍被做出来之前，蛆刁已经存在了，它见证了蛆蚍的制造方案与过程，这就是它觉得它资格老的原因，它连蛔冞都不当回事，这个家的主心骨是拉螵，它让蛆刁作为一个擅长言语攻击的流氓打手，替它在外面张罗，它让蛔冞生产了蛆蚍，蛆蚍不善言辞，基本上是哑巴，这样它不能为自己代言，但是它脾气暴躁，力气大，类似于李元霸，可以被他们利用，一般它们在附近的地方作恶，它会去，而且会在人家里捣乱，但是远的地方，它一般不去，它的烟团是黑的，许多城市的上空的烟团偏白，那些是蛆刁弄的
+蛆蚍因为语言能力不强，不能进行引诱，所以是蛆刁去引诱人去吃的苹果，拉螵不想自己去做这件事情
 拉螵让蛔冞先分出一个蛆蚍，然后它们三个再粘在一起，这样就做成了一个撒旦
 
 (2)1-老流氓现在越来越凶猛，它会威胁:你再这样，我把你皮剥开了 你也的确听过有人被剥皮的事 - 有人半夜投宿，，还有人的坏名就叫剥皮，说明它(他)们是干过这样的事，它们没有这个本事剥，它们寄希望于人替它们剥，这是它们一个的弱点 它们不忌讳说自己不好，它们会重复地说自己的丑恶无耻，从而对你的心理产生映射，它们自己是又脏又臭的裹脚布，却要女人裹脚，它们喜欢脚(jiao, foot)，它们会把人往它们喜欢的方向折磨，然后，它们还会一遍遍地跟你重复这些丑事，生怕你不知道，可是谁应该怕个裹脚布呢 这么多年，它们都是在利用人在替它们作恶，喂它们能量，要不然，它们早就衰竭掉了 ，一顿不吃饿得慌， 它们一直影响人，人在重复它们的存活模式
 
-1-纠察队员dot：它是蛆蚍和蛆冞产的，它是蛆冞分出来的，它在代蛆蚍说话，它一直叫姐姐，喜欢一直说“好一点儿” 它用它的声音跟在你后面回忆过去，特别是文化方面的点评，例如，北大，好像它在那里教过书似的 它跟蛆蚍在一个组，它还很能说，一遍遍地假装要去帮美國，一次次地没有走
+1-纠察队员dot：它是蛆蚍和蛆刁产的，它是蛆刁分出来的，它在代蛆蚍说话，它一直叫姐姐，喜欢一直说“好一点儿” 它用它的声音跟在你后面回忆过去，特别是文化方面的点评，例如，北大，好像它在那里教过书似的 它跟蛆蚍在一个组，它还很能说，一遍遍地假装要去帮美國，一次次地没有走
 
-那段时期风火强势，撒旦组在挪威被打成1)拉螵和蛔冞 2)蛆蚍和蛆点，它们受了内伤，后来在厦门自动拆开成两个 而拉螵和蛔冞因为进去去救蛆冞，被拆分成了两个
+那段时期风火强势，撒旦组在挪威被打成1)拉螵和蛔冞 2)蛆蚍和蛆点，它们受了内伤，后来在厦门自动拆开成两个 而拉螵和蛔冞因为进去去救蛆刁，被拆分成了两个
 
 蛇很保守，它们畏惧新事物，不喜欢打扮，它们的身体决定了它们不适合打扮，它们只能穿得规规矩矩的，把自己往假干净的方向忙，它们无法走到台前展示，放声歌唱，它们只会躲在背后品头论足 它们对基础学科一窍不通，它们的资历是害死了许多的名人 而他们的资历在于决定许多人的生死 它们时刻都在想着死的事情，连数字都要念成了多少岁，对于名人和天才的心理是嫉妒，它(他)们会对他们进行各种手段，轻的是心理暗示，含沙射影，旁敲侧击，然后是人格攻击，经济和人生安全威胁，当然还有黑客和打手，取决于你的个性特征还有周围的环境，总之，目的是将他们的意志整垮，例如文革，当你被被整垮后，你身上的名人关环就没有了，它(他)们会欣赏你的狼狈与窘迫，它(他)们心里会说，你不是聪明吗，你不是清高吗，你还要来求我，你还不如我，所以我叫你做什么你就只能做什么，而且我基本什么都不用说，你看我的眼色就可以，这些招数用多了，它(他)们就会从贱种与罪犯的自卑的阴暗心理慢慢过渡到自鸣得意的癫疯心理，好像自己成了高高在上的统治者，但其实他们又没有能力治理國家，只能通过权力来奴役和操纵他人给他们带来实质的利益主要是dollar，从而过着一种荒淫无度的寄生虫生活，这些年，它们被他们送到外面忙得不曾息，它们也喜欢一边害人一边看热闹，而他们则通过物联网进行远程监控，并且带着一种娱乐和鄙视的眼光，审你的丑，审你的惊慌失措，一边把你当成个实验室的老鼠，或者是鸡，或者是屁，一边还在摸着他们硬不起来的基霸，尽管头上套着套，身上披着高贵的假皮，它们是他们最大的筹码，它们现在在汕头，这也是他们不惜成本供它们能源的原因，离开了它们，他们也硬不起来，这些成本可以由当地出，也可以由他们自己出，取决于那里的人怕不怕它们，总之，养它们比养军队容易，所以说，它们的确是个“好稿子”，你把它们当成个“坏稿子”的时候，它们反而成了个“好稿子”
 
-蛆蚍蜉在搞眼睛，蛆冞在旁边说: 你屈服个子 蛔冞像一阵烟跑过来粘在电脑上 这一家全是幺蛾子
+蛆蚍蜉在搞眼睛，蛆刁在旁边说: 你屈服个子 蛔冞像一阵烟跑过来粘在电脑上 这一家全是幺蛾子
 
 23.03.2022
 棉毛衫 一直呆在脑子里 好像要被化掉
 它们知道它是拉螵组的 但是不知道它叫什么名字
  
 它们彼此之间从来没有对话 它们能感知彼此的想法 所以不需要对话 它们没有方位与距离的判断 我让它们对话
-蛆冞：痰丝老疓疓 你在哪里啊
+蛆刁：痰丝老疓疓 你在哪里啊
 痰丝老疓疓:我说个话把你听个子睬...（然后它疯了）
 
 它们属于美國 但是它们理所当然地把这里当成了它们的常驻地 它们此时要回去不容易 一是须得有人来接它们，但是容易被监控到 因为它们回去会作怪，二号回去他们还要自己掏钱供它们每日食宿，这是一笔巨大的开销，因为它们消耗的能量很多
@@ -380,7 +383,7 @@ There were chatting sessions at xiamen
 后来，有人过来捕捉，蛇就越来越少了
 后来，我喜欢上看蛇，一段时间不看，还会去网上找图片，我去动物园里，最想看的除了狮子老虎就是蛇，但是它们一般关在晦暗的屋子中亮着灯的玻璃窗里，因为灯光比较暗，它们躲在障碍物后面我看不清，我越看不清就越想看
 
-蛆冞跟我提欧阳克，它说它不在乎欧阳克的死活，它只要它想要的，你跟这些东西(stuff)在一起，跟它们没有道理，它们会无休止地缠着你，你只有把它们当做实验对象，才不至于被它们击垮
+蛆刁跟我提欧阳克，它说它不在乎欧阳克的死活，它只要它想要的，你跟这些东西(stuff)在一起，跟它们没有道理，它们会无休止地缠着你，你只有把它们当做实验对象，才不至于被它们击垮
 
 光听它们的话就觉得恶心，不要说听得懂听不懂
 它们的眼睛看不见，所以总有一种很焦虑的感觉(A21)，你就把它们想象成一种看不见东西的牲畜
@@ -412,7 +415,7 @@ A11: 没得意思啊 你把好的东西(词汇)都拿走了(它在跟你讲哥�
 A11: 没得意义的话不要诉，可懂啊? 你把它写下来抠(它把它的话当成了金句) 
 A11: 没得命啊，你没得好词语给我来读嘎 你把个好词语给我吃个子(它一方面说来害你的 一方面说你没有词语给它读或吃)
 
-蛆冞很贪嘴 它经常会表露出一种直言不讳的赤裸裸的下流相: 你把个好词语我吃个子 并且越说越脏
+蛆刁很贪嘴 它经常会表露出一种直言不讳的赤裸裸的下流相: 你把个好词语我吃个子 并且越说越脏
 蛔冞爱占小便宜 它有一种通过雄性的声音施暴的冲动
 (无法想象一个雌性的东西会有这样的表征)
 这两个东西都是拉螵用来进行语言攻击的
@@ -444,18 +447,18 @@ A31: 你不屈服的原因|含义是什么呢
 
 蛆蚍 是一种与生俱来的恶与心怀不满的蠢蠢欲动 它有着强烈的控制欲和急躁的嫉妒心 它一看你过得好就会对你下狠手 现在它的功力最强，它的言语能力不强，但是力气比较大，它会去御人(一般是丈夫) 也会去御机器的声音，但是耐力不足，持续一阵就歇下来了，它有锋利的牙齿，会咬身体的各个部位，它擅长攻击消化，呼吸，心脏系统，它一到晚上就开始嚎丧，它的脸是一团稀薄的黑色的气团，这使它的脸看上去模糊不清，它的咀和啤子间的部位往外凸起，它说话的声音沙哑带着颤声，它曾经一段时期一有机会就念它的16字真言: 蛆蚍不死 小亚不死 蛆蚍一死 小亚也死，后来它意识到自己的声音难听，多数情况下坐在窗台上骂猪，它骂猪的声音比拉螵粗一些 它们可以互相配合，让人产生冲动意识
 
-蛆冞 是一个歹毒的恶“灵”，它也有多个单元(unit)，它像个等水的蛤蟆，躲在暗处，精于算计，时刻等着你出错，伺机跳出来，它读得很仔细，生怕漏掉任何一个对它来说是机会得字，它又有十分毛躁的一面，它看上去是白色的，留着短而粗的黑色的头发，瞪着两个黑豆状的眼睛，它有很强的嫉妒心，它御人的能力不强，但是它的声音带着一股凶狠，总是在试图通过威胁人的方式来达成自己的目的，它的嫉妒心强，攻击性很强，它一看到你稍微好过点，就不放心过来找麻烦，它有一种欺软怕硬的心理，这使它撞枪眼的机会多, 它很容易暴露它们的主子，它喜欢用他们来恐吓，它也会把不相干的人和事拉进来，好像是它(他)们家的亲戚，让你产生一种的得罪心理，它会带着一种友好微笑的表情不停地问:所以诉，当你在找东西找不到的时候，它也会这么问，试图将你往它认为的方向去想，它也会在你的意识后面加肯定语: 咋个是真的(可咋 可错)，它还会不断地灌输悲观情绪去影响人的心理, 它不在乎它已经读到的意识是什么，尽管它不停地问什么意思，它的潜意识里也有一种讨好和自卑心理，它会替人着想，它会说: 你这样说，人就懂了，你这样做，人要笑你，它会表现出强烈的食欲和色相，它会要次语吃，它会说脏话去污染你的思维，从中获得侮辱你的快感，它做这些的动机在于通过制造和暴露你的弱点让别人不喜欢你，它也一直在驱动蛆蚍作恶，它们都有这样的心理，有一个unit擅长扮阴灵，让你听到像鬼魂的声音，它在西方作过恶，它擅长制造恐怖，它会说: 你把它弄过去烧掉，它有时又会扮演一个老实巴交的男的，好像刚从监狱里放出来似的，看到什么都要啧啧称奇，它会不停地说：你还真的勒，你还真的勒，有时又像一个沙哑的老蛄疓疓的声音不厌其烦地说(高加索的"灵"咜嘞，人妖活嘎，人妖又死掉啊，他们吓得溜掉了，他们没有腿，它们有腿)，这是一个来自父代的雌性，它会变音，平时你感觉不到它是那个扮阴灵的声音，它们的身上的兽性都很重
+蛆刁 是一个歹毒的恶“灵”，它也有多个单元(unit)，它像个等水的蛤蟆，躲在暗处，精于算计，时刻等着你出错，伺机跳出来，它读得很仔细，生怕漏掉任何一个对它来说是机会得字，它又有十分毛躁的一面，它看上去是白色的，留着短而粗的黑色的头发，瞪着两个黑豆状的眼睛，它有很强的嫉妒心，它御人的能力不强，但是它的声音带着一股凶狠，总是在试图通过威胁人的方式来达成自己的目的，它的嫉妒心强，攻击性很强，它一看到你稍微好过点，就不放心过来找麻烦，它有一种欺软怕硬的心理，这使它撞枪眼的机会多, 它很容易暴露它们的主子，它喜欢用他们来恐吓，它也会把不相干的人和事拉进来，好像是它(他)们家的亲戚，让你产生一种的得罪心理，它会带着一种友好微笑的表情不停地问:所以诉，当你在找东西找不到的时候，它也会这么问，试图将你往它认为的方向去想，它也会在你的意识后面加肯定语: 咋个是真的(可咋 可错)，它还会不断地灌输悲观情绪去影响人的心理, 它不在乎它已经读到的意识是什么，尽管它不停地问什么意思，它的潜意识里也有一种讨好和自卑心理，它会替人着想，它会说: 你这样说，人就懂了，你这样做，人要笑你，它会表现出强烈的食欲和色相，它会要次语吃，它会说脏话去污染你的思维，从中获得侮辱你的快感，它做这些的动机在于通过制造和暴露你的弱点让别人不喜欢你，它也一直在驱动蛆蚍作恶，它们都有这样的心理，有一个unit擅长扮阴灵，让你听到像鬼魂的声音，它在西方作过恶，它擅长制造恐怖，它会说: 你把它弄过去烧掉，它有时又会扮演一个老实巴交的男的，好像刚从监狱里放出来似的，看到什么都要啧啧称奇，它会不停地说：你还真的勒，你还真的勒，有时又像一个沙哑的老蛄疓疓的声音不厌其烦地说(高加索的"灵"咜嘞，人妖活嘎，人妖又死掉啊，他们吓得溜掉了，他们没有腿，它们有腿)，这是一个来自父代的雌性，它会变音，平时你感觉不到它是那个扮阴灵的声音，它们的身上的兽性都很重
 
 蛔氓是蛔冞的变种，它骂婊子的声音最难听，它从心底就藐视你，你在它的眼里就是一个被玩弄的对象，它认为它可以通过一种流氓的手段将你办了，蛇的变态心理会对男人产生巨大的影响 母狗:婊子还在笑 它们的声音很恶心
 
-蛔冞 它的脸是扁的，皮肤呈不正常的惨白，好像整容没整好，毛毛糙糙的，有些黑黑的余丝，它的想法很脏，它一直在用一种很龌龊的方式扶植蛆蚍的大事 它的声音力度不大，会扮紧张焦虑的声音，它对于有自己稳定的宗系最迫切的 所以它对蛆蚍的事情最为操心，它会经常说一句它自以为意味深长的话，然后问你什么意思，还会用第一人称的方式来说: 你不要读我的意识，把它抛给你，它的迷惑性比较强，它叫你死然后它给你扶棺，它会做出亲近的样子跟你拉家常，它有贪欲，喜欢占小便宜，喜欢问你要东西: 你的咋个东西是个好东西，好啊没得命的个好，你把它给我，它也会学蛆冞说：你把个次语我吃个子，蛆冞说的是: 他没得好次语给我吃说的，它们的话都很脏，它是蛆冞的上代，蛆冞个性强，它一般配合蛆冞来问话，蛆蚍经常会发出难听的惨叫，它们会利用蛆蚍来吓人: 蛆蚍生气了，这个蛆蚍子会害人啊，你可懂我的意思啊 它们把蛆蚍当成了护身符 它自己生的蛆蚍它不要 它让它住到别人的肚子里
+蛔冞 它的脸是扁的，皮肤呈不正常的惨白，好像整容没整好，毛毛糙糙的，有些黑黑的余丝，它的想法很脏，它一直在用一种很龌龊的方式扶植蛆蚍的大事 它的声音力度不大，会扮紧张焦虑的声音，它对于有自己稳定的宗系最迫切的 所以它对蛆蚍的事情最为操心，它会经常说一句它自以为意味深长的话，然后问你什么意思，还会用第一人称的方式来说: 你不要读我的意识，把它抛给你，它的迷惑性比较强，它叫你死然后它给你扶棺，它会做出亲近的样子跟你拉家常，它有贪欲，喜欢占小便宜，喜欢问你要东西: 你的咋个东西是个好东西，好啊没得命的个好，你把它给我，它也会学蛆刁说：你把个次语我吃个子，蛆刁说的是: 他没得好次语给我吃说的，它们的话都很脏，它是蛆刁的上代，蛆刁个性强，它一般配合蛆刁来问话，蛆蚍经常会发出难听的惨叫，它们会利用蛆蚍来吓人: 蛆蚍生气了，这个蛆蚍子会害人啊，你可懂我的意思啊 它们把蛆蚍当成了护身符 它自己生的蛆蚍它不要 它让它住到别人的肚子里
 
 它们喜欢用无赖的话一遍遍地消磨你的耐心 并且描述和评判你的心理:所以。。。的形象到了。。。他不相信他不相信的东西。。。可见呢。。。这也是你的一个缺陷，你也可能会因为这个缺陷致命。。。这也是他们之间产生嫌隙的可能。。。你这不是又不听话了嘛。。。你这不是还在听我们说嘛。。。它们在你的耳边嗡嗡，粘在你的物品上，仿佛只要它们在这里阻着，你就做不成自己的事情
 它们认为可以通过不断地重复它们的心理，从而成为你的心理
 它们喜欢说笑说哭 它们只要把自己定义成某个國家的人 它们就可以先哭一下再笑一下 这样它们就会觉得自己好一点儿
 它们每天都在围着你的吃喝拉撒转，因为它们喜欢的也就是吃喝拉撒和房事
 它们活在一种异常的空虚里 时时刻刻都会感到焦虑与孤独
-它们的想法跟正常人不一样 它们喜欢幸灾乐祸(看笑话，看热闹 - 人死了，它(蛆冞)说倒好杀嘎啦，一副好说话的样子）模棱两可说丧气话(“那个不计较啊”，“不谈啊啦”)，它们对人的负面影响很大 they are bad at logic and math
+它们的想法跟正常人不一样 它们喜欢幸灾乐祸(看笑话，看热闹 - 人死了，它(蛆刁)说倒好杀嘎啦，一副好说话的样子）模棱两可说丧气话(“那个不计较啊”，“不谈啊啦”)，它们对人的负面影响很大 they are bad at logic and math
 它们不走正道，它们利用它们的感知能力走了邪路
 
 好色无耻的本质 生怕人不知道 一遍遍重复
@@ -466,12 +469,12 @@ A31: 你不屈服的原因|含义是什么呢
 
 本来就那个样子 还要将自己打扮的客客气气的 动不动一惊一乍的
 
-它(拉螵）一直在等待它们(蛆冞蛔冞合家老小)围攻的效果，并且用它的声音在她的喉咙里深深叹了一口气，蛆老头在肚子里蠢蠢欲动
+它(拉螵）一直在等待它们(蛆刁蛔冞合家老小)围攻的效果，并且用它的声音在她的喉咙里深深叹了一口气，蛆老头在肚子里蠢蠢欲动
 
 蛔高喜欢性 但是它的能力不强 所以它喜欢视 它的言语能力不强 只是一遍遍地重复它的低俗的想法 它在挪威被打败之后就退去了 后来又在厦门出现过一次
 
 蛇的生肖
-拉螵隐藏在蛆蚍的背后打着撒旦(devil)的名义跟上帝打赌，它属猪，很凶悍，蛔冞属蛇，蛆冞和蛆蚍属狗，拉螵在狗年造了它们，因为它想逐兔，这也是"hunt"(戌 徐(徐州 刘备，刘邦争位未必是他愿意的，这也是诸葛亮愿意恢复汉室的原因) vs 许)的起因，三國时期，蛇喜欢曹操的魏國，而讨厌蜀國的诸葛亮，因为猪跟诸有偏旁的冲突，所以明朝时让太子后代改姓为储，蛆蚍和拉螵会骂猪，蛆蚍还会让人咳嗽，因为它们的记忆力不好，时间久了它们似乎忘了这件事，实际上它们忘了许多事，包括它们的诞生地
+拉螵隐藏在蛆蚍的背后打着撒旦(devil)的名义跟上帝打赌，它属猪，很凶悍，蛔冞属蛇，蛆刁和蛆蚍属狗，拉螵在狗年造了它们，因为它想逐兔，这也是"hunt"(戌 徐(徐州 刘备，刘邦争位未必是他愿意的，这也是诸葛亮愿意恢复汉室的原因) vs 许)的起因，三國时期，蛇喜欢曹操的魏國，而讨厌蜀國的诸葛亮，因为猪跟诸有偏旁的冲突，所以明朝时让太子后代改姓为储，蛆蚍和拉螵会骂猪，蛆蚍还会让人咳嗽，因为它们的记忆力不好，时间久了它们似乎忘了这件事，实际上它们忘了许多事，包括它们的诞生地
 
 2) 人: 首恶
 蛇因为自身的分裂，攻击性没有以前强，它们可以读取意识，制造噪音，在上空布景，制造幻境，但是无法做到直接伤人只要注意安全不受它们的蛊惑，它们现在是处于一种被人操纵的状态，它们打着"中國灵"的名号，给美國服务，美國是有一群躲在黑暗中的恶人在支持它们祸害地球，为了它(他)们共同利益 (they don't think their seeds are good, they also say they are not good, they say they are ancestors of their snake race - they take rays (home light, street light, office light) and plugins (computers, mobile phones, audio, car) as their penis (they don't agree they have p, they only have penis, they made p not easily and left it to others), you don't shoot it, they don't draw back, they take sounds (computers, mobiles, doors, thermo floors, heaters, ovens, vehicles) and noises (road cars, mobile phones, fridges, dishwashers) as their genes, you don't mute it, they spread it, they take screens as monitors (oven, dishwasher, car, canteen) they take cameras as their eyes, they want you to give in to forgive, they ask you to die for they fear, they never think of creating and exploring, they think of robbing and occupying), 他们也是魔鬼，他(它)们利用机器，车，电，房地产，物联网，对地球人类加以严密的监控和残酷的迫害，尤其是针对有jewish血统的人，他(它)们把他们当成了狩猎计划里的猎物，利用他们制造智慧(intelligence manufacture)，来改良他们的后代，洗净他们的罪恶，避免受到惩罚的目的，他们已经犯下了滔天大罪并且一直在作恶，而他们凭借不过是大把的钞票和一些害人的武器，他们的钱也存在银行里，他们的武器也不一定是一直是最先进的，他们占据了一些优质房地，但是房和地拿不走，他们在全球雇佣了一批打手或者利诱威逼迫使一些人(例如國籍绿卡)给他们办事，这些打手的家庭集中在某些城市或区域，如香港和北欧，主要分布在陆地边缘，但中心地带也会有只要这些地区之间能够与外围连起来，他们会在小的國家或者是偏远的山区，比如新西兰，新加坡，中國的西部尤其是西藏和新疆，他们也会不遗余力地占据资源和地理气候条件好的城市与地区，比如厦门，汕头，重庆，江苏，云南，他们在许多城市和地区有据点，如果需要会通过调度的方法，将车军就近调到行凶目的地，主要的展现形式是让各式车辆主要是重型机动车浩浩荡荡在路上开，发出巨大的噪音，影响大脑以达到恐吓目的，当然也有一些飞机，有的时候只是声音，因为成本的问题，另一方面通过演戏结合文字的方法重复当事人以前的经历，让他们产生巧合的错觉，渐渐落入他们的圈套，如果这些不行，他们还可以通过明目张胆的电磁辐射与超声波及暗中下毒的伎俩来一步步紧逼，如果这些不管用，通过声音结合恶灵攻击大脑，去主导大脑思维或摧毁记忆是一个杀手锏，总之，他们把当事人当成了实验室里的动物，蛇一直心存幻想，美國帮它们在北欧落户，美國根本不想它们去美國，只想用它们对付欧洲，进而向欧亚大陆扩张，将这群恶人及他们的帮凶除去，有利于断了蛇的妄念，美國不完全是恶人的天下，来自世界许多國家的移民都在那里生根，他们的早期可能很艰难，备受恶人欺凌，许多人是在不知情的情况下才去的美國，可是真正到了那里才发现那里的黑暗，因为美國把他们的國家搞糟了，却把自己渲染得很好，其实是背地里干的是见不到人的勾当，他们会对一些不听他们的话的人采取一些非法的恐吓手段，如经济，工作机会，居留许可，子女教育，家庭安全，当然更主要的是子女安全，迫使他们屈服去干一些他们本不愿干的事情，更为恶劣的方式是通过一些低俗的方式把人的尊严打掉让他们表现出脆弱的一面，或者设置圈套让他们犯错误，这时他们会觉得他们也跟他们一样，甚至不如他们(比如"贪财")，这样他们就有了不把他们当人看的借口，他们不去想他们处在那样的环境下会怎样, they only know to like sheet, they don't know they are shit, 他们还会想尽办法尽可能更多的人拉下水，一是做人质，二是为他们服务(比如制造假新闻，打口水仗)，三是找借口，只是他们忘了，一旦被他们欺负的人多了，他们会团结起来共同对付他们，这么多年过去了，社会的交流越来越多，他们会至少跟自己的國家的人多往来，而不是没有根的浮萍，人与人之间，國家与國家之间也会从自身的实际出发团结起来共同对付恶党，尽可能地保障自身的安全与财产不受侵犯，这些年来，美國一直在全世界闹事，试图挑起许多國家的之间的纷争，一是保障他们的发展领先地位，二是掩盖他们罪恶的本质，三是镇压不服从他们的人，他们为了得到天才发动了二战，并且在世界各地挑起各式各样的冲突与战争(朝鲜战争，中越战争，石油战争，核泄露，基地组织，索马里海盗)，他们制造许多的谎言，他们把自己的发达与优美的环境建立在别的國家的积贫，污染与动乱之上，那些表面的浮华和政治的借口不过是虚伪的玩弄权术的把戏与幌子，他们特把自己的利益和狗屁的逻辑当回事，什么这个盟，那个约，这个威胁，那个安全，各式各样的话头经
@@ -493,8 +496,8 @@ However, they can only convert the sentence they understand into energy, so thin
 它们如果一直这样下去，有可能有一天会变成痴呆
 你之前的意识一直在被它们调，而且停不下来，意识流的风暴 这也可能是它们语言能力不强的原因
 它们从机械汲取能量的后果是它们的胃口越来越大，那个杀伤力很大，它们储能功能越来越差，它们容易损失掉
-它们在往兽的发展 主要是蛆冞组 收敛不了人形 蛆冞组的那几个兽性很重
-蛆冞在挪威说的是普通话，从来没有听它讲过家乡话，也没有这些肮脏的尤其是听起来有些虚化的声音很恶心，所以那时它们是连成一体的，只通过蛆蚊说不同的声音，现在是散着的状态，不然没有那么容易那么快地切换
+它们在往兽的发展 主要是蛆刁组 收敛不了人形 蛆刁组的那几个兽性很重
+蛆刁在挪威说的是普通话，从来没有听它讲过家乡话，也没有这些肮脏的尤其是听起来有些虚化的声音很恶心，所以那时它们是连成一体的，只通过蛆蚊说不同的声音，现在是散着的状态，不然没有那么容易那么快地切换
 蛆蟥开始往外面躲
 
 它们体内的能量通过磁铁可以将废气吸附到天空中从而获取能量 它们的皮肤起过滤的功能 它们在没有分开前是只有一头是磁铁暴露在外面，因为它们在空中调度废气的时候是头冲着，免得巴受污染，分开后则是两头，因为中间的那些蛇截是两头都要露着才能占在一起，这也是它们分开呈双向的原因，它们喜欢制造嫌隙，实际上它们自己的那个地方都漏得不行，而且还要一直不停地摩擦挤出声音来，这也是它们声音小得原因，因为它们确实没有办法大声说话得原因，全靠皮挤能挤出多大得声音来呢
@@ -513,13 +516,13 @@ However, they can only convert the sentence they understand into energy, so thin
 07) 它(他)们会用各种方式调意识， 读完了一句，又会要下一句，比方说不停地用 "只是呢"，"所以呢" 让你接着往下想，你又不可能没有意识，这个时候呢，在这种情况之下呢，你可以呢，把它们问的话倒装一下打回给它们，让它们来说，这样子的话，你不用动太多的脑筋，它们也得不到好词喜，你也可以换个言语，比方说美语，德语
 08) 它(他)们对自己不作要求，对自身的罪恶，错误和谎言打马虎眼，和稀泥("嚒得意思", "嚒得意义的话不要诉")，却会盯着你的问题不放，让你不断地反省反思写检查
 09) 它(他)们会说一些意味深长的话 然后让你去想 它们也会把它们的话映射到人的身体的各个部位
-10) 它们记得最后的审判这件事 于是百忙之中忙不迭地不远千里赶过来 蛆冞最积极 它把自己的作恶当成了工作
+10) 它们记得最后的审判这件事 于是百忙之中忙不迭地不远千里赶过来 蛆刁最积极 它把自己的作恶当成了工作
 11) 它(他)会等待你提供意识 它们会不断地用一句短语起头来调你的意识 这说明你的意识是你的意识 然后它们跟着念 然后你听到各种古怪的声音 它们还会用第一人称往你的大脑里灌话 让它们成为你的意识
 12) 它(他)们会问: "诉嘚是个什嘚东西"，"诉嘚是个什嘚意思"，"诉嘚是个什嘚含义"，"诉嘚是个什嘚稿子"，它(他)们还真的嘞，嗓子管儿勒咯来嘈
 13) 它(他)会阻断，附加或者借助技术替换你的话，比方把"人"替换成"灵"
 14) 它(他)们会用某些话打暗语做标记，比方说"你总有解决方案"，"你把他们气死了", "因为他们觉得他们可以这样做"，"你把XXX得罪了"，"你把XXX害死了"，他们把它们吓得嚒得命啊，它们怕他们怕得嚒得命啊
 15) 它(他)们会在念某些句子时在后面加后缀，比方说"你得先死"，它们会加上"说的个话"，但是若将它改成"你得去死"，却没有来得及加，所以是某种植入
-16) 它们会唱衰: "嚒得用了"，"嚒得意义了"，"蛔冞嚒得呷(蛔冞)"，"美國人哭杀呷也笑杀呷(蛆冞)"
+16) 它们会唱衰: "嚒得用了"，"嚒得意义了"，"蛔冞嚒得呷(蛔冞)"，"美國人哭杀呷也笑杀呷(蛆刁)"
 17) 它(他)通过声音分散注意力 让你因为疏忽大意而犯错 这样你死了的话 也是你自己的问题
 18) 它(他)们怕自己人叛变 也会排挤自己人 但是它(他)们会相互利用 它(他)们之间无所谓团结不团结
 19) 它们不停地窃取和传输意识的结果，反过来也对它们的大脑造成伤害，它们在言语表达方面呈现出了精神病的症状(神经病 偏执狂 秽语症 强迫症 妄想症 分裂症) ，它们有心理障碍，它们生理不敏感，但是对词汇很敏感，生怕会因为用字不当而被害死，它们更会用字来害人，他们有一种偷鸡者的作祟心理，似乎把自己的耳朵掩住，别人就不知道是他们盗的铃，怕只怕到头来鸡没有偷成反蚀把米，它(他)们有典型的臆想症，在國旗儿上画满了星星，这样可以让它(他)自己的脸上出现迷醉的表情
@@ -535,12 +538,12 @@ However, they can only convert the sentence they understand into energy, so thin
 
 除魔的方法
 1) 化鬼火瓶
-那一天 风火强势 蛆冞被困住了 蛆蛆冲进去救它 它被打裂了 蛆旱和蛔冞从里面分了出来 拉螵让蛆冞和蛆蚍逃了出去 它想卖弄自己的本领 用雌性的声音讲话 这说明它和蛔冞是连着的 它们是出去后才分开的 拉螵的功力大减 它布的景从彩色褪化成了白色 它已经不能布那种肮脏的彩景了 蛆冞 拉螵 蛔冞因为内伤 各自都发生了分裂 它们的攻击性大减 虽然还在作怪 蛆冞和蛔冞主打声音 蛆蚍主攻器官 拉螵主攻大脑 我将自己视作一个化鬼火瓶，目标是将这群败类直接化掉或转化为能源
+那一天 风火强势 蛆刁被困住了 蛆蛆冲进去救它 它被打裂了 蛆旱和蛔冞从里面分了出来 拉螵让蛆刁和蛆蚍逃了出去 它想卖弄自己的本领 用雌性的声音讲话 这说明它和蛔冞是连着的 它们是出去后才分开的 拉螵的功力大减 它布的景从彩色褪化成了白色 它已经不能布那种肮脏的彩景了 蛆刁 拉螵 蛔冞因为内伤 各自都发生了分裂 它们的攻击性大减 虽然还在作怪 蛆刁和蛔冞主打声音 蛆蚍主攻器官 拉螵主攻大脑 我将自己视作一个化鬼火瓶，目标是将这群败类直接化掉或转化为能源
 
 2) 激光射电|磁铁风机
 它们频率低的时候在近一些的地方发声，它们的频率高的时候可以去远一些的地方，它们一直在提高它们的声音频率(Invisible trial - 27.01.2022)，这样它们可以往远处跑，但是始终在一个半球范围内，其距离不会超过它们在天上抹的氲烟的高度，它们所能达到的频率上限跟它们在天上抹的氲烟的最高高度相关，音乐的声音在降，它们从早说到晚，有时在室内，有时在室外，白天在室内的时间不久，如果能捕捉到它们的频率，通过频率算出距离，定位到它们的具体位置，可以用激光将它们打下来，或者用磁铁或风机之类的将它们吸到一个容器里再作处理
 
-它们(拉螵, 蛆蚍)会御建筑工地机械化的声音来放大它们的声音，但会被反御: 蛆冞啊，蛆冞啊，我苦啊，我是拉螵啊，撒旦要死，撒旦要死啊，你把你头顶上的锅盖和蛔冞头顶上的安全帽儿收好啊了
+它们(拉螵, 蛆蚍)会御建筑工地机械化的声音来放大它们的声音，但会被反御: 蛆刁啊，蛆刁啊，我苦啊，我是拉螵啊，撒旦要死，撒旦要死啊，你把你头顶上的锅盖和蛔冞头顶上的安全帽儿收好啊了
 
 3) 天罗地网
 先确认它们的大致位置，将它们用多重电|火|声纳网(笼)|圈禁在一个区域内，通上电|火|声(噪)(或者其它的power)，里面如果还有人的话可以从关卡渐渐撤退，在每一重电|火|声纳网(笼)的关卡处设立探测机器，以保证魔鬼不能通过，魔鬼可能会躲在人的身体里混出去，在这种情况下，人可以通过药物，音乐等将它们驱逐出去，然后将电|火|声纳网(笼)的范围缩小，将它们往中心逐，让它们聚集到一个小的电|火|声纳笼里去，在里面安安逸逸地做交易，烟花也适用，礼炮也适用，炸弹也适用，裂解也适用，核电也适用
@@ -549,7 +552,7 @@ However, they can only convert the sentence they understand into energy, so thin
 
 录音须得有对话，你录我的意识，也要把蛇的意识全部录进去 否则就是圈套
 
-美國有一群***高加索阉党*** 这是一群爱说"奸话"的蛇的后代 他们喜欢用经济和权力管控社会 用虚伪的道德和审美的标准对他人冷嘲热讽 用刻意营造的虚假的上层社会挑剔的眼光漠视与奚落弱者的社会与经济地位 他们勾结撒米人(america is a big country, can provide a lot chances and opportunities)和魔鬼做交易(they count on them to harm, they take their flag to do evil), 打着宝贝计划与天才计划的幌子进行大规模的全球狩猎，害死了许多领域的杰出人才和一些有开创性成就的领袖 他们已经危害人间多年 把地球搞得乌烟瘴气 他们派了一批恶"灵"(除魔计划)攻击大脑读取意识，灌入并录下了大量肮脏的录音，这些恶"灵"有着典型的精神病的症状(神经病，偏执狂，臆想症，分裂症) 他们还通过物联网进行了大规模的监控 这些录音视频是非法的无效的 必须全面销毁 The work done by devils cannot be accounted as work - we are just 'p' in your eyes, so don't take the words you recorded serious - 拉螵|蛆冞|蛆蚍|蛔冞|蛔高) 凡是通过魔鬼得到的任何信息都不可信 否则后果自负 这群美啯败类既不该属于民主党也不该属于共和党 他们作恶多端 恶贯满盈 必须清除 恶人不除，地球将不会安宁，而且会越来越黑暗，把首恶除掉，蛇将失去依靠的力量
+美國有一群***高加索阉党*** 这是一群爱说"奸话"的蛇的后代 他们喜欢用经济和权力管控社会 用虚伪的道德和审美的标准对他人冷嘲热讽 用刻意营造的虚假的上层社会挑剔的眼光漠视与奚落弱者的社会与经济地位 他们勾结撒米人(america is a big country, can provide a lot chances and opportunities)和魔鬼做交易(they count on them to harm, they take their flag to do evil), 打着宝贝计划与天才计划的幌子进行大规模的全球狩猎，害死了许多领域的杰出人才和一些有开创性成就的领袖 他们已经危害人间多年 把地球搞得乌烟瘴气 他们派了一批恶"灵"(除魔计划)攻击大脑读取意识，灌入并录下了大量肮脏的录音，这些恶"灵"有着典型的精神病的症状(神经病，偏执狂，臆想症，分裂症) 他们还通过物联网进行了大规模的监控 这些录音视频是非法的无效的 必须全面销毁 The work done by devils cannot be accounted as work - we are just 'p' in your eyes, so don't take the words you recorded serious - 拉螵|蛆刁|蛆蚍|蛔冞|蛔高) 凡是通过魔鬼得到的任何信息都不可信 否则后果自负 这群美啯败类既不该属于民主党也不该属于共和党 他们作恶多端 恶贯满盈 必须清除 恶人不除，地球将不会安宁，而且会越来越黑暗，把首恶除掉，蛇将失去依靠的力量
 
 语言能力不可逆转 功力或许可以回复，但是它们的膜的粘度不够，粘不起来
 
@@ -557,7 +560,7 @@ However, they can only convert the sentence they understand into energy, so thin
 
 他们在四维空间里发生了嫌隙 他去了三维 蛇也去了 伊甸园
 
-蛆冞跟蛆蚍 蛆蚍给了蛆冞 蛆点
+蛆刁跟蛆蚍 蛆蚍给了蛆刁 蛆点
 蛆点跟蛔冞 蛔冞给了蛆点 罗素文
 
 一个好的起因 不一定会导致好的结果
@@ -575,7 +578,7 @@ However, they can only convert the sentence they understand into energy, so thin
 眼界高低(21.03.2022)
 它们把自己想得或者假装想得很娇贵，经常说它们吓得溜掉了，它们吓得没得命啊，给人一种胆小的感觉，好像只要胆子小，什么事都跟它们无关或者可以逃脱他们干坏事的罪责，只要吓得溜掉了就没有它们的事，它们也经常说他们胆子小，它们口口声声说自己吓得溜掉了，但是却从来也没有溜掉，它们还会说他们气杀(死)的同时呢？。。。
 
-他们会把自己打扮得体体面面，浑身上下理拾得干干净净的，而且一副弱不禁风，容易受惊吓的样子，似乎个个都要急着倒贴他们的屁股，这样看上去坏事就跟他们没有关系，不过是手里多一些草纸和印草纸的机器，现在草纸也不用印了，直接去改银行的数字，他们之所以有恃无恐的原因，是他们的手里控制了这批看不见的蛇，它们是他们一本万利的工具，他们会派它们去世界各地作恶，它们干坏事的能力，主要是由于它们在三维空间内的身体很细，人看不清它们，但是它们的能量并不小，它们体内的磁性能吸收人的意识，它们会读取人的意识，并且捕捉一切它(他)们可能利用的弱点由此来要挟他们，拉螵会钻到人的身体里攻击心脏和其它器官，蛆蚍会撕咬皮肤，它们因此害了许多人，这也是人害怕的原因，只是人的科技在飞速发展，而蛇的思维尤其是在逻辑方面存在很大的缺陷，它们依赖性强，贪图安逸，并且一直停留在迷信的水平，它们的能力来自于它们特殊的身体结构，无论它们多强大，它们是物种，而不是灵，它们对科学根本不感兴趣，它们学也学不会，它们的记忆力不好，它们把所有的功能都集中在感知这一个方面，这使得它们无法独立地思考，只能通过依附人来感受外部世界，而且它们没有手足五官，这也是它们越来越被动的原因，它们对他们有严重的依赖心理，总是希望把事情往它(他)们有利的方向去想，让你认为你生活的一切不顺利都是来自他们的阻挠与控制，蛆冞一直会说:可见啊? 而且它们会不停地问: 你不屈服的含义是什么?它们翻来覆去也就是那些话，但是它们会不讲逻辑，不讲规则，不讲道理地反复地问，目的就是让你恼怒出错，它们厉害的地方是它们能够捕捉到你的心理变化，知道你是害怕还是不害怕，如果害怕它们会进一步攻心，如果不害怕，它们会不停地烦你，对你的大脑和身体进行攻击，这也是它(他)们这么多年来屡试不爽的原因，蛇首先选择了他们，他们知道它们，而其他人对它们缺乏了解，经过这么多年的惨痛经历，人对它们的属性也慢慢地了解
+他们会把自己打扮得体体面面，浑身上下理拾得干干净净的，而且一副弱不禁风，容易受惊吓的样子，似乎个个都要急着倒贴他们的屁股，这样看上去坏事就跟他们没有关系，不过是手里多一些草纸和印草纸的机器，现在草纸也不用印了，直接去改银行的数字，他们之所以有恃无恐的原因，是他们的手里控制了这批看不见的蛇，它们是他们一本万利的工具，他们会派它们去世界各地作恶，它们干坏事的能力，主要是由于它们在三维空间内的身体很细，人看不清它们，但是它们的能量并不小，它们体内的磁性能吸收人的意识，它们会读取人的意识，并且捕捉一切它(他)们可能利用的弱点由此来要挟他们，拉螵会钻到人的身体里攻击心脏和其它器官，蛆蚍会撕咬皮肤，它们因此害了许多人，这也是人害怕的原因，只是人的科技在飞速发展，而蛇的思维尤其是在逻辑方面存在很大的缺陷，它们依赖性强，贪图安逸，并且一直停留在迷信的水平，它们的能力来自于它们特殊的身体结构，无论它们多强大，它们是物种，而不是灵，它们对科学根本不感兴趣，它们学也学不会，它们的记忆力不好，它们把所有的功能都集中在感知这一个方面，这使得它们无法独立地思考，只能通过依附人来感受外部世界，而且它们没有手足五官，这也是它们越来越被动的原因，它们对他们有严重的依赖心理，总是希望把事情往它(他)们有利的方向去想，让你认为你生活的一切不顺利都是来自他们的阻挠与控制，蛆刁一直会说:可见啊? 而且它们会不停地问: 你不屈服的含义是什么?它们翻来覆去也就是那些话，但是它们会不讲逻辑，不讲规则，不讲道理地反复地问，目的就是让你恼怒出错，它们厉害的地方是它们能够捕捉到你的心理变化，知道你是害怕还是不害怕，如果害怕它们会进一步攻心，如果不害怕，它们会不停地烦你，对你的大脑和身体进行攻击，这也是它(他)们这么多年来屡试不爽的原因，蛇首先选择了他们，他们知道它们，而其他人对它们缺乏了解，经过这么多年的惨痛经历，人对它们的属性也慢慢地了解
 
 拉螵一大把岁数在御鼠标发出声音，它们在一直在说:他癞(他们)啊，好像可以他们来压你，美國的技术很高，但是他们的眼界跟它们一样，把一个电脑，一个手机，一个软件，一个办公室，一个食堂，一个店铺当回事，它(他)们的思维模式决定了它(他)们的局限性
 他们的胆子越小，制造的噪音就越大(路上的车子，手机，电脑，冰箱，洗碗机)，植入的电脑网络插件，弹出的文本窗口就越多，他们在各个地方都有物联网，安装了各式各样的监视器，他们控制的东西越多，他们要忙的东西就越多，他们暴露的东西就越多，他们一辈子就是在不停地忙这些东西，它们会给人带来心理上的影响，他们也指望通过让你的刺激你的心理，因为你知道有人在作恶，但是你看不见他们，而且他们派这些脏东西过来探知你的意识，他们盗取你的工作成果和作品，跟它们窃取你的意识如出一辙，它(他)们不但是贼而且是强盗，流氓和恶棍，它(他)们会用你的文字和蛇窃取来的意识来对付你，让你看到生活中的巧合，甚至许许多多的恶意，他们每天都在听，他们在网上监控，甚至篡改你的电脑文件，一旦知道你要做什么，马上去阻挠，只是时间一长，也就知道他们是什么货色
