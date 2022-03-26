@@ -1,4 +1,4 @@
-蛇的招供 (CONFESSION OF SNAKE)
+蛇的招供 (CONFESSION OF SNAKES)
 2022.03.26 (1pages 59words 503letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
