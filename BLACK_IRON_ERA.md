@@ -61,7 +61,7 @@ let it go
 庭院深深 飘雪
 The sea of human
 The troubles, volcano
-安和桥北 - 斑马 爱你如同爱生命
+安和桥北 - 斑马 爱你就像爱生命
 A time for us
 I see a boat on the river
 Rivers of babylon
