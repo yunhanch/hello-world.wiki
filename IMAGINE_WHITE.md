@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (15pages 4250words 26480letters)
+2022.02.29 (15pages 4340words 26920letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -175,7 +175,7 @@ Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculptu
  
 历史事件
 二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
-They used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan, they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou, nanjing to the middle of jiangsu mainly haian, because snake devils speak dialect, it’s not easy to pollute large area, also it’s easier for them to do evil secretly in small remote places, similarly taiwan, gran canaria, norway, new zealand, singapore, they used first chinese civil war (1927-1937) to make unrest of china, and second chinese civil war (1945-1950) to politically separate taiwan from mainland, they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish, they used revolution to bend the backbone of chinese intellectuals ans scholars
+They (美國) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan, they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou, nanjing to the middle of jiangsu mainly haian, because snake devils speak dialect, it’s not easy to pollute large area, also it’s easier for them to do evil secretly in small remote places, similarly taiwan, gran canaria, norway, new zealand, singapore, they used first chinese civil war (1927-1937) to make unrest of china, and second chinese civil war (1945-1950) to politically separate taiwan from mainland, they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish, they used revolution to bend the backbone of chinese intellectuals ans scholars
 They used nature communication and other journals to bribe academic groups ruled under communist government, they used fame and fortune to lure, corrupt and stain people’s soul
 They used fake currency underpinned with strong military power to open the economic door of china through cities along southeast coast to corrupt the soul of human
 They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth, they let children of chinese high officials to study abroad to further control the power of china
@@ -193,6 +193,9 @@ They used salary and fake good environment to restrict a large number of talent 
  
 切诺贝利和日本核泄漏
 核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突，导致操作方面的失误
+ 
+SARS, Coronavirus, influ
+They (美國) deliver virus generated from lab to other countries over the world through secret way, e.g. conference, and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus, if they have control of some key parts of those countries such as local institutes of virology, they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils to spread among human, SARS and coronavirus are both such case.
  
 天才的陨落与大师的离世
 梵高 蒙克 伍尔夫 杜普雷 霍金 纳什 奥威尔 顾城 海子 王小波 苇岸 金庸(1924-2018) 钱学森(1911-2009)
