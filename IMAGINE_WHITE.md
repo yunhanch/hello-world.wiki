@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (15pages 4340words 26920letters)
+2022.02.29 (15pages 4340words 26940letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -90,7 +90,7 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [
  
 c) 杜普雷·杰奎琳(Jacqueline Mary du Pré, 1945.01.26－1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
 「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏, 恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
-42岁去世, 失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century
+42岁去世, 失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century, she didn’t change surname 
  
 d) 爱德华·蒙克(Edvard Munch, 1863.12.12－1944.01.23) [呐喊]
 文森特·威廉·梵高（Vincent Willem van Gogh, 1853.03.30－1890.07.29) [鸦群飞过麦田]
@@ -195,7 +195,7 @@ They used salary and fake good environment to restrict a large number of talent 
 核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突，导致操作方面的失误
  
 SARS, Coronavirus, influ
-They (美國) deliver virus generated from lab to other countries over the world through secret way, e.g. conference, and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus, if they have control of some key parts of those countries such as local institutes of virology, they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils to spread among human, SARS and coronavirus are both such case.
+They (美國) deliver virus generated from lab to other countries over the world through secret way, e.g. conference, and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus, if they have control of some key parts of those countries such as local institutes of virology, they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human, SARS and coronavirus are both such case.
  
 天才的陨落与大师的离世
 梵高 蒙克 伍尔夫 杜普雷 霍金 纳什 奥威尔 顾城 海子 王小波 苇岸 金庸(1924-2018) 钱学森(1911-2009)
