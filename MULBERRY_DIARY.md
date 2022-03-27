@@ -1,948 +1,603 @@
-扶桑记事 (MULBERRY DIARY)
-2022.02.29 (48pages 4170words 42540letters)
-Copyright (R) yunhan chu, 2022 - 2042
+除魔计划 (DELETING PLAN)
+2022.02.29 (29pages 5410words 45920letters)
+Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
+[https://zh.wikipedia.org/wiki/User:Chuyunhan]
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
- 
-我中有你 你中有我 得道多助 失道寡助 你们渗透到我们这里来，我们也可以渗透到你们那里去，你们把航空母舰开到中国来，我们也可以把航空母舰从其他国家开到你们那里去
 
-特隆赫姆的高速公路，厦门万佳酒店下面的公路，汕头大学路上大量的大型机动车，GTIIT南校区广以路和学院路上最近一周内突然出现的许多汽车，一是为了恐吓，二是是为了喂给魔鬼(蛇)能量，它们还会跑到建筑工地上的机器上去吸收能量，此外，大型工厂的机器，砖瓦厂，气暖供应，蒸汽机，火车，煤气灶，火葬场，都是为了给它们生产能量，这就是为什么他们要大规模开发房地产，并且让许多大型的机动车在路上开的原因，厦门万佳酒店下的一条普通公路，同时能出现三辆绿色大巴等距离地开，这样的情况，在汕头大学路上也同样出现，至少四辆大巴同时出现，此外的大型机动车不胜枚举，它们来势汹汹，杀气腾腾，好像能把人吓死似的，发出大量的噪音，根本不像是交通运输工具，蛇会附到它们上面一边汲取能量，一边利用噪音攻击人的大脑，它们一边吃，一边读人的意识，高兴得活蹦乱跳的，快活得没得痒抓，吃饱了再继续去作恶残害生灵，使得大量的废气废水排放到空气和土壤里污染环境，尤其是废气的排放，蛇会把工业污染排放的大气生产大量的烟团堆积在空中，并利用幻术制造大量的恐怖幻景用来吓唬人，这些脏东西里包含有毒物质还有辐射，会对人的大脑和身体尤其是呼吸道产生巨大的伤害，从而可以被它们轻易的控制，美帝国主义的这些招数，真可谓险恶用心，基本不用自己的资源和人力，就可以祸害全世界，同时从中牟取暴利，他们主要靠钱雇佣各个国家的打手干坏事，自己则像缩头老鳖一样躲在舒舒服服的安乐死的窝里，对着电脑远程监控视听修改视频，安安逸逸地混吃等死
- 
-汕头金平区大学园区附近的大烟囱是给魔鬼供应能量，大学路上川流不息的发出巨大噪音的车队，是给它们补充能量，白天晚上都有，但是南边不远处学成路与学知路交界往东与之平行一条林荫路的北侧，有一个大型的住宿单位，里面住着一群人，其主要目的疑是通过人体食物消化系统专门给它们供应能量，因为它们更喜欢通过人体消化吸收蛋白质释放出来的能量，蛋白质释放出来的能量远比淀粉和糖类高，它们没有时间的概念，一般会有人到了13：00左右通知它们去吸，它们喜欢油炸食品，它们喜欢食物释放出来的热量多于天然气烟道气燃烧释放出的热量，主要是它们想通过人的视觉和味觉来感知食物，它们需要吞噬大量的能量，它们看不见，挨家挨户找不容易，所以过去文革大集体，学校住宿，工厂集体食堂，砖瓦厂，缫丝厂的大烟囱都有这样的目的，汕头大学路附近有大烟囱，Trondheim Tiller也有，主要的原因也是这个，广东地区被它们祸害得很严重，他们会把这些东西送到南方的一些发达城市，尤其是深圳，帮助他们实现不可告人的告人的目的(经济，人才资源)，他们会把这些东西送到全世界各个国家进行勒索敲诈恐吓，这才是真正强大雄厚的原因，如果把这些大型的能量集中生产点去掉，让它们因为断能枯竭而亡，未尝不是可行的办法，至少它们害人的能力会弱很多 我在打这些字的时刻(20:45, 12.03.2022) 它们的声音越来越小说明它们跑过去看那个地方有没有被撤掉（它们自己也承认我是对的)，或者跑过去跟它们的代理人商量怎么帮 它们是低等物种，它们生来下贱，它们是四维空间里的体内带有磁性的可以互相吸附用咀进行交尾，衔尾的响尾蛇，它们在三维空间里是蛆，螵，蛔，而且被挫伤过几次，磁性减弱，也连不起来边飞边交尾
+除魔的工具
+实验室: 磁场 塑料 吸铁石 显微镜 射电筒 抽风机 电蚊网 纳米笼
+I can hear their voice at low volume, usually their voice is low, even they speak aloud, normal people are difficult to hear, and they don’t dare to speak aloud before multiple people, hereby usually when they are around, they can speak as low as possible as long as I can hear, when they are out, they can speak within their maximum volume within the distance that I can hear and normal people cannot hear which can be tested by themselves, and they can adjust their voice automatically without being aware of their own freq.
+
+It started from norway, trondheim, 17 december 2022, in the basement of home through plastic bag, as they used electric radiation, thus I used plastic bag to protect head, the devils start to knock the bag to make simple voice, then their own voice became more and more clear, they kept attacking my brain with the assistance of machine, …
+
+They followed me to airport continuing to do evil on the flight, and was transferred to xiamen of  china through oslo of norway and amsterdam of the netherlands, on the flight from amsterdam to xiamen, they used strong electric radiation to harm my brain, and the sounds of the devils never stopped until now.
+
+They have a workstation around, there are some talent people who can also hear their voice and do dubbing after hard training (at least one for me), the devils read and speak my consciousness sometimes with own sounds and sometimes with varied accent (as I don’t speak when I am thinking), they can hear their voice, then they do dubbing mainly for me, and it is spread through computer to who wait for it, they can be at shantou, hongkong, usa, or anywhere they can be.
+
+The workstation must not be far from where I am located, as there is a distance limitation in relation to their voice volume and my hearing ability as well as those dubbing staff.
+
+To get rid of the devils, a lab equipped with strong magnetic field is needed, and additionally an exhaust fan, so they can be attracted or absorbed. They follow me tightly anxious to read consciousness without even one word being missed, without which they are difficult to sense the presence of themselves through their pale consciousness, they need to swallow massive consciousness everyday to meet their greedy desire, as they don’t have four limbs and five senses except so called two-side mouths and one heart located in the middle per unit of their bodies as ‘snake trains’ , on the other side, they are cooperating with the evil human to achieve their evil ‘baby plan’ for 3 daughters - two for usa to transfer the spirit of virgin maria (and intelligent tree if possible), one for satan to be placed in europe, so the devils have fixed generation to follow and help usa to occupy the whole earth step by step, given that they are not able to drive me to norway, the wishful plan is to kill me to close my mouth so their devil plan will not be released though it is well known all over the world, and after my death, they can continue the dumn plan though it’s not that easy.
+
+The devils as ‘snake trains’ have been split into several units at xiamen one night by nezha, each unit with one or more variants is a ‘snake dot’, they are separated, but still nominally organized in groups roughly marked with unit numbers and variant numbers as shown below, the smaller the unit number the younger the generation, the ‘x’ means they have been deleted or lost, the ‘snake units’ are connected through magnets stacked in their bodies with mouths at both pole sides when the ‘snake train’ is well, each ‘snake’ is a physical body encoded with devil function at chemical level (with O, H, N) not biological level, the devil capability of each ‘snake train’ is dependent on the combination of the underpinning devil functions, as  being connected, the ‘snakes’ in the middle section are not able to speak, only the ‘snake’ at the head as the youngest generation can speak, and the polarity of it decides its gender, however, the dual polarity of whole ‘snake train’ decides its dual direction of sexuality, they don’t have to stick to ethics, they can have so called ‘children’ through allocation after so called ‘magnetic sexulity’, after that, a unit is allocated from one to the other ‘snake train’ to the ‘head’ or ‘tail’ to act as the new ‘head’, the polarity of which decides the gender of the new ‘snake train’ .
+
+它们的皮肤覆盖在管状磁体的主体 而不是两个侧面 这样可以实现无缝连结 所以它们的嘴不叫嘴叫咀 鼻不叫鼻叫啤它们通过皮扶与磁铁的摩擦发出声音 它们痛恨同性恋的原因 是因为它们是磁铁 同性相斥 它们的心脏封在磁铁里 没有太多自身的意识与记忆，所以彼此之间没有共鸣。
+
+能量守恒
+它们每天读取意识 在天上布景会消耗大量的能量，需要得到补充，它们的能量从烷烃气体(gas): 天然气 煤气 沼气中来， 它们也会去人的消化系统里吸收能量(主要是C) 它们一般白天作恶 晚上吸能
+徐州 蒙古 南方种植园 煤矿 窑厂 大烟囱
+它们不喜欢淀粉和糖(sugar),它们的苯环结构比较稳定，代谢物少，它们无法通过人体代谢的过程从中获取能量，vitamin, 它们喜欢蛋白质，喜欢人吃荤(所以它们不喜欢僧人monk)，因为动物肉制品包含大量的蛋白质, 它们让人从事protein production，它们可以从中汲取C能，它们喜欢杀生，也喜欢视杀，
+它们恨豆(bean), 甘蔗， 鸡(hen)，牛(cow)，羊(sheep),  豆奶(30%)，鸡蛋(12.6%)，牛奶(3-4%)含有的蛋白质的成分没有那么高，最重要的是可以免除动物的痛苦，bean contains high percent protein（~35%), but it is small and hard, they cannot directly suck, the bean product contains at most ~26%
+牛(羊)乳的主要成份為水分(86-88%)、蛋白質(3-4%)、脂質(3-6%)、糖質(4.5-5%）、礦物質(0.7%）、少量維生素及微量酵素等
+Plant-based biomass (cellulose. lignin) can be dissolved through green chemistry (ionic liquid), and converted to energy through 发酵和气化技术 and converted further to electricity, 除此之外，还有风能，水利，太阳能和核能， 所以不一定需要等煤和石油的产生，it’s different for them to suck energy from such types of cleaner production, 这就是他们有大量的电的原因，他们会利用用电车，电辐射害人，它们尤其恨可以产生高能的核能，他们也会对不听他们摆布的國家下手，所以很多核泄漏事故是他(它)们合伙搞的
+汕头大学路附近有大烟囱，Trondheim tiller也有，每天都有滚滚的浓烟往外冒，它们可以晚上可以跑到那里去吸能，它们也可以钻到人的体内去吸能，它们还会去作恶，搞得鸡犬不宁，它们不是灵，而是物质
+所以有一种消灭它们的办法，就是将它们控制起来，让它们吸收不到能量，自动衰竭而亡
+
+它们可以御人去写字 但是不能御人去打字，所以打字比写字硬 它们可以在鼠标和键盘上随着你的手指发出声音，但是它们没有办法去决定你怎么打，因为它们的记忆力不好，它们不知道这些字是怎么打出来的
+
+拉螵 避其硬 挑其软肋
+蛆蚍 先刮黑毛 再剥皮
+蛆刁  蛇形刁手
+
+撒也转录
+蛇把它们的声音发给他们: 这样的话，我们就把你害杀嘎，这是你脑子里自个儿的个声音
+他们以为他们是白，其实他们是黑，因为蛆蚍是黑的，蛔冞只是把自己刮白了，它的脸呈现一种不自然的白，上面全是虚的泥塘儿
+
+魔鬼的家史
+它们是一群“俗气蛇”
+
+1) 蛇 (1螵2婊2蚍: 原罪)
+拉旱(真蛇("贾赦"(抱养)), 吐拉罕) -> 拉螵(蛇)(7/10) (totem: 狮身人面(斯芬克斯) -> 拉螵(雄)(罪)(Y金）
+女米(女粱, 吐拉罕) -> 女米(蛇)(6/10) (totem: 猫头鹰) -> 蛔冞(雌) -> 蛔蚂(罪)(E电)
+拉旱(蛇)(3/10) -> 彼米 -> 撒米(罪) -> 蛆刁(雌)|老草狗 -> 蛆蚂(罪)(卐火)
+女米(蛇)(3/10) -> 彼得 -> 撒旦(罪) -> 蛆蚍(雄)|老公猪 -> 蛆蟥(罪)($刀)
+女米(蛇)(1/10) -> 撒高(私) -> 蛔高(雄)(罪)(♀丁)
+
+蛆蚍比蛆刁大，蛆刁产于戌年 蛆蚍产于戌亥交替(2月) 它的身上体现了“活”猪(惰 笨) 赖皮狗(脏 臭) 蝮蛇(凶残 暴躁 自私 嫉妒 彻底的绝望)
+
+蛇的表征
+它们是来自宇宙某处的一种邪恶的外来物种，它们是蛇，它们的身体结构类似于蚯蚓，它们是一节一节的蛇的组合，每一个都有一个心脏，现在是处于被打散的状态，它们的性格和行为各异 (蜈蚣，蚂蟥，蠕虫，苍蝇，蚊子，蝗虫，蛀虫) 分开后可以形成多个化身，它们之间可以合并，蛆刁，拉螵和蛔冞是多个单元(unit)的捆绑，可以扮演多个角色，蛆蚍(和蛔高)疑似是单个，它们的出处可以往上代回溯，它们当前呈分裂状态，但是还是将它们归在这几个名下，拉螵擅于幻术和大脑攻击，蛆蚍擅于身体攻击，蛆刁擅于言语攻击，蛆刁和蛔冞都擅长言语纠查，蛔冞擅于躲在暗处捕捉机会，它们都已经习惯了雄尊雌卑心理，袒护它们的"父"和"夫"，它们的大脑似乎被植入了一些关键汉字信息包括拼音，而它们的认知并没有随着时间的推移而进化，它们的观念充满的是荒诞的集权主义观念，不讲逻辑，规则和道理，像中國的60-70年代，它们不在乎人类社会的法则，它们会不停地说"你的问题大的啊","他们很生气","她不相信她不相信的东西"它们能听得懂中國话，表达能力停留在会说话的层次，最大的问题是它们没有自己的想法，它们需要靠寄生，从人身上获取意识，当作它们自己的意识
+
+它们会通过不断练习来记住它们想要记住的单词，比如基因，它们会时不时的说，如果一段时间不说，就会忘记
+它们会出去吸取热量，它们不需要睡觉，它们可以短期不读意识
+
+它们一问三不知 却喜欢不懂装懂 用俗气的土话插科打诨
+在西边的时候，拉螵在天空里布的烟很脏，充满了色欲
+它们会用客气的话来威胁你，比方你在担心某件事的时候，它会嬉皮笑脸地跟你说：没得事，没得事，这个你放心，但是呢(后面的话它让你来想)。。。，这是它们从他们那里学来的一种模式，因为它们是低等化学物种，而且不会进化，不可能一开始就掌握人的这种心理暗示的技巧
+
+蛆刁为了让你往下说，采用“同时呢”的句法，用一句对你有利的话来换取对你不利的话，它说对你有利的话，然后让你来说对你不利的话，比方说：人(妖)喜欢你的同时呢? 这是一种变态的做法
+
+它们不知道是蛔高在接受它们发送的意识 蛔高才是他们重点培养的对象 而它们只是他们利用的工具 它们不相信他们欺骗了它们 蛔高的一两句话就可以将它们打发去继续干活 它们不停读意识的另一个原因是它们有严重的焦虑感 好像不这样干下去 就没有前途 
+
+魔鬼不愿意中國人过得好 
+它们一方面笑你没有工作没有交易做，一方面说你总喜欢把好的东西留给自己 不知道美國人是不是这样的
+它们的虚伪在于你即使把它们的画皮剥下来 它们还在那里叫
+
+它们觉得它们只要坚持不懈叫人去死 人就会去死
+
+They are not human, they are not animal, but beast
+
+it cannot influence my long term memory
+it influence short term memory
+their status are not stable since last due to the damaged interfaces
+they know the meaning of some sentence if it is not abstract enough or simple, because they can sense, they cannot say
+免疫力, 蛇的话，有的人会憎恶 有人会被引诱进去
+second language norsk words are more complicated, so ikke lett for devil to husk, det er en upgrade, so do tysk, that's are also why they hate tysk
+它们说 是你自己脑子里的声音
+你连呼吸一下 它都要问一下什么意思
+蛆刁扮演的蛔高 它说你早已超负荷
+
+它们把你要去某个地方说成了逃逸
+
+1）假妈妈是蛆刁扮的 姑娘嗳 蛔冞也会扮 什的意思 transition state 2)你还真的疓(蛆疓) 老蛄疓疓(蛆蛄) 3）老疓疓 because呢 只不过呢
+
+罗素文 is made by 拉螵和蛆刁 it became a new one (they can decide how many units they allocate to it, but at least one）, it is attached to mo, so 蛆刁becomes small, the youngest represents the whole 'snake chain', when 罗素文 is dissolved, it became 蛆刁（it escaped early, so it is not desolved completed, it can be three or more, 拉螵can be two or more, 蛔冞can be two or more， the more the younger)拉螵is older than 蛆刁 
+蛆点 是蛆刁跟蛆蚍生的 它脏话说得少一些 蛆刁自己有性欲，蛔冞却是为蛆蚍着想(所以它们确实就是“母子”关系)
+你也可能会因为
+
+so many years of experience and lessons
+拉螵was separated since norway, because nezha was strong during night, when I am sleep, they are not easy to attract mind
+蛇 showed up earlier, at holland airport is it's mo
+
+they don't need language at the beginning without human, they are able to sense each other, whe ye showed up, he used simple chinese, he thought in mandarin, but snakes' language ability is not strong, there are total 5 generations the 1st generation is not able to talk, the 2nd can drive things to make noise,
+the 3th(蛆刁,蛆蚍) can speak dialect, 4th(蛔冞) is slightly better, the 5th can speak mandarin， traditional chinese was used in china
+
+compare the age
+拉螵 want zi and mo,  拉螵can not represent zi itself, 蛆蚍cannot take me as mo, if it's zi and zi, then 蛆蚍 must not be at me
+
+人啊要来打你的灵
+没得意义的话不要诉
+它们把害人当成理所当然 生来野蛮 生来具有侵略性
+它们把没有本事害你也当成了一个理所当然的话来说:他们不曾想到 他们害怕
+拉螵没有把语言能力完全给蛆刁 它说的不多 但是会御人说，比如pappa
+蛆刁气若游丝地跟在后面
+
+罗素文的语言的能力要强一些 它存在过的原因是它也会说脏话，我当时把它想象成一个黑足昆虫 它扮演过小时候的星星，还跟灵做好朋友，灵在逻辑方面反驳了它一次
+弗吉尼亚 它们被送到"关管所" 撒米说好 chat session
+纠察队员 不怎么说脏话 一是年龄 二是经历 三是个体
+
+吐气的蛇不在了 它能说 疯癫有点像 但不是很能说 口音不太像
+蛆刁的心理 它看你过得不好 就有成功的希望 一看你过得好，它就不爽
+它们有一点机会就像疯狗一样扑上来 钻到你的包里，柜子里，尤其是在你找不着东西的时候，你不那样想，它们非要你那么想
+
+they said a lot of dirty words 我说的它们的脏话会被录进去，它们害怕了，于是蛔高出现 它用英文跟我说hello 梦里出现了蛇 它出现的目的是为了安抚它们
+早上它们提孩子老跟我作对的原因，想以此来要挟我
+它们会说（你没有）愤怒 厌倦 逃逸基因 这就它们狡猾的地方
+它们说了很多的脏话，但是它们会说你的这个话 人听了不得劲
+它们实时地切入你的思维，比如:是的。。。而且还会强掉你对它们负面评价 生怕你不知道它们的邪恶（这是一种不自信的表现) 你说"切入"的时候云珊的声音就来了，它们会用你们对付你们，但是它像妈妈的声音 所以是蛇冞
+面状的烟团 它会跟着强调
+什么意思 这是你脑子里自己的声音（所以你没有跟魔鬼对话 你在跟自己脑子里的声音对话） 没有意义的话不要说 同时呢 因为 但是呢 没得意思
+你没有愤怒基因这个话我不说个了（不敢说）去你妈的我癞不说-好像自己很干净的样子，它有一种自欺欺人心理，它认为只要加了后缀它们就是可以逃避追究）
+屁洞流氓说：他们还真的狡猾咯 他们还真的狡猾咯。。。 这个话我癞不敢说 它们喜欢逞强 建立在骂他们的基础上 它们说这个國家人死 那个國家人死 它们牺牲许多帮他们的机会 这就是它们过不好的原因
+它们会说它们是蛇 它们是来害你的 这是你脑子里自己的声音 这样它们想做什么就做什么
+他癞啊。。。就是这些捣头。。。
+屁洞钻到你脑子里来跟着你的意识念它们的脏 屁洞流氓在强撑 屁洞流氓在做俯卧撑 屁洞流氓在雨伞上说话，不停地骂:婊子嗳 婊子嗳
+它们还会用自己哄自己的方式来解释他们为什么做错：他们这么做是因为他们觉得你不会记录下来 来避免他们怪罪它们 他们不会让魔鬼过得好 那样的魔鬼会骑到他们的头上
+它们是一种怪异的方式说话 来引起你的注意 忠会的小心翼翼跟着念 俗气老疓疓用一种很来劲的口吻不停地问：because呢 because呢 (回应的方式就是不停喂它but ga）
+蛇已经没有选择 它们表现出很强的依赖与妥协心理 人妖无论跟它们说什么 它们只能选择相信 只要说两句安慰它们的话就行 它们一家困在汕头 没得路走 尽管它们表现得逞强 口口声声说：你不像话（搞子） 这样的话 我们把你害死 这样的话你要被拉去杀头 这是它们无奈的表现 因为它们无能为力
+
+they control apple, nokia, dell, lenovo, control first generation ipad, they can mute it's sound
+they are ba（巴）, they don't admit they are 尾(tail) they say yes（bayes）
+它(他)们在读你的意识 你在读它(他)们的心理
+
+They use different components of human body as keywords, such as musle 拉螵利用肌肉的收缩的片刻抽筋
+它们通过说脏话蛆蚍通过咀舔让人产生性欲 它的性欲很旺盛
+
+它们趴在车上吸的结果就是把自己弄得全是油污，容易着火
+
+小时候蛇喜欢让我把鼻涕抹在学校的课桌上，那个桌子柜子的门被蛀虫蚀了许多的洞，我不得不用纸将它包住
+
+它们不停地烦你或者用其它事情转移焦点 以防止你将想到的某些重要的事情记录下来 它们甚至会用一些事情换取另一些事情 拉螵会在脑子里阻断思维，所以会出现短暂性的遗忘，而它们的声音在源源不断地传过来干扰思维，它们有时也会天上地烟团吸引你地注意力 让你推迟或忘记其它的事情
+
+它们认为它们通过持续地说话可能让你产生一种意识模糊的状态，这个时候容易控制，比如蛔冞在远处用很高的声音向你报告：你的xxx没得啊，会让你产生一种失真的感觉 (后来的罗素文声音姨侄女是蛔冞扮演)
+
+(xx这是一种假设：它们从屋里往屋外发声跟它们在屋外发生是一样的效果，当你认为它们是在屋外对你发声时，其实它们是在屋子里面，这是一种保护策略，不容易定位它们的具体位置，当你在包里找东西的时候，它们在里面乱翻，当你看到东西的时候的一瞬间它们已经在外面的远处讲话，你会觉得它们很快，但其实它们在屋里，它们既然是物质，就不可能超过声音的速度，而且它们没有必要跑出去讲话，直接在屋里讲话就可以了
+xx另一种可能是，它们活在三维空间里，它们对于时间没有感知能力，它们对空间的感知也几乎没有，但是它们是物质，需要消耗能量，它们是非常细小的线状物(chain)，这是它们能够速度很快地从一个地方到另一个地方的原因，一是因为高能，二是因为身体轻，但是它们跑不远)
+
+（abandon: 它们是来自四维空间的蛇(它们自个儿都不知道自个儿是怎么回事，最多在相邻的两个空间切换)，从三维以上的空间是放缩的关系，它们通过维度的切换，达到很快的速度(因为你能感觉它们是很快地从屋外切换到屋内，它们的优势一是它们的表皮是透明的，二，它们体内的磁铁不是普通的磁铁，而是高能的玄铁)， 越往高维度去，地球在越来越小，宇宙也是，到了一定程度就成了一个点，从四维到三维大概是蛇到蚂蟥的关系, such as 1/10, 宇宙空间的维度也许在某种力量那里可以自由的缩放）
+
+不屈服的含义 - 这是它们说得比较上档次的一句话
+
+它们很迷信 总是相信什么护身符 生怕你借助某样东西逃走
+它们是三维空间里的蛇，它们是一种高能物种，它们的速度之所以快就是因为高能，它们只是细，肉眼看不见，但是并不代表仪器观察不到
+它们没有四肢和五官，没有方向感和时间的概念，这是它们感知能力很强的原因，它们将所有的能力用于感知
+
+蛇是不可能给人以尊重的，你哪怕再聪明，再有魅力，它(他)们也不可能把你当回事，它(他)们还要剥你的皮呢，它(他)们充其量也就只能剥剥自己的皮
+
+美啯把它们送到中國来的原因，一是来害你，而是来污染中國，它们不一定需要固定跟某个人，蛆刁就是一个例子，它没有一直跟一个人
+拉螵之前是能造一个假的太阳，只是被一打就开始不停地抖，现在只能造一个很细的弯弯儿假的月亮
+
+它们白天去吸收能量而非晚上因为工厂晚上不会开，热量会转化成能量， 蛋白质释放出来的能量远比淀粉和糖类高，它们喜欢油炸食品，它们喜欢食物释放出来的热量多于天然气烟道气燃烧释放出的热量，主要是它们想通过人的视觉和味觉来感知食物，它们需要吞噬大量的能量，不可能挨家挨户的钻，而且它们看不见，不熟悉路线，所以过去文革大集体，学校住宿，工厂集体食堂，现在它们主要去大烟囱，
+
+它们希望我去死的原因是它们希望我死后去通过我的丈夫驾驭我的孩子，它们的方向感不好，不认路，他去哪里，它们会跟过去，它们可以轮值，然后通过感知彼此找到对方，它们不可能在远距离内读到人的意识，所以它们是通过彼此感知的，这也是它们必须是多个的原因，有一种可能的方法可以甩开它们，就是把它们引到一个地方，然后搬家，但是它们总会找到其他的人继续跟下去，它们说它们跟你的原因是相信你，它们确实会选择人，但是不是绝对的，它们连连动物的身体都可以转，甚至会从码头里沾一下，放到你的漱口杯子里（所以马桶要盖), 也可以将它们引导一个荒凉的地方，比如沙漠，让它们饿死
+
+彭加木可能是因为研究这个问题，遭到了它们的报复，它们单独去是不可能实现的，是有人在帮它们
+
+它多次说：只是你得死(说的个话) 它没有必要在这里加一个"说的个话", 正如它们说你真是个狡猾的基因，它怕他们听到后认为是它叫他们死或着说他们狡猾不高兴，它不敢说，所以在这个地方加了个"说的个话"，“的基因”，意思就是说的个话，或者是在骂你而不是骂他们
+它们的功能都用在邪术上，同时它们受限于它们的身体，就从它们依赖人来转它们就可以看出
+
+当初不可能同意把撒旦转过去，谁也不可能同意把魔鬼送过去，所以转撒旦是后来美啯而不是英國的主意，因为他们通过二战大力发展武器发了横财，同时又祸害了其他國家，所以整个世界笼罩在它们的阴影之下
+
+配音会用同样的声音给每个角色配音，只有这样才能及时捕捉它们发过去的意识，他们会一字不拉地把他们听到声音念出来
+
+他们可以能会骗它们说，你们的声音不会被录进去，它们是会被录进去，但是可能进行剪辑，因为蛇作恶的声音，他们不会发给其他人听
+
+它们一直会拿德國或日本(因为扶桑记事)说事，德國它们会往拼音上转，到时候它们会表明它们说的是de guo，而不是德國
+
+它们有的时候会停止念你的声音，这种时候比较混乱，它们怕他们出错，与其把我骂它们的声音发给别人听，还不如让配音直接说
+
+当它们说错话的时候，它们会加一个"这个话我不敢说"
+
+它们是会讲人话的兽类
+它(他)们 嫉妒心强心胸狭隘逞强好斗 特别喜欢占口头的便宜 尤其在性方面 它(物)们对于物的占有非常强烈，而且对于鸡毛蒜皮的东西，意思和含义斤斤计较 每天盯着你的吃喝拉撒, 它们也一直在问是什么东西，是什么意思，是什么含义，你哪怕哼口气，它们也要一直问哼是什么东西，同时它(他)们很害怕被孤立 这就是他们不停造势的原因 他们也知道他们没有朋友 但是他们会在他人之间制造嫌隙 让他们彼此对立 这样他们就有机可乘 它(他)们的嫉妒心不仅表现在对于他人，而且对于自己的家庭成员与亲戚也一样，蛆刁在这方面表现得很强烈，例如，它不愿意其它的蛇被定的罪比它轻一些或者形象上稍微好一些，包括名字，它不大介意它的名字不好听，但是它不容易接受其它蛇的名字比它的好听点, 所以，蛔冞经常不得不表现得跟它差不多，虽然它的内在同样的龌龊，这就是它(他)们喜欢连坐连带的原因，它(他)们追求的不是真正的好，而是同样的坏，但是它(他)们对自己的形象和行为一点也不了解，根本看不到自己肮脏与缺陷，它们经常说:你把我们说成这样子，好像你还冤枉了它们，跟它们自己心目中的形象相去甚远，它们也会说:你把他们说成这个样子，人不喜欢你的原因是什么? 它们在讨好他们，这里的“人”主要是指他们，但是它们会把所有的人都拉进来，他们在它们的心里是一种惯宝儿的形象(蛆蚍)，但是，它们并不在乎毁他们的形象，因为它们是代表着他们而来，自然也就代表他们的形象，他们自己也不在乎自己掩耳盗铃的形象，它们也会护短，它们跑到你这里来闹事，从早到晚围着你，却跟你说:你太不像话，你把他们逼得没有路走
+
+蛇的蛊惑对于人的影响非常的强烈，蛇在性方面有很强的欲望，如果免疫力不强，很容易中它们的蛊，着迷于它们带来的幻觉与感官上的刺激，由此衍生出方方面面的问题，比如，暴力与歧视，因为蛇有很明显的流氓特征，不分公母，它们是双性，蛆刁和蛔冞有对于雄性的臣服心理，但是对于女性有一种很强的占有欲和毁坏欲
+它(他)们有典型的喜新厌旧心理，蛆刁在词语方面有这方面的倾向，它不断地要好词语，它不能忍受重复，它不断地逐新，它(他)们都是这样的，当它(他)们觉得你好的时候，它(他)们想利用并占有你，让你沦为它(他)们的奴隶，当你被它(他)们毁得差不多的时候，它(他)们会嫌弃你，尤其是外表方面，哪怕它们自己是两头裸露着的粘皮包裹着的吸铁石，哪怕他们自己胖得跟猪似的，皮干巴巴得像猪肝的颜色，眼睛白得像死鱼眼，他们也要把你嘲讽成他们心中想象的样子，只是因为他们觉得他们在钱与权的虚假的外表掩盖下不需要穿底裤，它(他)们只配吃食堂，却喜欢侵占酒店，侵占了酒店还不让你吃食堂， 一个巴掌大的大学食堂甚至厕所马桶，它(他)们都在乎得不得了，他们即使住在酒店，脑子里想的也永远都是食堂的事，它们即使自己没有嘴，也要在你吃饭的跑到你的碗盘里捣乱，跑到你嘴里讲话，从嘴巴到(肛门)到处是它们的声音，它(他)没有基因，只有零件，没有整十，只有零头
+
+蛆刁会摆出一副虚假的友好的面孔，一直问：可错？
+
+它们会把它们在意的东西背下来，一直说，要不然过一段时间就会忘记
+
+它们习惯了无所事事 它们习惯了害人 它们很懒惰 这就是它们喜欢附在人身上的原因 它们连动脑筋的欲望都没有 它们只能用脑子里面固化的词汇表达，用一种俗气的方式 并且越老越接近兽性 毫无遮拦地表现出一种赤裸裸的兽欲
+它们一旦喜欢一种表达会一直说，一个有了几千年的老头跟你说睡觉觉，你觉得很滑稽，它们会以‘吓得溜掉了’表现自己的一惊一乍 好像它走你还会挽留它似的 它们在挪威时确实表现过这样的认知，一遍遍蒙你说要走，你也叫它们滚，它们还是不走
+
+它们会潜入梦里，直接跟你说话，它们虚化的声音听起来还挺可怕，有些人真有可能被它们御，所谓的梦游
+计算机能否模拟人脑写作？
+它们是robot，能量转化 通过性将邪恶转化成语言能力 2个写作机?（x）
+
+他们有钱和权，可以买断娱乐业，可以让艺人为他们表演，但是其实他们欣赏不了，他们只是要一种凌驾于人上的感觉，可是又像娘娘腔 既不能唱 又不能说 心里极度阴暗 永远也硬不起了
+
+蛆刁
+“某某某死了，某某某又救活嘎”这样的一家话，它可以反复说，之前是取决于你的态度，现在是一概不论，当然后面还可以加一个“又死掉啊”
+
+1) 客气老疓疓
+
+2) 瓢嘴老疓疓
+你把谁谁谁给害死了
+
+3) 余丝老疓疓
+一直在问含义 你不理睬它 它说你没有愤怒基因啊
+他们一听吓得疯掉啊 他们一听吓得疯掉啊
+它们的特性很像一群苍蝇和蚊子 一直嗡嗡 一直叮咬
+4) 带箍老疓疓
+
+5) 疯癫老疓疓
+
+蛔冞扮演过星星
+
+They have physical bodies, not soul, they can be understood as 'snakes' from higher dimensional world, while in three-dimensional world they can be as small as transparent caterpillars, they have hair around their bodies, when they touch electricity, it flashes with light, they may hit electric outlets or radiators times by times to make troubles or let you believe that there are problems with those facilities. They are more physical than biological, because they are deficient, they lack a lot of info in their genetic code, they are genetically encoded with snake feature which is inheritable: greedy, dodgy, evil, ferocious, selfish, snobbish, jealous, possessive, as such, they want to plunder others' properties, and use others as their slaves, they are revengeful, but they are more afraid of being revenged, their sensitive nature makes them have strong sense of crisis, that's why they want to always operate and control, they don't have or discarded some body components they think not important, such as hands, feet, five sense organs but mouth - that's why they believe they can do evil because they think they have fewer body organs than other species and don't have to suffer from the pain when being punished, they are blind, they cannot see things, they don't have brain, they don't have blood, they use heart to sense, they are highly sensitive, but they cannot see and listen because they don't have eyes and ears, they can only get the view (and sounds) of the world through human's eyes and ears, which is reflected in their mind, that's the main reason they followed human so tightly and they rely on a batch of evil people to help because their intelligence are low, they are thirsty for reading mind, they want a fixed ancestry for them to reside so they can learn and get experience of life from generation to generation, they don't care the huge pain they cause to human, they just want to use them one by one, afterwards, they want them to die, however, so far they have been on the earth thousands of years following many people, their intelligence are still low, they followed without being able to learn anything from their experiences (language, idea, science), as the experiences and memories don't belong to them but that person. moreover, their memory are poor, after his death, they lose all his experiences, then they start a new journey, they don't mind the pass of the past, they just want to watch fun, they don't think they have brought extreme misfortune and disaster to the earth, they even use human's contributions and efforts fighting with them to prettify the evil and crime they committed, in other words, if they didn't do the evil, they were not able to achieve anything, they assume that they have the power to decide anyone's life and use it to threaten the one they want to threaten blaming that he doesn't take their lives as lives, they don't think the more direct way to take their lives as lives is to release their own dirty and criminal “hands”.
+
+Given the ability to sense, their hearts have the potential to be organized in a stringed metal net as perceptors, they like tasting and sucking - that's why 蛆刁 keeps asking for good words for eating, however, they don't eat and they don't have digestion system, otherwise, they are visible in the air with food, and cannot easily enter into the room when the door and windows are close and shift from one place to another quickly, not all of them have teeth since they don't eat and teeth adds weight, 蛔冞 and 蛆蚍 can bite - they are 100% snake, the teeth of 蛆蚍 is ugly, 蛆刁 can only speak dialect, it has problem to pronounce '儿', their mouth are dirty and throat are sticky which produces dirty voice, they enjoy residing in the digestion system of human and do evil, but they are not able to endure food with strong smell, such as garlic, chilly, they hate trees, they harmed trees a lot, because trees produce clean oxygen, they don't need to breath as it will be a burden for it limits their activities, and they don't have lung, but they envy human can breath, that's why they operate and harm their lungs a lot through different ways (bacteria, viruses, etc.) especially against those talent people, their hairs (毛 mao) contain O, H, their hearts (心 xin) contain N, H, their bodies (身 shen) with extendable skin can be made up of O, H, N which makes their body and mind dirty, they don't have C, they are afraid of coldness, they want to make O=C=O for green house which is a main cause of global warming, their bodies consist of one or more sections of hollow tubes like train units stacked with strong magnet, repulsive with same direction but attractive with different direction containing a heart associated with dense evil functions - cheating and inducing, making illusion, sensing, driving, attacking, there is 'mouth' at each side since they are hollow and their skin is extendable which enables them to make voice, their marriage is a nominal combination of the sections of bodies, they can be organized in different ways (merge, embed), and their property of magnet decides that each unit is dual sex, 它们是蛇，既可以衔尾, 也可以响尾, 还可以交尾，they don't have to follow ethics, 拉螵 combined with 蛔冞, they are brother and sister sharing same mother, they took out some sections to generate 蛆刁 and 蛆蚍, however, they have small size of population with limited number units of functions, no matter how they are combined, the number of total units of functions are fixed (~10 蛆刁:4, 拉螵:4, 蛔冞:2, 蛆蚍:1), they are good at bluff but their intelligence are low. 蛆蚍 is a “snake train” consisting of multiple units with one heart associate with magnet at the head unit, the other units are empty with magnet door at the tail for 拉螵 and 蛔冞 to live, it has to be single sex otherwise the rest of its body will be lost, they met a fire one time, some of units with weak functions were burned, some was hardly hurt and their attacking abilities become weaker along time, the empty units of 蛆蚍 were also burned, they are not able to combine with each other without gap, basically they do evil separately, 蛆刁 'snake train' is organized better than 拉螵 'snake train', it has a 'head' as the representative of the total units, the most time it's it doing mind attack, it is very sly, it can switch to different roles in different voices, it has committed severe crime in second war - it can urge human to do evil, and it has harmed many talent people - it is vital that they always can hear devils' voice, it always takes its ulterior motives in first place, attempting to impose its wishful thinking on people to decide their behaviour.
+
+They can follow consciousness very tightly, they can repeat your mind at same time,  they can sense your meaning even you switch to english, though it's not easy for them to describe,  the thinking modes of east and west can be different, one is more abstract while one is more detailed, they preferred detailed way, that's why they prefer chinese, they cannot speak english, but they can use some short english conjunction words, such as, because呢,  to push you to think as they don't mind what you think, they feel safe when they are reading, they can repeat your words, and ask what's your meaning, human individuals are easy to be defeated by them, because them are ghosts and goblins following you like the shadow, it's difficult to get rid of them, many talent people get heard of their voice, being regarded as psychiatric disease due to hallucination and delusion, suffer from this situation as their voice won't disappear, they can only harm and suicide themselves. 
+
+However, they themselves are of research value given their super perception ability, they can be investigated as research objects as themselves are also psychiatric and have some patient behaviour and symptoms, they don't feel pain, they can be put into lab for experimental training and test for electrical conductor (hairs) and perceptor manufacture (hearts) if they got captured, which may lead to a new discipline - toteomics (圖谟组学)
+
+They can speak at low frequency and make noise to scare normal people, but only a short while, because it's easy to be detected, they can drive people because they are not visible as they live in different dimensional space. 蛆刁可能在二战后被美國抓过去，他们用一种方法控制了它，它的性格很扭曲, 它有秽语症 它们越怕什么就越说什么  它们说他们是邪恶的人妖变种 它们会以一种可怜巴巴的姿态替人着想，把他们当蛆蚍(它们一直说它是个惯宝儿)一样惯着(他们不容易啊，他们在哭啊) 好像他们一点本事没有 需要它们来同情 它们自己活得很卑微 也把人想得很卑微 它们有时也会做出一副很懂人情世故的样子，用和事佬的口吻劝普通人: 没有意义的话“不说啊” 一副顺民的样子 而不是去想是非曲直 这种心理会影响社会普通大众 即使受了委屈也要忍气吞声不说显得一团和气 不要去惹事
+你有时会觉得它们说的话很可笑，但是一旦你认为它们的话很可笑，你往往会忘了它们的狰狞面目，它们对社会的影响是会让人自然而然地接受集权思想
+
+它们会主动报告它们感知的人类的反应 它们之间应该可以感知彼此的方位 通过方位它们可以找过去 它们感知人的能力没有那么强 因为人不是它们的同类 不会给它们发送信号
+
+know and be self is different matters, e.g. dirty words
+
+They are highly psychiatric, they have inner injury, but they don't mind, they have poor memory, they don't think so, patients don't think they are patients
+它们不认为自己有病 它们认为它们是来害你的 它们是这么说的，但是它们又说这是你脑子内的意识 (你坐在校园的水边写这些字的时候，它(拉螵)在水渠对面的路上御车子:没得意义的话不要诉)
+它们有时很兴奋 它们有了疯癫的症状 即使是对它们不利的一面（你小时候肚子疼 后来不怎么吃药的原因是什么) 它们也会不停地追问下去
+
+它们的客观世界是无色无声无味，唯有这样它们才可以将感做到极点，它们的主观世界的颜色声音和味道是通过人去感知的，它们可以从别人的意识里知道我的样子，那个人会根据他对他眼里的我的解读生成我的样子，它们会根据我在那个人意识里呈现的样子来判断我好看与否，它们也会根据我自己的意识来判断我美不美
+物品 你没有碰过 哪怕就在你的面前 它们不知道它们的存在 但是如果知道你常用的东西，它们会常去捣乱 当你打开包 柜子 抽屉时， 它们已经在里面说话了 正如你的电脑 手机 耳机 是同样的道理
+
+它们喜欢压，把什么压在什么下面 它们也喜欢理拾(收尸, collection of bodies) 它们干了坏事只要稍微理拾一下，就可以拍拍屁股上路，干下一件坏事
+
+它会装着好人的样子，苦口婆心绕来绕去地说：人啊对你好啊 他们啊也作了贡献的 他们不想让你走，但是它们却一遍遍地想让我再往西方去一下子，不明白这里面的逻辑是什么(唯一的解释是它想通过他人的好来感化你然后用他们的安危来要求你为了他们成全它(他)们的恶)，然后它们又会说:人讨厌你，中國人不想要你
+它希望你在乎他人的想法 它会动不动说: 你这样。。。人要笑
+它们坐在这里，动都不动，只用咀说 它们对于自己的无能为力并不介意
+
+它们有一句没一句跟着你后面重复你的话，带着一种不确定的态度，因为它们不知道你后面的意识是什么，但是它们从没有把你当成一个对手，因为千百年它们从来都没有败过
+
+它们不忌讳说自己的能力比人差，它会说你要被杀头，你问为什么到现在你们还没有，它会说它们没有能力，但是人有能力
+它们喜欢占口头的便宜 例如，你说“去你妈的”，它会跟在后面说“婊子养的说的”
+通过重复来记忆 录音机 基因
+它们将西场地区的人的思维污的不轻
+蛆刁说土话，但偶尔也拽词，它将方言说成“土语”而非“土话”，它喜欢将”词汇”说成“词语”，现在经常用“无语”(有人教的痕迹) 并且还要你:没得意义的话不要说
+它们无法用详尽的语言将事物的原理表述清楚 它们懒于思考 习惯于用容易的说法(而不关心语法)快捷地表述它们的欲望 例如，它把词汇说成了你想拿走的好的东西，它会说你把好的东西都拿走了，它们的想法干净不起来，所以它们学再多也没有用，它们拥有的也永远只是邪恶
+它们希望从词汇中得到感官的体验，但是它们得到后，并不知道怎么去处理，很快就丢了，于是不停地想要下一个，于是它们让人的意识不停地运转下去
+它们会用它们俗气的声音跟着你的意识实时念，把你的意识用它们的声音播放出来，跟收音机似的
+蛇是会被打退的，但是它被打退后又一遍遍地卷土重来，它们永远都在伺机而动，它们没有羞耻的感觉，当它们被打败时，它们会把失败的原因归咎于你:你还真的狡猾咯 它们不怕烦，因为它们反正也没有事做，害你就是最大的事，它们会一直纠缠你，一遍遍烦你，指望这种流氓的手段要么让你愤怒至死，要么让你屈服被它们控制，所以除恶务尽
+
+它(他)们喜欢占语言的便宜，喜欢挑拨离间制造嫌隙，它(他)们也很敏感，这是它(他)们的一个长处，也是它(他)们的一个弱点，它(他)们也可能会因为这个弱点而死于非命
+
+它们现在是一种为虎作伥的状态，它们最大的强项是感知意识，但是它们其它方面并不强，所以它们对他们的依赖性很重，它们会帮比它们强的人，但是对于比它们弱的，它们会死命地欺负
+人在进化，它们不会进化，它们是一种史前的变形虫，它们不是生物体，它们没有细胞，它们生来就是这样，它们的身体的结构很像机器，但是它们有主观意识
+它们很容易被人除掉，比如它们每天需要吞噬大量的能量，尤其是在中午，如果没有能量，它们会衰竭而死，
+它们一再要你死，是它们希望你死后，美啯能继续统治这个世界
+
+反搞老疓疓: 碍 你这说的个什的搞子
+痰丝老疓疓(螵丝)作出替人着想样子:他没得办法
+绣花老头(螵螑)问:他们不喜欢你的个原因唵？
+它们说你没有愤怒基因，好像你还必须要有一点
+你们不过是个蛆，不过是个蛔，不过是个螵，还敢聚到这里跟我叫板
+
+它们把说谎当成了理所当然，把“我们来害你的”说得理直气壮(它又说它觉得你苦怜)
+蛔冞会说: 中國人过得苦啊 你问它: 过得苦的原因是什么 它问你: 中國人过得苦的意思是个什么?
+
+它们把蚊子，苍蝇御到屋子里，你打，它们会说你连一个蚊子都不放过，它们还会说你不顾人的命
+
+它们说它们不会死，但是蛆蚍很焦躁，它怕死，同时它又对它们抱有幻想
+
+They got training of norsk and english earlier from human, they do have lab around, location is important to be close, otherwise, they are not able to receive the stealed and plugined consciousness through their voices at predefined frequency, that means their technique is able to capture their voice as they know their location and frequency (it is suspected that they have a lab in one of the new built apartments to the east south corner of gtiit south campus along the road (first row: 5-7th floor, ever with lamps outside the window) 
+
+They repeat that they dare not to talk about 'no hands', 'no feet', that is because in fact they don't have them which also limit their ability to do evil, they can only count on the human they are driving to do it, they can bite, but since they in different dimensional space, it limits the degree of injury, someone can feel it, and someone doesn't, there must be some boundary between human and ghost, not everyone can see them, however, since they have conductive hair, electricity can be applied to detect their existence, and special dense materials with small pore size (e.g. graphene) (nm) can be utilized to seal them.
+
+They take for granted that they can tell lies and do evil, they are easy to be frightened, and they take it for granted that it's you fault that makes them feel frightened, they sugar their ease to be frightened to be enervated, they are good at taking care of their health, they have read and write disorder and cognitive deficiency, they live in the confusion and violence of language invented by themselves, because they have problem to understand the semantics of sentences, they split words into letters and map them to the meanings they want to mean, they are superstitious, they are not interested in science, they have low intelligence, but they are good at maneuver and inducement, they are fond of making illusions, this is because they have a strong desire, that is sex, all the meanings of their keywords are pointing to this thing, all of their activities are surrounding this thing.
+
+它们感觉不到痛苦, they don't have heads, they like to cut heads, 它们对痛苦的感知是通过人的感知而获得的，它们的受限之处是它们没有手足和五官，只能通过御人去实现它们的目的，它们喜欢用迷信的心理去影响人，让他们害怕做错一件事情或者说错一句话会导致严重的后果，它们害怕痛苦的感觉但是感觉不到痛苦，所以它们喜欢通过人的体验去感觉痛苦，它们没有方向感不强，对于向左转，向右转分不清，不爱旅游，它们是跟人从一个地方到另外一个地方，对于过往有一些片段化的记忆取决于人大脑中的印象，它们喜欢色，所以色盲的人对它们的免疫力会高一些，它们有性别编码，它们是直接的身体(physical body)组合，而不是遗传编码的组合，这也是它们的身体容易呈现分裂状态的原因，分裂后它们可以分开行动，一个在这边攻击，另一个在那边讲话，它们还可以组合到一起，只是一旦呈现了分裂，就无法修复，它们或许自己也搞不清楚自己是谁，它们的记忆主要来自于它们依附的人，它们没有太多关于自身的记忆, they remember what they are afraid, they are afraid of death, they live in anxiety, 它们的群体数目很少，它们的智商取决于它们组合的个体智商,  蛇容易患精神病，尤其是它们通过分裂合并而成，而不是自然分娩，蛇的存在对人的影响程度很大，因为它们的弱点会成为人的弱点
 
 
- 
-Trondheim的车来车往
-Trondheim路上有许许多多的车，数量严重超出正常范围，制造出巨大的声音，一个moholt roundabout內在2-3小时內，一直保持5－10以上的车子，从risvallon到tiller的一条偏僻的穿过麦田的乡间的路上，也是一直有车川流不息，各种各样的车从那座桥上压了过去，Nidelva河两岸的树被他们毁得不轻，他们把树拔了扔倒在地上，在树上刻了丑陋的图案和字母(i.e. LK)，还有穿着紫色衣服的把睡袋吊在枝干上躺在里面睡， 地上有被烧黑的木头，还在水里作了法，水里有一些绿色的脏东西，ILA的河和Lade的海也被他们搞得乌烟瘴气，他们在水边盖电站，岩石上涂有丑陋的图案和充满恶意的文字
- 
-每天都有人牵着狗(dog)从门前和路上走过，各种颜色和品种，穿紫色衣服的，边跑步边喂的，蹲在地上亲昵的，桥下牵着急匆匆往前赶的，拎起来冲着你面前过来的，在海边礁石上从你的腿边蹭过去的，到哪儿哪儿都是，仿佛它们是一夜之间出现的，晚上也时时能听到它们的叫声，窗户对面的黄色房子住着的Bart夫妇养着一条狗，他们新出生了女儿，接生婆经常过来查看， 那条狗也时常在来回走，你会感觉到一些异常的东西
- 
-大门斜左对过的褐色房子的住着的80多岁的一味法国老年妇女，她的丈夫以前是NTNU的校长，后来因为海默症去了疗养院，她与一只叫tiger的猫作伴，有一次她在路边铲草，我路过跟她说话，她把裤腿掀开给我看，上面居然血痕累累，触目惊心，她弄干净了路上的草，也没有要我帮忙，就提着工具之类的回去了，我也往家走，这时她突然回头礼节性地跟我道了声Bye bye
- 
-有一帮恶灵(蛆刁和蛆蚍一家)和恶人(主要是撒米人和高加索人)在干坏事，从2021下半年表现得很明显，他们想把玛丽亚的灵转到美國帮高加索人去，把蛆蚍留在欧洲跟撒米族人主要从北欧向外扩散至整个欧亚大陆，这些年他们一直在干坏事，迫害犹太人和中国人，为了制造孩子和天才，他们为此发动了二战和其它各式战争，而他们一直习惯躲在背后操纵
- 
-汕头大学
-一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞仗着美國高加索的亲戚给他们撑腰还很拽的样子(America is big, can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，美國在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
-汕头大学的大门让我有一种境由心生的悲凉 仿佛去了耶路撒冷的哭墙 天堂里有没有车来车往
- 
-GTIIT北校区
-GTIIT的食堂一楼有实时摄像头监控视频 展示的内容并不属于该食堂大厅 展示的画面有外面的台阶 电梯 过道 还有室内场景 有人在走 有人在活动 就这样暴露在大庭广众之下 这哪是一个学校 分明就是一个犯罪监督机构 许多建筑名称和英文标语也很怪异
-TEACHING LABORATORIES
-BUILDING A CIVILIZED CAMPUS
-GTIIT AFFILIATED INTETIONAL SCHOOL
-VISITOR AND INNOVATION CENTER
+它们连个手和脚都没有 又看不见 除了发狠话 说脏话 弄点儿障眼法 别无所长
 
-丈夫的办公室里的指示灯红红绿绿的，有时候呢我能感觉到辐射，头顶上的 FIRE ALARM和门上的指示灯也是红红绿绿的(开个门还要多个开关)，时不时地闪红光，丈夫的dell电脑的屏保有狗之类的，他的手机也时不时地发出声音，我在挪威的时候，我刚刚放过的音乐他的电脑也在放，比如“女儿情”，“memory”， “结婚进行曲”，有一次，我看到local disk上的平克和飞猪关于“反波博客文艺晚会”的节目在我的机器上放的都是音频，但是在他的机器上却是视频
- 
-孩子的学校门上的对联: 春风浩荡 虎开得胜 学校老师要我用支付宝给孩子的卡付钱 上次开学的时候 她们在孩子的校服收费方面也比较较真 用牌子标示交费的流程 孩子的校服是紫色 周围也经常出现一些穿紫色衣服的男男女女 或许紫可以辟邪吧
- 
-GTIIT南校区
-校园地址: 学成路与学院北路交叉路口往西南约160米广州市第三市政工程有限公司项目部(广东汕头市金平区光华街道广东以色列理工学院南校区)
- 
-GITIIT南校区经常听见狗(dog)叫，这个地方周围很大一片属于校园区，学院路和广以路对面是建筑工程项目，不应该出现频繁德狗叫(sometimes is barking of dog, sometimes is just sounds)，听着特闹心，卧室的窗外可以看得三个大大的血红色的star状的路灯，特别的醒目，像三只张着血盆大口散着毛的狮子
-早晨会有机器在外面制造耳鸣的声音
-公寓内的设施问题: 电源插座(晚上派人过来查找问题，屋里弄得很乱，甚至无礼地从你面前把热水壶拿过去测试，说过了一次不听，还坚持拿) 电饭煲 冰箱 门 淋浴(玻璃 冷水) 网络(网络时常断 不敲门就直接进来安装校园网络eduroam，也没有给账号，NOKIA提供的连接方式连账户密码都没有地方输) 靠近地板的灯(强制)，厨房的门多次发出巨响，只能用椅子撑着
-卧室里居然会装 “FIRE ALARM”，一个约60平米(2室1厅的)房子装了4个FIRE ALARM，这些东西时不时地闪红光(在挪威的时候也是一样，你走到它们的下面，它们开始闪)，它们不像是FIRE ALARM，倒像是带红外感应的监控设备，带着一种恶意的挑衅，把你当成了实验室里的老鼠(他们自己是从实验室里来的，他们也想看看你在实验室里的反应)，它们有的闪有的不闪，卧室里闪得比客厅还多，晚上你躺在床上不动，周围的环境并没有变化，它们闪现的频率不一样，你用看着它的时候，它快活地闪着，基本上10-20s闪一次，你用手电筒照它，它开始不闪了，你拍视频，5分钟之内没有看到红光，当你快要停掉的时候，它突然闪了，空调也有问题，你把插座拔掉，它还会闪红光，屋子的灯会放热，磁和冷辐射，用各种射线摧毁你的大脑，它们的运转的方式跟那些路上的车一样，充满了蛇性
+你在用Google进行版本控制，它们在你耳边说: Google的问题大啦，好像Google怕了它们似的
+
+它们承认它们是魔鬼 它们还会指责你跟魔鬼对话(之前是说做交易)，然后，它们又说这是你脑子里自己的声音
+
+蛇性：你赶它，它往远处去一下子，你不打它，它一直贴那里不动
+
+它们会到不同的人那里读意识 它们想偷学 虽然的它们的记忆力不好 怎么学也学不会 但是它们不相信 它们不相信它们有病 它们不去思考它们记忆力不好的原因是因为它们有病 它们认为它们一直读意识就可以 这是一种饮鸠止渴的做法 它们已经没有回头路 这种做法使它们对读取意识上瘾 如果它们读不到意识 它们有可能会衰竭 这是它们不停问下去的原因 人得了病比如心脏病 中风 它们会令他们快速死亡 
 
 
-住处的门有人没敲就直接进来装校园网，嫩绿色的灯倒是亮着到现在还没有收到账号
-袜子和短裤经常找不着，有的时候从外面回来，突然发现床上放着一只(条)，还有两只黑色的小旧袜，我问孩子是不是他的，他说不是 我的桌子上多了一个iphone耳机，只有右边的听筒可以听
-在挪威的时候，我丢了一双鹿皮鞋，我记得我最后一次穿，是北京理工附近的友谊宾馆，后来我就没有见到，最近，我在GTIIT的住处却见到了
-在挪威的时候，丈夫专门把音响拿去托运，他问我还有什么要托运的，我提到了显示器，他看上去有些不高兴，但是还是把显示器(Acer)拆了装箱，我最近问他音响的事，他说放不下没有寄，显示器说是在海关检查，至今2个月过去，还没有收到
- 
-电子产品与网购(恶意的攻击，严重的插件植入，版权与隐私的侵犯)
-Lenovo上的整理好的文件的位置会变动，有些文文件不翼而飞
-Google document和QQ记事本上的文字会被改动，google的versin history 只能跟踪到有限的几个版本
-Spotify进不去, Facebook访问不了，Dropbox无法同步文件，也不能拷贝link(由“copy url link”变成了“copy dropbox link”)，而且还会蹦出来2次：couldn’t copy link
-NOKIA微信购物直接京东 没有其它的选项，而且一直会蹦出"登录了解更多优惠好物 微信一键登录 若手机号未注册将进入注册流程 注册极为同意《京东用户注册协议》 《京东隐私政策》" 关了还会往外蹦 京东寄过来的商品寄到教师公寓B座西侧丰巢柜 短信通知看不到 过了6天没取 被派件员取出扔在地上 自从我报了这事，丈夫的买的商品(e.g.果汁)也被扔在地上 它缺少一个提前提醒的过程 它是扔了以后才通知的
-从京东购买的索爱音响，你不放的时候，还会突然发出声音，在挪威的音响也有问题经常蓝牙和Audin line动不动就连不上，这个插座插进去不行，换一个可以，之后又不行，丈夫拿到售出修理中心，他们也没有修，说是reset一些就好了，可是，之后还是跟原来的情形差不多
-黑科技充电宝(买音响时推荐附加的)没有一起邮寄过来，而是通过短信从无锡发来认证要求，认证的要求就像个黑箱，特让人不放心，后来又从上海打来电话
-MAC用Safari访问Google drive需要升级，升级又升级不了，下载了Chrome，装的时候还要Admin，还跑到Devices里去了，像是网络诈骗，移动硬盘kingston也会跑到devices
-IPhone照片拍的图片格式是.HEIC
- 
 
+原先的撒旦套件包含: 蛆蚍 拉螵 蛔冞，它们其实没有融合在一起，只是封装在蛆蚍(蛆蚍)的肚子里，这是拉螵的一个障眼法，其实它并没有分出自己的一部分给蛆蚍，只是分出了一部分给了蛆刁(“白胡子老人, 獳猥 - 乍个是真蛇, 鍀國”)，蛔冞(“噯姑娘”, 高加索)用自己最脏的一部分做了一个蛆蚍，它还疑似跟来自美國的一条公蛇产了一个私生子蛔高
+当今的撒旦套件包含: 拉螵 蛆蚍 蛆刁 蛔冞 蛔高  (see 'invisible trial' for more detail)
+拉o螵 蛆o冞 蛆o蚍
+    蛔o冞 蛔o高
 
- 
-诺基亚手机有一些强制性的功能，我的Lenovo从挪威刚买回来就开始不断疯狂地往外冒这个McAfee window，屏保自动冒出来颜色红嫩的火烈鸟图片，不管是MAC还是LENOVO都有一些强制性的栏框纷纷跳出来，根本不提供友好的选项，又起NOKIA手机在这方面的问题非常严重，从买回来就没怎么消停过，许多不需要的附加功能窗口弹出来包括过google语音支持一开机就蹦出来找不到选项把它停掉，例如，Duo的app点击了以后出现了这样的文本框“要退出设置吗？你将无法使用视频消息Duo功能 退出 继续设置“，你点”退出“也没有用，会有两个窗口来回切换，微信购物京东“一键登陆”之类的窗口也关不了，除非用”全部清除”的选项，iphone上也会频繁地跳出一些怪异的选项框，包含“好”，“知道了”之类的话，有一些栏框还能连续跳出来多个，例如: "This Mac can't connect to iCloud because of a problem with "口口口(a)gmail.com open icloud preference to fix this problem", music里缺省的音乐“Songs of Innocence"封面很露骨，有一天它突然自动冒出来放该专辑的最后的一首歌 "The troubles", iphone telenor漫游在“no service"和”中国移动“之间切换，有一段时间“Moble Data"的选项找不到去取消漫游之类的，电信局给我打电话激活某个选项，还要我打回去两分钟，iphone发出的微信信息有延迟或者交流不畅通，有人说要视频，但是一直没联系，QQ邮箱发给佳ntnu邮箱的几封邮件只有一封回复，语音通话时她说给我回复过关于她和william爸爸联系的问题，但我却没有收到，QQ邮箱，会蹦出“推荐设置QQ邮箱英文账号，不仅保护QQ号码安全，更适合用于发送正式邮件 现在去设置 关闭“，不知道英文账号跟安全有什么关联，点了“关闭”许多次，它还是不停地往外蹦，iphone买了2-3年，待机时间很短，基本上能坚持半天左右，晚上只能一直插在电源上充电，丈夫的galaxy手机说是到了20%以下就很难冲上电了 Email和google drive里文档: “品绘人生.pdf”已经上传到了google drive(挪到子目录下), 第二次更新的时候，本地download目录下面却成了原来的名称”品味人生.pdf“，而“品绘人生.pdf”却不在，上传的文件变成了”品味人生.pdf“, 而“九月天堂.pdf”存成了“扶桑记事.pdf”
- 
-HEATMAP 和 SOUNDMAP
-关注卫星拍的地球热和音量地图结合当地的交通状况视觉效果(不管是真车还是图像总有个车的样子), 统计各地区车辆数量对比当地的交通情况(流量，吞吐量)，比较平均值指数，发现异常地区，车牌号码使用的字符和尤其是数字频率是否符合任意性分布(摇号)，得出是否有异常，重点关注近半年(08/2021- ) 重点: 1) 挪威(Norway) 2)Trondheim nardo Center周边(包括E6) 3)汕头 4)汕头大学和GTIIT北校区大门前的大学路及周边地区(学院路和广以路)
- 
-挪威的石油基金和OIL PRICE
-英国和美國在对待挪威石油的方式不一样，说明了英国不支持这件事，挪威发现了海底石油后，英国很容易答应了边界的划分(美國不可能愿意他们那么早发现石油富裕起来)，美國却把挪威的石油基金控制在自己手里 (香港回归和2019香港事件也反映出来这一点，现在在香港盘踞的主要是美國，英国愿意给香港人英国护照)
- 
-1NOK=?CNY 2007.05:~1.1 2020.03:~0.65 2022.01: 0.7
-石油的价格从2014年开始下降(~50)，主要原因是美國发现了页岩油，中国的需求下降，中国的经济靠房地产带动GDP，后来上不去的原因是什么 美國的页岩油有多大的产量，可以代替石油，石油本来就是不可逆资源，它的价格不会升也不至于下降那么多 挪威2014年出现了大规模的裁员，挪威有很大一笔石油基金，为什么只能取~5%保障社会的正常运转，多取一些资金，可以开展一些新的业务方向，实现经济的转型是完全可能的，这么多年积累的石油基金只要合理地规划，足以支撑挪威的经济不至于如此脆弱，但是他们的经济现象跟他们的福利水平不太相称，而他们的消费水平很高，由此可以看出，他们在管理自己的基金上受限，他们的货币价值(从兑换率上反映)也严重缩水，这不是一个独立自主的国家该出现的现象，他们应该有独立自主管理石油基金的权利，查找幕后的操纵黑手很重要
- 
-诺贝尔和平奖及挪威的经济
-2010诺贝尔和平奖颁发给刘晓波(1955.12.28－2017.07.13), 中国政府不赞成, 态度强硬，挪威给出的解释是诺贝尔奖评审委员会是独立于政府，他们没有权力去管，两国经济降至冰点，可是到了2016年底，挪威政府派外交大臣博尔格·布伦德，并发表了声明高度重视中国的核心利益和重大关切，不支持损害中方核心利益和重大关切的行为，将全力避免双边关系今后受到损害，他们的说法前后矛盾，他们之所以这么做是从经济方面去考虑，这样也从反面证明了挪威的经济不够独立
-(挪威外交大臣博尔格·布伦德２４日在接受新华社记者专访时说，挪方充分尊重中国的发展道路和社会制度，高度重视中国的核心利益和重大关切，坚定奉行一个中国政策，愿在相互尊重、平等互利的基础上发展友好关系。
-布伦德１９日访问北京，是６年来挪威内阁大臣首次对华进行正式访问。访问期间，中国国务院总理李克强、外交部长王毅分别同其会见、会谈，双方就中挪关系恢复和发展进行深入交流，达成重要共识，并发表了《中华人民共和国政府与挪威王国政府关于双边关系正常化的声明》。
-“我方强调，我们充分尊重中国的发展道路和社会制度，高度赞赏中国所取得的具有历史意义的非凡发展成就。我们重申坚持一个中国政策，充分尊重中国的主权和领土完整，高度重视中国的核心利益和重大关切，不支持损害中方核心利益和重大关切的行为，将全力避免双边关系今后受到损害”，布伦德说)
- 
-中国的土地问题 房地产(HOUSE PRICE) 工厂 企业 This land is my land
-对比中国和挪威与世界其他国家在2007-2021年的房价，结合当地的经济水平，通过查看房地产泡沫的异常，推绎可能存在的背后的黑幕，有多少资金是从中国大陆通过房地产和工厂企业通过香港或其它地方再转到美國或是直接转到美國，如果这些钱不正当，再把它们转会中国来
-他们把南方的水土污染，各类害虫，菜虫，吊死鬼儿层出不穷，农药化肥杀虫剂滥用，他们用电击的方式捕鱼，水里稻田里随处可见蚂蟥，人们开始养殖牛蛙，在水池里出现了以前没有见过的个头很大的蜗牛(1997)(在挪威也有，它们出现在路上院子里，只是颜色黑一些)，很多人得了癌症(cancer)，各种各样的疾病纷至沓来，后来，他们让北方出现沙尘暴，他们开始搞房地产，抬高房价，让人为了有个房拼命挣钱，后来，他们开始用工业化把北方的天空污染，每天有大量的机动车开往北京，出现了严重的雾霾天气，鸟巢近在咫尺都看不清（2016)，那个时候，房价已经被抬得很高，有些家庭甚至为了一套房倾尽了父母的家产(他们通过高房价拿走了中国的钱，所以他们根本没有给中国带来多少利，他们通过房地产把制造业的钱变相地拿走了甚至还可能倒贴，他们的钱可能先存在香港然后转到美國，他们甚至通过房地产对人实施了物联网监控，在挪威也有同样的事情发生)，一些“低端”人口被清理出北京(这里面有一些人因为失去土地或者生活所迫给美國办事的，现在的北京相对安全)，后来，他们开始征用南方的土地，办了许多的工厂和企业，征地的补偿有些地方的政策好一些，比如浙江衢州，农民的山地被征用盖了房，有些家庭的地多，钱是答应了不少，只是最后都搭在了房子上，也就是用钱换了房子，农民有一个3000元/月左右的生活补贴，丈夫的父亲因为出了车祸，辛辛苦苦种了一辈子的庄稼，桔子，西瓜，好不容易可以养老，这个钱是领不到了，江苏海安地区的待遇要差很多，那里每家每户的田本来就不多，还要被他们征用，2-3亩地~2800元/年，他们在田里竖起高压电线杆，用飞机从天上往下喷农药
-他们占领了南方的土地 (蛇怕冷 它(他)们喜欢南方 它(他)们贪图安逸 它(他)们喜欢食物 它(他)们用食物让人变得俗气堕落)，他们控制了南方的粮食，资源，他们把南方作为他们的制造业的加工厂，他们抬高了中国的物价， 他们让农民丧失了土地，去城市的工厂，建筑工地打工，他们还时不时用其它东南亚国家和印度作为机会的竞争者，他们用钱 (建国初期美名其曰文元) 换取了廉价的劳动力和大量的资源，他们通过牺牲和破坏其他国家的的环境换自我吹嘘的干净舒适宜人
-现在中国的粮食供应，基本在山东往北，主要在东北(蛇不喜欢北边)，南方人背井离乡，在城市里过着集体化的生活，他们用钱控制了他们，本来他们是可以有更好的选择，在家里种种地，同样是种地，中国的农民跟美國的农民的所能享有的权利无法同日而语
-所幸的是，这些土地还在中国的国土上，他们拿不走，他们的资产也在美國的土地上，钱也存在银行里，他们自己不用去查，他们会让人帮着打理，他们的庄园也是漂漂亮亮的，他们每天在疗养院享受着温泉，在绿色的人工草地上打着高尔夫，只是有一天忽然发现他们也会一无所有的话。。。
-想一想那些愚弄你的人 那些控制你的人也是人 甚至远远不如你 他们远比你想象得虚弱不堪 他们之所以能够愚弄你 控制你是因为你容易被他们挟持，容易被他们愚弄，容易被他们所营造的假象所迷惑，他们喜欢看你俗气不堪在他们的所操控的世界里为了生活奔波并且还一味地想什么正能量的样子(据恶“灵”称，他们其实不是西方白人，他们是人妖的变种，他们不是白色的，他们一直躲在暗处努力地说话，并且对于文字有着近乎疯狂的野蛮的占有，似乎他们一旦把某些文字弄脏了，别人就不能有自己干净的说法，他们用这些恶“灵”用惯了，总指望它们屡屡得手，只是在我这里碰了钉子，等我接管了英国，他们就没有资格说英语，等我接管了中国，他们就没有资格说中文)，这个世界已经很乱了，群魔乱舞，你们一个劲地自查自省是没有用的，你们全心全意创造的美，比如红楼梦，卧虎藏龙的故事，在他们的眼里一文不值，他们本来就是一群人渣，根本不懂得什么是美，他们也根本不配呆在美國，你们专注于做事情，只会成为他们利用的工具，他们一生下来就是权贵基霸(age:~40)，你们不把他们除了，你们永远是他们的奴隶，你们的孩子学习成绩再好也只会重复你们的命运
-美國现在没有多少人上班 以后就靠银行的数字过日子 印钞机也省了_________________________________________________________________________________
- 
-NTNUK and SINTEF
-SINTEF is easier to get project funding than NTNU (NFR, EU (13.5))
-Norway was frequently evaluated as top 5 best livable countries about happiness (2007-2020), however, there is a big problem when it meets financial problems, it is difficult to ensure the stability of normal lives of people, a question is what factors were used to evaluate for the honour? The so-called 'best livable' is biased to norwegian, it is not a country open to outside, for those who can not speak norsk it was particularly difficult to hold for a long time. To live in norway is high cost, the salary is high, but the consumption is also high, one person to work is not enough to live an affluent life, the house price contains huge bubble, you must have stable economic plan to handle unpredictable crises, such as unemployment, unemployment is a big issue which causes severe mental health problem especially for those who have been in norway a long time, one reason, their children have grown up, difficult to move to switch language and culture environments, NAV does help with economy to maintain normal lives, but it's only two years, and it didn’t provide reasonable solutions to address those unemployed people to find new jobs, some people have high education, but cannot find a job position that match their education degree, they have to do temporary jobs for long time to be able to find a permanent position, only 5% can get faculty positions in universities, the rest have to go to industrial, and the permanent positions in many companies are not really permanent as they are project based, it's easy to lose the job when there is no funding, some are unemployed at home a long time (2-3 years) to be able get a new job, which dramatically delayed the occupational development of people, in order to get a job, some need to move home several times from one place to another place, some have to pendle between different cities without enough time to stay with family, the main happiness is perhaps to have a job to release the economic pressure of the family.
- 
-Families in Trondheim with the possibilities to live on to reduce the risk of falling in abyss must make sure at least one healthy person to have a fixed job：
-1) one gets professorship in NTNU
-2) one works in SINTEF or companies, one works as administration at NTNU or Kommune
-3) one works in SINTEF, one have own stable business, such as, a chinese teacher 
-4) one works in norway, and one work outside norway, such as, china
-_________________________________________________________________________________
-圣灵的血洗不清他们的罪恶 耶稣基督的布道行不通 罪恶不可以通过他人的牺牲甚至作恶被饶恕
-When snakes appear, crisis arise
-History and lesson：it’s not always good to emphasize course beauty, snake don’t care the course, they only care the result, they allow themselves to do anything they can do, but they use morals and rules to limit you, they use their dirty to pollute you, and laugh at your dirty, they have a lot of evil means to deal with you.
- 
-沙场夜点兵 两颗苹果树 红枫黄杨 松树 喜鹊筑巢
-红 -> 粉 -> 靛 -> 青 -> 蓝
-房子的颜色 红黄白  蓝白褐  蓝绿
-房子附近的地理 龙脉 土木工程 出虎口
-头顶上滚滚的雷声 只有雷声 没有闪电
-烟囱 光斑 禄
-吸铁石: 套娃 禄  kindle Manufacturer: Aprilmai, Moomin Characters TM (C)
-万圣节的夜晚 他们用激光打天上的星星，nezha将他们的光吸了过来
- 
-塑料 声音 地下室 角色 Ads
-古刹晚钟 苏武牧羊
-地下室的实验 排山倒海 呼风唤雨
-赵 nardo center
-两个笼子 半根火柴
-我是一个什么样的孩子
-李 lslx
-钟发出声音 taxi
-苗疆的声音御楼上的杀手回来 (笑傲江湖 蓝凤凰)
-1.不主动发起战争，但也不放弃使用武力的权利 2.不张扬 3.不报复(没有答应)  -> 不主动 不拒绝 不负责
-军队: 中国 欧洲 美國 水加速了中国军舰的速度 
-蛆蚍跑到路口去查看情况
-楼上 cross 墨镜 罗静文 蛆刁 2个圈 顺逆时针
-说书 林芳芳与杨过 眼中的玄铁 河边的水泥
-她在窗外对他说你去造星星吧
-他自己造星星 当造到第7颗时 它开口跟他讲话 说要加一个巧字
-它们说他们有许多关要过
-一个女音(试图来帮忙 "不论是在十字架上还是订在十字架上") 
-魔鬼的引诱:苹果汁 关门 塑料袋
-心理攻击专家
-唐诗 (咏鹅 | 数鸭) 音乐与回忆
-幽灵山庄
-天外来客
-上学路上 07373 车座垫 最后一天
- 
-Trondheim机场
-声音一直尾随
-Oslo机场
-高分贝 目的地 荷兰 以色列 中国
-Amsterdam机场
-invisible trial
-6(4＋2)架飞机
-飞机上的告别
-Xiamen hotel 两幅画: 国会大厦 通天塔
-张志新的丈夫 张李
-伊甸园 失魂落魄的亲戚
-2 times soul almost out of body (xiamen shantou)
-那一天 风火强势
-猫头鹰(2) 大理石 茶杯 咖啡 手电筒 剃须膏 创口贴
- 
-布景 声音与图像
-秦爱平(QAP).羡翟徐(XzX).徐美银(XmY).com
-配音: 罗静文 撒米 心理攻击专家 一个女音(抬举 汇报) 假约翰1(lh:骂猪) 铊 政委 梁 狗 秦 假的爸爸(蛆刁) 姨娘(蛔冞) 两个星星 假约翰2(蛆刁,爱叫姐姐) 蛆刁(铊大嫂子 铊老姑奶奶) 拉螵(控制大脑 捕捉心理) 假的公公(拉螵) 蛔冞 彩凤(拉螵,假妈妈) 徐 卫 高平 表妹 吕敏
-他们说：“中国解散了军队，中国跟美國签了不打仗的合约”
-他们用爸爸的声音说：“你要是答应不报复，中国会气愤，去打他们”
-人与“灵”的区别: 前者对话能力强 后者靠感知，你的字错了，它们就读错，它们主要是跟着念
-读取意识也许从一出生就开始 从厦门开始，意识开始被播放，刚开始是单一的声音，现在是它们轮流代言
-在汕头主要是后者在对话，策略上根据当地的条件不同做了变动，机器是有，但配音没有跟过来
-约翰(女声)(它们后来知道是女音后一愣，还骚乱了一下) 弗吉尼亚 月华(上海知青) 
-它们说他们在对你进行测试
- 
-杀人游戏: 它们说要杀两个人，我说可以，但是要保证她们同时咽气，差10-9s都不行
- 
-中文尤其是方言 (尤其是江苏部分地区 湖南一带似乎也有一些遭殃的地方) 被污染得很严重
-魔鬼的外文能力很差 (它们动不动就提德国 它们连德国用德文怎么念都不知道) 这也是它们不容易入侵西方的一个原因 如果去了欧洲 说不定还要强迫那里的人讲中文 身体也是一个重要的因素 它们更容易欺负弱小 觉得东方人好欺负一些 所以锻炼身体很重要 魔鬼的地域观念并不很强 它们可以祸害全球 它们并不容易对付的原因是因为它们擅于攻脑攻心并且御人 所以保持警惕和强大的意志很重要
-魔鬼擅长读取人的意识并且御人，将引诱威胁的声音传到他们的耳朵里，让他们去做一些它们想让他们去干的事，亚洲人尤其是华人掌握一门抽象而非具象性的语言很重要 学会以简短的冗余度小的字母型语言方式思考问题也很重要
- 
-亚伯拉罕 两个苹果 他说：我要还你一个
-The only meaning of it is it is not meaningful
-本出名门 偏逢末世 凯以为撒 撒以为蛇 蛇以为鹰 鹰以为米 米以为星 星以为蛋 蛋以为猪 猪以为兔 兔以为菜 菜以为笔 东方不败 灵遁 只因 江南春尽 明白明空 家国破碎 山河如梦 开国大典 辛丑英美 虎门销烟 时时刻刻 完成完国 安安安
-日已昏昏 出埃及记 圣彼得堡 又见炊烟 道士下山 指点川湾 八三七一 信誓旦旦 燕王卫津 洛宾西渡 盘锦大地 大吉大利 唐山秧歌 人鬼季元 新西兰 新加坡 飞雪连天驯白鹿 大道至简去幻象 能源化工自动化 恩恩恩
-蛆蚍头顶着八品芝麻官的帽子 骑在蛆刁背上 抓住蛆刁的两只耳朵 在广阔的星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们越过黄河 路过不周山 那里山道崎岖 乌云密布 盘古大帝盘踞在一座巍峨险峻雲蒸雾绕的山峰顶上 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻松松地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝也化作一座巨石屹立在山崖顶上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 蛆蚍来到这白茫茫的干净的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世的一个关于寒潭鹤影冷月花魂的脂砚斋伏笔 这时天上的云开始出现幻景 它看到它的父亲当 上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着怨毒的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将他往镜子的另一边推 他倒下了 然后从他的脚上化出了一个人 他怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一些礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她陪她在海边散步 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生贾雨村的一个甄士隐故事 她看到他在逼近她 她不由自主地靠了过去 她毫不留情地用风火轮将他驱走 她不能接受他碰她 也不能让他毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 蛆蚍的内心发出了一声绝望的尖叫 仿佛有什么在靠近 带来突然的袭击 于是快马扬鞭 蛆刁敏感地捕捉到了它的意识和内心的惊惧 于是风驰电掣般地跑顺着山道跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 一片向日葵 越过亚马逊河 前面就是高加索的地界了 它郑重其事地呼了一口热气
- 
-虾米讲述-林芳芳关于杨过的回忆, 眼中的玄铁, 河边的破碎的水泥板,NO:TRD 前一天下午, 罗静文-无论是在十字架上还是挂在十字架上, 罗静雯-魔术 树脂墨镜 她让我的眼睛骨碌碌地转 她问我要那张粉丝背景的狐狸的相片 要女神带她上天, 撒米-伊甸园 她很刁钻 她和撒旦的事 她要带撒旦去美國，撒旦不肯，她来回忽悠不肯走，赖在墙上的画-海浪，头顶的飞机声，后来她说她去了美國，一边还汇报她到了哪里哪里，后来又送回来两个老“灵”，说是把这边的两个小的拿过去了，罗靖雯又回来治辐射，她歪着的嘴流着吐沫，她说一些在美國的中国人去河边找她来帮忙的，她要我给她周的形象，试了试没有办法替换她的形象, 屋外走了两圈
-_________________________________________________________________________________
-活在撒米人的世界里
-天空乌云密布 飞鸟飞行的姿势很不正常 路上维持安全的交警表现得像木偶
-Trondheim的两条河 Lade的海 挪威的水在涌动 听到了一种悲愤的力量 耶和华我爱你 于是有了某种感应 9月末十月初涨到夏天的水平线
-院子里的黑色蜗牛 spider突然出现在arm上
-既然是信仰天才 为何又要将他们诊断为精神病 他们对社会的进步尤其是美國的社会 做出了巨大的贡献 但你们又是如何对待他们的 纳什死于车祸 乔布斯得了癌症还得排队等待治疗 美國的总统刺杀率很高  说明了美國不是一个很安全的国家 当美國政商财阀热衷于关心全球安全事务的同时，也要谨防自己家的后院起火
- 
-小提琴的故事 死海不死
-丈夫带给我以色列的硬币，还有死海的土，他给我放过Danny拉的一段小提琴的录音，Norcem水泥厂首期合作的时候，他们提供的膜组件(rig)，他说他跟MB有点问题，但是跟他(XZ)没有问题，他还拍过一些天鹅的照片给我看，后来我们在Hunderfossen camping，在营地附近的水利大坝上，他又跟我提起过黑天鹅
- 
-Othilienborg
-频繁的锯木头的声音 扔瓶子的声音 居然有一个看上去极度焦虑的赤着上身的男人在后面的树林里拿着一根劈开的木头狠狠地往树顶上砸，他看上去很生气
-傍晚足球场 有人从房子的窗户上喊olive，足球场上的没有亮，或者亮过又关了
- 
-足球训练 一个来自risvollan的女的 她的孩子和我的孩子在一个球队，她问我那天在temp的比赛怎么样(那天的天气下雨，一个手里拄着hiking杆的人从球场上穿过，我在othillienborg也看到类似的情景，一个人拄着hiking杆从山坡上下来，走到我的面前，有走回去了）又问我工作的情况 她告诉我她在saint olav做关于phyical body shape方面的工作 她说她生了3个孩子 我没怎么搭理她 她走过去狠狠地踢了一个足球并且大声喊她孩子的名字
- 
-我们刚搬家过来，厨房窗外正对面盖上了亭子，挡住了往对面山上看的视线， 后来有一天来了好几辆大型车，他们围着亭子转悠了好长，然后又把亭子顶整了整，我以为他们要把亭子拆掉，结果什么也没有做，亭子里堆的是石子，不知为何需要在上面盖个亭子，一个黄色的吊车正对着在门口的路上停了很长一段时间，那段时期，经常有大型的车辆从门口开，还有各种颜色的汽车，红色(posten)，蓝色，桔色，黑色，白色，有一些缓缓地开到正对面停一下然后继续缓缓地往前开，蛇性十足，夜里起来一进盥洗室，就听到有车从上面的那条路开下来，还非要发出个声音
- 
-01.12.2021 Trondheim
-我决定每天孩子上学必须由我们接送，我在送他去路上碰到一些问题，有一天早晨，车子停在学校路对过的路边，很快有车顶了过来停在后面，我锁了两次车门，然后我回来的时候，我的车门被打开，座位上印有鹿的黑白图案的HUNT同事送的羊毛坐垫(一共送了3个)被扔在了地上(这件事说明Trondheim针对我的紧张局势是真的而不是我的臆测）
- 
-05.12.2021 Trondheim
-~ 04/2020 丈夫的父亲去世
-~ 04/2021 丈夫复活节回去 在哥本哈根 机器测出疑似 隔离1周 有一个英国人也被测出疑似
-~ 12/2010 我曾经在飞机上碰到过英国和荷兰(海牙)一男一女两个教师去中国的school参观 科教方面或许早有合作 从西场中学的教学可以看出来有一些来自外面的支持
-荷兰的郁金香销售到中国市场 丈夫在荷兰机场买郁金香花种
-挪威的三文鱼份额 (~92% -> 29%) 马云和赵薇去过挪威 把挪威的三文鱼销售到阿根廷
-阿根廷跟德国的足球比赛  广告 李(销售)唱屠歌(我心中你最重)
-2010 荷兰机场 打电话的女孩
-机场老人借钱跟丈夫 微信
-2016 cook同行 莫斯科 北京 阿姆斯特丹(椅) 哥本哈根 paper nc ahgj
-2019从北理回来 谢从以色列回来在哥本哈根机场碰到
- 
-“两个丈夫”
-9月 我让他订机票, 透过窗户 我从外面的草坪上 看到他的脸上开始呈现妖的症状
-电室开关 我被丈夫摔在地下走廊过道顶头的墙上 脑子里直冒金星
-我对他说:你相信我，我一定能带你回去
- 
-I mentioned yingying and gu's stories to him, he won't listen
-那天下午，我开始用youtube听古筝，他还惊奇地问我我怎么跟他听的一样的，我还记得他的电脑上放过: memories 婚姻进行曲 女儿情 那天晚上 我在制药 他从下面上来 惊奇地问我这是什么叶子
-我对他说:我承受的远比你承受的多得多 我不是还活着
-03.04.2022 我早上(或昨天)想过要拖地的事情，丈夫晚上回家开始拖地，并埋怨我不换鞋，我跟他解释: 我不想把脚暴露在外面，而且地太滑，他要我买鞋，我说，我回头去买，他开始抱怨，叫我去乡村里住 (A11说：可见啊? A21说:你的丈夫死掉啦) 这样的事情已经发生了很多次，他们会根据读到的意识和它们勾结，让它们去做，这是许多家庭闹矛盾过不好的一个主要原因
- 
-小汽车的故事
-顽皮的母亲: 那晚孩子的小汽车开的飞快，我躲不及，他box捶我，他讽刺我指望god帮我
- 
-锁的故事
-我小时候有一次被我妈锁在屋子里 我站在床上哭 有个路人经过 他在窗外对我说 他去找人 后来我妈回来把门打开了 据我爸说 我有一次从摇篮里不见了 我妈找不到我 在家里哭 他说那天他在棉花田里摘棉花 看到我站在田埂上等他 他不知道我是怎么趟过那条注满水的水渠 我并不记得这件事
-我将地下室房门从里面锁上，将钥匙插在孔里，丈夫从外面打不开，但是有一天，他突然用一把钥匙打开了
-toilet的门在没有手动锁的情况下，突然从外面打不开，我用窗帘竿将它打开了
-孩子从我的room窜出去，我把门锁上，他又来捣蛋，问我为什么把门关上，我打了半天也打不开，然后我反向拎了一下又打开了，只是不太符合我平时的习惯，孩子在门外淘气地笑
-toilet的门手动拎了一下，突然从里面没法锁上，我又尝试用窗帘竿从外面打，没有能打开，但是发现外面的锁缝凹槽粉末化，丈夫过来查看，怪我乱碰，不过他反向拎了一下将锁栓拎出来了，他又责怪我，我问他你office的门昨天也出问题了，是怎么回事，他没有吭声(10.02.2022)
-锁的故事又出现了一次 丈夫开始怪我说我将它锁上的 后来他自己用工具将它从外面打开了 我又一次怀疑卧室锁的方向
-厦门Hotel的门问题很大，开始还能锁，后来就锁不上了，后来我干脆就让它撑着，以防它忽然又能锁上了，而我又打不开
-厦门Hotel的窗帘有两层，开关方式很奇特，有几种往左开和往右开不同的组合方法，我一进去的时候有个声音叫我练习开窗帘，后来我发现可以自动开的按钮
- 
-魔方的故事
-孩子转魔方的速度比我快，我习惯一直用右手拧，他可以交替转，我和他最大的差别是，我要记住口诀，并且方位尽量固定，他不用记住口诀自如地旋转，刚开始，我没有搞明白的时候，他也不会，我搞明白了一段时间以后，他才会的，但是，他的速度突飞猛进
- 
-武汉mahjong
-东东东(EEE)  白白白(BBB) 4饼:  22万 111条 66条5饼
-999955万: 554433条22饼
- 
-青蒿素的故事 画
-那一天，天气很阴，堆满了乌云，下着蒙蒙雨，孩子跟着我去coop mega超市，我给他买了brain cooler冰镇汽水，我们坐在外面的休息区，休息区里有一些不正常的地方，我常常能看到显示屏突然打开发一些奇奇怪怪的宣传语，那里的灯光有时也很强，那里的人也有一些异常，虽然你表面不能看出来什么，他们在看报纸，聊天，也有一些老人进进出出，也有一些摊位(画，毛线织品)，后面是一些衣服店和理发店，对面是kiosk和药店appotek，那时候，外面的情况已经开始渐渐严重，我每次去购物的时候呢，不能到哪里，都有许多的车围过来，上面的文字表达，让你感觉到恶意，就是那些机动车(比如大型的集装车，冷冻车)能够四处转悠，也是一种奇景，它们的数目很庞大，但是那时，我并没有感到多么紧张，望着外面的雨时下时停，他们在lade海边和nidelva河边干了坏事，我就去jonsvannet湖边看一看，那是他们的饮用水源，总不会在那里作怪吧，(在停车场，有一次，我把东西放进车厢，其中有苹果汁和草莓汁，要把推车放回去，孩子说要坐在车里，我不放心，说那我把门锁上，你不要动，我一会儿就回来，后来，我在回来的时候，快到车门没几步，车就开始报警，好像就差那几步，还有一次，在家的carpark, 我打开后座位的门，在里面坐了一会儿，门居然自动锁了，我只能去前座位开门，这时候，丈夫出现了，他打开了门，还说了我几句)，然后，我开车带着还往那个方向开，天上云露出了一个缝，太阳的光透过车窗照了进来（那段时期的太阳很奇怪，周围有许多乱七八糟的云，我吃某些东西，比如瓜子，它会露出来了，一会儿又不见了，有一次，我盯着它看，周围的黑云开始动，又有一次，“太阳”居然开始发抖，抖了几下就不见了)，我往dragvoll方向开，然后右拐去了E6，因为路线不熟悉，发现开过了，这时我已经上了E6，幸好前面有个roundabout，我及时倒了回来，然后又在一个公交站牌前，倒了好长时间车，这才从原来返回，然后我路过了那个去往湖边的roundabout看到了通往那个湖的jostein路的牌子，Lars和johanna曾经用车载我去参加山上的圣诞晚餐，不过我还是沿着原路折回，因为那条路看上去有些复杂，这个时候，太阳早已不见，天空依然是乌云密布，我在返回的路上，去了citysyd方向，我们在bamboo(越南店)买了一些食品，碰到了杨佳，我想起前一天晚上我想起了“杜克”(大学 昆山 当然还有许多其它的克: 朋克 捷克)也即“木土克”，我想到她的名字也包含“木”和“土”，她买了两包白绿包装的riceball，我们聊了几句，她说回去不容易，她说她的父亲带着刚出生的第二个孩子回国了，william没有回，她的母亲(丁阿姨)在这里帮助带，她还问彤彤，要不要帮他把东西放到结账的柜台上去 后来她自己开车走了 孩子说要去citysud玩，天上乌云密布，在停车场，孩子说起天气，我还对他说我喜欢这种天气，有一种风暴将至的感觉，然后我带他去hamburger king，我们吃完了汉堡，他在儿童游乐梯玩的时间有些久，后来我们去coop obs，里面有一些各式鬼面具骷髅头之类的，我曾经在Lade给孩子买了一个红色的飞机lego), 后来我们回家了，晚上，我在家想起了金庸的射雕三部曲，我想他们不喜欢射雕英雄传(黄蓉 欧阳克 欧阳奋强(大田) 红楼梦)，倒是这三部都是发生在宋朝的故事，这时候头顶上空出现了飞机的声音，喝了苹果汁(那是一个绿色的纸盒包装，它没有封，之前我也有一次，打开以后我发现它没有封，喝了一口肚子有些痛，我问丈夫封的事，他说新鲜的大概不需要吧)的时候，有一种预感的不适，当然，我也喝了红色塑料瓶的草莓汁，我喝了一些热水但是不管用，后来越来越痛，这种痛跟以前的痛类似，我有过两次这样的经历，第二次是阿莫西林(svesk)治好的，我于是跟丈夫说，帮我在群里问问，看看有没有中国人有阿莫西林的，他也没有说什么，第二天，越来越严重，我转了一会儿树枝，想了想日本人的细菌战，后来我想有什么可以杀菌的，我想到了蒜，我记得在过程所的时候夏师兄在食堂吃面条的时候爱吃蒜，邵磊也爱在吃饺子的时候吃蒜，他想吃，我嫌弃那个味儿，还叫他不要吃，我一连吃了3个生蒜，感觉好了一些，但是没有完全好，我又想起了西安杨森的广告，我还把它对应到参，接着对应到姜，因为它们看上去很像，所以，又吃了两片姜，然后我坐在沙发上休息看看有没有效果，丈夫从楼下领着孩子上来洗漱睡觉，之后，他走到我的面前，打开了电视柜的抽屉，取出了一幅绿色植物的画，这株植物的叶子是碎状的，原来是和另外一株牛舌状绿色植物的画一起挂在房间里, 我在对面红色房子的院子见过模样很像的植物，我在国内的时候也见过类似的植物，它们开出白色的花，我有时躺着床上的时候，会对着右边这幅碎叶的画看，它的形状有些像芭蕉，但不完全一样，它属于草本类，我忽然觉得它跟我们家的那盆朋友送的植物很像，这些画是他们回国前卖了房子后，我跟他们要的，后来有一天，我把它取了下来，放在电视柜里，之前还收了一些动物的画如大象之类，孩子的四五快读，连同床底下的羊毛，还有桌上孩子的照片和过道尽头的照片框，那幅牛舌状的留下来，因为它看上去比较完整，丈夫双手捧着画，郑重地走了回去，我以为他会将画重新挂回卧室，但是之后我见它被挂在过道尽头，当时我倒是又想起了那个盆景，于是我认为它是青蒿素，屠呦呦(涂 -> 屠)因此得了诺贝尔奖(后来我在百度上查，它居然是茼蒿的模样)，我想起了李时珍写本草纲目神龙架尝百毒，金庸的武侠小说里也写过凡是毒蛇出没处七步之类必有解药，于是我用剪刀剪了一片叶子，将它切成碎末状，我还特意把它的茎也放了一些，用开水泡了，折腾了很长时间，喝下去感觉好些了，就是叶子的碎末有些多，第二天，我感觉还是有些隐隐的痛，我在想我是不是还中了其它的毒，因为我也喝了草莓汁，既然七步之内必有解药，我开始根据颜色找解药，我在厨柜抽屉里找到沱茶(西双版纳)，这时电视机后面的墙壁不停地发出声音(also sudo)，我有些火，没有用沱茶，下午，丈夫把冰箱里那天我从bamboo里买的桂圆拿出来吃，一个劲地说龙眼好吃，还叫我尝，我问他龙眼你敢吃吗，他说了不敢吃，晚餐他做了芹菜豆腐，后来，我想起桂圆的“桂”也包含“木"和“土”，我还发现桂圆的果壳和内核的颜色(黄红)跟沱茶包装盒的颜色很配套，沱茶也是一颗一颗的(粒)，我吃了桂圆并，丈夫坐在沙发前翻看他的绿色膜分离的书(edition for outside of usa)，他看我在哪里一直吃，就冒出了一句:你别吃多了流鼻血，然后气冲冲地下了楼梯，到让我想起了高中的同学，晚上我在床上躺着的时候，不见好转，反而出了汗，我想了想，如果青蒿素解不了这个毒，其它的也不可能，于是我又重新试了试蒜(2)，然后又剪了一片叶子重新制药，这一次，我又在研磨上花了好长时间，倒是在橱柜里找到了一个带滤网的Tieto的杯子(2 cards, 2 passport bag , fi->se->fi)，这样我比较容易地将叶子过滤出去，望着那碧绿的茶，我心里甚是欣悦, I drank two cups and felt better, and felt no pain the next day.
- 
-音响 键盘 鼠标
-冰箱里多出一些东西 如 冷冻豆腐
-电炉(HH P) 微波炉 冰箱 电室开关 物联网
-声音: 钢板门 取暖器 5个地热开关(1红灯) 墙壁
-白色房子: 两盏强光的外灯
-黄色房子: 屋内红灯 (比利时 圣诞老人 狗 新生儿 ~2.5kg)
-红色房子: cancer robot curious floor daughter doctor helsesister smoke purple
-note: use 电池
-fire alarm 头顶上闪的红光 (挪威：楼下走廊，GTIIT：卧室) 
-Trondheim高速公路上许多的”米“字灯 从车库可以看到，大型的白色的冷冻车，罐装车罐车从上面缓缓开过(黑色的帘幕) 窗外(GTIIT南校区)也有许多，还有3盏红的，看上去很dirty
- 
-洗碗机的故事(economic)
-洗碗机可以自动弹出'economic'的指示字样 清洗玩毕有时开 有时不开
-钱在一个正常的社会不是问题 在一个不正常的社会 有再多的钱也没有用 很容易被背后的黑手操纵与剥夺 他们让有些人有工作 有些人没工作 有些人有钱 有些人没钱 有些人买得起房 有些人买不起房 都由他们说了算 他们通过二战大力发展武器成为最大的军事与经济的双重受益者，从而使dollar作为全球的结算货币 之后他们可以放心地印钞票 金融危机的后果则由全世界来买单 所以他们只要控制好印钞机和武器库就可以了 只可惜美國的经济并不好 名声比钱更重要 美國的名声早被搞坏了 他们又去搞香港 dollar或许该改名叫香港dollar 看他们在香港能盘踞多久
- 
-木鱼的故事
-那晚，我听到窗外狂风大作，树枝摇晃得厉害，外面有些敲鼓的声音，我感到头部不适，我知道那风是为我而来，只是敲鼓的声音越来越大，我于是去了地下室，我下去后，看到窗外树不怎么摇晃了，丈夫坐在那里，我看到他头顶上的旋还是那样，那是他们第一次开始对我作法 后来他们日夜作法 打鼓声通过重型超声波传过来，楼上的木头结构墙壁无法抵御超声波，很容易昏睡过去，醒来时头很痛，有的时候白天都无法起床，有时半夜听到附近有大型集会，有乐器的声音传过来，后来我搬到地下室，声音的力度越来越多，我难以回避，有一天我听到有另外的很轻的声音将我我吸引了去 敲6下并且每3声停一下，我感觉好了些，我见到了一些幻景 耶和华和约翰 他们一个穿着蓝色的一个穿着黄色的衣服 我觉得像木鱼的声音 后来作法的声音越来越强 这个声音渐渐消失了 然而我又听到了敲6下的声音 我听出了细微的差别 声音有些大，我渐渐昏睡过去，我又见到了他们，只是他们的衣服的颜色调换了，接着我梦见了科比和他的女儿坠机的画面，于是我立刻醒了，我知道后面的声音是有问题，我在院子里想了一下，刚才两个声音的区别，第二个除了声音大以外，声与声之间没有间隔，于是，我知道第二个声音的出现是因为他们从我的意识里得知了我听到了声音而且是6下后来我又想到了木鱼，所以他们进行了模拟，只是是个假木鱼，这时飞机从头顶上嗡嗡地飞了过去 那段时间天气很阴沉，丈夫和孩子也经常不在家，我在外面的草地上踱着步，因为屋里也全是超声波
-美國时间2020年1月26日上午10时左右，科比在美國加利福尼亚州南部卡拉巴萨斯市发生的直升机坠毁事故中遇难，年仅41岁。其二女儿吉安娜也在事故中不幸去世。2月7日，科比与女儿的葬礼在加利福尼亚州科罗纳德尔玛的太平洋景观纪念公园举行。8月13日，美國加州的橙县（Orange County）宣布8月24日为“科比日”。
- 
-七巧板的故事
-背面的图案我曾经都拼出来过 那天EIVIND和SUTONG在玩，Fox的图案他们没有拼出来，我看了看 用了较长的时间拼出来 10月的那个晚上发生了很多事情，第二天早晨，我还是无处遁逃，超声波无处不在，我无法在家里待，我想起了那天木鱼的声音 于是我用了一块七巧板模拟了一下，外面的刮了一阵大风， 对面法国邻居lisu的家高大的黄杨树迎风招展，路上有一些形形色色的人，有的拉着行李箱 我打开停在carpark里的车后座位的门，在里面坐了一会儿，门居然自动锁了，我只能去前座位开门，这时候，丈夫出现了，他打开了门，还说了我几句
- 
-果茶的故事 (apple 恩恩) 
- 
-李叔同 大乘经 他后来很少进食 米和水大多放在窗台上喂鸟 日本人来过 金刚狮吼
-这些恶"灵"说李叔同学大乘经都不是它们的对手
- 
-两双皮鞋 小猪佩琪 北大 北理 英雄气 女儿情
-两双echo鞋的比较
-两个gmail的幸运比较: 改名 孩子 工作
- 
-12.12.2021 Tuesday Trondheim
-“两个孩子”  孩子的国籍问题多次出现
-丈夫去Oslo中国大使馆签证，我已经从地下室搬到楼上，外面的情况不太好，经常会有大型的车辆横在门前的路上，孩子想去学校，我没有送，屋子里的气氛已经非常紧张，"灵"的声音在一刻不停地骚扰我，它们说他们会来查房，我绝大多数时间和孩子呆在右侧通往阳台的房间，并将房门锁上
- 
-16.12.2021 Thursday Trondheim
-丈夫去Oslo中国大使馆取签证，孩子最后一天去学校(steindal skole)，他强烈地要去学校，我让他吃了早饭再去，他等不及，我于是送他去了，oil 一直在耳边恐吓，并且不断地骂“你是个猪啊”，路上的气氛很紧张，我在回来的路上却觉得轻松了些
- 
-17.12.2021 Trondheim airport
-出租车 07373 印度司机
-"灵"声音一路尾随到机场: luo, 蛆刁(old oil), 拉螵(bug, liang, brown, snake:杜拉拉), 亲戚
- 
-17.12.2021 Oslo airport - Amsterdam airport
-机场 一路走 一路斗(应激反应 条件反射) 机场等候区有辐射 它们编了一些故事，它们被关在笼子里，被送了过来，god被捉去了美國，它们可以读意识 并且不停地问 oil首次承认它们是给美國工作 后来在厦门蛆刁也承认过 它们都被短暂地停了一会儿，据称是受罚了
-去对面买食物，几个警察男女都有，出现简单地查问了对面的kiosk，他们离开的样子很威武，步伐很豪迈
-登往荷兰的飞机乘客中上有不少jewish, 他们给我和孩子留了巴士入口的座位
-"灵"在飞机上继续骚扰，主要是snake，QAP加了进来，她提到了我之前思考过的"中国的脊梁"，它们一会说这趟飞机飞往以色列，一会儿说是荷兰，一会儿说是直接飞往中国，它们连续不断地提我去以色列和荷兰将会面临的处境 (在挪威受到一些来自，电，磁，波(重器作法)，毒，开关，声音(电脑，"灵")的挑战，身体已经遭到了严重的损伤)，使我几乎忘了我这趟飞机行程的目的地是中国，虽然我的潜意识是认为会在荷兰待一天，因为去中国的飞机是第二天的事，但我认为我当时是没有想目的地这件事，因为这里有一个转机与直飞的差别，这是一种障眼法，下了飞机我忽然意识到我的目的地是去中国，于是飞快地去往转机处
- 
-17.12.2021 - 18.12.2021 Amsterdam airport
-在通往转机处的入口，人很多，警察出来维护秩序，让一部分人去了另一边，他们的态度很坚决
-"灵"一直在耳边叽里咕噜，点评我的外在表现，它们又说那些乘客大部分是为我而来，我要是看了谁，谁就要遭殃，它们说爱因斯坦还在，还拿他来要挟我 在转机处得重新测核酸，中国人做了一些安排包括WIFI之类的，他们的长相有看上去有些土，折腾了很久，才得以填了表抽了血，填表的时候，我隐约看到丈夫的护照号码是中国的，在挪威抽血的时候我和孩子从私人医疗机构转到saint olav医院(丈夫没有)，"灵"的声音一路尾随，它们提到车里的树枝，私人诊所(~sir. drop)里森林画很特别，像3D，看上去有穿越的感觉，在saint olav luo的审讯声音占主导当然还有old，我想起了‘人工智能’的概念，她很惊讶于我为什么还在那个摇摇欲坠的时候想起这个词语，荷兰人只是在我手上扎了一下，我看得出她有些紧张，晚上注册微信绿码的时候出现了一些问题，后来居然就出现在了iphone上，这令我惊讶
-机场hotel的颜色是朦胧鲜艳的紫色，有一些光，插座有一些问题，但主要的干扰还是声音，它们一直用各种方式吸引我的注意力，一方面凸显我的重要性，一方面威胁我，大概是想让我迷路，我有一次在荷兰机场是碰到过方向搞不清的情况，第二天我的情况不是很好，snake对我加紧了攻势，我当时的图像想象能力还行，它一路追杀，我一路用我不在乎的人来抵挡，用得最多的是我爸，那一天它元气大伤，之后它出现的频率少了许多，上午在屋子里等候的时候，它们一边对我审问，把这里当成了一个模拟的法庭，一边对着我念经(snake在念‘不过’)，耶出现 他让它们一直说 后来在机场候机处是轮番审，liang自以为是的声音出现得很多
-机场的中国乘客很多，丈夫一个劲儿督促我戴好口罩，在荷兰机场被点名去检查了证件，花了较长的时间填了厦门海关申报的表格，反复填了好几遍，总算是没有错过登机的时间，登机时间提前了不少，中国人查了我的证件，他们一般都喜欢摆个谱，荷兰女乘务员检的票，大概我的离开会让欧洲有一种如释重负的感觉
- 
-18.12.2021 - 19.12.2021 Amsterdam airport - Xiamen airport
-飞机很大，乘客满载，中国人很多，大多是年轻人，乘客的数目超出了一般预期，我以为我上了飞机情况会有所好转，没想到那些“灵”也追了过来，它们的声音一直没有停，飞机刚起飞不久出现了一个状况，我听不清广播的声音，但是我听到了它们大概的意思是我的灵去把后面的4架美國的飞机打下来了(后来说只是打了头灯)，到了俄罗斯领空的时候，它们又说被打下了2架，我受到了严重的来自座位前和机顶上的光的辐射，下了飞机，在厦门机场碰到了一些登机日期注册的问题，他们的处理方式有些粗鲁，不愿意正面回答我的问题，但是我能看得出他们很紧张，测核酸也是和家庭分开测的，后来出海关出现了一些机器问题，我猜他们是在测我的认知能力，绕了一些圈子才出来了，出口大厅的天花板的灯的布置不赖
- 
-19.12.2021 - 09.01.2022 厦门 万佳国际酒店 (湖里区) 
-鬼屋 这些鬼是跟着我来的 屋内的设施很齐全 排风扇 隐藏灯 射灯 廊灯 主灯 床灯 手电筒一个 拖鞋两双 茶具 杯具 电和磁辐射造成的玄幻之境很严重
-隔离由两周调成了三周 他们在核酸测试刁难了我不少 抽血插鼻孔捅喉咙 男人显得很不正经 饭菜一般自己订 订餐的电话是6666和8888，他们有时也会打电话过来问 饭餐一般是塑料饭盒 有的时候听到机器人送饭的声音
-窗帘的开关设计很特别 有男音叫我怎么操纵 那个不是"灵“能想得出来的，所以有人，机器和配音，机器对我的大脑进行了重创，它们也反复钻进我的大脑好多次，来来回回跑进跑出屋子
-屋子的门锁有些问题 有些东西进来得不清楚 也丢了一样东西 - 树脂墨镜，在挪威的时候丢了一次 后来记不清怎么出现的 后来又丢了 蛆刁把我的脸抓了两条杠，倒是一个剃胡膏让它慢慢愈合了 它们还威胁我得了艾滋 两只脚被蛆蚍和蛔冞咬伤了，走路有些困难，创口贴帮了一些忙，后来是回到汕头用了碘药水才好的
-窗外 车来车往 川流不息 有一种再次凝望深渊的感觉 床头上的两幅画像国会大厦通天塔，外面的建筑看上去也有国会大厦的感觉
- 
-30.12.2021
-妲己朝歌 煌煌巨著 美目流转 巧兮盼兮 苏武牧云
-渔舟唱晚 禅院钟声 武又明空 香山射鼓 霸王御甲
-茉莉花白 百鸟朝凤 二泉映月 梅花三弄 风舞九天
- 
-10.01.2022 汕头 广东以色列理工学院 (Guangdong Technion Israel-Institute of Technology, GTIIT)
-麻辣烫 四芝士披萨 希腊沙拉
-在摇摇晃晃的人间自由行走
- 
-11.01.2022
-赖二家的 祖贤 王者之相
- 
-12.01.2022
-它们想要把第七颗星打下来 要我告诉它们确切是哪一颗 它们说木星太大打不下来
-它们说北斗七星是用来固定地球的，不能都打下来，但是打一颗不要紧
-它们说她的母亲去了那颗星 那颗星的人形去了另一颗星 但是不知道她去了哪里
-它们说第七颗星去了第八颗 第八颗去了第九颗 第十颗星已经造出来了 第十颗星属子 问我对不对
-1  2  3  4  5  6  7  8  9 10
-卯 辰 巳 午 未 申 酉 戌 亥 子
-它们说金木水火土也可能是北斗七星
-它们喋喋不休说了一整夜 一无所获
- 
-它们掩饰不住的慌张 在不停地张望 生怕这一生是好梦一场
-它们一直在说 希望它们的话会成为我的意识 但是它们的声音质量太差
-它们会代替我说话甚至说脏话 然后责问我什么意思 它们说我把全球人都得罪了 它们以第一人称的方式劝我自杀 以第二人称的方式说你得先死 它们也会以土语(它们会把土话说成土语)说你没有意思 把我当成它们的哥们儿了
-它们让我的意识里出现了一首歌 一旦出现了某句歌词 它们又怕了 死命往外推 生怕它们会沾上边
-它们一直在御 但是一直御不动 但是它们可以御我的丈夫和孩子 他们有一些奇怪的行为 蛆蚍在这里 它变得越来越暴躁
-它们一直在从早到晚地干扰 制造矛盾让我产生愤怒或者是冲动 失心疯乃至痴呆
-我开始录音 有的跟我第一次听到的居然不一样 背景里有很强的噪音 似乎是某种超声波
-下午，当我晃晃悠悠地走在路上的时候，我想起了一种人生哲学：不主动 不拒绝 不负责
-一轮红日 消失在天边 。。。
- 
-13.01.2022
-炎炎烈日 朗朗乾坤 却被告知上了black list 关于圣母玛丽亚的后人
-机器学习 意识识别 自动带出 句法完善 非法入侵中枢 (somebody step into your soul 产品样本的设计必须符合大众标准）- inside out
-微信健康码 条款语义解读 (条款必须是针对公众而不是个人 不能违背软件本身的职能 不能一下子从中国跳到了英国 系统的稳定性)
-沉默如谜的呼吸
-声音通过一种波的形式 一些词汇会暂时性或永久性遗忘 一些人也将会从记忆中消失 并且永远不再归来 只爱陌生人 但不要跟陌生人讲话
-白银时代的月亮 甄士隐 贾雨村
-生活不是眼前的苟且 all that you have is your soul
-I shall not be moved, should not be that fun
- 
-18.01.2022
-孽债 美丽的西双版纳 留不住我的爸爸 上海那么大却没有我的家 爸爸一个家 妈妈一个家 剩下我自己 好像是多余的
-上海  天空中的tail 人民广场 招待所
-长安 -> 西安
-大唐游侠传 段桂璋 空空儿(蛆蚍) 哈哈儿(拉螵)
-甘凤池 归去凤池夸
-海天侠侣
- 
-19.01.2022
-1987年9月14日21时07分
-中国第一封电子邮件
-从北京发往德国
-“越过长城，走向世界”
- 
-共产主义 -> 社会主义
-四人帮的人名: 张春桥 姚文元 江青 王洪文
-荷西 何 撒哈拉的故事 哭泣的骆驼
- 
-IPE课堂 莫斯科郊外的晚上
-天津 水调歌头.游泳 南斯拉夫 可乐不再可乐
- 
-日本在中国西北植树造林 防止沙漠化
-日本地震核泄漏(宾馆失火)
-冈崎 薇婉 佩容 青青
- 
-20.01.2022
-魔道依然猖獗 前途任重而道远 － 论持久战
- 
-戌 男 得罪 与 冒犯
-巳:獾 异 祀 巽(xun)
- 
-21.01.2022 
-读文解字
- 
-23.01.2022
-昆仑山 五郎八卦棍
-初心不忘 使命牢记
-为中华崛起而读书
-人民英烈 浩气长存
-日薄西山 光照千秋
-厚积薄发 宁静致远
- 
-24.01.2022
-黔驴技穷 雄鸡唱晓 守株待兔 画龙点睛 虎口脱险
-刻舟求剑 掩耳盗铃
- 
-诺亚方舟 诺贝尔 贝尔实验室 宝贝计划 斯伦贝谢 切诺贝利 切尔西
- 
-萨贝宁 <- 撒贝宁 萨切尔 <- 撒切尔
-萨顶顶 左手指月 月光照在左手上(余)
- 
-25.01.2022
-我在听读书人关于毛毛的节目，之后 iTunes 自动播放孩子的录音 还有我和Kevin讨论如何使用FUMA的录音，张的声音用Quicktime播放还算正常 但是通过iTunes听起来却像孙的声音，之前iTunes播放的歌曲也出现了一些音质方面的异常，它在声音方面做了后处理，让你感觉到歌手在笑着唱，比如，‘永远的微笑’，其实spotify也有一些改变，比如，‘one day, baby, we'll be old' 
-我曾经想给孩子取个英文名字: 凯文 也曾经给丈夫取过一个英文名: tony
- 
-你说我是错的 那你最好证明你是对的 - king of pop
-错与对 不能说得那么绝对 无所谓但也有所谓
-既然你认同我说你是错的 我可以证明你是错的 你要证明你是对的
-我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
- - logic issue of god
- 
-26. 01. 2022
-中文尤其是方言 (尤其是苏中地区) 被污染得很严重 苏中 震中 江苏人的无奈
-魔鬼的字符型语言能力很差 (它们动不动就提德国 它们连德国用德文怎么念都不知道) 这也是它们不容易入侵西方的一个原因 如果去了欧洲 说不定还要强迫那里的人讲中文 身体也是一个重要的因素 它们更容易欺负弱小 觉得东方人好欺负一些
-魔鬼擅长读取人的意识并且御人，将引诱威胁的声音传到他们的耳朵里，让他们去做一些它们想让他们去干的事，亚洲人尤其是华人掌握一门抽象语言很重要 蛇冞的普通话很差 但是普通话它听得懂 但是它不容易听懂复杂的地方方言(但是湖南一带似乎也有一些遭殃的地方) 
-用正统的语言如普通话思维有助于降低冗余度，用简短的字符型语言思考问题也很重要
- 
-27.01.2022
-声色犬马 廊坊 本能 生活新概念 读书人 childhood memory 蓝色理想 查可欣 春风 你记得也好
-调频94.1兆赫 中波108千赫
- 
-28.01.2022
-朱七七 梅吟雪 叶曼青
-明知山有虎 偏向虎山行
-江苏暴雪
- 
-沁园春.长沙 指点江山 激扬文字 书生意气 挥斥方遒 恰同学少年 风华正茂
- 
-当蜘蛛网无情地查封了我的炉台，
-当灰烬的余烟叹息着贫困的悲哀，
-我依然固执地铺平失望的灰烬，
-用美丽的雪花写下：相信未来。
- 
-01.02.2022
-浣溪沙 晏殊 北宋 一曲新词酒一杯 去年天气旧亭台 夕阳西下几时回 无可奈何花落去 似曾相识燕归来 小园香径独徘徊
-伤心桥下春波绿 曾是惊鸿照影来 沈园
-来不及害怕 失去了又什么办法
-汪国真诗集 聋人工学院 海运系
-蝶舞莺飞又一年 花开花落每凄然 此情早付东流水 却趁春潮到眼前 
-驿外断桥边 寂寞开无主 已是黄昏独自愁 更著风和雨  无意苦争春 一任群芳妒 
-零落成泥辗作尘 只有香如故
-粉身碎骨浑不怕 要留清白在人间
-水泥马路没有车辙 只有速度和影子
-林甄家史
- 
-老骥伏枥 志在千里 烈士暮年 壮心不已
-太极八卦 叶公好龙 叶问咏春
-哀其不幸 怒其不真 阿Q
- 
-三十年河东
-三十年河西
-莫言与苏童 (高密三叔 妻妾成群)
-汪伦与崔护 (桃花潭水 人面桃花)
-小琴与小娟
- 
-量子力学 量子化学 量子计算 区块链  云算力 卜算子
- 
-02.02.2022
-给朱周叶(仲)石家打电话 建国宗芳养了40-50个只羊(宗芳手臂残废，有一年被拖拉机碰了没有赔款，打算去北京告状，建国也被建筑工地楼板压伤过后背) 石家奶奶爹爹和叔叔患病
-小琴开车在从富安回来的路上，霞从2020年得了病，丹丹30多岁在南京离了婚
-晶晶的妈妈有痴呆症状
-2016年回去的时候 他们看上去还很好 方老师 You are good, I am good, we are all good
- 
-03.02.2022
-双鱼玉佩 笔仙
-太极与八卦
- 
-04.02.2022
-他们知道 他们也知道我知道
- 
-仲[叶] 近平远平
-我和我的祖国 
-韬光养晦 拨乱反正
- 
-武林 四十湖海征战归 。。。 辜负梅花一片香
-魔戒|指环王 (MJ|ZHW) 霍比特人(HB) 王者归来(WZ)
- 
-快刀浪子 龙城壁 叶一郎
- 
-尘埃落定  汪波麦琪 (土司)
-老九门 东陵大盗(翡翠白菜 夜明珠) 盗墓笔记
-雍正王朝 年羹尧 曹家抄家 易县
- 
-星光灿烂 想你的夜 (aids) 爱那么重
-新月格格
-  
-天干(10) 地支(12)
- 
-诗(韵) －> 歌(曲)
- 
-爱江山更爱美人 爱胭脂更爱乾坤
- 
-05.02.2022
-大光明境 天龙喷火 红光漫天 漫天光华
- 
-06.02.2022
-郑钧的歌直抒胸意 大气磅礴 突出自我灵魂的释放
-许巍的歌参透孤独苦难直至自由空灵 有一种直抵心灵的力量
-汪峰的歌注重对于生活的细枝末节式的刻画与抒情 体现的是一种曲折迂回的细腻
-朴树像一个麦田守望者 用纯净的音乐和文字追忆似水年华
-崔健的无法形容的先锋主义音乐 已超越了音乐本身 代表是一种彻彻底底的反叛精神
-张广天是一个行吟诗人 他的一路走一路唱和三十里铺 通过对地理和时光的反复吟唱 抒发的是一种人文情怀
- 
-三十里铺 苍天在上 曾经的你 恋恋风尘 一无所有 那些花儿 再见青春
- 
-秋风忽起 吹乱了岁月的青丝
-群鸟振翅 惊动了静谧的森林
-天空高远 飞舞着漫天的红叶
-秋水潺潺 映照着迷离的村庄
- 
-雷米风景旧曾谙 约伯能不忆江南
-日出江花红胜火 春来江水绿如兰
-不知细叶谁裁出 二月春风似剪刀
- 
-杀不死的小强 激情燃烧的岁月 念经撒米 只不过 只过不 不只过 不过只 过不只 过只不
- 
-雄赳赳 气昂昂 跨过鸭绿江
-美國梦 中国梦 欧阳奋强 厉(li)害了我的国
-长安二十四时辰 易烊千玺
-易初莲花 千禧年 盛世莲花 蓝莲花 杨柳青年画 双星高照 两江总督 太平天国
-圣诞节(25/12)，愚人节(01/04)，母亲节(11/05), 25/02/2014
-愿这盛世如你所愿(周总理) 你值得拥有
- 
-这盛世的确是千年等一回 不是每一代人都能等到这千禧年 就像天上掉下个馅儿饼 也是个奇景 之前的每一代好的坏的都在准备 他们知道他们等不到这一天 他们做了许许多多的铺垫 只是要想了解真相并不复杂 只是结果出乎他们的意料而已 不知道他们现在还认不认为这是千禧年 看看互联网上的新闻 有多少千禧年的盛世景象 前后历经了40余年 梅花还是梅花 没有变成莲花 只不过物是人非事事休 无语亦无泪
- 
-雄狮未必能醒来 雄鸡未必能唱晓 刻舟未必求得了剑 守株未必能待得到兔 黔驴也未必技穷 八仙过海(吕蓝汉韩何铁张曹LLHHHTZC) 各显神通 方显泱泱大太平帝国之大气度 - I also have a dream
- 
-07.02.2022
-江南甄敏林芳芳 风萧萧兮易水寒
-罗静文 黄梅戏 严凤英
- 
-认真的好最美丽
-杰奎琳演奏的出神是来自声音的干扰 所以她后来无法再演出 edgar
-伦敦大雾 雾都孤儿
- 
-多发性硬化症（即渐冻症）
-匈牙利大提琴家斯塔克第一次听她弹奏时说
-「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏，恐怕根本就活不长」
-影片的末尾，又回到最初。长大的Jackie望着小时候的Jackie和hilary，静静微笑
-Jackie，没事，不用愁
-因为路过你的路 因为苦过你的苦 所以悲伤着你的悲伤 追逐着你的追逐
-因为活在预测与巧合里 所以不用愁
-“英国的孩子” 我离开过孩子两次在我所能记得的不应该的时候，一次是在saint olav，另一次主要在上海火车站，公公抱走过
-三叶结(trefoil knot): 魔方(rubiks)|木马 杠杆(lever)|跷板 莱因(kleinsche)|滑梯
-役情(YQ) 情趣(QQ) 表情(BQ) 
- 
-08.02.2022
-关键时刻 年代向前看 五毛与美分 愛  愛  愛 
-蓝:国民 绿:民进 蓝:民主 红:共和
-水调歌头.游泳 龟蛇静 起宏图
- 09.02.2022
-灵光，极光 or 静电
-The war just starts - youtube
-google ever payed video from china, and was blocked for a period
-google square, zhongguancun
-ministry of foreign affairs bypassed firewall to publish words
-facebook ran before tiananmen square, it's not able to login
-严寒的冬天终将过去，春天将不可避免地到来 - 华 @twitter
- 
-冬天来了 春天还会远吗 － 雪莱
-风寒露重 务请珍重
- 
-好春才来 好花才开 你怎么舍得说离开
-盛世烟花 太平帝国 如你所愿
- 
-梧桐 银杏 枫叶
-情不知所起 一往而深
-听雨的夜晚 你哭了一夜
-好景为你常来 好花为你常开
-今宵多珍重 难忘今宵
-人世间百媚千红 问天下谁是英雄
- 
-10.02.2022
-他们用我们的雅来对付我的俗
-他们用它们的俗来对付我的雅
-故我用我的俗来对付他们的俗
- 
-报纸预言: 2050美國将成为世界霸主
-你们的历史是我们的血泪史
-高尚是高尚者的通行证 卑鄙是卑鄙者的墓志铭
- 
-You want me to forgive, and you ask me to give in
-You said they are afraid, and you ask me to die
-怎么能怪你犯了错 是我给你自由过了火 - it's time to take freedom back
- 
-11.02.2022
-设定远大的目标可以缩小竞争者的数量与范围，增加成功的机率
-既然是选择了你 从此不会改变 － 公关
- 
-13.02.2022
-秀萍微信:听大大说你们回国了 跟秀萍通过视频
-他们的脸有一些浮肿 父亲的脸没有之前那么苍老
-这么多年过去 我和丈夫容颜尚好
- 
-14.02.2022
-昨天经过长有芦苇的路 今天在校园水边听到清脆的鸟鸣 树木昌盛 木秀于林 它飞快地掠过长空 仿佛在告诉我它需要我的保护 我不能不管
-我又想起了小白 它的声音独一无二 当我立在石灰塘边 当我站在院子里的星光下 当我走在steindale附近的树林边
- 
-珍珠传奇: 天资蒙珍宠 明目转珠辉 兰心蕙质出名门 多彩多姿蝶飞舞 风云起 波浪急 望断西京留传奇
- 
-三毛流浪记 张乐平 上海合影 福
- 
-我12月份在挪威用音乐和它(他)们斗过法 开始是声音，比方有一个通过机器的穿过来的男声不停地问我什么意思，他的攻势很猛，我用儿童念的唐诗对付过去了，然后各种声音轮番上阵，有的非常猛，有的非常轻像是在念经，攻击性都很强，逐渐从声音过渡到回忆，仿佛有一些过去的人通过它们的嘴跟我讲话，我开始放了ximalaya后来在youtube和spotify上点歌曲回复，它们说: 你用这个应对我，我也没有办法，它们自己会切换声音，也会换另一个，我用蜗牛与黄鹂鸟回复了一个来自Lade的女音，我放过昨夜星辰 来生缘 我想和你虚度时光。。。有一个oslo的回复是：你不是我的菜，但是我把你当个朋友，我放过三生三世,十里桃花(凉凉)，没有放完切换到射雕英雄传，然后，我收到的回复是：他很难过，但是感谢我先放了前面的那个 斗了～2hr，那时已是凌晨2-3点，声音一直在持续，并且越来越强，我从里面可以听出杀机，(它(他)们可以一直这样下去，至今还在，虽然表现形式不一样)，我困了，便去睡了
-在挪威的时候，他们通过声音调教我，试图按照他们的思路去想，他们一会儿说：他们觉得你不是他们的菜，一会儿说：他们觉得这样对你也很难受，他们试图美化他们，要我去迎合他们的心意，在我眼里，他们不过是一群贱种罢了，他们一次次通过声音问我会不会报复，我很长时间没有回复这个问题，直到有一天，我突然给出了答案：肯定要报复，那个时候我从地下室转到了楼上
-所以，它们在窗外说：他们要你死(当然它们在屋里屋外说了很多次类似的话) 我觉得没有这么便宜的事: 他们要我死 我就得去死 
-你有250年历史，我比你晚10年，你有什么资格来叫我死我就得死
- 
-pedemic 从头计算 ad hoc
- 
-2500年前，人们飞鸽传书 186年前，莫尔斯发明了电报 53年前，第一封电子邮件发出 (1968)
-1987年9月14日21时07分 中国第一封电子邮件 从北京发往德国 “越过长城，走向世界”
-1998年，QQ, sina
-万历(1573年9月4日－1620年8月18日)
-中英差距：万历年间持平(1618) (1776-1618=158)
-美國历史: ~250(美國1776年7月4日发表《独立宣言》,宣告美利坚合众国成立)(1968-1776=192)
-弯道超车 中美差距：～10年
- 
-15.02.2022
-夜来幽梦忽还乡 yesterday once more - carpenter
-太多的不曾想到 太多的乱七八糟 太多的喋喋不休 太多的群魔乱舞
- 
-物种起源 李米的猜想
- 
-16.02.2022
-生，可默默无闻
-死，要轰轰烈烈 像流星划过苍穹 华光异彩
- 
-17.02.2022
-他们读到我的意识，会预测(predict)我大致会去什么地方和我大致的行为，他们会通过各种手法包括“灵”御，让周围的人对我产生影响，并制造障碍包括分散我的注意力，测试我的认知(它们也这么说)
- 
-17.02.2022
-如果我的思维是假的我的体验是幻觉，那我现在在这里打字也是假的也是幻觉，你看到的也是假的也是幻觉
- 
-1492年哥伦布达到新大陆
-一个叫阿美利哥·维斯普西 (Americ Vespvck)
-热那亚坐过监狱的马可·波罗
-斯堪的纳维亚人或爱尔兰传教士在1492年哥伦布达到新大陆之前就发现了这个地方
- 
-千禧年亦作“千年王国”，基督教神学名词，源于《新约·启示录》。指耶稣基督复临并在世界建立和平与公义国度的1000年。 有些基督徒相信，基督先复临，然后千禧年开始，这就是千禧年前论。千禧年后论则相信，先是基督教教义为全世界所接受，随后千禧年到来，最后基督复临。 这种学说曾在公元431年以弗所大公会议上遭谴责 。流行文化则将2000年或2001年称为千禧年。
- 
-国际上有一个专门的代际术语“千禧一代”，英文是Millennials，同义词Y一代，是指出生于20世纪时未成年，在跨入21世纪（即2000年）以后达到成年年龄的一代人。这代人的成长时期几乎同时和互联网/计算机科学的形成与高速发展时期相吻合。该术语在中国的媒体和社会学上也常被普遍运用。
- 
-爱在西元前
-古巴比伦王颁布了汉谟拉比法典
-刻在黑色的玄武岩 距今已经三千七百多年
-碑文的字眼 祭司 神殿 征战 弓箭 是谁的从前
-经过苏美女神身边 我以女神之名许愿
-思念像底格里斯河般的蔓延
-楔形文字 深埋在美索不达米亚平原
- 
-19.02.2022
-祥如卧铺 江苏的田被征用 2-3亩: ~2800/yr, 命苦不能怨政府
-彩凤(cancer ~20yr )带祥如(腰疼)去找阴阳眼(王)
-1966年 河北带兵的 看了他很长时间 楼基小学报名 仑 反革命子女
-中秋是你的好朋友 川埠 蒋的母亲是知青 嫁给劳改犯 上海织布厂 绳子挂在脖子上的照片 （上海知青)
-兄弟2个宜兴2盐城 去北京告状 拿着妈妈的照片在上海坐火车不用花钱
- 
-福泰正寝(94) 元祥找元兰 昨天和今天我都听到我屋内悠扬的笛声 许是他来跟我告别
-我又想起那天我在给松山烧纸钱 章伟刚过来 外面刮起的一阵大风 章伟在芙蓉做过~3年木工
-王华也去过 他在那里待不住 后来他去北京学驾驶 又去辽宁学驾驶
-小军 如皋 北京 军车 100万给父母盖楼房(6WC)
-海兵 在高中回来的路上碰到 他说他去看张爱萍 他那时在海岸当厨师
-我还碰到过丁2次 他说我胆小 我还记得刘背后的叮嘱 他叫我不要告诉别人我的过去 那时后我烫短发，穿着桔色的宝宝装
-卫娟有一年高中暑假也去过芙蓉 我们一起去过善卷洞 她买了一个猪的纪念品
-有一天 我站在外面的走廊 她过来告诉我她的父亲得了胃癌 后来她去了常州青龙山
-有人来我家要过石榴树枝 七仙女给我唱过黄梅戏
-外婆驼背 在nardo通往risvollan的路上看到有人驼着背走路
-北欧三国的安全线大概早就往南挪了
-想想那时去Lade吃匹萨的人还很多 没想到后来风云突变
-baidu 莆田
- 
-李老师 小石城 calm 武 周 妹妹的健康(介休)冬奥会 唯美
-日本 家庭主妇 昼颜
-珍珠港 广岛 长崎 原子弹的使用有没有必要呢
-日本二战后想在短时间内迅速发展起来 所以男人拼命工作 女人顾家 这样分工比较明确呢
- 
-你们说这是我脑子里自己的声音
-你们又说他们的行为印证了我的说话
-印证我的说话也就印证了我的猜想
-印证了我的猜想也就印证你们的作恶
- 
-20.02.2022
-纤云弄巧 杜康仰韶
- 
-“它”站在我的身后 “它”在我的意识里是一个黑色的稀松的有些发黄的气团 “它”来过好多次 “它”是来吓唬我的 “它”看不见我长什么样子 “它”只有通过我照镜子才能知道我的样子 因为我也不知道我长什么样子 我也只有照镜子的时候才知道我的样子
-那一天 一轮红日 消失在天边 。。。她想告诉我约翰还在。。。
-我的容貌会变，许多人的面部特征会出现在我的脸上，鼻子上经常有亮点，我也会听到诸多奇异的声音，有的时候是蛇，有的时候是鸟，有的时候是鼠
-那天在Oslo机场看到以色列人一个个都很安静，他们的神态很奇特，模样像精灵，今天早上我看到镜子里我也有精灵的模样，中西方的影子都有，晚上我又感觉到自己像一个虽然上了岁数的快不起来但是又不着急的西方妇女形象 脑子里还在念叨一些没有想明白的问题: 这个孩子那个时候还挺好的 后来怎么回事
-她在生活新概念里念过一段哈利波特从魔镜里看到的过往 兰州花儿
-陕甘宁地区我没有去过 倒是丈夫在清华思路工作的时候跟着IBM出差去过 他去过廊坊 深圳 我一般从一个物品，一些图片和某些转述去想象一个地方的风景 比如我会从天津人拍的内蒙古平原上的树的照片去想像那里暮色苍茫的大地 明月松间照 弯弓射大雕
- 
-21.02.2022
-顾 蒋 上海知青
- 
-22.02.2022
-White smoke has been rolling a while and remains rolling,
-Lisa and Oda cannot stand coughing, they have slipped out the little chamber without chimney,
-together with their favorite keys, cards, swings, flowers, monsters and tablets - they do mind their own stuff, only he is still sitting inside the lab dazedly, with his favorite cat holden in arm,
-He hasn't done anything that he feels proud so far, except released the white smoke from the hell,
-which can make him a legend as his father, they have same types of eyes definitely out of same mold, so does his little sister,
-Now he has dedicated all his love and passion to the white smoke,
-He has shared his passion and password to many mentors,
-The white smoke unfolds its fragmented warm and wet body, immediately hooked by virginia's cervice - she has never collapsed, because she has never been perfect, because she always chooses to trust herself.
- 
-Wuhan mahjong
-不要问我风从哪里来
-一千零一夜 1000 talent plan
-甘地 麦子 韭菜 win-win
-J 基因组 (G genome)
-Z 转录组 (T transcriptome)
-D 蛋白组 (P proteome)
-D 代谢组 (M metabolome)
-protein genetic code
- 
-夜半笛声 鬼故事 (terms recorded, 3 days ago) popped up in the dream, an 'old lady' gave me a flower in broken pot, I put it on the ground, it was angry and used a kitchen knife to attack me, I used a stick to fight with it, it changed its face to my mother soon
- 
-给文法打电话 上大学的上大学(神电科技 - 成都) 当村长的当村长 送快件的送快件 开药店的开药店
-朋友圈里大家过得都很好 彼此不相欠 才可以彼此相忘
-假如生活欺骗了你 不要悲伤 也不要哭泣 相信美好的一天正等待着你 (丰川 普希金)
- 
-23.02.2022
-夏         春      冬         春
-       8                    0
-秋         冬      秋         夏
-8: 后来 秋天为了花来找过春天 春天为了林去找夏天 夏天为了雪去找冬天 后来秋天终于明白 在她心里隐藏的不是一个为了林的春天 而是一个为了叶的冬天
- 
-1941年12月7日，日本帝国海军偷袭美國，轰炸了夏威夷珍珠港的战舰和军事目标
-游龙金凤 虬髯客 暹罗(泰国)
- 
-24.02.2022
-陳平 (英語：Echo Chen，1943.03.26－1991.01.04)
-1967年赴西班牙留學，先學西班牙文，半年後入讀馬德里大學文哲學院。在西班牙時遇到還在讀高三的荷西·馬利安·葛羅。後就讀於德国歌德語文學院，又到美國芝加哥伊利諾大學 ，本想專攻陶瓷，後來在法律圖書館打工。留學期間不時把握機會打工賺錢，當過西班牙馬略卡島導遊、德国商店香水模特兒、美國圖書館員等，遊歷過東德、波蘭、南斯拉夫、捷克、丹麥等国
-1972年陳平遇到上述情感上婚姻上的打擊，再度遠走西班牙。與六年前遇到的西班牙人荷西·馬利安·葛羅重逢
-荷西上班後，陳平被封閉在家裡，天氣炎熱，與鄰居們無話可談，非常寂寞[參 17]。此時陳平應臺灣《聯合報副刊》主編平鑫濤之請，開始以三毛為筆名，用幽默流暢的文筆以西屬撒哈拉沙漠的生活及見聞為題材寫作
-1975年11月，摩洛哥組織綠色進軍(大型群众游行活动 迫使西班牙放弃西撒哈拉地区的控制)，35萬名志願者開進西屬撒哈拉。 1976年2月西班牙撤離西屬撒哈拉。三毛與荷西最後也離開西屬撒哈拉，前往西班牙屬地加那利群島。荷西與三毛後來住在加那利群島中的丹娜麗芙島及大加那利島。1979年9月30日，正值中秋节，荷西在三毛父母来訪期間因潜水意外喪生。三毛在雙親扶持下飛返臺灣暫住，稍後又回到加納利群島，一直無法走出傷痛。
-1981年11月，由臺北《聯合報》特別贊助前往中、南美洲十二国旅行半載，撰寫所見所聞。1982年5月，飛返臺北，作「三毛女士中南美紀行演講會」環島演講，主講「遠方的故事」，出版《萬水千山走遍》
-1982年任中国文化大學中文系副教授，在台大和文化大學講授「小說創作」、「散文習作」，深受學生喜愛。1984年因健康關係辭卸教職，前往美國接受割治子宮癌手術，以寫作、演講維生。1984年5月，皇冠杂志社举办了一次“阴间之旅”活动，由吕金虎施法带领三毛地府一遊。1985年一度丧失记忆，神经错乱。1987年3月，出版有聲書《三毛說書》；7月，出版有聲書《流星雨》（童話故事）
-1990年電影《滾滾紅塵》由三毛編劇，湯臣電影出品。上演後因劇本影射並同情「漢奸」胡蘭成與女作家張愛玲相戀，頗受非議；尤以內容涉及国民政府之形象問題，受到臺灣輿論界批評。1990年12月15日，三毛盛裝出席第27屆金馬獎頒獎典禮，《滾滾紅塵》獲十二項提名，奪得最佳劇情片、最佳導演、最佳女主角、最佳女配角等八個獎項；三毛角逐最佳編劇獎，結果未獲獎
-1991年1月4日，因子宮內膜增生症住院治療的三毛被發現在台北榮總病房內逝世，死因為以絲襪自縊而亡。有種說法是，三毛處於「精神耗弱」的狀態，臨睡前不服用安眠藥無法入睡，安眠藥劑量不斷增加下，最終因服用劑量過重，不慎迷糊中被絲襪纏住頸部而窒息逝世，終年47歲。她的家人也澄清她不是自殺。她去世前半個月，還曾告訴母親，她想做修女。另一方面，各種流言繪聲繪影，說三毛的早逝是她热衷通靈造成的。外界也流傳她是被謀殺的言論。而根據香港電影《滾滾紅塵》導演嚴浩在香港電台第一台廣播節目《守下留情》於2021年11月30日播出的訪問中透露，三毛對於《滾滾紅塵》失落金馬獎最佳劇本獎一事耿耿於懷
-三毛與王洛賓第一次見面是1990年4月，三毛去新疆旅行，當時兩人只有短暫的交流。8月三毛第二次去新疆時，原本打算在王洛賓家長住，為王洛賓撰寫傳記，但從一下飛機就開始發生各種不愉快。三毛曾告诉司马中原，“我去他家，一屋子媒体人和当地干部，我有被耍的感觉。我原本只是想和他单独聊聊的。”[參 24]幾天後三毛接到母親病危的電傳，就匆匆離去。三毛去世以後，王洛賓曾創作了一首《等待—寄給死者的戀歌》
- 
-妈妈再爱我一次
-巴黎圣母院 爱斯美拉达
-三毛的笔法（向左倾 左上右下）父亲和祖父的笔法（向右倾 左下右上)
-魔方公式
-所有的字不过是白纸上的些许颜色而已 不过是这样绕一下 那样绕一下 这样横一下 那样竖一下 橡皮一擦就没了 计算机上的字母图案都已经准备好了 就像盖戳 键盘的字母与数字都一样大 键与键之间有什么差别 人何必要为这些笔画纠结 人该较真的不是文字 而是真理
-All the words are no more than some color on the white paper, no more than different writing routines, can be wiped off by eraser, the patterns of the letters on the computer has been prepared, the keys of the letters and numbers are of same size, what's difference between them, why should be trapped by those drawing, what man should be serious is not words but truth
- 
-有人(俄)曾经预见东方是一片红色
-三毛通灵的事 是去见了这些蛇 它们会跟她说她的孩子将来会成为英國的王 只不过她必须得死 它们也会扮演荷西 只不过那是一种骗局
- 
-三毛自杀 丝袜不可能害死人 主要是这些兽去攻击器官 而且医院里可能有辐射导致她的大脑致幻
- 
-山居笔记 文化苦旅 霜冷长河
-阳关雪 道士塔 莫高窟 斯坦因(英) 敦煌藏经洞 七天 29个木箱 马车拉走 晚霞凄艳
-五城記（開封、南京、成都[蓉城]、蘭州[金城]、廣州[羊城 花城]） 昆明[春城]
-三峡好人 雅舍 美庐
- 
-奇葩说：有病的 没病的 有病不知道自己有病的 大灰狼 小白兔
-柏邦妮(张) 那些“离经叛道”的女作家 水木 绿
- 
-新街口 八道灣胡同11號院為魯迅、周作人兄弟的舊居，是魯迅1919年至1923年的居住
- 
-25.02.2022
-每时 每刻 每天 我都在等待着春天 当。。。当。。。当。。。我知道我终于来到了梦中的家园
-你就像早晨和煦的陽光般溫暖人心 你就像夜晚閃耀的星星般美麗動人
-旅行的意义在于及时地改变计划 千里走单骑 向着那梦中的地方去 错了我也不悔过
-几米漫画 向左转 向右转 一场游戏一场梦
-梦做一半比较美 爱我的人还没睡 Fish Leong
-醉拳(武松 苏乞儿) 蛇形刁手 宝贝计划 大兵小将 新警察故事 神话 魔术师 弯道超车
-语言的惯性 心想还是脑想 (东方人的思维受魔鬼的影响很大)
-美丽心灵(beautiful heart) or 美丽大脑(beautiful mind)
-丈夫(何He)的三星(galaxy)手机一直在响，让他静音还静不掉，说是静了还会响
-公安 保安 联防队
-QQ邮件广告：你要改 必须是你自己愿意的 不然你又要现原形
- 
-26.02.2022
-昨晚 她给我的意识配了“小龙女”的声音(youtube里“相思的债”的声音跟我自己的声音很像) 她还叫我云涵姐姐 这是她第二次这么称呼我 第一次是在Amsterdam - > xiamen的飞机上 每当我想起她的时候 我总能感觉到她的存在 正如清丽早晨窗外的稚嫩的鸟鸣声
-我的团长我的团(龙文章) 士兵突击(平克) 北京爱情故事 裸婚时代(文章) 唐伯虎点秋香 功夫 美人鱼 西游降魔篇 西游伏妖篇
-建军大业 建国大业
-老九门 盗墓笔记
- 
-27.02.2022
-Yingying can still be alive, because she doesn't have to die that way
-紫竹院 玉渊潭(天鹅) 万寿山 畅春园
- 
-美國据称发现过外星人，有研究外星人的军事基地
-武汉军事运动会
- 
-一个健康的社会不应该只有一种声音 时代的一粒灰落在个人头上就是一座山 有时即便是为了活着这一件事 他们就已经拼尽了全力 这悲喜交加的人生
- 
-28.02.2022
-欲洁何曾洁 你不关注这个世界肮脏的本质 就不可能真正干净得起来
-医治人的灵魂 要从年轻人开始 老一辈甚至40岁左右的人的观念已经很难改变 除非是受过高等教育的 他们知道世界是什么样子的 开慧须得睁眼看世界
-虎兕(巳)相逢大梦归 那山 那人 那狗
- 
-01.03.2022
-丝绸之路 基辅导游 他们专注于自己的事情 不卑不亢 既不瞧不起人 也不受人欺负
-喀什 红衣少女 勃兰特三姐妹 三朵花
-乡村电影
-苇岸 春天 万物生长 诗人死亡
-21世纪的第二个十年，可以说是以色列文学遭受重创的十年。期间，十余位不同时代希伯来语犹太作家的领军人物离开人世 金庸(1924-2018)
-目击众神死亡的原野上野花一片 远在远方的风比远方更远 我的琴声呜咽 我的泪水全无 我把远方的大学归还草原
- 
-它们曾经在那里 它们会攻击身体  红药水 沙的孩子也是骑车被它们摔倒的(当时我在听水手，风雨中这点痛算什么) 晶哲的父亲也是它们害的
- 
-斯德哥尔摩综合症的成因
-世界上不仅有作恶的一群 还有窥视的一群 太多 太多 太多的理由(too much cause) 太多的借口(too much excuse) 太多的强权(too much might) 太多的淫虫(too much whore) 可惜是竹篮子提篮子打水一场空白忙活  如果要现原形 就不要畏畏缩缩
- 
-02.03.2022
-孟晚舟 (CFO 华为)
-2018年12月，因欺诈罪被美國政府指控及通緝 加拿大警方应美加雙方的司法互助要求逮捕準備在温哥华转机
-2021年9月24日（北京时间9月25日凌晨），达成了延期起诉协议。以视讯方式出席纽约布鲁克林联邦法院听审
-2021年10月25日，结束健康管理期后的孟晚舟回到华为上班
-CA552航班回国， 该航班立刻成为知名飞航追踪软件Flightradar24上最热门的追踪航班
-包机采取了北极航线，避开了北太平洋及阿拉斯加航路。而朝北偏东绕经北极航路
-sina netease(163) alibaba jingdong wanda tencent lenovo baidu sohu
- 
-物质守恒 能力守恒 功能守恒
-03.03.2022
-GTIIT阳台 远处的建筑晦暗不清 总有什么隐藏在那里 Tieto会议 东柏林 远处的建筑从Hotel的窗户看去仿佛是一个要将你吞噬的怪物(它们在那里，王的表现异常，不是常人可以理解的)
-柏林墙 城市的色彩 BERLIN杯子 alexander 凌乱的心绪 沉默的力量
-She is my colleague, I care her, I don't care u - michael (denmark)
-酒干倘卖无 - 搭错车 (现在离去 以后怀念 从来不曾想起 永远也不会忘记)  时至今天我才真正理解了这首歌的含义
-树莓上的worm and snail 它们可以通过意识感知~10hr内即将要发生的事
-If they are able to predict things going to happen and they come to make trouble, if their prediction is right, what they predict is supposed to happen, if it does not happen, it means what they predict is wrong
-04.03.2022
-我和我的祖国 半刻也不能分割 从前慢 古村古镇古建筑 路上两道辙 袅袅炊烟 小小村落 茱萸 水葫芦 水花生 浪是海的赤子 海是浪的依托
-再度重相逢 曾经最美 风吹麦浪 月亮惹的祸 粉红色的回忆
-05.03.2022
-他们在厦门时曾经试图把宝贝计划弱化为天才计划，解释其追杀的动机是不想让中国的天才发展
-06.03.2022
-午睡是一种不好的习惯，西方人不睡午觉，有一种描述大致是中国一到中午就静止了下来，像整个国家都停止了运转，假如战争来临，你到时候打瞌睡，怎么办?
-07.03.2022
-2020年3月16日，J.K.罗琳以75亿元财富位列《2020胡润全球白手起家女富豪榜》第87位
-张和李照片中的容貌让我想给她们各取一个名字，一个叫芳儿(母亲)，一个叫珠儿(女儿)，她们的关系恰似她(珍儿)和我(珊儿)的关系
-09.03.2022
-Hotel Alexandra Loen 的建筑风格跟GTIIT学生公寓的风格相似
-Luhn algorithm 卢恩算法  周易  圆周率 汕头大学
-天气预报 侏罗纪公园
-拓扑 叠拓 地动仪 模式识别
-解析几何 矩阵 概率分布 分类预测 影评 心理
-结构力学 流体力学 量子力学
-光合作用 光催化 石墨烯 富勒烯
-艰难时刻 关键时刻
-大河之舞 西部狂野 风吹麦浪
-记事本 一份守望 梦工厂 马悦 名人面对面
-库本美格 素描本 青蒿素 一颗开花的树 内涵与外延
-两个太阳 后羿射日 手机 测谎仪 烈日当空 嫦娥奔月
-微信 九宫格 P(key)
-黑客帝国 太平天国 机器学习(static) 人工智能(dynamic)
-曲线救世 不拘一格 智慧项目 青年千人 汇源妙趣友
-红绿灯 暗物质 海牙法庭 地下室 集体审美
-精密仪器 精准医学
-临时工 借力(leverage power) 绿色化学 批处理 暖炉暖心 它们知道他们要去的地方
-量子引力 分子轨道 空间缩放
-南方周末 人民文学(2010.12) 新浪 星星诗刊 读者 收获 十月
-今晚报 新京报 中国青年报 
-生物质 离子液体  纤维素 木质素 氢键 纺丝 碳膜
-罗曼罗兰 约翰·克里斯朵夫 内心旅程
-米兰昆德拉 生命中不能承受之轻
-托尔斯泰 战争与和平 安娜·卡列尼娜
-10.03.2022
-窗外，恍然间有峡湾的景色
-尼采 庄子 王阳明(心理) 宗教 文学 哲学 科学
-认识论 逻辑学对于哲学的重要性
-吕米很久没有出现 她会晚上布景 而她不会
-当你过得不幸时，你会去看看别人怎么过的，惊悚片的意义 在于此 南方种植园 遗传厄运
-白天出现的月亮是假的，只是看上去像月亮
+取名字的目的是要它们安安逸逸地上路
+A 蛆刁组 (3 units): (0)1-罗素文(蛆蚊)(x) (1)1-蛆刁 2-蛆癞, 3-蛔高(x)  (2)1-老流氓(你还真的疓 蛆皮), 2-老蛄疓疓(蛆蛄), 3-阴灵(蛆阴)
+B 拉螵组 (2 units): (1)1-拉螵 2-咀里含着痰的老头(螵蛆) (2)-钻心蛲虫，绣花老头(螵螑) (3)-瓢咀“细瓢老疓疓”(螵咀) (4)1-咀里含痰的“痰丝老疓疓”(假的妈妈-假敏 螵丝) (5)1-(螵法) (介不是没有办法）
+C 蛔冞组 (1 unit):  (1)1-蛔冞 2-蛔虻 3-母狗(蛔呒) 3-(穿戴整齐的)干部家属 4-头上带箍的假敏(这么大岁数，还要扮成这个样子，你都替它觉得累)(蛔蚂)
+D 蛆蚍组(1 unit):  (0)1-纠察队员dot(蛆点) (1)1-蛆蚍
 
-13.03.2022
-你先去把死了的给救活嘎，再跟我谈活的事
+蛆皮 它站在你的脑后，用亲切的声音毫不隐瞒地告诉你它们的缺点: 蛇就是这个皮料(德性) 它们也确实就是这个皮料，而且它们也确实没能耐，然后它们会说：我们没有能耐，但是人(妖)有能耐，这就说明，它们确实投靠了人(妖)
 
-它们理所当然地认为你是它们的住处，只要你一出生(不管是顺延还是回溯)，它们就会赶过来，任何普通人碰到这样的东西，这一生算是毁掉了，不管你有多优秀，个个都会避你不及(你在想这话的时候，它们也跟在后面念，它们的思维永远是定向的，它们觉得这是它们的本事，甚至还会一遍遍地重复，生怕你不知道，还会问你怎么不怕的)， 就像是遗传厄运一样 你逃避不了，据说，毛的祖父当年救过一个道士，他是为了报答他，结果是这样的一种报答，这样的“灵”是假的，它们是兽类，不会安安份份地待在他那里，它们会到处作恶，所谓的跟也是假的，它们不一定要跟，它们觉得那个人合意的时候就跟，不然就四处流窜，蛆刁就是这样的一种状态，它就跟了两个人，一东一西，但是它们知道你在那里，在他们的帮助下，它们总能找过来，陈和王如果有孩子，撒旦就会去西方，当年撒米在西方的时候，它们也都跟过去了，后来撒旦又回到了东方，因为它所谓的脉络在这里，撒米又跟了回来，西方人不会同意把撒旦弄过去，陈总算没有历这个劫，虽然后来陈还是被它(他)们害了，主要是为了灭口，张雨生，张国荣，许许多多的人，都是它(他)们害的
-从你一出生，它们就离开了王，它们宁肯附在狗身上等，也不回新疆，这样的物种不除，地球会越来越黑暗 他们会利用它们，把它们送到全世界各个令他们不爽的国家和人那里，哪怕这样不符合它们跟的习惯，他们送它们的方式很简单，它们在你周围不断骚扰你，你看不见它们，但是它们会把天上弄得乌烟瘴气的，它们之所以能一直作恶到今天的原因，是因为他们的操纵 他们利用它们来找圣母玛丽亚的后代，他们擅长心理暗示，它(他)们把瓜子，花生，豆来当作符号来用甚至嘲讽你，但是你一旦吃，它们又千方百计阻挠，因为它们不喜欢豆，which is hard to bite and pollute
+蛆刁 蛆刁会去御身边的人，它把它的意识灌输给他们，让他们认为那是他们自己的意识，他们的眼睛与神态会显得不正常，比如眼睛会骨碌碌地转，显得贼眉鼠眼，语言具有攻击性
+
+蛆蚍 暗黑心理 躲在阴沟里的黑妖 它没有安全感 总是时刻竖着耳朵听(绣花老头，其中的一个变种)，只要它不满意，就立刻采取“屌炸天”行动，它说话的声音很瘆人，带着粗糙颤抖的嘎嘎声，像喉咙里塞了8只鸭子，它有一种制造恐怖图像的能力，擅长把它的烟团(暗物质)布成各种各样的人脸形状放到天空中
+
+拉螵: 我是拉螵 我的咀脏啊没得命啊 像含着一咀的胶水，粘咧煞的
+
+这一家子一天到晚无所事事 游手好闲 好逸恶劳
+
+蛇会很贴切地潜入到人的意识里去不知不觉地影响人的思维，这是人容易中招的原因，也是它们阴险的地方
+1 他们不高兴
+2 你太不像话 你不像搞子
+3 这也是你狡猾的地方
+4 他怎么怎么样 是因为你没有怎么怎么样。。。
+5 他癞啊。。。（它们把自己弄成了帮凶 并且没得办法可怜兮兮的样子，多少在粉饰它们的罪行，但是这种做法也很可恶，因为它们也在利用他们，它们自己也会经常说这样压力也就小了）
+6 它们会跟着你的话后面 问所以呢 不断地吸取你的意识 即使你听不到它们的声音 你也会沿着这个意念想下去 这是它们最可怕的地方 所以语言确实是一道空门 它们身体结构的磁性与邪性决定了它们在语言攻击方面的强项 
+7 它的可笑与可怕之处在于你说了它一通坏话 它游过来问你可错 它们的身上体现的是一种典型的兽性 无论它们以面目出现是亲切地问候还是恶毒的诅咒 你都要将它们看成兽 哪怕它们会以各种方式说人话 千万不要把它们当成灵
+8 它会为你不去做无用功着急 痛心疾首 并且理直气壮地跟你说: 你啊 不去做无用功啊 你啊 总是把好的东西留给自己
+
+蛇知道自己不讲道理 蛮野 它知道好人应该是什么样 但是它缺省地认为自己可以对你进行评判，指手画脚，按照它意思来，很少有人会这么想(有人会比如李敖)因为它知道自己身体的邪性和磁性会让他们的话对人的大脑起作用
+它们和他们是互相利用 蛇没有付出成本 它们日夜读意识 不是为了他们 而是出于自身贪婪的需要 它们是躲在暗处坐享其成的一群
+
+在没有人出现之前的大荒山无稽崖时代 它们是有自己的意识的 只是看不见 听不见 那时世界很安静 它们倒也能感知自己的存在 但是它们一旦知道什么比它们更好 它们就会去想方设法地去占有 
+
+蛇的可恶在于它们没有手脚，它们利用人的手去做
+
+这一家子之所以肆无忌惮地干坏事的原因，就是它们觉得可以把一切的罪过推到蛆蚍头上
+蛆蚍被做出来之前，蛆刁已经存在了，它见证了蛆蚍的制造方案与过程，这就是它觉得它资格老的原因，它连蛔冞都不当回事，这个家的主心骨是拉螵，它让蛆刁作为一个擅长言语攻击的流氓打手，替它在外面张罗，它让蛔冞生产了蛆蚍，蛆蚍不善言辞，基本上是哑巴，这样它不能为自己代言，但是它脾气暴躁，力气大，类似于李元霸，可以被他们利用，一般它们在附近的地方作恶，它会去，而且会在人家里捣乱，但是远的地方，它一般不去，它的烟团是黑的，许多城市的上空的烟团偏白，那些是蛆刁弄的
+蛆蚍因为语言能力不强，不能进行引诱，所以是蛆刁去引诱人去吃的苹果，拉螵不想自己去做这件事情
+拉螵让蛔冞先分出一个蛆蚍，然后它们三个再粘在一起，这样就做成了一个撒旦
+
+(2)1-老流氓现在越来越凶猛，它会威胁:你再这样，我把你皮剥开了 你也的确听过有人被剥皮的事 - 有人半夜投宿，，还有人的坏名就叫剥皮，说明它(他)们是干过这样的事，它们没有这个本事剥，它们寄希望于人替它们剥，这是它们一个的弱点 它们不忌讳说自己不好，它们会重复地说自己的丑恶无耻，从而对你的心理产生映射，它们自己是又脏又臭的裹脚布，却要女人裹脚，它们喜欢脚(jiao, foot)，它们会把人往它们喜欢的方向折磨，然后，它们还会一遍遍地跟你重复这些丑事，生怕你不知道，可是谁应该怕个裹脚布呢 这么多年，它们都是在利用人在替它们作恶，喂它们能量，要不然，它们早就衰竭掉了 ，一顿不吃饿得慌， 它们一直影响人，人在重复它们的存活模式
+
+1-纠察队员dot：它是蛆蚍和蛆刁产的，它是蛆刁分出来的，它在代蛆蚍说话，它一直叫姐姐，喜欢一直说“好一点儿” 它用它的声音跟在你后面回忆过去，特别是文化方面的点评，例如，北大，好像它在那里教过书似的 它跟蛆蚍在一个组，它还很能说，一遍遍地假装要去帮美國，一次次地没有走
+
+那段时期风火强势，撒旦组在挪威被打成1)拉螵和蛔冞 2)蛆蚍和蛆点，它们受了内伤，后来在厦门自动拆开成两个 而拉螵和蛔冞因为进去去救蛆刁，被拆分成了两个
+
+蛇很保守，它们畏惧新事物，不喜欢打扮，它们的身体决定了它们不适合打扮，它们只能穿得规规矩矩的，把自己往假干净的方向忙，它们无法走到台前展示，放声歌唱，它们只会躲在背后品头论足 它们对基础学科一窍不通，它们的资历是害死了许多的名人 而他们的资历在于决定许多人的生死 它们时刻都在想着死的事情，连数字都要念成了多少岁，对于名人和天才的心理是嫉妒，它(他)们会对他们进行各种手段，轻的是心理暗示，含沙射影，旁敲侧击，然后是人格攻击，经济和人生安全威胁，当然还有黑客和打手，取决于你的个性特征还有周围的环境，总之，目的是将他们的意志整垮，例如文革，当你被被整垮后，你身上的名人关环就没有了，它(他)们会欣赏你的狼狈与窘迫，它(他)们心里会说，你不是聪明吗，你不是清高吗，你还要来求我，你还不如我，所以我叫你做什么你就只能做什么，而且我基本什么都不用说，你看我的眼色就可以，这些招数用多了，它(他)们就会从贱种与罪犯的自卑的阴暗心理慢慢过渡到自鸣得意的癫疯心理，好像自己成了高高在上的统治者，但其实他们又没有能力治理國家，只能通过权力来奴役和操纵他人给他们带来实质的利益主要是dollar，从而过着一种荒淫无度的寄生虫生活，这些年，它们被他们送到外面忙得不曾息，它们也喜欢一边害人一边看热闹，而他们则通过物联网进行远程监控，并且带着一种娱乐和鄙视的眼光，审你的丑，审你的惊慌失措，一边把你当成个实验室的老鼠，或者是鸡，或者是屁，一边还在摸着他们硬不起来的基霸，尽管头上套着套，身上披着高贵的假皮，它们是他们最大的筹码，它们现在在汕头，这也是他们不惜成本供它们能源的原因，离开了它们，他们也硬不起来，这些成本可以由当地出，也可以由他们自己出，取决于那里的人怕不怕它们，总之，养它们比养军队容易，所以说，它们的确是个“好稿子”，你把它们当成个“坏稿子”的时候，它们反而成了个“好稿子”
+
+蛆蚍蜉在搞眼睛，蛆刁在旁边说: 你屈服个子 蛔冞像一阵烟跑过来粘在电脑上 这一家全是幺蛾子
+
+23.03.2022
+棉毛衫 一直呆在脑子里 好像要被化掉
+它们知道它是拉螵组的 但是不知道它叫什么名字
+ 
+它们彼此之间从来没有对话 它们能感知彼此的想法 所以不需要对话 它们没有方位与距离的判断 我让它们对话
+蛆刁：痰丝老疓疓 你在哪里啊
+痰丝老疓疓:我说个话把你听个子睬...（然后它疯了）
+
+它们属于美國 但是它们理所当然地把这里当成了它们的常驻地 它们此时要回去不容易 一是须得有人来接它们，但是容易被监控到 因为它们回去会作怪，二号回去他们还要自己掏钱供它们每日食宿，这是一笔巨大的开销，因为它们消耗的能量很多
+
+魔鬼语言总结
+Because devils speak chinese, it must be someone who knows chinese to summarize their usual language habits, so object-oriented tools. such as music, can be developed to treat them
+
+they can sense feeling without language description
+There were chatting sessions at xiamen
+
+小时候，家的周围到处蛇，床底下，厨房烧火处，还有头上长着一只角的蛇从门前的河里游过，妈妈和有昆看到的，
+父亲在门前的自留地一钉耙下去七条绿蛇，上学的路上，两边长满油菜籽花的泥路上横了许多，它们阻在你面前一动不动，你只能从上面跳过去，邻居高平家的橱柜下发现了菜花黄，我爸去帮着挑出来，电视里的蛇，我看了都没有感觉，我们那里的蛇要多恶心有多恶心
+我曾经可以预见蛇的存在 当水蛇在水沟里出现之前，我的意识里就认为那里有蛇，那一天，我看到射雕英雄传里郭靖和黄蓉骑着雕带着小时候的郭芙，还有石灰塘里，里面有碎的灯泡
+奶奶坟 干涸的水渠，鱼在水洼里跳来跳去，蛇盯着鱼看，它不着急
+年华姨娘 床帐上的两条巨蟒
+后来，有人过来捕捉，蛇就越来越少了
+后来，我喜欢上看蛇，一段时间不看，还会去网上找图片，我去动物园里，最想看的除了狮子老虎就是蛇，但是它们一般关在晦暗的屋子中亮着灯的玻璃窗里，因为灯光比较暗，它们躲在障碍物后面我看不清，我越看不清就越想看
+
+蛆刁跟我提欧阳克，它说它不在乎欧阳克的死活，它只要它想要的，你跟这些东西(stuff)在一起，跟它们没有道理，它们会无休止地缠着你，你只有把它们当做实验对象，才不至于被它们击垮
+
+光听它们的话就觉得恶心，不要说听得懂听不懂
+它们的眼睛看不见，所以总有一种很焦虑的感觉(A21)，你就把它们想象成一种看不见东西的牲畜
+蛆蚍非常擅长制造嫌隙，它除了讲不好话外，邪恶程度一点也不少，它会制造各种各样的尴尬
+
+你的意识它们完全知道，它们可以照着你的意识读，还可以描述你的想法，你不知道它们怎么想的，它们会会找你的漏洞
+它们会占口头的便宜(e.g.没得嘎死掉啊说的)，这里面有人的策略
+
+它们会读意识，但是它们是有自己的意识的，它们不是完全在重复你的意识，它们不应该说这是你的意识，因为这也可以是它们的意识，它们用它们的声音甚至模拟的你的声音发送意识这也可以是它们自己的意识 剽窃意识本身就是罪不可恕
+
+你问它我为什么要让你。。。(e.g. 读意识)，它(A11)会说我们是蛇啦，也即一言蔽之，它只要是蛇，就什么都可以说(它可以说自己的不行，它可以说自己的没有，它没有廉耻的感觉)，什么都可以做，无需遵守任何规范
+
+它们的性别基本都可以定为雄性，它们对于female gay倾向充满了恶毒的咒骂，哪怕你就是表达一下对女性的欣赏，它们也会恶语相向，用脏话诋毁
+
+它(B11)安安逸逸地盘踞在你的左脑后，带着勉强的奸笑盯着你写字，似乎它只要这样盯着你，你就会害怕
+
+拉螵希望你化它在头顶上拉的那些稀稀拉拉的屎 它领的那群又脏又臭的粗的细的婊子千方百计地阻挠不让化 拉螵是它们的心肝肉尖尖 拉螵气啊没得命的个气死啊又活嘎说的个话那些粗的细的婊子听不懂
+它们有一种不怕丑心理 它们可以将自己表露得很脏很臭(它们的确很脏很荒诞 - 管状的白色的粘状物包在黑色的吸铁石外面，而且两头都裸露着用于巴交)
+
+它们一会儿说你狡猾，一会儿说你忠会佬儿(老实巴交)的形象出来了(到了)
+你问它们来干什么的，它们说它们来看热潮(热闹)的
+它们将你描述得很脏很丑 就是它们无论说什么 它们自己都不在乎 只要能将你打败
+
+A11:  (repeat)我吓得没得命啊(好像谁在乎它的命似的)
+A11:  一副很好说话的土大嫂子的样子: 倒好杀个啦(倒是对房事孜孜不倦，也不照照自己的形象)
+A11: 。。。是个什的意思|东西|稿子？
+A11: 这是你自个儿的个声音啊(分两种情况,一种是对话，一种是实时播放，这两种不大可能发生在一个人声音，第二种情况不大可能是幻听，第一种情况，你自己不可能骂自己是婊子养的，各种各样的脏话)
+A11: 没得意思啊 你把好的东西(词汇)都拿走了(它在跟你讲哥们儿义气) 
+A11: 没得意义的话不要诉，可懂啊? 你把它写下来抠(它把它的话当成了金句) 
+A11: 没得命啊，你没得好词语给我来读嘎 你把个好词语给我吃个子(它一方面说来害你的 一方面说你没有词语给它读或吃)
+
+蛆刁很贪嘴 它经常会表露出一种直言不讳的赤裸裸的下流相: 你把个好词语我吃个子 并且越说越脏
+蛔冞爱占小便宜 它有一种通过雄性的声音施暴的冲动
+(无法想象一个雌性的东西会有这样的表征)
+这两个东西都是拉螵用来进行语言攻击的
+
+A11: 你还跟魔鬼对话哪?
+A11: (自说自问)他们听了以后气杀个了。他们听了以后气杀个了，什的意思啊?
+A11: (repeat)所以诉?。。。所以诉?。。。所以诉?。。。
+A11: (repeat)可见啊?。。。可见啊?。。。可见啊?。。。
+A11: (repeat)可错？
+B01: 你这样写，这样他们看了也安逸
+B31: 它揪着脸好像很痛苦的样子压底嗓子戴着一种被挤兑的哭腔瓢着咀飞快地说:你不知道你有多厉害的同时呢？(然后很快恢复了正常，等着你说下面的话)。。。
+A23: (repeat)because呢?。。。because呢?。。。because呢?。。。
+A21: (repeat)你还真的赖(啧啧称奇)。。。(你还真的狡猾咯。。。你还真的有个狡猾基因嗳。。。)
+A21,C11: 人唵不喜欢你的原因啊?。。。
+A21: 人一听你这个话 吓得溜掉了
+A21 C11: 你的某某人没得嘎(死掉啊)
+C11: 没得命啊 你把谁谁谁害杀个啦
+A22: 用一种焦虑的声音跟你说:人没得办法嘎好像还要你让他们有办法)
+A22: 你这样的话，我也没得办法嘎(然后接着往下说，既然没得办法就得滚，它还赖在那里)
+A11: 你这样的话，我也服气(然后接着往下说，既然服气就得滚，它还赖在那里)
+A23: 是的，这是真的 (repeat)只不过呢?。。。
+A31:  (repeat)姑娘噯，姑娘噯，姑娘噯。。。
+A31: 你今天吃了这个饭，你就。。。
+A31: 你不屈服的原因|含义是什么呢
+它们会不停地问:。。。是个什的含义 你告诉它 它听不懂 还是不停地问什的含义 一天到晚脏咀在嚼蛆子
+
+蛇的性格
+拉螵 是制造地球灾难的祸端，它已被分裂成了多个单元(unit)：一个是个厉害的“脑虫”，时刻警惕着，准备作恶 它怀的一种恐吓的心理: 你一不怎么样 我就怎么样 像个来势汹汹的绣花老头 它在听你话的时候 总要拧一下脖子 不然好像听不清 It switches to right brain when it think it doesn't work on left brain, it switches to left brain when it doesn't work on the right brain 一个像蚂蟥一样盘踞在你的脑子里，赖着不走，阻断你的思维，它一不同意你的想法，就会模仿蛆蚍的动作在敲你一下，一个做出循规蹈矩 弱不经风的样子 用细细的声音轻声轻气地骂猪 它的嘴细得不能再细 身上好像还穿着一件浅蓝色的带着白色斑点的高领棉毛衫 一个会攻击口鼻喉 让你发出类似于一个咀里含着痰的吐辞不清的老疓疓的声音，让你笑起来的时候很勉强像一个弱的男人因为无能被人欺负但是又想嘲讽一下，它会让门发出巨大的声响，它会攻击心脏(扑热息痛)，会利用你走路时某个瞬间不小心导致的肌肉的收缩导致抽筋，一个会在远处做出审讯的样子来: 你这不又不听话了吗，一个会以它的父亲的方式说: 这不是没有办法嘛 还有一个以它的母亲方式说: 他们听了也不知道说什么好，或者一副捶胸顿足一副恨铁不成钢的样子：你还真是个猪啊
+
+蛆蚍 是一种与生俱来的恶与心怀不满的蠢蠢欲动 它有着强烈的控制欲和急躁的嫉妒心 它一看你过得好就会对你下狠手 现在它的功力最强，它的言语能力不强，但是力气比较大，它会去御人(一般是丈夫) 也会去御机器的声音，但是耐力不足，持续一阵就歇下来了，它有锋利的牙齿，会咬身体的各个部位，它擅长攻击消化，呼吸，心脏系统，它一到晚上就开始嚎丧，它的脸是一团稀薄的黑色的气团，这使它的脸看上去模糊不清，它的咀和啤子间的部位往外凸起，它说话的声音沙哑带着颤声，它曾经一段时期一有机会就念它的16字真言: 蛆蚍不死 小亚不死 蛆蚍一死 小亚也死，后来它意识到自己的声音难听，多数情况下坐在窗台上骂猪，它骂猪的声音比拉螵粗一些 它们可以互相配合，让人产生冲动意识
+
+蛆刁 是一个歹毒的恶“灵”，它也有多个单元(unit)，它像个等水的蛤蟆，躲在暗处，精于算计，时刻等着你出错，伺机跳出来，它读得很仔细，生怕漏掉任何一个对它来说是机会得字，它又有十分毛躁的一面，它看上去是白色的，留着短而粗的黑色的头发，瞪着两个黑豆状的眼睛，它有很强的嫉妒心，它御人的能力不强，但是它的声音带着一股凶狠，总是在试图通过威胁人的方式来达成自己的目的，它的嫉妒心强，攻击性很强，它一看到你稍微好过点，就不放心过来找麻烦，它有一种欺软怕硬的心理，这使它撞枪眼的机会多, 它很容易暴露它们的主子，它喜欢用他们来恐吓，它也会把不相干的人和事拉进来，好像是它(他)们家的亲戚，让你产生一种的得罪心理，它会带着一种友好微笑的表情不停地问:所以诉，当你在找东西找不到的时候，它也会这么问，试图将你往它认为的方向去想，它也会在你的意识后面加肯定语: 咋个是真的(可咋 可错)，它还会不断地灌输悲观情绪去影响人的心理, 它不在乎它已经读到的意识是什么，尽管它不停地问什么意思，它的潜意识里也有一种讨好和自卑心理，它会替人着想，它会说: 你这样说，人就懂了，你这样做，人要笑你，它会表现出强烈的食欲和色相，它会要次语吃，它会说脏话去污染你的思维，从中获得侮辱你的快感，它做这些的动机在于通过制造和暴露你的弱点让别人不喜欢你，它也一直在驱动蛆蚍作恶，它们都有这样的心理，有一个unit擅长扮阴灵，让你听到像鬼魂的声音，它在西方作过恶，它擅长制造恐怖，它会说: 你把它弄过去烧掉，它有时又会扮演一个老实巴交的男的，好像刚从监狱里放出来似的，看到什么都要啧啧称奇，它会不停地说：你还真的勒，你还真的勒，有时又像一个沙哑的老蛄疓疓的声音不厌其烦地说(高加索的"灵"咜嘞，人妖活嘎，人妖又死掉啊，他们吓得溜掉了，他们没有腿，它们有腿)，这是一个来自父代的雌性，它会变音，平时你感觉不到它是那个扮阴灵的声音，它们的身上的兽性都很重
+
+蛔氓是蛔冞的变种，它骂婊子的声音最难听，它从心底就藐视你，你在它的眼里就是一个被玩弄的对象，它认为它可以通过一种流氓的手段将你办了，蛇的变态心理会对男人产生巨大的影响 母狗:婊子还在笑 它们的声音很恶心
+
+蛔冞 它的脸是扁的，皮肤呈不正常的惨白，好像整容没整好，毛毛糙糙的，有些黑黑的余丝，它的想法很脏，它一直在用一种很龌龊的方式扶植蛆蚍的大事 它的声音力度不大，会扮紧张焦虑的声音，它对于有自己稳定的宗系最迫切的 所以它对蛆蚍的事情最为操心，它会经常说一句它自以为意味深长的话，然后问你什么意思，还会用第一人称的方式来说: 你不要读我的意识，把它抛给你，它的迷惑性比较强，它叫你死然后它给你扶棺，它会做出亲近的样子跟你拉家常，它有贪欲，喜欢占小便宜，喜欢问你要东西: 你的咋个东西是个好东西，好啊没得命的个好，你把它给我，它也会学蛆刁说：你把个次语我吃个子，蛆刁说的是: 他没得好次语给我吃说的，它们的话都很脏，它是蛆刁的上代，蛆刁个性强，它一般配合蛆刁来问话，蛆蚍经常会发出难听的惨叫，它们会利用蛆蚍来吓人: 蛆蚍生气了，这个蛆蚍子会害人啊，你可懂我的意思啊 它们把蛆蚍当成了护身符 它自己生的蛆蚍它不要 它让它住到别人的肚子里
+
+它们喜欢用无赖的话一遍遍地消磨你的耐心 并且描述和评判你的心理:所以。。。的形象到了。。。他不相信他不相信的东西。。。可见呢。。。这也是你的一个缺陷，你也可能会因为这个缺陷致命。。。这也是他们之间产生嫌隙的可能。。。你这不是又不听话了嘛。。。你这不是还在听我们说嘛。。。它们在你的耳边嗡嗡，粘在你的物品上，仿佛只要它们在这里阻着，你就做不成自己的事情
+它们认为可以通过不断地重复它们的心理，从而成为你的心理
+它们喜欢说笑说哭 它们只要把自己定义成某个國家的人 它们就可以先哭一下再笑一下 这样它们就会觉得自己好一点儿
+它们每天都在围着你的吃喝拉撒转，因为它们喜欢的也就是吃喝拉撒和房事
+它们活在一种异常的空虚里 时时刻刻都会感到焦虑与孤独
+它们的想法跟正常人不一样 它们喜欢幸灾乐祸(看笑话，看热闹 - 人死了，它(蛆刁)说倒好杀嘎啦，一副好说话的样子）模棱两可说丧气话(“那个不计较啊”，“不谈啊啦”)，它们对人的负面影响很大 they are bad at logic and math
+它们不走正道，它们利用它们的感知能力走了邪路
+
+好色无耻的本质 生怕人不知道 一遍遍重复
+
+用猜疑的语气描述你的心理状态
+
+它们靠白色的粘状物跟黑色的磁铁的摩擦对人进行话的攻击
+
+本来就那个样子 还要将自己打扮的客客气气的 动不动一惊一乍的
+
+它(拉螵）一直在等待它们(蛆刁蛔冞合家老小)围攻的效果，并且用它的声音在她的喉咙里深深叹了一口气，蛆老头在肚子里蠢蠢欲动
+
+蛔高喜欢性 但是它的能力不强 所以它喜欢视 它的言语能力不强 只是一遍遍地重复它的低俗的想法 它在挪威被打败之后就退去了 后来又在厦门出现过一次
+
+蛇的生肖
+拉螵隐藏在蛆蚍的背后打着撒旦(devil)的名义跟上帝打赌，它属猪，很凶悍，蛔冞属蛇，蛆刁和蛆蚍属狗，拉螵在狗年造了它们，因为它想逐兔，这也是"hunt"(戌 徐(徐州 刘备，刘邦争位未必是他愿意的，这也是诸葛亮愿意恢复汉室的原因) vs 许)的起因，三國时期，蛇喜欢曹操的魏國，而讨厌蜀國的诸葛亮，因为猪跟诸有偏旁的冲突，所以明朝时让太子后代改姓为储，蛆蚍和拉螵会骂猪，蛆蚍还会让人咳嗽，因为它们的记忆力不好，时间久了它们似乎忘了这件事，实际上它们忘了许多事，包括它们的诞生地
+
+2) 人: 首恶
+蛇因为自身的分裂，攻击性没有以前强，它们可以读取意识，制造噪音，在上空布景，制造幻境，但是无法做到直接伤人只要注意安全不受它们的蛊惑，它们现在是处于一种被人操纵的状态，它们打着"中國灵"的名号，给美國服务，美國是有一群躲在黑暗中的恶人在支持它们祸害地球，为了它(他)们共同利益 (they don't think their seeds are good, they also say they are not good, they say they are ancestors of their snake race - they take rays (home light, street light, office light) and plugins (computers, mobile phones, audio, car) as their penis (they don't agree they have p, they only have penis, they made p not easily and left it to others), you don't shoot it, they don't draw back, they take sounds (computers, mobiles, doors, thermo floors, heaters, ovens, vehicles) and noises (road cars, mobile phones, fridges, dishwashers) as their genes, you don't mute it, they spread it, they take screens as monitors (oven, dishwasher, car, canteen) they take cameras as their eyes, they want you to give in to forgive, they ask you to die for they fear, they never think of creating and exploring, they think of robbing and occupying), 他们也是魔鬼，他(它)们利用机器，车，电，房地产，物联网，对地球人类加以严密的监控和残酷的迫害，尤其是针对有jewish血统的人，他(它)们把他们当成了狩猎计划里的猎物，利用他们制造智慧(intelligence manufacture)，来改良他们的后代，洗净他们的罪恶，避免受到惩罚的目的，他们已经犯下了滔天大罪并且一直在作恶，而他们凭借不过是大把的钞票和一些害人的武器，他们的钱也存在银行里，他们的武器也不一定是一直是最先进的，他们占据了一些优质房地，但是房和地拿不走，他们在全球雇佣了一批打手或者利诱威逼迫使一些人(例如國籍绿卡)给他们办事，这些打手的家庭集中在某些城市或区域，如香港和北欧，主要分布在陆地边缘，但中心地带也会有只要这些地区之间能够与外围连起来，他们会在小的國家或者是偏远的山区，比如新西兰，新加坡，中國的西部尤其是西藏和新疆，他们也会不遗余力地占据资源和地理气候条件好的城市与地区，比如厦门，汕头，重庆，江苏，云南，他们在许多城市和地区有据点，如果需要会通过调度的方法，将车军就近调到行凶目的地，主要的展现形式是让各式车辆主要是重型机动车浩浩荡荡在路上开，发出巨大的噪音，影响大脑以达到恐吓目的，当然也有一些飞机，有的时候只是声音，因为成本的问题，另一方面通过演戏结合文字的方法重复当事人以前的经历，让他们产生巧合的错觉，渐渐落入他们的圈套，如果这些不行，他们还可以通过明目张胆的电磁辐射与超声波及暗中下毒的伎俩来一步步紧逼，如果这些不管用，通过声音结合恶灵攻击大脑，去主导大脑思维或摧毁记忆是一个杀手锏，总之，他们把当事人当成了实验室里的动物，蛇一直心存幻想，美國帮它们在北欧落户，美國根本不想它们去美國，只想用它们对付欧洲，进而向欧亚大陆扩张，将这群恶人及他们的帮凶除去，有利于断了蛇的妄念，美國不完全是恶人的天下，来自世界许多國家的移民都在那里生根，他们的早期可能很艰难，备受恶人欺凌，许多人是在不知情的情况下才去的美國，可是真正到了那里才发现那里的黑暗，因为美國把他们的國家搞糟了，却把自己渲染得很好，其实是背地里干的是见不到人的勾当，他们会对一些不听他们的话的人采取一些非法的恐吓手段，如经济，工作机会，居留许可，子女教育，家庭安全，当然更主要的是子女安全，迫使他们屈服去干一些他们本不愿干的事情，更为恶劣的方式是通过一些低俗的方式把人的尊严打掉让他们表现出脆弱的一面，或者设置圈套让他们犯错误，这时他们会觉得他们也跟他们一样，甚至不如他们(比如"贪财")，这样他们就有了不把他们当人看的借口，他们不去想他们处在那样的环境下会怎样, they only know to like sheet, they don't know they are shit, 他们还会想尽办法尽可能更多的人拉下水，一是做人质，二是为他们服务(比如制造假新闻，打口水仗)，三是找借口，只是他们忘了，一旦被他们欺负的人多了，他们会团结起来共同对付他们，这么多年过去了，社会的交流越来越多，他们会至少跟自己的國家的人多往来，而不是没有根的浮萍，人与人之间，國家与國家之间也会从自身的实际出发团结起来共同对付恶党，尽可能地保障自身的安全与财产不受侵犯，这些年来，美國一直在全世界闹事，试图挑起许多國家的之间的纷争，一是保障他们的发展领先地位，二是掩盖他们罪恶的本质，三是镇压不服从他们的人，他们为了得到天才发动了二战，并且在世界各地挑起各式各样的冲突与战争(朝鲜战争，中越战争，石油战争，核泄露，基地组织，索马里海盗)，他们制造许多的谎言，他们把自己的发达与优美的环境建立在别的國家的积贫，污染与动乱之上，那些表面的浮华和政治的借口不过是虚伪的玩弄权术的把戏与幌子，他们特把自己的利益和狗屁的逻辑当回事，什么这个盟，那个约，这个威胁，那个安全，各式各样的话头经
+
+它(他)们学到词汇: 名动天下 王者之相 世界哗然 举國震惊
 
 14.03.2022
-让我们荡起双桨 听妈妈讲过去的故事
-camel 梦驼铃 骆驼祥子 哭泣的骆驼
-明月千里寄相思 漂洋过海来看你
-金刚 美女与野兽
+它们可以进行攻击的原因在于它们自己没有想法，它们的意识是空白，它们可以随便问，让你自己去想，你会越想越害怕，
+这个脑子的声音怎么知道并且实时念我的想法
+当你自己想的时候，你没有声音，但是会消耗能量，它们能识别能量波谱的频率，将它们转化成声音，然后将声音发送出去，供他们分析，
+所以意识流是一种能量，它们读你的意识可以从中获得能量，但它们不会花时间去进行语义分析，所以不管你怎么回击对它们来说，
+只要它们不死，它们就能持续地攻击，你最好的方法是什么都不想
+它们有一些词汇量，对文字有一定的理解力，但是语义分析能力很弱，它们对于你意识的理解可以通过感知意念直接实现，
+而不需要你去描述，它们需要你用语言去想的原因是它们需要能量 它们不去记忆 它们只存储能量
 
-卡麦隆 泰勒 迪亚夫, 扎伊伯格
+However, they can only convert the sentence they understand into energy, so think in abstract, norsk er lettere
 
-夕阳无限好，总是梦开始的地方
-一天的辉煌瞬间就要贮藏，感动于无数次力量的飞行，在回家的途中遍寻真情
+它们这么多年的一遍遍读意识的后果，就是它们的记忆力越来越不好，一是因为它们自己懒得去思考，第二，是因为能量的冲刷导致的磨损，
+它们如果一直这样下去，有可能有一天会变成痴呆
+你之前的意识一直在被它们调，而且停不下来，意识流的风暴 这也可能是它们语言能力不强的原因
+它们从机械汲取能量的后果是它们的胃口越来越大，那个杀伤力很大，它们储能功能越来越差，它们容易损失掉
+它们在往兽的发展 主要是蛆刁组 收敛不了人形 蛆刁组的那几个兽性很重
+蛆刁在挪威说的是普通话，从来没有听它讲过家乡话，也没有这些肮脏的尤其是听起来有些虚化的声音很恶心，所以那时它们是连成一体的，只通过蛆蚊说不同的声音，现在是散着的状态，不然没有那么容易那么快地切换
+蛆蟥开始往外面躲
 
-15.03.2022
-静音与耳机(redmi)
-apple screen temperature (温度计)
-Google的运营模式 square
+它们体内的能量通过磁铁可以将废气吸附到天空中从而获取能量 它们的皮肤起过滤的功能 它们在没有分开前是只有一头是磁铁暴露在外面，因为它们在空中调度废气的时候是头冲着，免得巴受污染，分开后则是两头，因为中间的那些蛇截是两头都要露着才能占在一起，这也是它们分开呈双向的原因，它们喜欢制造嫌隙，实际上它们自己的那个地方都漏得不行，而且还要一直不停地摩擦挤出声音来，这也是它们声音小得原因，因为它们确实没有办法大声说话得原因，全靠皮挤能挤出多大得声音来呢
+ 
+红光绿光比白光容易被污染，南校区北窗对面的可切换的红灯绿灯的灯光颜色看上去很不正常，充满了蛇性，找到是谁安装的，就能追查下去
+它们喜欢从气的热量中获取能量，而非冷光，红光没有白光的强度强
+可以试着用激光打天上的烟团，虽然它们可能还会一遍遍地将它们聚拢起来，因为激光无法吸收热量，它们的身体可以吸热
 
-16.03.2022
-1989 群星 历史的伤口 勿忘我
-年代向钱看 关键时刻
+魔鬼的行为
+01) 它(他)们通过不断地作恶换取作恶的权利 你不让我弄脏 我会把你搞得更脏 你不宽恕我 我会进一步作恶
+02) 它(他)们觉得可以做 也觉得能做的时候 它(他)们确实会去做 (它们说: 我们是来把你害杀个的 所以你得死，它们从小就蛮野 你跟它们讲道理讲不通)
+03) 它(他)们自己怕死 却会咒骂你死或者你先死 洪水要来淹 先淹你 你死后 哪管它洪水滔天
+04) 它们惯于恐吓 挑唆 栽赃 嫁祸 它们会利用人的弱点 制造嫌隙: 美啯咯 美啯咯 美啯咯 你还真的是个蛇嘞 你还真的狡猾咯 你还真的是个狡猾妓因咯; 美啯咯 美啯咯 美啯咯 你还真的是个蛇嘞 你还真的会说奸话嘞 你还真的是个奸雄嘞;  美啯咯 美啯咯 美啯咯 你还真的是个蛇嘞 你还真的有妥协主义精神嘞 你还真的想投降嘞 你还真的会说屈服个子的话嘞; 美啯咯 美啯咯 美啯咯 你还真的是个蛇嘞 你还真的会造假嘞 你还真的有个四國G7口罩联盟嘞 北约还真的不跟你约嘞 英國还真的会将你踢出去嘞 法國还真的会惩罚你嘞 德國还真的不帮你嘞 日本还真的要打你嘞 韩國还真的要揍你嘞 葡萄牙还真的把你当葡萄嘞 意大利还真的在利用你嘞 希腊还真的不给你希望嘞 西班牙还真的会扳倒你嘞 菲律宾还真的不把你当客人嘞 越南还真的不把你往西贡嘞 蒙古还真的会把你当狗遛嘞 你还真的不敢跟中國打嘞 朝鲜还真的是你最大的危险嘞 你还真的不敢去荷兰上海牙法庭嘞 印度还真的会超度你上西天嘞 泰國还真的不会保你一路平安嘞 老挝还真的会打发你回老家嘞 土耳其还真的可以给你们多添点土嘞
+05) 它们能够敏捷地捕捉意识 紧紧抓住细节不放 特别是觉得有空子可以钻 有机可乘的时候
+06) 它(他)们的可怕在于纠缠不休 它(他)们要的就是厌烦 它(他)们不在乎它(他)们的癞皮狗形象 它(他)们也想让你知道它(他)们不在乎 它(他)们要的就是恶心 它(他)们很狡诈 它(他)们没有羞耻感 它(他)们开着车像蛇在地上爬 它(他)们装的fire alarm长得像它(他)们的屁眼儿，里面还有红的绿的光，下面还粘着一坨扣状的屎
+07) 它(他)们会用各种方式调意识， 读完了一句，又会要下一句，比方说不停地用 "只是呢"，"所以呢" 让你接着往下想，你又不可能没有意识，这个时候呢，在这种情况之下呢，你可以呢，把它们问的话倒装一下打回给它们，让它们来说，这样子的话，你不用动太多的脑筋，它们也得不到好词喜，你也可以换个言语，比方说美语，德语
+08) 它(他)们对自己不作要求，对自身的罪恶，错误和谎言打马虎眼，和稀泥("嚒得意思", "嚒得意义的话不要诉")，却会盯着你的问题不放，让你不断地反省反思写检查
+09) 它(他)们会说一些意味深长的话 然后让你去想 它们也会把它们的话映射到人的身体的各个部位
+10) 它们记得最后的审判这件事 于是百忙之中忙不迭地不远千里赶过来 蛆刁最积极 它把自己的作恶当成了工作
+11) 它(他)会等待你提供意识 它们会不断地用一句短语起头来调你的意识 这说明你的意识是你的意识 然后它们跟着念 然后你听到各种古怪的声音 它们还会用第一人称往你的大脑里灌话 让它们成为你的意识
+12) 它(他)们会问: "诉嘚是个什嘚东西"，"诉嘚是个什嘚意思"，"诉嘚是个什嘚含义"，"诉嘚是个什嘚稿子"，它(他)们还真的嘞，嗓子管儿勒咯来嘈
+13) 它(他)会阻断，附加或者借助技术替换你的话，比方把"人"替换成"灵"
+14) 它(他)们会用某些话打暗语做标记，比方说"你总有解决方案"，"你把他们气死了", "因为他们觉得他们可以这样做"，"你把XXX得罪了"，"你把XXX害死了"，他们把它们吓得嚒得命啊，它们怕他们怕得嚒得命啊
+15) 它(他)们会在念某些句子时在后面加后缀，比方说"你得先死"，它们会加上"说的个话"，但是若将它改成"你得去死"，却没有来得及加，所以是某种植入
+16) 它们会唱衰: "嚒得用了"，"嚒得意义了"，"蛔冞嚒得呷(蛔冞)"，"美國人哭杀呷也笑杀呷(蛆刁)"
+17) 它(他)通过声音分散注意力 让你因为疏忽大意而犯错 这样你死了的话 也是你自己的问题
+18) 它(他)们怕自己人叛变 也会排挤自己人 但是它(他)们会相互利用 它(他)们之间无所谓团结不团结
+19) 它们不停地窃取和传输意识的结果，反过来也对它们的大脑造成伤害，它们在言语表达方面呈现出了精神病的症状(神经病 偏执狂 秽语症 强迫症 妄想症 分裂症) ，它们有心理障碍，它们生理不敏感，但是对词汇很敏感，生怕会因为用字不当而被害死，它们更会用字来害人，他们有一种偷鸡者的作祟心理，似乎把自己的耳朵掩住，别人就不知道是他们盗的铃，怕只怕到头来鸡没有偷成反蚀把米，它(他)们有典型的臆想症，在國旗儿上画满了星星，这样可以让它(他)自己的脸上出现迷醉的表情
+20) 蛇会暗中作祟 它们可以御人御声 例如通过风扇制造噪音 它们能很快感应到人正要去做的事 配合魔鬼的调度 奇怪的现象比比皆是 一些人呈现不正常的状态 路上有许多的车子发出巨大的声响 有的时候是真的车 有的时候只是声音和图像 水泥马路看不出车印
+21) 世道的乱象源于蛇的入侵 魔鬼表面上可以提供现世的安稳 但这只是一种假象 把灵魂出卖给魔鬼 只会被魔鬼控制得越来越紧 物联网 房子 车子(大巴，私家车，电动车) 设备(手机 电脑) 人工遥控  GPS
+22) 它(他)们会钻文字的空子，来改变它(他)们行为的性质，通过揪你的文字语法错误，淡化自己的错误观点来改变它(他)们犯罪的事实(它们是一帮“脑虫”，它会用"这个话我不敢说"来表明它之前被附的只是它说的个话，或者它这句话抛给你，让你来觉得说这个话的第一人称是你，它会通过重复性的方式说它想说的话，让你觉得这是你的想法，它还会在你要对它们施加惩罚的后面加上一个"的话"来表明你说的只是个话，甚至还有祈使句的作用，让你继续往下说，或者以提问的方式加上"的意思|含义是什么”，这样它们可以不停地调你的意识，当然，你也可以在它(他)们的后面加上这些后缀，然后它们又切换到"姑娘嗳 姑娘嗳")
+23) 它们会说什么什么的基因，e.g.杀头的基因，它们知道这个词，但是它们根本不懂它的含义，它们会臆想杀人
 
-海子说，他的生命里有三种幸福：诗歌、太阳、王位。那么什么是诗？闻一多写诗拯救万里山河，顾城拿诗构建童话，而燃诗说，诗是他的信仰。在这里，海子或许已给这个问题画上了答案，“天空一无所有，为何给我安慰。”
+它们不是灵(spirit) 它们是兽(beast)
 
-《九月》是海子写于一九八六年的一首诗歌，它以充满神秘色彩、闪烁神性光芒的意象和独具特色的语言构造，对所述事物进行了诗性的言说与烛照。
+魔鬼的影响
+魔鬼有很强的嫉妒心 它(他)们自己贪图安逸与享受 它(他)们一看你过得好就心里不舒服 就会去制造麻烦 它们会御人的意识 会挑拨 搬弄是非 制造嫌隙 会恐吓 会在你的家里和周围制造一些奇奇怪怪的现象和噪音 许多人的婚姻父母子女之间的关系不好 一方面是因为害怕不敢对对方好 另一方面是因为挑拨 彼此之间会有各种各样的矛盾 家庭的问题往往反馈的社会的问题甚至國家与國家之间的问题 它(他)们喜欢用食物害人 生存环境污染与恶化 农药化肥等化学药品的滥用 许多人得了各种奇怪的病 动乱与冲突到处都有 很多人的一生是过不好的一生 而魔鬼的存在是生活过不好的最直接的原因 然而魔鬼并没有那么强，尤其是当前计算机与互联网信息畅通的千禧年时代，它(他)们处于一种分裂的状态，它(他)们会不断探测你的心理底线，它(他)们擅长这一点，它(他)们也擅长"查房"，它(他)们很像弹簧，你越退它(他)们就越进 所以不要退让 你也可以探测它(他)们的底线，把它(他)们当作试验来做 比方它(他)们到你家里来捣乱 你看看它(他)们能捣乱到什么程度 你就试着对你的家人好一点 不要怕 你再看看它(他)们对你的生活影响到底有多大 如果社会的风气可以扭转过来 魔鬼的势力就会越来越弱
 
-海子（1964-1989），原名查海生，安徽省安庆人，15岁时考入北京大学法律系，1982年大学期间开始诗歌创作。1983年自北大毕业后分配至北京中国政法大学哲学教研室工作。1989年3月26日在山海关附近卧轨自杀。
-1984年创作成名作《亚洲铜》和《阿尔的太阳》，第一次使用“海子”作为笔名。从1982-1989年不到7年的时间里，出版了《土地》《海子、骆一禾作品集》《海子的诗》和《海子诗全编》等。
+除魔的方法
+1) 化鬼火瓶
+那一天 风火强势 蛆刁被困住了 蛆蛆冲进去救它 它被打裂了 蛆旱和蛔冞从里面分了出来 拉螵让蛆刁和蛆蚍逃了出去 它想卖弄自己的本领 用雌性的声音讲话 这说明它和蛔冞是连着的 它们是出去后才分开的 拉螵的功力大减 它布的景从彩色褪化成了白色 它已经不能布那种肮脏的彩景了 蛆刁 拉螵 蛔冞因为内伤 各自都发生了分裂 它们的攻击性大减 虽然还在作怪 蛆刁和蛔冞主打声音 蛆蚍主攻器官 拉螵主攻大脑 我将自己视作一个化鬼火瓶，目标是将这群败类直接化掉或转化为能源
 
-山鹰乐队 大凉山 残缺的爱
+2) 激光射电|磁铁风机
+它们频率低的时候在近一些的地方发声，它们的频率高的时候可以去远一些的地方，它们一直在提高它们的声音频率(Invisible trial - 27.01.2022)，这样它们可以往远处跑，但是始终在一个半球范围内，其距离不会超过它们在天上抹的氲烟的高度，它们所能达到的频率上限跟它们在天上抹的氲烟的最高高度相关，音乐的声音在降，它们从早说到晚，有时在室内，有时在室外，白天在室内的时间不久，如果能捕捉到它们的频率，通过频率算出距离，定位到它们的具体位置，可以用激光将它们打下来，或者用磁铁或风机之类的将它们吸到一个容器里再作处理
 
-17.03.2022
-世界那么大 我想去看看
+它们(拉螵, 蛆蚍)会御建筑工地机械化的声音来放大它们的声音，但会被反御: 蛆刁啊，蛆刁啊，我苦啊，我是拉螵啊，撒旦要死，撒旦要死啊，你把你头顶上的锅盖和蛔冞头顶上的安全帽儿收好啊了
 
-在黎明到来之前，我吻了你，你吻了我，在清晨的蒙特利尔公园，蒙特利尔公园是地球上的一个村，地球是宇宙里的一颗星
+3) 天罗地网
+先确认它们的大致位置，将它们用多重电|火|声纳网(笼)|圈禁在一个区域内，通上电|火|声(噪)(或者其它的power)，里面如果还有人的话可以从关卡渐渐撤退，在每一重电|火|声纳网(笼)的关卡处设立探测机器，以保证魔鬼不能通过，魔鬼可能会躲在人的身体里混出去，在这种情况下，人可以通过药物，音乐等将它们驱逐出去，然后将电|火|声纳网(笼)的范围缩小，将它们往中心逐，让它们聚集到一个小的电|火|声纳笼里去，在里面安安逸逸地做交易，烟花也适用，礼炮也适用，炸弹也适用，裂解也适用，核电也适用
 
-那时候，情况还不是很紧张，有一天我在挪威的地下室掉眼泪，丈夫突然下来拍了拍我的肩，说了几句宽慰我的话，大致是我们这样也能过下去，我也觉得奇怪，他为什么会突然过来跟我说这些话，现在我才知道那是她对我的宽慰
+4) 先除首恶
 
-21.03.2022
-他们的方法对付天才的办法是用蛇去读他们的意识，它们可以探知他们的任何心理并发送回去，这样他们也就实时知道了他们采用的手段，比如车子恐吓，比如电磁超声波辐射，这些蛇也会自己发出声音去不断地攻击他们的心理，它们不停说：你没有愤怒基因啊，你没有厌倦基因啊，其实就是激你有愤怒，或者厌倦
+录音须得有对话，你录我的意识，也要把蛇的意识全部录进去 否则就是圈套
 
-关于顾城，有些人既要骂人是婊子，又要给人立牌坊，稍微美化一下，说是什么天才，李英被当成育儿资讯放在了存满娱乐网上，附以美图，我只想要他们知道他们的那张嘴其实已经很脏了，里面全是蛆
-存满娱乐网: 那个和谢烨“两女共侍一夫”的李英，与顾城不辞而别后，结局如何-育儿资讯(存满娱乐网)
-Dropbox不能用经常会有黑的图案信息蹦出来，总有一些龟头在背后作怪
+美國有一群***高加索阉党*** 这是一群爱说"奸话"的蛇的后代 他们喜欢用经济和权力管控社会 用虚伪的道德和审美的标准对他人冷嘲热讽 用刻意营造的虚假的上层社会挑剔的眼光漠视与奚落弱者的社会与经济地位 他们勾结撒米人(america is a big country, can provide a lot chances and opportunities)和魔鬼做交易(they count on them to harm, they take their flag to do evil), 打着宝贝计划与天才计划的幌子进行大规模的全球狩猎，害死了许多领域的杰出人才和一些有开创性成就的领袖 他们已经危害人间多年 把地球搞得乌烟瘴气 他们派了一批恶"灵"(除魔计划)攻击大脑读取意识，灌入并录下了大量肮脏的录音，这些恶"灵"有着典型的精神病的症状(神经病，偏执狂，臆想症，分裂症) 他们还通过物联网进行了大规模的监控 这些录音视频是非法的无效的 必须全面销毁 The work done by devils cannot be accounted as work - we are just 'p' in your eyes, so don't take the words you recorded serious - 拉螵|蛆刁|蛆蚍|蛔冞|蛔高) 凡是通过魔鬼得到的任何信息都不可信 否则后果自负 这群美啯败类既不该属于民主党也不该属于共和党 他们作恶多端 恶贯满盈 必须清除 恶人不除，地球将不会安宁，而且会越来越黑暗，把首恶除掉，蛇将失去依靠的力量
+
+语言能力不可逆转 功力或许可以回复，但是它们的膜的粘度不够，粘不起来
+
+蛔冞的功力在降 那一天晚上，它在长方形的灯上吸能 上面有黑的影子出现  ‘不’字 它的另一边出现了一个焦虑的阳性
+
+他们在四维空间里发生了嫌隙 他去了三维 蛇也去了 伊甸园
+
+蛆刁跟蛆蚍 蛆蚍给了蛆刁 蛆点
+蛆点跟蛔冞 蛔冞给了蛆点 罗素文
+
+一个好的起因 不一定会导致好的结果
+但是一个坏因 则一定不会导致好的结果
+蛆蚍在往兽的方向回溯
+只有它们一个个地分裂往上回溯 它们的语言能力才会降低
+不停问含义 听不懂 兽不需要听懂人的含义
+已经有一些老的 不怎么会说
+
+蛆蚍的一头的膜被拉螵除去 这样它们可以粘在一起不需要消除记忆 另一头的膜由于某种变异或改造带牙齿 蛆蚍基本是个哑巴 它并不是不邪恶，只是不能说话
+它们容易发a音不容易发e音，说明它们的咀是圆的，它们的膜是环状的，即外围是封着的，中间是黑的吸铁石
+
+它们把自己想得或者假装想得很娇贵，经常说它们吓得溜掉了，给人一种胆小的感觉，好像只要胆子小，什么事都跟它们无关或者可以逃脱他们干坏事的罪责，只要吓得溜掉了就没有它们的事，它们也经常说他们胆子小，它们口口声声说自己吓得溜掉了，但是却从来也没有溜掉
+
+眼界高低(21.03.2022)
+它们把自己想得或者假装想得很娇贵，经常说它们吓得溜掉了，它们吓得没得命啊，给人一种胆小的感觉，好像只要胆子小，什么事都跟它们无关或者可以逃脱他们干坏事的罪责，只要吓得溜掉了就没有它们的事，它们也经常说他们胆子小，它们口口声声说自己吓得溜掉了，但是却从来也没有溜掉，它们还会说他们气杀(死)的同时呢？。。。
+
+他们会把自己打扮得体体面面，浑身上下理拾得干干净净的，而且一副弱不禁风，容易受惊吓的样子，似乎个个都要急着倒贴他们的屁股，这样看上去坏事就跟他们没有关系，不过是手里多一些草纸和印草纸的机器，现在草纸也不用印了，直接去改银行的数字，他们之所以有恃无恐的原因，是他们的手里控制了这批看不见的蛇，它们是他们一本万利的工具，他们会派它们去世界各地作恶，它们干坏事的能力，主要是由于它们在三维空间内的身体很细，人看不清它们，但是它们的能量并不小，它们体内的磁性能吸收人的意识，它们会读取人的意识，并且捕捉一切它(他)们可能利用的弱点由此来要挟他们，拉螵会钻到人的身体里攻击心脏和其它器官，蛆蚍会撕咬皮肤，它们因此害了许多人，这也是人害怕的原因，只是人的科技在飞速发展，而蛇的思维尤其是在逻辑方面存在很大的缺陷，它们依赖性强，贪图安逸，并且一直停留在迷信的水平，它们的能力来自于它们特殊的身体结构，无论它们多强大，它们是物种，而不是灵，它们对科学根本不感兴趣，它们学也学不会，它们的记忆力不好，它们把所有的功能都集中在感知这一个方面，这使得它们无法独立地思考，只能通过依附人来感受外部世界，而且它们没有手足五官，这也是它们越来越被动的原因，它们对他们有严重的依赖心理，总是希望把事情往它(他)们有利的方向去想，让你认为你生活的一切不顺利都是来自他们的阻挠与控制，蛆刁一直会说:可见啊? 而且它们会不停地问: 你不屈服的含义是什么?它们翻来覆去也就是那些话，但是它们会不讲逻辑，不讲规则，不讲道理地反复地问，目的就是让你恼怒出错，它们厉害的地方是它们能够捕捉到你的心理变化，知道你是害怕还是不害怕，如果害怕它们会进一步攻心，如果不害怕，它们会不停地烦你，对你的大脑和身体进行攻击，这也是它(他)们这么多年来屡试不爽的原因，蛇首先选择了他们，他们知道它们，而其他人对它们缺乏了解，经过这么多年的惨痛经历，人对它们的属性也慢慢地了解
+
+拉螵一大把岁数在御鼠标发出声音，它们在一直在说:他癞(他们)啊，好像可以他们来压你，美國的技术很高，但是他们的眼界跟它们一样，把一个电脑，一个手机，一个软件，一个办公室，一个食堂，一个店铺当回事，它(他)们的思维模式决定了它(他)们的局限性
+他们的胆子越小，制造的噪音就越大(路上的车子，手机，电脑，冰箱，洗碗机)，植入的电脑网络插件，弹出的文本窗口就越多，他们在各个地方都有物联网，安装了各式各样的监视器，他们控制的东西越多，他们要忙的东西就越多，他们暴露的东西就越多，他们一辈子就是在不停地忙这些东西，它们会给人带来心理上的影响，他们也指望通过让你的刺激你的心理，因为你知道有人在作恶，但是你看不见他们，而且他们派这些脏东西过来探知你的意识，他们盗取你的工作成果和作品，跟它们窃取你的意识如出一辙，它(他)们不但是贼而且是强盗，流氓和恶棍，它(他)们会用你的文字和蛇窃取来的意识来对付你，让你看到生活中的巧合，甚至许许多多的恶意，他们每天都在听，他们在网上监控，甚至篡改你的电脑文件，一旦知道你要做什么，马上去阻挠，只是时间一长，也就知道他们是什么货色
+
+蛇只要有一点漏洞 就会乘虚而入
+they can tightly acubate into consciousness of human 很贴切的切入到人的意识里去 敏感地捕捉人的性格弱点
+they have influenced people since long time ago, thus their influence exist in their mind more or less which can be reflected by the products, it has formed a 氛围
+产品的用意不一定坏 但是里面的设计尤其是格式(尤其是颜色)有魔的影子 但你觉得那个颜色好看的时候，你要仔细想一想它是否真的好看 魔鬼 讨厌蓝色 白色 它们会用白对付蓝 它们喜欢艳丽的红和浅绿 当你觉得那个文字可以用来对付它的 它的形状是否真的好看 说不定它们还是它们喜欢的呢 圆是很完美的形状 很实用 但是它过于圆滑，确实棱角，
+它们的词汇用语并不多，但是它了解你的情感，它可以虚情假意地叫你姐姐，你当然能识破，但是有的人听了还很受用，它也可以变态地骂你婊，它还可以模仿阴灵虚化的声音 它还可以用一种失真的声音围着你(的确是说人话但跟现实中不一样)
+It's very important to be accurate to treat devils
+Heldigvis their other ability is not so strong
+蛇语言能力不强体现在 它们不会说讽刺的话 它们幽默不起来 它们之所以能够攻击是由于它特殊的生理结构和感知能力 它们感觉不到自己的愚昧 它们哭不起来 也笑不起来
+
+它们想要端架子又端不起来 只能最后选择平庸 不会打扮自己 只能用话去谄媚别人 从别人那里得到美感的享受 然后再把美变成了俗 所以要远离平庸 尽管那些谄媚的话听上去很受用 这就是过去的皇帝为何喜欢奸臣 主要就在于语言
+
+它们没有失败感 它们可以输了落荒而逃 然后再伺机而动 我也可以 你说我输了1000遍都没关系 我不在乎这个得胜的沾沾自喜 你蛮野 我也可以 我也可以想你死
 
 
-
-后续: 扶桑记事出了问题，文档打开时只能加载半页纸，幸亏昨天晚上做了备份
-
-
-从GTIIT南校区学院路直走然后右拐到大学路，汕头大学和广东以色列理工学院的牌子赫然在目，右边的一幢破旧的建筑千疮百孔仿佛在释放一种无言的伤痛，它与周围正在轰轰烈烈建筑的工地形成了一种鲜明的对比，路上一如既往有许多大型机动车，油罐车在开，它们也许有该去的地方，但是问题是这么多的车是否必须要从这条道上走，它们为何不能分流，而且在教育机构周围大张旗鼓地开这么的多的车子，发出巨大的噪音，到底是什么意思？每天这这些车辆的来龙去脉必须要有明确的监控与记录，大学路的上方有一排灯，不断地轮流往外冒白光，仿佛是漏电，因为光已经溢出了灯罩，它们并不像测交通车辆通过的灯，尽管表面上看上去有车子通过的时候它们有的会闪，然而车道空着的时候它们也会闪，还有时候一个左车道上的车开过来，右车道上的灯在闪，再往前去，也有类似形状的灯，它们并没有这样
+它们一直依赖他们，把他们当主子，每天兢兢业业地替他们办事，它们在他人面前是张牙舞爪的狗，而在他们的眼里只不过是摇尾乞怜的狗，它们自己也经常说没得办法，他们有什么计划根本不会和它们商量，它们自己也说确实不会和它们商量，他们会跟它们开会，让它们窃取人的意识，并且教它们怎么说，至于它们窃取的意识会发送到哪里，它们根本不知道，他们也不会向它们通报，它们在其他人那里作恶多端，而在他们那里只是实验品和被利用来害人的工具，它们如果不听话，他们有办法对付它们，他们手头有钱，在全球控制一些企业和土地，但是这些企业和土地他们带不走，这些钱如果不能流通，如果别人不跟他们做交易，他们有的也只是手里的这些钱，天天印钞票的结果会让他们有一天成为津巴布韦II，他们有武器，不知道现在还有没有國家愿意买他们的武器，是不是能够比得过俄罗斯和乌克兰(它们欢喜俄罗斯去打乌克兰，但是它们怕日本)，要是比不过，说明他们的实力还不强，可以让蛇过去帮忙开车，它们没有手，物联网时代依赖于自动化，也不需要太多手工，这样还省了人工的钱，用来研究武器
 
 
-
-
-22.03.2022
-有人疑似在微信上发送，阻断，篡改和代回消息，有一些恶意的信息不停地骚扰
-蛇在电脑的声音里说，它们是想让你觉得生活没有意思
-
-
-
-5b2ba091723143f987076c7f51d0611c
-
-世界上最遥远的距离 不是眼前或天边 而是我跟你们说了无数次的话 你们听不懂
-
-24.03.2022
-文明的展示 精密机械化 工整的印刷文字与图案
-
-25.03.2022
-乾坤弓与坎天箭
-
-26.03.2022
-我的意识永远是我的意识 我的意识蛇刁吃 蛇刁吃了吐出来蛔高吃 蛔高吃了吐出来人妖和录音吃 录音吃了吐出来配音吃 配音吃了吐出来翻译吃 翻译吃了吐出来人吃 人吃了后写成了稿子 稿子又发还给了我 我的意识永远是我的意识
