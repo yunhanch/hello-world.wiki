@@ -11,6 +11,7 @@ ________________________________________________________________________________
 Think about that the whole of your life is according to whose arrangement, and who arranged your life?
  
 I love you, I just can’t deal with you - pizza boss
+
 I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
  
 你说我是错的 那你最好证明你是对的 - king of pop
