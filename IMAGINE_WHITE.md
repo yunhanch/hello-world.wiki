@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (16pages 4370words 27420letters)
+2022.02.29 (16pages 4390words 27500letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -8,8 +8,9 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 证悟空性 洞察本质: 明空 悟空 证空 破空
 copyright (R): b c m p r s t u v x y z da la na mo men car to 0 1 2 3 4 5 6 7 8 9
 _________________________________________________________________________________
-I love you, I just can’t deal with you - pizza boss
+Think about that the whole of your life is according to whose arrangement, and who arranged your life?
  
+I love you, I just can’t deal with you - pizza boss
 I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
  
 你说我是错的 那你最好证明你是对的 - king of pop
