@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (15pages 4340words 26940letters)
+2022.02.29 (16pages 4370words 27420letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -109,7 +109,7 @@ b. 2 persons (1M, 1F) ever sitting besides you having same name: 李涛
 c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
 d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
  
-湘云(红楼梦) –> 陆芳芳(字) – –> 林芳芳
+湘云(红楼梦) –> 陆芳芳(字) –> 林芳芳
                      | 
                      – – – – – > 陆小曼(画)
  
@@ -204,7 +204,6 @@ They (美國) deliver virus generated from lab to other countries over the world
 语言, 话语权与说话权
 语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如“國” 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 
  
- 
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
 2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
 26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'),  however, symmetric shapes were invented in uppercase as much as possible (e.g. A,  H,  I,  M,  O, T, U, V,  W,  X, Y),  and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
@@ -230,6 +229,12 @@ Snakes read consciousness through sense and speak them out at real time using th
  
 配音与翻译
 As the all the words are spoken through the “mouth” of snakes, it’s not easy for the people who do dubbing to distinguish whose mind are they from, snakes used a lot of dirty, evil words to abuse and threaten individuals, countries, like “they are going to send you to hague court”, “you are going to be cut head”, “in this way, we are going to shoot your spirit”, they automatically attach a long string of dirty words to single mind and add some mark in the end like “(...raised by bitch)...(this sentence) I don’t dare to say” or “...this sentence we won’t say” as well as some other phrases they are used to repetitively use like “what’s the meaning of …?”, “don’t say unmeaningful words”, “this sentence human is uncomfortable (dislike) to listen”, “what’s the reason why people don’t like you?”, “you are really like this”, “you don’t have a cunning gene”, “that’s where you are cunning”, “could you feed me a good word to eat?” to hint that those are from them which should not to be dubbed so they are free to keep using them to bother, stain and terrify the human, but the absurd words gone through the human consciousness will be dubbed and translated, as the text size is big every day, it’s difficult track, they also mark some key places that maybe of interest with keywords like “you always have a solution”, “she doesn’t believe the stuff she doesn’t believe”, “through this they are testing your cognition” so it’s easy for them to search what kind of solution was applied and what kind of stuff was not believed, by this way, they use hiding devils to steal human mind and exhibit them in other places.
+ 
+横店影视城
+电视网络化 线上收费 横店影视(徐)是美國在中国开设的影视娱乐圈钱场所 他们在中国南方圈了大面积的地 盖房子劳民伤财 从房地产影视娱乐业捞钱 建筑风格以zoom-out的形式依葫芦画瓢粗俗不堪 演员结构参差不齐，多以普通群众为主 的杂牌军，缺乏基本的专业素养，产品粗制滥造， 捞钱的同时还要去腐蚀人心，通过展示各式各样的家庭矛盾，社会矛盾，国家矛盾，潜移默化中用肤浅粗俗充满暴力的语言将人的思维向负面的单一化的方向引导，让你每天关注的就是生老病死，柴米油盐，工作住房，子女教育，福利保险，根本想不到去仰望苍穹，改善地球环境，追问存在与虚无的意义，探寻宇宙的奥秘，他们通过经济手段不断地打压中国人的生存空间，有专业素养的真正的演员歌手明星过得不如意，他们的生活中魔影重重，有一些从演艺业转向娱乐业，有一些从电视台转向了经商性质的自媒体，有一些还得街头卖唱，万达(王)家也一度由国民老公变成了负债累累
+ 
+从演艺业到娱乐业，从广播学院到传媒大学，从警察到公安，一些行业的名称在不知不觉中发生了演变
+厦门红楼 汕头火灾 广州 东莞 金华 凡是被他(它)们非法侵占的地方好像都好不起来
  
 空间维度
 如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
