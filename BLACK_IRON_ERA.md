@@ -1,38 +1,27 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (17pages 2630words 13250letters)
+2022.03.21 (16pages 2690words 13620letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
 叶陈东西 各表一枝 普天之下 莫非龙土
-一战告捷 王者归来 奥林匹克 非我所愿
-二战当时 如日中天 何时出关 尚未知晓
 天下形势 观其大略 我中有你 你中有我
+一战归来 气贯长虹 二战当时 如日中天
 田忌赛马 以小博大 十面埋伏 天马行空
+奥林匹克 纵横四海 何日天明 尚未可知
 智慧除魔 双管齐下 调兵遣将 收复河山
 
-黑铁时代 乱象丛生 魔道猖獗 世风日下 物欲横流
-金银铜已成过往 民智尚未启 文字已污染 生灵遭涂炭 日月亦无光
-中 欧 美 三叶结: 魔方|木马|YQ|QC 杠杆|跷板|QQ 莱因|滑梯|BQ|LiftOver
-美國的茁壮史是世界的黑暗史 也是中国与世界人的血泪史
 
-黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌
-夜观星象 紫微偏西北 北斗行天下 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动王者
+黑铁时代 魔道猖獗 乱象丛生 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字污染 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 北斗清照 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动天下
 
-煌煌巨著 开篇布局 天下为明 笑傲江湖 东方明珠 漫天光华 智慧启迪 崇文宣武 平定天下的过程是一个龙争虎斗, 平乱定匪的过程, 也是一个善制约恶, 雅战胜俗, 正压倒邪克敌制胜的过程
-三十年河东 三十年河西 得道多助 失道寡助 世界的奇妙在于而今的天下魔鬼成了奴才, 拼命地表现, 人妖成了主子, 幕后垂帘听政, 躺着也中枪
-易初莲花盛世开 愿这盛景如我所愿 开创一个辉煌的世界大统, 学贯中西的大太平理想国
-From east to west, coop[库本] and mega[美格]
-彼此不相欠 才能彼此相忘
+煌煌巨著 开篇布局 东方明珠 漫天光华 智慧启迪 崇文宣武 天下为明 王者再临
+龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 世界的玄妙在于而今的天下魔鬼成了奴隶 拼命地表现 人妖成了主子 幕后指挥 躺着也中枪 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问这是谁之过？我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个世界一统 学贯中西的太平理想新世界 方显青冥宝剑之志
+易初莲花盛世开 愿这盛景如我所愿 From east to west, coop[库本] and mega[美格] 彼此不相欠 才能彼此相忘
 
 
-
-
-
-
-no.9 bus drives to moholt as an alternative to no.5, cross the flyover, pass the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo without shortcut
-she is not good at literature and music, she starts with letters and sounds, decoding the words and decomposing the terms, perhaps this is a more proper drug for treatment of the evils hiding in life, she prefers more direct and effective ways to reach her destination in this black iron era, and she believes it’s not always herself fighting with the devils
+no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei.
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils.
 
 人文历史 民族性格
 ZARA - uncover 阿姐鼓
@@ -92,7 +81,7 @@ java: topological, graphical, molecular modeling[cdk, chemaxon]
 shell: script, qc, pipeline, gwas, chemistry, genetics
 chemistry: physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
 biology: genetics, psychiatric or mental disorders, cellulose
-power: biomass, hydrogen, carbon membrane
+energy: biomass, hydrogen, carbon membrane
 molegear: chemistry, topology, molecular modeling
 genegear: mathematics, statistics, genetics, gwas
 
@@ -155,7 +144,7 @@ T [TR]
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
 
 美国
-美国(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin，在短期内迅速集结形成几个中心(centers)，并以辨识度较大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
+美国(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin with each other，在短期内迅速集结为中心(centers)，并以辨识度大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc ucsc berkeley lawrence) 20 Washington 华盛顿州(seattle)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州]
@@ -236,10 +225,10 @@ G | 共和
 25 Georgia 乔治亚州 (G) Oklahoma 俄克拉荷马州 (G)
 
 中国
-陈兵百万 屯兵千里 从广东开始 进而向全中国推进 将美國人妖势力从中国的领土彻底清除出去 我作如下计划:
+陈兵百万 屯兵千里 从广东开始 向全中国推进 将美國人妖势力从中国的领土范围内彻底清除出去 我计划如下:
 1) 获得广东以色列理工学院(GTIIT)和汕头大学(STU)的校长位置
 2) 将广东以色列理工学院和汕头大学合并为云汕大学
-3) 获得广东州长位置和广东军区的军权，广东州大小事务尽归我管
+3) 获得广东州长位置和广东军区的军权，广东州大小事务归我所管
 4) 后续计划
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安富平 秦岭]
