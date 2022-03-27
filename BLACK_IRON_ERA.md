@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2610words 13180letters)
+2022.03.21 (16pages 2630words 13230letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -160,7 +160,7 @@ T [TR]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
-[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州]
+[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港)]
 
 M | 民主
 01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
@@ -241,9 +241,9 @@ G | 共和
 3) 获得广东州长位置和广东军区的军权，广东州大小事务尽归我管
 4) 后续计划
 
-北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里] 辽宁[沈阳 大连] 黑龙江[哈尔滨:黄金时代,闯关东] 陕西[西安富平 秦岭]
-江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 衢州 温州] 福建[厦门] 广东[汕头:STU,GTIIT 广州 清远 珠海 深圳:腾讯，QQ,微信,华为,南方科技大学] 香港 澳门 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳]
-甘肃[兰州:读者,花儿 敦煌]
+北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安富平 秦岭]
+江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 珠海 深圳 腾讯:QQ,微信 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳]
+甘肃[兰州 读者 花儿 敦煌]
 新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
 
 世界城市和地区
