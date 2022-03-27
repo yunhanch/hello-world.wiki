@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2630words 13230letters)
+2022.03.21 (17pages 2630words 13250letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -113,6 +113,7 @@ football: br[ronaldo] pt[ronaldo] fr[zidane] de[ballack] es[alonso] en[lampard, 
 topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
 shuffle: ru[python] cn[java]
 computer: apple[macbook air, 苹果, 智慧树] lenovo[thinkbook, 联想] asus[华硕]
+monitor: acer[宏基]
 mobile: apple[iphone] se[sony ericsson] fi[nokia]
 kindle: us(无声告白) gr(沉默的病人) jp(消失的13级台阶) pl(机器人大师)
 
@@ -242,7 +243,7 @@ G | 共和
 4) 后续计划
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安富平 秦岭]
-江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 珠海 深圳 腾讯:QQ,微信 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳]
+江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳]
 甘肃[兰州 读者 花儿 敦煌]
 新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
 
