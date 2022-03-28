@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.02.29 (16pages 4390words 27500letters)
+2022.03.21 (16pages 4390words 27500letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -11,7 +11,7 @@ ________________________________________________________________________________
 Think about that the whole of your life is according to whose arrangement, and who arranged your life?
  
 I love you, I just can’t deal with you - pizza boss
-
+ 
 I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
  
 你说我是错的 那你最好证明你是对的 - king of pop
@@ -84,6 +84,7 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [
 父亲是法兰克·霍金(1905-1986), 母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300週年
 霍金与洁恩維持了几乎25年的婚姻  最伟大的100名英國人中第25名
 肌萎縮性脊髓側索硬化症(amyotrophic lateral sclerosis) 渐冻症
+尼古拉·哥白尼(拉丁語: Nicolaus Copernicus, 波兰語: Mikołaj Kopernik, 1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
 伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
 艾萨克·牛顿 (Isaac Newton, 1643.01.04 - 1727.03.31）[牛顿三大定律] [公式之美]
 阿尔伯特·爱因斯坦(Albert Einstein; 1879.03.14 - 1955.04.18) [相对论] [质能方程] [Imagination is more important than knowledge] [不相信上帝是个左撇子]1921年诺贝尔物理学奖(Nobelpriset i fysik)
@@ -301,8 +302,6 @@ As the all the words are spoken through the “mouth” of snakes, it’s not ea
 1984年, 微軟和IBM開始合作開發一款不同以往的作業系統OS/2。1985年11月20日，微軟推出了首款Microsoft Windows的零售版 (冲出你的窗口 朴树) 盖茨 西雅图 湖滨中学 波特兰的信息科学公司 俄勒冈州(旧译柯利近州 欢乐数学 井字棋(Tic–Tac-Toe) 碳中和
 Intel C8008是比較珍貴的紫色陶瓷鍍金接腳版本 (AMD) 中关村
 2020年2月新型冠狀病毒疫情防控期間，盖茨基金会決定捐助500萬美金緊急款項支持中國政府防疫作戰與醫護人員，並後續投資一億美金支援長期藥物研發，同時比尔·盖茨親筆信給中國領導人表達對其行動的支持。2月22日習近平親自回信感謝盖茨夫妇
- 
-尼古拉·哥白尼(拉丁語: Nicolaus Copernicus, 波兰語: Mikołaj Kopernik, 1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
  
 列维·艾希科尔 （Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬,  列维·什科尔尼克, 1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
 伊扎克·拉宾 (Yitzhak Rabin, 希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理（1974 -1977, 1992-1995）
