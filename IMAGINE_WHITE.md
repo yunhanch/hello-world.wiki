@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (16pages 4390words 27500letters)
+2022.03.21 (16pages 4505words 28240letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -10,6 +10,10 @@ copyright (R): b c m p r s t u v x y z da la na mo men car to 0 1 2 3 4 5 6 7 8 
 _________________________________________________________________________________
 Think about that the whole of your life is according to whose arrangement, and who arranged your life?
  
+Always think about whether your consciousness represent your own willing, as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have, such as, abuse, anger, bordom, pessimism, suicide, don’t be stupid.
+ 
+Look at the pictures taken by your camera, how many of them are clean, you think the cloud in the sky is cloud, but they are not, they are devils, they are smoke absorbed by snake from air pollution resulted from factory exhaust, motor vehicle emission, they are ugly, dirty and toxic, they are polluting the earth and influencing the brain of human every day.
+_________________________________________________________________________________
 I love you, I just can’t deal with you - pizza boss
  
 I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
@@ -264,7 +268,8 @@ As the all the words are spoken through the “mouth” of snakes, it’s not ea
 西方文化对于个性的包容 即使活得不好 也不太容易失去体面
 人到中年方显铮铮铁骨的其实不多
 中国人不容易天真，他们容易早熟，因为魔鬼在中国，外国人主要是人在害，魔鬼不容易害他们的主要的原因是语言不通，所以他们反而能够保持天真的状态
- 
+关于自杀
+魔鬼会将它们的意识灌输给人 让他们觉得那是他们自己的意识 当一个人认为是自己的意识要自己去死 他们很大的可能会选择去自杀 陈琳，张国荣就是这样的例子，当你活得不好要想一想活得不好的根源是什么 经常问问自己你的意识是否代表代表你真正的意愿，故不要轻易选择自杀，除魔才是首要的，只有把魔鬼除掉才能从根本上解决问题 
 传奇: 人物与历史
 1. 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
 3. 威尔士王妃戴安娜(Diana Frances Spencer, 1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
