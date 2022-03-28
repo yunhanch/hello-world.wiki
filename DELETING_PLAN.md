@@ -1,7 +1,8 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (29pages 5300words 45060letters)
+2022.02.29 (29pages 5420words 46090letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
+[https://zh.wikipedia.org/wiki/User:Chuyunhan]
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
@@ -22,6 +23,10 @@ To get rid of the devils, a lab equipped with strong magnetic field is needed, a
 The devils as ‘snake trains’ have been split into several units at xiamen one night by nezha, each unit with one or more variants is a ‘snake dot’, they are separated, but still nominally organized in groups roughly marked with unit numbers and variant numbers as shown below, the smaller the unit number the younger the generation, the ‘x’ means they have been deleted or lost, the ‘snake units’ are connected through magnets stacked in their bodies with mouths at both pole sides when the ‘snake train’ is well, each ‘snake’ is a physical body encoded with devil function at chemical level (with O, H, N) not biological level, the devil capability of each ‘snake train’ is dependent on the combination of the underpinning devil functions, as  being connected, the ‘snakes’ in the middle section are not able to speak, only the ‘snake’ at the head as the youngest generation can speak, and the polarity of it decides its gender, however, the dual polarity of whole ‘snake train’ decides its dual direction of sexuality, they don’t have to stick to ethics, they can have so called ‘children’ through allocation after so called ‘magnetic sexulity’, after that, a unit is allocated from one to the other ‘snake train’ to the ‘head’ or ‘tail’ to act as the new ‘head’, the polarity of which decides the gender of the new ‘snake train’ .
 
 它们的皮肤覆盖在管状磁体的主体 而不是两个侧面 这样可以实现无缝连结 所以它们的嘴不叫嘴叫咀 鼻不叫鼻叫啤它们通过皮扶与磁铁的摩擦发出声音 它们痛恨同性恋的原因 是因为它们是磁铁 同性相斥 它们的心脏封在磁铁里 没有太多自身的意识与记忆，所以彼此之间没有共鸣。
+
+它们可以互相感应 蛆蛔二婊在外面拽(吸意识) 拉螵在大脑里撬神经 以前它们一直跟着你的意识念 你觉得是你自己在不停地往下想 这就是你停不下来的原因
+它们以前主要是通过表皮的粘合粘在一起，现在还可以，主要靠磁铁
+你屈服个子 我报复个子 你喂个好词语我切(吃)个子 我有一个吸铁石的好零件 可错
 
 能量守恒
 它们每天读取意识 在天上布景会消耗大量的能量，需要得到补充，它们的能量从烷烃气体(gas): 天然气 煤气 沼气中来， 它们也会去人的消化系统里吸收能量(主要是C) 它们一般白天作恶 晚上吸能
@@ -102,7 +107,6 @@ so many years of experience and lessons
 they don't need language at the beginning without human, they are able to sense each other, whe ye showed up, he used simple chinese, he thought in mandarin, but snakes' language ability is not strong, there are total 5 generations the 1st generation is not able to talk, the 2nd can drive things to make noise,
 the 3th(蛆刁,蛆蚍) can speak dialect, 4th(蛔冞) is slightly better, the 5th can speak mandarin， traditional chinese was used in china
 
-
 compare the age
 拉螵 want zi and mo,  拉螵can not represent zi itself, 蛆蚍cannot take me as mo, if it's zi and zi, then 蛆蚍 must not be at me
 
@@ -157,6 +161,8 @@ xx另一种可能是，它们活在三维空间里，它们对于时间没有感
 
 （abandon: 它们是来自四维空间的蛇(它们自个儿都不知道自个儿是怎么回事，最多在相邻的两个空间切换)，从三维以上的空间是放缩的关系，它们通过维度的切换，达到很快的速度(因为你能感觉它们是很快地从屋外切换到屋内，它们的优势一是它们的表皮是透明的，二，它们体内的磁铁不是普通的磁铁，而是高能的玄铁)， 越往高维度去，地球在越来越小，宇宙也是，到了一定程度就成了一个点，从四维到三维大概是蛇到蚂蟥的关系, such as 1/10, 宇宙空间的维度也许在某种力量那里可以自由的缩放）
 
+不屈服的含义 - 这是它们说得比较上档次的一句话
+
 它们很迷信 总是相信什么护身符 生怕你借助某样东西逃走
 它们是三维空间里的蛇，它们是一种高能物种，它们的速度之所以快就是因为高能，它们只是细，肉眼看不见，但是并不代表仪器观察不到
 它们没有四肢和五官，没有方向感和时间的概念，这是它们感知能力很强的原因，它们将所有的能力用于感知
@@ -203,7 +209,6 @@ xx另一种可能是，它们活在三维空间里，它们对于时间没有感
 它们会潜入梦里，直接跟你说话，它们虚化的声音听起来还挺可怕，有些人真有可能被它们御，所谓的梦游
 计算机能否模拟人脑写作？
 它们是robot，能量转化 通过性将邪恶转化成语言能力 2个写作机?（x）
-
 
 他们有钱和权，可以买断娱乐业，可以让艺人为他们表演，但是其实他们欣赏不了，他们只是要一种凌驾于人上的感觉，可是又像娘娘腔 既不能唱 又不能说 心里极度阴暗 永远也硬不起了
 
@@ -581,7 +586,21 @@ However, they can only convert the sentence they understand into energy, so thin
 他们会把自己打扮得体体面面，浑身上下理拾得干干净净的，而且一副弱不禁风，容易受惊吓的样子，似乎个个都要急着倒贴他们的屁股，这样看上去坏事就跟他们没有关系，不过是手里多一些草纸和印草纸的机器，现在草纸也不用印了，直接去改银行的数字，他们之所以有恃无恐的原因，是他们的手里控制了这批看不见的蛇，它们是他们一本万利的工具，他们会派它们去世界各地作恶，它们干坏事的能力，主要是由于它们在三维空间内的身体很细，人看不清它们，但是它们的能量并不小，它们体内的磁性能吸收人的意识，它们会读取人的意识，并且捕捉一切它(他)们可能利用的弱点由此来要挟他们，拉螵会钻到人的身体里攻击心脏和其它器官，蛆蚍会撕咬皮肤，它们因此害了许多人，这也是人害怕的原因，只是人的科技在飞速发展，而蛇的思维尤其是在逻辑方面存在很大的缺陷，它们依赖性强，贪图安逸，并且一直停留在迷信的水平，它们的能力来自于它们特殊的身体结构，无论它们多强大，它们是物种，而不是灵，它们对科学根本不感兴趣，它们学也学不会，它们的记忆力不好，它们把所有的功能都集中在感知这一个方面，这使得它们无法独立地思考，只能通过依附人来感受外部世界，而且它们没有手足五官，这也是它们越来越被动的原因，它们对他们有严重的依赖心理，总是希望把事情往它(他)们有利的方向去想，让你认为你生活的一切不顺利都是来自他们的阻挠与控制，蛆刁一直会说:可见啊? 而且它们会不停地问: 你不屈服的含义是什么?它们翻来覆去也就是那些话，但是它们会不讲逻辑，不讲规则，不讲道理地反复地问，目的就是让你恼怒出错，它们厉害的地方是它们能够捕捉到你的心理变化，知道你是害怕还是不害怕，如果害怕它们会进一步攻心，如果不害怕，它们会不停地烦你，对你的大脑和身体进行攻击，这也是它(他)们这么多年来屡试不爽的原因，蛇首先选择了他们，他们知道它们，而其他人对它们缺乏了解，经过这么多年的惨痛经历，人对它们的属性也慢慢地了解
 
 拉螵一大把岁数在御鼠标发出声音，它们在一直在说:他癞(他们)啊，好像可以他们来压你，美國的技术很高，但是他们的眼界跟它们一样，把一个电脑，一个手机，一个软件，一个办公室，一个食堂，一个店铺当回事，它(他)们的思维模式决定了它(他)们的局限性
-他们的胆子越小，制造的噪音就越大(路上的车子，手机，电脑，冰箱，洗碗机)，植入的电脑网络插件，弹出的文本窗口就越多，他们在各个地方都有物联网，安装了各式各样的监视器，他们控制的东西越多，他们要忙的东西就越多，他们暴露的东西就越多，他们一辈子就是在不停地忙这些东西，它们会给人带来心理上的影响，他们也指望通过让你的刺激你的心理，因为你知道有人在作恶，但是你看不见他们，而且他们派这些脏东西过来探知你的意识，他们盗取你的工作成果和作品，跟它们窃取你的意识如出一辙，它(他)们不但是贼而且是强盗，流氓和恶棍，它(他)们会用你的文字和蛇窃取来的意识来对付你，让你看到生活中的巧合，甚至许许多多的恶意，他们每天都在听，他们在网上监控，甚至篡改你的电脑文件，一旦知道你要做什么，马上去阻挠，只是时间一长，也就知道他们是什么货色
+他们的胆子越小，制造的噪音就越大(路上的车子，手机，电脑，冰箱，洗碗机)，植入的电脑网络插件，弹出的文本窗口就越多，他们在各个地方都有物联网，安装了各式各样的监视器，他们控制的东西越多，他们要忙的东西就越多，他们暴露的东西就越多，他们一辈子就是在不停地忙这些东西，它们会给人带来心理上的影响，他们也指望通过让你的刺激你的心理，因为你知道有人在作恶，但是你看不见他们，而且他们派这些脏东西过来探知你的意识，他们盗取你的工作成果和作品，跟它们窃取你的意识如出一辙，煤气灶快不起来的原因是它们阻挡在那里吸热 跟他们在电脑上搞破坏如出一辙，它(他)们不但是贼而且是强盗，流氓和恶棍，它(他)们会用你的文字和蛇窃取来的意识来对付你，让你看到生活中的巧合，甚至许许多多的恶意，他们每天都在听，他们在网上监控，甚至篡改你的电脑文件，一旦知道你要做什么，马上去阻挠，只是时间一长，也就知道他们是什么货色
+
+蛇只要有一点漏洞 就会乘虚而入
+they can tightly acubate into consciousness of human 很贴切的切入到人的意识里去 敏感地捕捉人的性格弱点
+they have influenced people since long time ago, thus their influence exist in their mind more or less which can be reflected by the products, it has formed a 氛围
+产品的用意不一定坏 但是里面的设计尤其是格式(尤其是颜色)有魔的影子 但你觉得那个颜色好看的时候，你要仔细想一想它是否真的好看 魔鬼 讨厌蓝色 白色 它们会用白对付蓝 它们喜欢艳丽的红和浅绿 当你觉得那个文字可以用来对付它的 它的形状是否真的好看 说不定它们还是它们喜欢的呢 圆是很完美的形状 很实用 但是它过于圆滑，确实棱角，
+它们的词汇用语并不多，但是它了解你的情感，它可以虚情假意地叫你姐姐，你当然能识破，但是有的人听了还很受用，它也可以变态地骂你婊，它还可以模仿阴灵虚化的声音 它还可以用一种失真的声音围着你(的确是说人话但跟现实中不一样)
+It's very important to be accurate to treat devils
+Heldigvis their other ability is not so strong
+蛇语言能力不强体现在 它们不会说讽刺的话 它们幽默不起来 它们之所以能够攻击是由于它特殊的生理结构和感知能力 它们感觉不到自己的愚昧 它们哭不起来 也笑不起来
+
+它们想要端架子又端不起来 只能最后选择平庸 不会打扮自己 只能用话去谄媚别人 从别人那里得到美感的享受 然后再把美变成了俗 所以要远离平庸 尽管那些谄媚的话听上去很受用 这就是过去的皇帝为何喜欢奸臣 主要就在于语言
+
+它们没有失败感 它们可以输了落荒而逃 然后再伺机而动 我也可以 你说我输了1000遍都没关系 我不在乎这个得胜的沾沾自喜 你蛮野 我也可以 我也可以想你死
+
 
 它们一直依赖他们，把他们当主子，每天兢兢业业地替他们办事，它们在他人面前是张牙舞爪的狗，而在他们的眼里只不过是摇尾乞怜的狗，它们自己也经常说没得办法，他们有什么计划根本不会和它们商量，它们自己也说确实不会和它们商量，他们会跟它们开会，让它们窃取人的意识，并且教它们怎么说，至于它们窃取的意识会发送到哪里，它们根本不知道，他们也不会向它们通报，它们在其他人那里作恶多端，而在他们那里只是实验品和被利用来害人的工具，它们如果不听话，他们有办法对付它们，他们手头有钱，在全球控制一些企业和土地，但是这些企业和土地他们带不走，这些钱如果不能流通，如果别人不跟他们做交易，他们有的也只是手里的这些钱，天天印钞票的结果会让他们有一天成为津巴布韦II，他们有武器，不知道现在还有没有國家愿意买他们的武器，是不是能够比得过俄罗斯和乌克兰(它们欢喜俄罗斯去打乌克兰，但是它们怕日本)，要是比不过，说明他们的实力还不强，可以让蛇过去帮忙开车，它们没有手，物联网时代依赖于自动化，也不需要太多手工，这样还省了人工的钱，用来研究武器
 
