@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2690words 13620letters)
+2022.03.21 (16pages 2690words 13630letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -146,7 +146,7 @@ T [TR]
 美国
 美国(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin with each other，在短期内迅速集结为中心(centers)，并以辨识度大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
 
-[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc ucsc berkeley lawrence) 20 Washington 华盛顿州(seattle)]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego) 20 Washington 华盛顿州(seattle)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
@@ -245,7 +245,7 @@ G | 共和
 卡塔尔          多哈 沃克拉
 乌克兰          基辅 車诺比
 俄罗斯          莫斯科 西伯利亚
-罗马尼亚      布加勒斯特 雅西
+罗马尼亚      布加勒斯特 雅西[星光灿烂]
 印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
 孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
 柬埔寨          金边 吴哥窟 红树林
