@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (17pages 5170words 31710letters)
+2022.03.21 (17pages 5180words 31780letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -8,9 +8,9 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 证悟空性 洞察本质: 明空 悟空 证空 破空
 copyright (R): b c m p r s t u v x y z da la na mo men car to 0 1 2 3 4 5 6 7 8 9
 _________________________________________________________________________________
-Think about that the whole of your life is according to whose arrangement, and who arranged your life?
+Think about that the whole of your life is according to whose arrangement, and who arranged your life.
  
-Always be alert about your consciousness, think about whether they represent your own mind, as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have, such as, abuse, anger, bordom, pessimism, suicide, which can be harmful for the people around you and yourselves.
+Always be alert about your consciousness, think about whether they represent your own mind, as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have, such as, abuse, anger, bordom, pessimism, suicide, which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils, it’s not a good sign.
  
 Look at the pictures taken by your camera, how many of them are clean, you think the cloud in the sky is cloud, but they are not, they are devils, they are smoke absorbed by snake from air pollution resulted from factory exhaust, motor vehicle emission, they are ugly, dirty and toxic, they are polluting the earth and influencing the brain of human every day.
  
