@@ -1,5 +1,5 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (29pages 5430words 46330letters)
+2022.02.29 (30pages 5450words 46620letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
@@ -24,9 +24,13 @@ The devils as ‘snake trains’ have been split into several units at xiamen on
 
 它们的皮肤覆盖在管状磁体的主体 而不是两个侧面 这样可以实现无缝连结 所以它们的嘴不叫嘴叫咀 鼻不叫鼻叫啤它们通过皮扶与磁铁的摩擦发出声音 它们痛恨同性恋的原因 是因为它们是磁铁 同性相斥 它们的心脏封在磁铁里 没有太多自身的意识与记忆，所以彼此之间没有共鸣。
 
-它们可以互相感应 蛆蛔二婊在外面拽(吸意识) 拉螵在大脑里撬神经 以前它们一直跟着你的意识念 你觉得是你自己在不停地往下想 这就是你停不下来的原因
+它们可以互相感应 蛆蛔二婊在外面拽(吸意识) 拉螵在大脑里跷神经 以前它们一直跟着你的意识念 你觉得是你自己在不停地往下想 这就是你停不下来的原因
 它们以前主要是通过表皮的粘合粘在一起，现在还可以，主要靠磁铁
 你屈服个子 我报复个子 你喂个好词语我切(吃)个子 我有一个吸铁石的好零件 可错
+
+它们是一种先声夺人的说话方式 就是它要你怎么做你就得怎么做 有的时候它们的话明明不合理你还得照做 假如你害怕的话 这也是它们屡屡得逞的原因
+
+它们希望通过言语对人进行有效的打击，只是它们的时代正在过去，人会直接利用技术对它们进行有效打击
 
 能量守恒
 它们每天读取意识 在天上布景会消耗大量的能量，需要得到补充，它们的能量从烷烃气体(gas): 天然气 煤气 沼气中来， 它们也会去人的消化系统里吸收能量(主要是C) 它们一般白天作恶 晚上吸能
@@ -80,7 +84,7 @@ Plant-based biomass (cellulose. lignin) can be dissolved through green chemistry
 它们一方面笑你没有工作没有交易做，一方面说你总喜欢把好的东西留给自己 不知道美國人是不是这样的
 它们的虚伪在于你即使把它们的画皮剥下来 它们还在那里叫
 
-它们觉得它们只要坚持不懈叫人去死 人就会去死
+它们觉得它们只要坚持不懈叫人去死 人就会去死 它们说话全靠咀蹭
 
 They are not human, they are not animal, but beast
 
@@ -108,6 +112,11 @@ so many years of experience and lessons
 
 they don't need language at the beginning without human, they are able to sense each other, whe ye showed up, he used simple chinese, he thought in mandarin, but snakes' language ability is not strong, there are total 5 generations the 1st generation is not able to talk, the 2nd can drive things to make noise,
 the 3th(蛆刁,蛆蚍) can speak dialect, 4th(蛔冞) is slightly better, the 5th can speak mandarin， traditional chinese was used in china
+
+它们交头接耳的样子很可笑 虽然它们之间并不对话 在挪威有一次它们没有听出那个女音 交头接耳了一阵 咀不除疑：女音，引起了一阵骚乱，那个时候就已经出来了老的
+它说它们早就不理睬他们 但是又拼命地制造嫌隙，如果是不理睬，就没有必要制造嫌隙，因为它们无法把录音送给别人听， 而且它们一直在大声念
+它们用巴交，它们只能用头的那一部分讲话，分开来也是 它们会变音只是功力在变小
+
 
 compare the age
 拉螵 want zi and mo,  拉螵can not represent zi itself, 蛆蚍cannot take me as mo, if it's zi and zi, then 蛆蚍 must not be at me
