@@ -1,5 +1,5 @@
 除魔计划 (DELETING PLAN)
-2022.02.29 (30pages 5450words 46620letters)
+2022.02.29 (30pages 5450words 46630letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
@@ -99,6 +99,8 @@ second language norsk words are more complicated, so ikke lett for devil to husk
 蛆刁扮演的蛔高 它说你早已超负荷
 
 它们把你要去某个地方说成了逃逸
+
+它们需要理解后背诵才能记得住
 
 1）假妈妈是蛆刁扮的 姑娘嗳 蛔冞也会扮 什的意思 transition state 2)你还真的疓(蛆疓) 老蛄疓疓(蛆蛄) 3）老疓疓 because呢 只不过呢
 
