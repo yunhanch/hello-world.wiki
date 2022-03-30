@@ -1,5 +1,5 @@
 品绘格局 (PORTRAIT OF LAYOUT)
-2022.03.21 (16pages 4740words 18300letters 10screens 17endrows)
+2022.03.21 (16pages 4740words 18310letters 10screens 17endrows)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -23,7 +23,8 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 空中英语教室 史蒂夫 安吉拉 米歇尔 彭蒙惠
 明居正 马西屏 曲洋 凝观 凤凰传奇
 年代向钱看 档案 解密 无码看中国
-社保 - 社会愿意保你: 中国人保 (PICC)
+社保 - 社会愿意保你: 中国人保(PICC) 诺基亚屏保(CMCC)
+ 
 _________________________________________________________________________________
 模式之美
 [魔方] 左小鱼 (上右下右上右右下) 右小鱼 (上左下左上左左下)
