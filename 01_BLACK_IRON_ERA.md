@@ -211,6 +211,7 @@ G | 共和
 23 Alaska 阿拉斯加州
 24 Kansas 堪萨斯州 Hawaii 夏威夷州
 25 Georgia 乔治亚州 Oklahoma 俄克拉荷马州
+
 -----------------------------------------------------------
 01 New hampshire 新罕布什州 (M) Pennsylvania 宾夕法尼亚州 (M) Arkansas 阿肯色州 (G) South Dakota 南达科他州 (G) Nevada 内华达州 (T)
 02 Vermont 佛蒙特州 (M) Michigan 密西根州 (M)
