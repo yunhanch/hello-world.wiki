@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (16pages 2690words 13630letters)
+2022.03.21 (17pages 2780words 14180letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -16,7 +16,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 黑铁时代 魔道猖獗 乱象丛生 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字污染 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 北斗清照 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动天下
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 智慧启迪 崇文宣武 天下为明 王者再临
-龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 世界的玄妙在于而今的天下魔鬼成了奴隶 拼命地表现 人妖成了主子 幕后指挥 躺着也中枪 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问这是谁之过？我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个世界一统 学贯中西的太平理想新世界 方显青冥宝剑之志
+龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 世界的玄妙在于而今的天下魔鬼成了奴隶 拼命地表现 人妖成了主子 幕后指挥 躺着也中枪 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问这是谁之过？我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个世界一统 学贯中西的太平理想国 方显青冥宝剑之志
 易初莲花盛世开 愿这盛景如我所愿 From east to west, coop[库本] and mega[美格] 彼此不相欠 才能彼此相忘
 
 
@@ -24,7 +24,7 @@ no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passi
 she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils.
 
 人文历史 民族性格
-ZARA - uncover 阿姐鼓
+ZARA - uncover 阿姐鼓[2]
 雍正王朝 人间四月天
 一剪梅 千里之外 菊花台
 挪威的森林
@@ -38,11 +38,11 @@ hot n cold
 I am your man
 any man of mine
 feeling good
-brightest blue
+brightest blue[1]
 like me like you do
 avicii - hey brother
 飘洋过海来看你
-穿过大半个中国去睡你
+穿过大半个中国
 Friday forest walk
 let her go
 let it go
@@ -50,7 +50,8 @@ let it go
 庭院深深 飘雪
 The sea of human
 The troubles, volcano
-安和桥北 - 斑马 爱你就像爱生命
+安和桥北 - 斑马
+爱你就像爱生命
 A time for us
 I see a boat on the river
 Rivers of babylon
@@ -130,7 +131,7 @@ qq: de cn au ua
 五子棋 [GOBANG]
 AU EU CA UK NO
 
-欧盟
+欧盟[European Union]
 欧洲诸国可能会因为民族问题和价值取向的不同出现分化现象，从而使中心区出现某种程度的偏移，或许还会有一些国家退出欧盟区，而又有另外的一些国家加入，从而导致欧盟的版图重新定义
 欧盟(1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
@@ -144,16 +145,27 @@ T [TR]
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
 
 
-英联邦
+英联[British League]
+在英联邦现有和前成员国的基础上，英联(British League)选择将如下十个国家纳入自己的版图，既然英联邦是以大英帝国为核心的具有共同价值观和目标的联盟，现有和前成员国如果使用英文为官方语言的依然可以继续使用，除英联和英联邦成员国以外的其他国家不可以使用英文作为官方语言
+UK    英国
+IE      爱尔兰
+CA    加拿大
+NZ    新西兰
+AU    澳大利亚
+SG    新加坡
+MY    马来西亚
+ZA     南非
+TZ     坦桑尼亚
+MV    马尔代夫
 
-美国
+美国[United States]
 美国(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin with each other，在短期内迅速集结为中心(centers)，并以辨识度大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
 
-[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego) 20 Washington 华盛顿州(seattle)]
-[A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, los angeles, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+[A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(nasa:kennedy space center)]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
-[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港)]
+[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港)]
 
 M | 民主
 01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
@@ -199,7 +211,6 @@ G | 共和
 23 Alaska 阿拉斯加州
 24 Kansas 堪萨斯州 Hawaii 夏威夷州
 25 Georgia 乔治亚州 Oklahoma 俄克拉荷马州
-
 -----------------------------------------------------------
 01 New hampshire 新罕布什州 (M) Pennsylvania 宾夕法尼亚州 (M) Arkansas 阿肯色州 (G) South Dakota 南达科他州 (G) Nevada 内华达州 (T)
 02 Vermont 佛蒙特州 (M) Michigan 密西根州 (M)
@@ -227,7 +238,7 @@ G | 共和
 24 Kansas 堪萨斯州 (G) Hawaii 夏威夷州 (G)
 25 Georgia 乔治亚州 (G) Oklahoma 俄克拉荷马州 (G)
 
-中国
+中国[China of Nations]
 陈兵百万 屯兵千里 从广东开始 向全中国推进 将美國人妖势力从中国的领土范围内彻底清除出去 我计划如下:
 1) 获得广东以色列理工学院(GTIIT)和汕头大学(STU)的校长位置
 2) 将广东以色列理工学院和汕头大学合并为云汕大学
@@ -294,7 +305,6 @@ G | 共和
 洪都拉斯       科潘[玛雅]
 马尔代夫       26个环礁(~1192珊瑚礁岛)
 _________________________________________________________________________________
-
 国际域名缩写	国家或地区			英文名					电话代码
 AD		安道尔共和国			Andorra					376
 AE		阿拉伯联合酋长国		United Arab Emirates			971
