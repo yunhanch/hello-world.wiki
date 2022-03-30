@@ -1,5 +1,5 @@
 品绘格局 (PORTRAIT OF LAYOUT)
-2022.03.21 (15pages 4670words 18000letters 10screens 17endrows)
+2022.03.21 (15pages 4700words 18170letters 10screens 17endrows)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -100,7 +100,7 @@ ________________________________________________________________________________
 米 米雪 米歇尔(3)(michelle, classroom studio, schrodinger, white house）
 梁 山伯 启超(中国少年说) 实秋(雅舍小品) 思成(古建筑 北京城的城墙) 从诫(营造法式 李) 再冰 咏琪(遇见) 静茹(不想睡) 家辉[dub NO:TRD,NL:AMS] 朝伟(2046 花样年华 春光乍泄) 文道 春燕(华北电力 search engine “斗地主”) 逸曾(中南大学 学者风范 bergen, chemometrics, 2010 leon, 2016.10.14) 天(小城故事) 晓声(北大荒 雪城) 羽生(萍踪侠影 白发魔女传 七剑下天山)
 祝 英台(化蝶) 融(火神 共工) 枝山
-程 维秋(jama 猫 小机灵鬼 venn diagram 瓜娃子 极光胜意 røros live in oslo) 怀秀(戏说乾隆) 壁(恋恋风尘 我想和你虚度时光)
+程 维秋(jama 猫 小机灵鬼 venn diagram 瓜娃子 极光胜意 røros live in oslo) 怀秀(戏说乾隆) 壁(恋恋风尘 我想和你虚度时光) 咬金(三斧头)
 康 有为 宜兵(1000->颜)
 阮 玲玉(人言可畏) 钰杰
 如 如皋 如东(长寿) 如懿 如花美眷 似水流年 中年以后 方显大气
@@ -248,7 +248,7 @@ ________________________________________________________________________________
 秦 东明(同济大学) 芬(copenhagen) 爱平[dub 厦]
 汪 波(尘埃落定 土司) 峰(澳门 存在 再见青春) 汪明荃(京华春梦 千王之王 万水千山总是情)
 伍 佰(挪威的森林 白鸽 美丽新世界) 洲彤(中国歌曲排行榜) 思凯(特别的爱给特别的你) 弗吉尼亚·伍尔夫(Virginia Woolf, Hogarth Press 海浪 到灯塔去 奥兰多) 伦纳德·伍尔夫(Leonard Woolf, 25.11.1880 - 14.08.1969, political theorist, Hogarth Press, Economic imperialism 1920, Fear and politics 1925 Essays on literature, history and politics, Hunting the highbrew 1927, Imperialism and civilization 1928)
-代 忠德(云南 清华化工 天津 沙特 挪威 科罗拉多 汉阳 画 青蒿素 奶粉 暖房子 菲比的魔法 华人优秀留学生奖学金)
+代 忠德(云南 清华化工 天津 沙特 挪威 科罗拉多 汉阳 画 青蒿素 奶粉 暖房子 菲比的魔法 华人优秀留学生奖学金) [barnehage, hospital, politi, rica hotel, chemical engineering, meeting, anne, cup, bus stop(prinsessegata): jakob’s mom(norge), bus stop(fiolveien):alexander’s mom(polen)]
 雷 雷锋 林峰 米(激流岛) 佳音(长安十二时辰)
 沙 宝亮(暗香) 炎炎(南通, trondheim 楼上, stavanger)
 那 英(广播 好大一棵树 雾里探花 TV)
