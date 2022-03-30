@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (17pages 5210words 31630letters)
+2022.03.21 (17pages 5210words 31650letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -172,7 +172,7 @@ modelling -> modeling
 一些单词出现了多重没有关联的含义，比如letter(字母，信), character(字母，性格), piolet（飞行员, 中试），它们的含义因此会在一些不恰当的场合被作为恶意的置换利用(e.g., 车上印着的‘piolet’到底是什么含义，e.g. 印着'posten - ingen kjenner norge bedre'的邮车在住宅区频繁地出现，e.g., hoeggen教堂被贴着'HENT'标语的钢管栏杆圈起来）比如SAS，既然是一个航空公司的简称，就不应该把它用作一个袭卷全球的病毒的简称，比如Turkey明明是一个国家名称，美国感恩节居然把火鸡也命名为turkey，这不是霸权是什么
 既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了（e.g., 'k o pp' or 'pop'), 而且每一个字母(letter)必须要有明确的含义, for instance, what does 'king' mean, for instance, 'i da' 和 ‘i dia'应该是两个不同的含义，不能混淆
  
-大西洋路(no) kristiansund eide: 脸谱, 3 girls, oil station: 屌丝(35-40)
+大西洋路(no) kristiansund eide: 脸谱, 3 girls, oil station “屌丝”(35-40), coast “凶神恶煞”
 2个: 长江|香港(john/johan/yunhan 翰林院), moon
 天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
 梦中幻景: 巩章赵, MH&周, Hunting 龙华站, 八月初四 八月初五, 魔童降世, 两只凤凰就这样没了:根龙水珍,大明连芳, 小鸡奄奄一息, oc(oslo), arne, 地下室的灯(关与不关 都有辐射) landlord’s cat: 我知道你们要杀我 但是杀我不是那么容易的
