@@ -1,5 +1,5 @@
 九月天堂 (SEPTEMBER PARADISE)
-2022.03.21 (11pages 1410words 7070letters)
+2022.03.21 (11pages 1420words 7120letters)
 Copyright (R) yunhan chu, 2022 - 2042
 [Image](https://photos.app.goo.gl/8WUSCEnTHKydMty6A)
 _________________________________________________________________________________
@@ -60,7 +60,7 @@ There is no Shakespeare, there is no Beethoven; certainly and emphatically there
 But she does adore vita — every part from heel to hair — the flowers have come, adorable, dusky, tortured, passionate like her, the corner of the sofa is haunted by her presence, the air is filled with the smell of perfume from her, the whole flat seems full of her, her charming hair, her pleasant voice, her naughty white, her lovely yellow, her equal marks and symmetric symbols — every detail about her and every look in her eyes.
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
  
-东部是一首辽远苍茫的诗 (159rows)
+东部是一首辽远苍茫的诗 (161rows)
 东南形胜 江吴都会 大海 生我养我的故乡
 朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
 纤云异巧 飞星传恨 故垒西边 名成八阵图
@@ -167,7 +167,8 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 夜航西飞 波光艳影里的秦淮河 隔江尤唱后庭花
 周渔的火车 千里之外 远情 菊花台 霸王别姬
 魂断蓝桥 病中的姐姐 活着 原来生活可以更美的
-午后红茶 水木清华 曾经最美 情人 爱的代价
+午后红茶 水清木华 曾经最美 罗马之春 情人 爱的代价
+北非谍影 战地钟声 煤气灯下 欲望号街车 王国的钥匙
 再回首 厦门 凝望深渊 鲁冰花 风暴眼 永远有多远
 蜀山传 峨嵋 青城 窗外小白 人散去 一弯新月天如水
 灰先生潜藏在树的影子里 废墟上开出了时间花
@@ -221,4 +222,5 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 山河故事 天空高远 平凡的世界 多少辛酸话因果
 太虚幻境 因风吹过蔷薇 江南一叶绝色倾城
 境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
+星光灿烂 春风沉醉的夜晚 明朝那些事 千江有水千江月
 东部 是一首辽远苍茫的诗
