@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (17pages 5230words 31750letters)
+2022.03.21 (17pages 5240words 31830letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -219,8 +219,8 @@ They (美國) deliver virus generated from lab to other countries over the world
 语言, 话语权与说话权
 语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如“國” 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 
  
-1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
-2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
+1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
+2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D words) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
 26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'),  however, symmetric shapes were invented in uppercase as much as possible (e.g. A,  H,  I,  M,  O, T, U, V,  W,  X, Y),  and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
 'I' represents 'I', while 'i' is not seen with the meaning 'I', 'i' represents 'in' in norsk, thus 'in' means 'inn' eller 'inne', 'm' was shaped in a symbol of two doors of house, while they preferred one door represented by 'n', with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left, 's' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of  'pl.' - it's fine to use abbreviation, but it's important to add a '.', they took the latter, snake and satan also have 's', c(C), o(O), s(S), v(V), z(Z) were kept in same shapes in uppercase, it's not easy to find more suitable symbol for each of them
 they imposed additional marks (Åå, Øø, Ää, Öö) on the letters they had used to pollute other languages, especially chinese, norsk, svensk, nevertheless, the chinese pinyin is in lowercase, so it's good to pronounce 26 english letters with uppercase in regular english way, thus 'Rr' is 'R',  'Bb' is 'B', 'Jj' is 'J', 'Pp' is 'P'
@@ -256,11 +256,14 @@ As the all the words are spoken through the “mouth” of snakes, it’s not ea
 从演艺业到娱乐业，从广播学院到传媒大学，从警察到公安，一些行业的名称在不知不觉中发生了演变
 厦门红楼 汕头火灾 广州 东莞 金华 义乌 凡是被他(它)们非法侵占的地方好像都好不起来
  
-空间维度 光 时间 文字
+空间维度 光 时间 文字 感知 体悟
 如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
 在四维或更高维空间存活必须具备该空间的形态
 三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
-二维空间是词语空间
+二维空间是词语空间[Word Space]
+一维空间是数理空间(Math Space]
+零维空间是精神空间[Spirit Space]
+人间与天堂 理想与精神
  
 真实与幻象
 云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
