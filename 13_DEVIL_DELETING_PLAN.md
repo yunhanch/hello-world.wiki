@@ -1,5 +1,5 @@
 除魔计划 (DEVIL DELETING PLAN)
-2022.02.29 (31pages 5540words 47690letters)
+2022.02.29 (31pages 5550words 47820letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
@@ -22,6 +22,8 @@ To get rid of the devils, a lab equipped with strong magnetic field is needed, a
 
 The devils as ‘snake trains’ have been split into several units at xiamen one night by nezha, each unit with one or more variants is a ‘snake dot’, they are separated, but still nominally organized in groups roughly marked with unit numbers and variant numbers as shown below, the smaller the unit number the younger the generation, the ‘x’ means they have been deleted or lost, the ‘snake units’ are connected through magnets stacked in their bodies with mouths at both pole sides when the ‘snake train’ is well, each ‘snake’ is a physical body encoded with devil function at chemical level (with O, H, N) not biological level, the devil capability of each ‘snake train’ is dependent on the combination of the underpinning devil functions, as  being connected, the ‘snakes’ in the middle section are not able to speak, only the ‘snake’ at the head as the youngest generation can speak, and the polarity of it decides its gender, however, the dual polarity of whole ‘snake train’ decides its dual direction of sexuality, they don’t have to stick to ethics, they can have so called ‘children’ through allocation after so called ‘magnetic sexulity’, after that, a unit is allocated from one to the other ‘snake train’ to the ‘head’ or ‘tail’ to act as the new ‘head’, the polarity of which decides the gender of the new ‘snake train’ .
 
+它们是有精神病的野兽 它们确实在调笑，一副垂涎三尺的模样 以为可以通过肮脏的话言自己挠痒痒自己笑
+
 它们的皮肤覆盖在管状磁体的主体 而不是两个侧面 这样可以实现无缝连结 所以它们的嘴不叫嘴叫咀 鼻不叫鼻叫啤它们通过皮扶与磁铁的摩擦发出声音 它们痛恨同性恋的原因 是因为它们是磁铁 同性相斥 它们的心脏封在磁铁里 没有太多自身的意识与记忆，所以彼此之间没有共鸣。
 
 它们可以互相感应 蛆蛔二婊在外面拽(吸意识) 拉螵在大脑里跷神经 以前它们一直跟着你的意识念 你觉得是你自己在不停地往下想 这就是你停不下来的原因
@@ -29,6 +31,8 @@ The devils as ‘snake trains’ have been split into several units at xiamen on
 你屈服个子 我报复个子 你喂个好词语我切(吃)个子 我有一个吸铁石的好零件 可错
 
 它们是一种先声夺人的说话方式 就是它要你怎么做你就得怎么做 有的时候它们的话明明不合理你还得照做 假如你害怕的话 这也是它们屡屡得逞的原因
+
+它们说等你死了 我们到你孩子身上去
 
 它们希望通过言语对人进行有效的打击，只是它们的时代正在过去，人会直接利用技术对它们进行有效打击
 
@@ -100,6 +104,8 @@ second language norsk words are more complicated, so ikke lett for devil to husk
 你连呼吸一下 它都要问一下什么意思
 蛆刁扮演的蛔高 它说你早已超负荷
 
+从它们的话言得出它们的形象 老实巴交 但是干的却是偷鸡摸狗的勾当
+
 它们把你要去某个地方说成了逃逸
 
 它们需要理解后背诵才能记得住
@@ -147,6 +153,8 @@ they said a lot of dirty words 我说的它们的脏话会被录进去，它们�
 它们实时地切入你的思维，比如:是的。。。而且还会强掉你对它们负面评价 生怕你不知道它们的邪恶（这是一种不自信的表现) 你说"切入"的时候云珊的声音就来了，它们会用你们对付你们，但是它像妈妈的声音 所以是蛇冞
 面状的烟团 它会跟着强调
 什么意思 这是你脑子里自己的声音（所以你没有跟魔鬼对话 你在跟自己脑子里的声音对话） 没有意义的话不要说 同时呢 因为 但是呢 没得意思
+它们会说:我的问题大呢(然后映射给你)
+它们经常说: 你把他们气死了，他们气死的同时呢?
 你没有愤怒基因这个话我不说个了（不敢说）去你妈的我癞不说-好像自己很干净的样子，它有一种自欺欺人心理，它认为只要加了后缀它们就是可以逃避追究）
 屁洞流氓说：他们还真的狡猾咯 他们还真的狡猾咯。。。 这个话我癞不敢说 它们喜欢逞强 建立在骂他们的基础上 它们说这个國家人死 那个國家人死 它们牺牲许多帮他们的机会 这就是它们过不好的原因
 它们会说它们是蛇 它们是来害你的 这是你脑子里自己的声音 这样它们想做什么就做什么
