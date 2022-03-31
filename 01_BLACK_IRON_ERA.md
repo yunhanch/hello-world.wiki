@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (17pages 2880words 14680letters)
+2022.03.21 (17pages 2910words 14820letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -13,7 +13,9 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 智慧除魔 双管齐下 调兵遣将 收复河山
 
 
-黑铁时代 魔道猖獗 乱象丛生 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字污染 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 北斗清照 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动天下
+黑铁时代 魔道猖獗 乱象丛生 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字污染 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球是个狩猎场
+
+夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 北斗清照 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动天下
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 智慧启迪 崇文宣武 天下为明 王者再临
 龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 世界的玄妙在于而今的天下魔鬼成了奴隶 拼命地表现 人妖成了主子 幕后指挥 躺着也中枪 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问这是谁之过？我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个世界一统 学贯中西的太平理想国 方显青冥宝剑之志
@@ -60,6 +62,8 @@ Rivers of babylon
 传奇(legend)
 黑色柳丁
 荒野生存(Into the wild)
+3 idiots
+trøndertaxi 07373
 幻爱(反移情)
 鱼龙 ammonites
 女王的棋局
@@ -163,11 +167,11 @@ ________________________________________________________________________________
 美国[United States]
 美国(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin with each other，在短期内迅速集结为中心(centers)，并以辨识度大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
 
-[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, los angeles, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(nasa:kennedy space center)]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
-[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港)]
+[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
 
 M | 民主
 01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
@@ -248,15 +252,15 @@ ________________________________________________________________________________
 3) 获得广东州长位置和广东军区的军权，广东州大小事务归我所管
 4) 后续计划
 
-北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安富平 秦岭]
-江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
+北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安富平 秦岭]
+江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
 甘肃[兰州 读者 花儿 敦煌]
 新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
 
 世界城市和地区
 摩洛哥          卡萨布兰卡
 西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
-意大利          罗马 弗洛伦萨 威尼斯 西西里岛
+意大利          罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
 葡萄牙          里斯本
 阿联酋          迪拜 阿莱因
 卡塔尔          多哈 沃克拉
@@ -266,7 +270,7 @@ ________________________________________________________________________________
 印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
 孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
 柬埔寨          金边 吴哥窟 红树林
-印度              新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔]
+印度              新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
 缅甸              仰光省 克钦邦 掸邦
 越南              胡志明市(西贡) 湄公河
 泰国              曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
@@ -286,7 +290,7 @@ ________________________________________________________________________________
 荷兰              阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 加勒比海:阿鲁巴,库拉索
 德国              柏林[tieto cup] 科隆
 奥地利          维也纳[斯蒂芬·茨威格]
-土耳其          伊斯坦布尔 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
+土耳其          伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
 比利时          布鲁塞尔 安特卫普 根特
 丹麦              哥本哈根 欧登塞
 挪威              奥斯陆, 卑尔根, Stavanger, Kristiansand, Vestland, Molde, Kristiansund, Lofoten, 特隆赫姆
