@@ -1,4 +1,4 @@
-系统除魔 (SYSTEMATIC DELETING PLAN)
+系统除魔 (SYSTEMATIC DEVIL DELETING)
 2022.02.29 (pages words letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
