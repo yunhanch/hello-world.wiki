@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (17pages 2790words 14290letters)
+2022.03.21 (17pages 2870words 14630letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -133,7 +133,7 @@ AU EU CA UK NO
 
 欧盟[European Union]
 欧洲诸国可能会因为民族问题和价值取向的不同出现分化现象，从而使中心区出现某种程度的偏移，或许还会有一些国家退出欧盟区，而又有另外的一些国家加入，从而导致欧盟的版图重新定义
-欧盟(1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
+欧盟(European Union, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
 H [UK IE FR NL BE LU]
 L [DE PL CZ SK AT CH]
@@ -145,7 +145,8 @@ T [TR]
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
 
 英联[British League]
-在英联邦现有和前成员国的基础上，英联(British League)选择将如下十个国家纳入自己的版图，既然英联邦是以大英帝国为核心的具有共同价值观和目标的联盟，现有和前成员国如果使用英文为官方语言的依然可以继续使用，除英联和英联邦成员国以外的其他国家不可以使用英文作为官方语言
+Based on the current and former members of states of Commonwealth of Nations, British League chooses to include the following ten countries into its united framework. Since Commonwealth of Nations is the union of countries with same value and aim taking British Empire as the core, the current and former members of states using English as official language is legal to continue to use English as official language, any countries other than the members of British League and Commonwealth of Nations is not allowed to use English as official language.
+
 UK    英国
 IE      爱尔兰
 CA    加拿大
