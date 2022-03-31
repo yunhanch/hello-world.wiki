@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (17pages 5240words 32240letters)
+2022.03.21 (17pages 5250words 32280letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -143,6 +143,7 @@ huang -> purple -> zi -> odd (3: nardo, kiwi, gtiit) -> singularity
  
 radio: mo mo mo …
 kommune: olavhallen, violin, position, mari(3), ila, chorus
+sirkus beheaven torg lade citysyd
 Mcdonald’s: supergirl, close
 lenovo: bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
 piolet(2), posten(ingen kjenner norge bedre), allocation(2), chancellor(2), letter: å,ø,æ,Q
@@ -190,7 +191,8 @@ They used fake currency underpinned with strong military power to open the econo
 They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth, they let children of chinese high officials to study abroad to further control the power of china
 They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan, economic threats and personal safety were applied to some important people, they hired a batches of media people and scholars to prettify their face, they hired a bathes of web worms to make fake news and abuse people they hate on internet
  
-辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291) 纽伦堡审判 东京审判
+辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291)
+纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
 2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
 2004.03.11 马德里311连环爆炸案
 2005.07.07 伦敦七七爆炸案
