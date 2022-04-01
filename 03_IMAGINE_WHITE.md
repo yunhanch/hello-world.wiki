@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (17pages 5270words 32020letters)
+2022.03.21 (17pages 5280words 32070letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -266,7 +266,9 @@ As the all the words are spoken through the “mouth” of snakes, it’s not ea
 零维空间是精神空间[Spirit Space]
 多维空间是艺术空间[Music and Art Space]
 Music and art widely exist in different dimensional space depending on complexity out of specific shape
-穿越的效果能够让声音达到跟木鱼的录音合并的效果
+穿越的效果能够让声音达到跟电脑里木鱼的录音合并的效果
+龙游 游丝 回顾 点
+蛇行 余丝 回放 线 身体结构无限拉长 进入一维 就可以进入一到三维世界的任何地方
 精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟
  
 真实与幻象
