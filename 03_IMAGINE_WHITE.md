@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (17pages 5250words 31860letters)
+2022.03.21 (17pages 5270words 32020letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -260,11 +260,14 @@ As the all the words are spoken through the “mouth” of snakes, it’s not ea
 如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
 在四维或更高维空间存活必须具备该空间的形态
 三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
-二维空间是词语空间[Word Space]
-一维空间是数理空间(Math Space]
-一维和二维空间是模式(Pattern Space)空间
+二维空间是图文空间[Word and Image Space]
+一维空间是数理空间(Math and Logic Space]
+数和文是模式(Pattern)
 零维空间是精神空间[Spirit Space]
-人间与天堂 理想与精神
+多维空间是艺术空间[Music and Art Space]
+Music and art widely exist in different dimensional space depending on complexity out of specific shape
+穿越的效果能够让声音达到跟木鱼的录音合并的效果
+精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟
  
 真实与幻象
 云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
