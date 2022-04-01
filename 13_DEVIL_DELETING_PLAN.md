@@ -1,5 +1,5 @@
 除魔计划 (DEVIL DELETING PLAN)
-2022.02.29 (32pages 5700words 49340letters)
+2022.02.29 (32pages 5710words 49420letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
@@ -8,6 +8,8 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 它们和他们是魔(DEVIL)与兽(BEAST)的关系
 高加索的兽(物联网放屁屌丝)
+
+它(他)们知道什么是俗气 它们能察觉你的俗气 你也能听到和看到它(他)们的俗气 你也感觉到自己的俗气 但是它(他)们察觉不到它(他)们自己的俗气
 
 30.03.2022
 它们说中国人都在他们的控制之下，而你确实听到周围人的手机有异常的响动，还有supermark and store里的机器设备的声音(它们是根据意识反馈过来的)，他们确实通过物联网在各种各样的电子机械设备里放屁 而且他们确实有好多屁要放 老也放不清 当然还有影像与视频
@@ -28,7 +30,7 @@ To get rid of the devils, a lab equipped with strong magnetic field is needed, a
 
 The devils as ‘snake trains’ have been split into several units at xiamen one night by nezha, each unit with one or more variants is a ‘snake dot’, they are separated, but still nominally organized in groups roughly marked with unit numbers and variant numbers as shown below, the smaller the unit number the younger the generation, the ‘x’ means they have been deleted or lost, the ‘snake units’ are connected through magnets stacked in their bodies with mouths at both pole sides when the ‘snake train’ is well, each ‘snake’ is a physical body encoded with devil function at chemical level (with O, H, N) not biological level, the devil capability of each ‘snake train’ is dependent on the combination of the underpinning devil functions, as  being connected, the ‘snakes’ in the middle section are not able to speak, only the ‘snake’ at the head as the youngest generation can speak, and the polarity of it decides its gender, however, the dual polarity of whole ‘snake train’ decides its dual direction of sexuality, they don’t have to stick to ethics, they can have so called ‘children’ through allocation after so called ‘magnetic sexulity’, after that, a unit is allocated from one to the other ‘snake train’ to the ‘head’ or ‘tail’ to act as the new ‘head’, the polarity of which decides the gender of the new ‘snake train’ .
 
-它们是有精神病的野兽 它们(蛆皮 蛆刁)说脏话或者控制不住自己的时候 会露出一副皮笑肉不笑 垂涎三尺的模样
+它们是有精神病的魔鬼 它们(蛆皮 蛆刁)说脏话或者控制不住自己的时候 会露出一副皮笑肉不笑 垂涎三尺的模样
 阴灵的声音会一直在耳边问: 所以诉尕?
 蛆刁会用一种狐疑的口吻重复问:所以(顿一下)诉?  
 
@@ -173,7 +175,7 @@ they said a lot of dirty words 我说的它们的脏话会被录进去，它们�
 屁洞钻到你脑子里来跟着你的意识念它们的脏 屁洞流氓在强撑 屁洞流氓在做俯卧撑 屁洞流氓在雨伞上说话，不停地骂:婊子嗳 婊子嗳
 它们还会用自己哄自己的方式来解释他们为什么做错：他们这么做是因为他们觉得你不会记录下来 来避免他们怪罪它们 他们不会让魔鬼过得好 那样的魔鬼会骑到他们的头上
 它们是一种怪异的方式说话 来引起你的注意 忠会的小心翼翼跟着念 俗气老疓疓用一种很来劲的口吻不停地问：because呢 because呢 (回应的方式就是不停喂它but ga）
-蛇已经没有选择 它们表现出很强的依赖与妥协心理 人妖无论跟它们说什么 它们只能选择相信 只要说两句安慰它们的话就行 它们一家困在汕头 没得路走 尽管它们表现得逞强 口口声声说：你不像话（搞子） 这样的话 我们把你害死 这样的话你要被拉去杀头 这是它们无奈的表现 因为它们无能为力
+蛇已经没有选择 它们表现出很强的依赖与妥协心理 Beast无论跟它们说什么 它们只能选择相信 只要说两句安慰它们的话就行 它们一家困在汕头 没得路走 尽管它们表现得逞强 口口声声说：你不像话（搞子） 这样的话 我们把你害死 这样的话你要被拉去杀头 这是它们无奈的表现 因为它们无能为力
 
 they control apple, nokia, dell, lenovo, control first generation ipad, they can mute it's sound
 they are ba（巴）, they don't admit they are 尾(tail) they say yes（bayes）
@@ -272,7 +274,7 @@ They can follow consciousness very tightly, they can repeat your mind at same ti
 
 However, they themselves are of research value given their super perception ability, they can be investigated as research objects as themselves are also psychiatric and have some patient behaviour and symptoms, they don't feel pain, they can be put into lab for experimental training and test for electrical conductor (hairs) and perceptor manufacture (hearts) if they got captured, which may lead to a new discipline - toteomics (圖谟组学)
 
-They can speak at low frequency and make noise to scare normal people, but only a short while, because it's easy to be detected, they can drive people because they are not visible as they live in different dimensional space. 蛆刁可能在二战后被美國抓过去，他们用一种方法控制了它，它的性格很扭曲, 它有秽语症 它们越怕什么就越说什么  它们说他们是邪恶的人妖变种 它们会以一种可怜巴巴的姿态替人着想，把他们当蛆蚍(它们一直说它是个惯宝儿)一样惯着(他们不容易啊，他们在哭啊) 好像他们一点本事没有 需要它们来同情 它们自己活得很卑微 也把人想得很卑微 它们有时也会做出一副很懂人情世故的样子，用和事佬的口吻劝普通人: 没有意义的话“不说啊” 一副顺民的样子 而不是去想是非曲直 这种心理会影响社会普通大众 即使受了委屈也要忍气吞声不说显得一团和气 不要去惹事
+They can speak at low frequency and make noise to scare normal people, but only a short while, because it's easy to be detected, they can drive people because they are not visible as they live in different dimensional space. 蛆刁可能在二战后被美國抓过去，他们用一种方法控制了它，它的性格很扭曲, 它有秽语症 它们越怕什么就越说什么  它们说他们是邪恶的Beast变种 它们会以一种可怜巴巴的姿态替人着想，把他们当蛆蚍(它们一直说它是个惯宝儿)一样惯着(他们不容易啊，他们在哭啊) 好像他们一点本事没有 需要它们来同情 它们自己活得很卑微 也把人想得很卑微 它们有时也会做出一副很懂人情世故的样子，用和事佬的口吻劝普通人: 没有意义的话“不说啊” 一副顺民的样子 而不是去想是非曲直 这种心理会影响社会普通大众 即使受了委屈也要忍气吞声不说显得一团和气 不要去惹事
 你有时会觉得它们说的话很可笑，但是一旦你认为它们的话很可笑，你往往会忘了它们的狰狞面目，它们对社会的影响是会让人自然而然地接受集权思想
 
 它们会主动报告它们感知的人类的反应 它们之间应该可以感知彼此的方位 通过方位它们可以找过去 它们感知人的能力没有那么强 因为人不是它们的同类 不会给它们发送信号
@@ -530,7 +532,7 @@ A31: 你不屈服的原因|含义是什么呢
 
 蛆蚍 是一种与生俱来的恶与心怀不满的蠢蠢欲动 它有着强烈的控制欲和急躁的嫉妒心 它一看你过得好就会对你下狠手 现在它的功力最强，它的言语能力不强，但是力气比较大，它会去御人(一般是丈夫) 也会去御机器的声音，但是耐力不足，持续一阵就歇下来了，它有锋利的牙齿，会咬身体的各个部位，它擅长攻击消化，呼吸，心脏系统，它一到晚上就开始嚎丧，它的脸是一团稀薄的黑色的气团，这使它的脸看上去模糊不清，它的咀和啤子间的部位往外凸起，它说话的声音沙哑带着颤声，它曾经一段时期一有机会就念它的16字真言: 蛆蚍不死 小亚不死 蛆蚍一死 小亚也死，后来它意识到自己的声音难听，多数情况下坐在窗台上骂猪，它骂猪的声音比拉螵粗一些 它们可以互相配合，让人产生冲动意识
 
-蛆刁 是一个歹毒的恶“灵”，它也有多个单元(unit)，它像个等水的蛤蟆，躲在暗处，精于算计，时刻等着你出错，伺机跳出来，它读得很仔细，生怕漏掉任何一个对它来说是机会得字，它又有十分毛躁的一面，它看上去是白色的，留着短而粗的黑色的头发，瞪着两个黑豆状的眼睛，它有很强的嫉妒心，它御人的能力不强，但是它的声音带着一股凶狠，总是在试图通过威胁人的方式来达成自己的目的，它的嫉妒心强，攻击性很强，它一看到你稍微好过点，就不放心过来找麻烦，它有一种欺软怕硬的心理，这使它撞枪眼的机会多, 它很容易暴露它们的主子，它喜欢用他们来恐吓，它也会把不相干的人和事拉进来，好像是它(他)们家的亲戚，让你产生一种的得罪心理，它会带着一种友好微笑的表情不停地问:所以诉，当你在找东西找不到的时候，它也会这么问，试图将你往它认为的方向去想，它也会在你的意识后面加肯定语: 咋个是真的(可咋 可错)，它还会不断地灌输悲观情绪去影响人的心理, 它不在乎它已经读到的意识是什么，尽管它不停地问什么意思，它的潜意识里也有一种讨好和自卑心理，它会替人着想，它会说: 你这样说，人就懂了，你这样做，人要笑你，它会表现出强烈的食欲和色相，它会要次语吃，它会说脏话去污染你的思维，从中获得侮辱你的快感，它做这些的动机在于通过制造和暴露你的弱点让别人不喜欢你，它也一直在驱动蛆蚍作恶，它们都有这样的心理，有一个unit擅长扮阴灵，让你听到像鬼魂的声音，它在西方作过恶，它擅长制造恐怖，它会说: 你把它弄过去烧掉，它有时又会扮演一个老实巴交的男的，好像刚从监狱里放出来似的，看到什么都要啧啧称奇，它会不停地说：你还真的勒，你还真的勒，有时又像一个沙哑的老蛄疓疓的声音不厌其烦地说(高加索的"灵"咜嘞，人妖活嘎，人妖又死掉啊，他们吓得溜掉了，他们没有腿，它们有腿)，这是一个来自父代的雌性，它会变音，平时你感觉不到它是那个扮阴灵的声音，它们的身上的兽性都很重
+蛆刁 是一个歹毒的恶“灵”，它也有多个单元(unit)，它像个等水的蛤蟆，躲在暗处，精于算计，时刻等着你出错，伺机跳出来，它读得很仔细，生怕漏掉任何一个对它来说是机会得字，它又有十分毛躁的一面，它看上去是白色的，留着短而粗的黑色的头发，瞪着两个黑豆状的眼睛，它有很强的嫉妒心，它御人的能力不强，但是它的声音带着一股凶狠，总是在试图通过威胁人的方式来达成自己的目的，它的嫉妒心强，攻击性很强，它一看到你稍微好过点，就不放心过来找麻烦，它有一种欺软怕硬的心理，这使它撞枪眼的机会多, 它很容易暴露它们的主子，它喜欢用他们来恐吓，它也会把不相干的人和事拉进来，好像是它(他)们家的亲戚，让你产生一种的得罪心理，它会带着一种友好微笑的表情不停地问:所以诉，当你在找东西找不到的时候，它也会这么问，试图将你往它认为的方向去想，它也会在你的意识后面加肯定语: 咋个是真的(可咋 可错)，它还会不断地灌输悲观情绪去影响人的心理, 它不在乎它已经读到的意识是什么，尽管它不停地问什么意思，它的潜意识里也有一种讨好和自卑心理，它会替人着想，它会说: 你这样说，人就懂了，你这样做，人要笑你，它会表现出强烈的食欲和色相，它会要次语吃，它会说脏话去污染你的思维，从中获得侮辱你的快感，它做这些的动机在于通过制造和暴露你的弱点让别人不喜欢你，它也一直在驱动蛆蚍作恶，它们都有这样的心理，有一个unit擅长扮阴灵，让你听到像鬼魂的声音，它在西方作过恶，它擅长制造恐怖，它会说: 你把它弄过去烧掉，它有时又会扮演一个老实巴交的男的，好像刚从监狱里放出来似的，看到什么都要啧啧称奇，它会不停地说：你还真的勒，你还真的勒，有时又像一个沙哑的老蛄疓疓的声音不厌其烦地说(高加索的"灵"咜嘞，Beast活嘎，Beast又死掉啊，他们吓得溜掉了，他们没有腿，它们有腿)，这是一个来自父代的雌性，它会变音，平时你感觉不到它是那个扮阴灵的声音，它们的身上的兽性都很重
 
 蛔氓是蛔冞的变种，它骂婊子的声音最难听，它从心底就藐视你，你在它的眼里就是一个被玩弄的对象，它认为它可以通过一种流氓的手段将你办了，蛇的变态心理会对男人产生巨大的影响 母狗:婊子还在笑 它们的声音很恶心
 
@@ -614,7 +616,7 @@ However, they can only convert the sentence they understand into energy, so thin
 22) 它(他)们会钻文字的空子，来改变它(他)们行为的性质，通过揪你的文字语法错误，淡化自己的错误观点来改变它(他)们犯罪的事实(它们是一帮“脑虫”，它会用"这个话我不敢说"来表明它之前被附的只是它说的个话，或者它这句话抛给你，让你来觉得说这个话的第一人称是你，它会通过重复性的方式说它想说的话，让你觉得这是你的想法，它还会在你要对它们施加惩罚的后面加上一个"的话"来表明你说的只是个话，甚至还有祈使句的作用，让你继续往下说，或者以提问的方式加上"的意思|含义是什么”，这样它们可以不停地调你的意识，当然，你也可以在它(他)们的后面加上这些后缀，然后它们又切换到"姑娘嗳 姑娘嗳")
 23) 它们会说什么什么的基因，e.g.杀头的基因，它们知道这个词，但是它们根本不懂它的含义，它们会臆想杀人
 
-它们不是灵(spirit) 它们是兽(beast)
+它们不是灵(spirit) 它们是魔(DEVIL)
 
 魔鬼的影响
 魔鬼有很强的嫉妒心 它(他)们自己贪图安逸与享受 它(他)们一看你过得好就心里不舒服 就会去制造麻烦 它们会御人的意识 会挑拨 搬弄是非 制造嫌隙 会恐吓 会在你的家里和周围制造一些奇奇怪怪的现象和噪音 许多人的婚姻父母子女之间的关系不好 一方面是因为害怕不敢对对方好 另一方面是因为挑拨 彼此之间会有各种各样的矛盾 家庭的问题往往反馈的社会的问题甚至國家与國家之间的问题 它(他)们喜欢用食物害人 生存环境污染与恶化 农药化肥等化学药品的滥用 许多人得了各种奇怪的病 动乱与冲突到处都有 很多人的一生是过不好的一生 而魔鬼的存在是生活过不好的最直接的原因 然而魔鬼并没有那么强，尤其是当前计算机与互联网信息畅通的千禧年时代，它(他)们处于一种分裂的状态，它(他)们会不断探测你的心理底线，它(他)们擅长这一点，它(他)们也擅长"查房"，它(他)们很像弹簧，你越退它(他)们就越进 所以不要退让 你也可以探测它(他)们的底线，把它(他)们当作试验来做 比方它(他)们到你家里来捣乱 你看看它(他)们能捣乱到什么程度 你就试着对你的家人好一点 不要怕 你再看看它(他)们对你的生活影响到底有多大 如果社会的风气可以扭转过来 魔鬼的势力就会越来越弱
