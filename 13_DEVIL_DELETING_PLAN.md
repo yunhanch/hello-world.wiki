@@ -1,10 +1,16 @@
 除魔计划 (DEVIL DELETING PLAN)
-2022.02.29 (31pages 5550words 47820letters)
+2022.02.29 (32pages 5700words 49340letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
+
+它们和他们是魔(DEVIL)与兽(BEAST)的关系
+高加索的兽(物联网放屁屌丝)
+
+30.03.2022
+它们说中国人都在他们的控制之下，而你确实听到周围人的手机有异常的响动，还有supermark and store里的机器设备的声音(它们是根据意识反馈过来的)，他们确实通过物联网在各种各样的电子机械设备里放屁 而且他们确实有好多屁要放 老也放不清 当然还有影像与视频
 
 除魔的工具
 实验室: 磁场 塑料 吸铁石 显微镜 射电筒 抽风机 电蚊网 纳米笼
@@ -22,7 +28,12 @@ To get rid of the devils, a lab equipped with strong magnetic field is needed, a
 
 The devils as ‘snake trains’ have been split into several units at xiamen one night by nezha, each unit with one or more variants is a ‘snake dot’, they are separated, but still nominally organized in groups roughly marked with unit numbers and variant numbers as shown below, the smaller the unit number the younger the generation, the ‘x’ means they have been deleted or lost, the ‘snake units’ are connected through magnets stacked in their bodies with mouths at both pole sides when the ‘snake train’ is well, each ‘snake’ is a physical body encoded with devil function at chemical level (with O, H, N) not biological level, the devil capability of each ‘snake train’ is dependent on the combination of the underpinning devil functions, as  being connected, the ‘snakes’ in the middle section are not able to speak, only the ‘snake’ at the head as the youngest generation can speak, and the polarity of it decides its gender, however, the dual polarity of whole ‘snake train’ decides its dual direction of sexuality, they don’t have to stick to ethics, they can have so called ‘children’ through allocation after so called ‘magnetic sexulity’, after that, a unit is allocated from one to the other ‘snake train’ to the ‘head’ or ‘tail’ to act as the new ‘head’, the polarity of which decides the gender of the new ‘snake train’ .
 
-它们是有精神病的野兽 它们确实在调笑，一副垂涎三尺的模样 以为可以通过肮脏的话言自己挠痒痒自己笑
+它们是有精神病的野兽 它们(蛆皮 蛆刁)说脏话或者控制不住自己的时候 会露出一副皮笑肉不笑 垂涎三尺的模样
+阴灵的声音会一直在耳边问: 所以诉尕?
+蛆刁会用一种狐疑的口吻重复问:所以(顿一下)诉?  
+
+它们会用一种轻佻得意的口吻称呼你: 婊子养的嗳 它们让这些脏话在它们的咀里随意地拖趔
+它们变相的讨好实际上是让人更讨厌:某某國的人哭个子又笑啊子
 
 它们的皮肤覆盖在管状磁体的主体 而不是两个侧面 这样可以实现无缝连结 所以它们的嘴不叫嘴叫咀 鼻不叫鼻叫啤它们通过皮扶与磁铁的摩擦发出声音 它们痛恨同性恋的原因 是因为它们是磁铁 同性相斥 它们的心脏封在磁铁里 没有太多自身的意识与记忆，所以彼此之间没有共鸣。
 
@@ -347,6 +358,37 @@ C 蛔冞组 (1 unit):  (1)1-蛔冞(暖心老疓疓) 2-蛔虻 3-母狗(蛔呒) 3-
 D 蛆蚍组(1 unit):  (0)1-纠察队员dot(蛆点) (1)1-蛆蚍
 
 拉螵的困境: 丫头嘛嘛儿老疓疓一家子杂破烂儿齐上阵 操着一咀的土话 它越撑越撑不下去 鼠标上趴不下去 机器上发出的声音就像它被碾压在下面 合家老小都在指望它在天空里布的那点烟霾 不停地干扰 生怕它们被破掉 然后不停地催促你死
+
+粘痰老疓疓 很脏 它的咀已经堵得不行了，但是还在用喉咙挤:GR个子 它可能是拉螵的上一代老笔
+它们会很容易的跟着你的习惯性用语切入到你的思维进来，跟在后面念:是的。。。
+
+它们还会不停地用你地区的方言来说:是的啊 大(这)个是真的
+
+
+映射心理
+你还真的呢 这句话不知从哪里学来的 “还”有破音
+你把我们逼得没路可走了 首先是它(他)们把你们逼得没路可走 然后它(他)们从你们那里学了这句话 然后你把它(他)们逼得无路可走 它们确实说的是你把它(他)们逼得没路可走了 然后它(他)们又把这句话映射到你那里 这里的你跟“u"有差不多的效果
+这个话我不敢说 这个话你不敢说
+它们的心思特别细 心眼只有针鼻大 它们无孔不入
+它们的声音忽远忽近 尤其是那种虚化失真的效果
+
+它（他）们对性欲的要求非常强烈，哪怕临时的前的一刻都在想这件事 蛆蚍会作怪，它们能捕捉到你身体的微妙变化 蛆刁压低声音说:他癞啊 他癞希望你有性欲，他们会。。。希望看到你自己操你自己 他癞可以从头顶上监控 他癞啊 要把你杀掉我不敢说
+这两天(01.04.2022) 头顶上的辐射又开始了，十字路口，汕头大学对面 左边向北，一辆小型货车，从左边红灯的情况下冲了过来，你幸好等了一会儿(30.03.2022)，它们也说:你遵守了交规，他们没得办法(它们把它和他们的没得办法说得非常体面) 他们很阴毒 它们很刁钻 这两天大学路上的车稍微少了一些，那些上方亮白光的监控灯没有亮，昨天(31.03.2022)有交警在汕大前路口维持秩序
+它会说: 我没得办法，你会把它写下来
+你如果不写它们会一直说，你不写它们会无限制地用脏的词语侵占你的意念
+外面的建筑工地声音，有许多不是真实的，而是人工合成的，有模拟耳鸣的声音，有时会突然停下了，变得万籁俱寂，用来制造一种鲜明的对比，世界在混乱的情况下又突然静了下来 或者是这样的效果:审讯的过程中发现你的问题，突然停了下来
+
+它们在你睡醒之前就已经开始说话，你醒后就很容易地过渡到它们的语环境里，比方说在机场的事情，它们会说:他们知道你受苦。。。然后你就会想起那些事，
+它们是想听你对那些事情的想法，从中找漏洞，你也想起了那个在摊位上的售货员跟大西洋路上的“屌丝”很像，它们会表现的体贴说：他也没得办法，
+它也会说:你没得意思的话我不说(求求你的话我不说）把你剥个来的话呢我不说
+
+所有的“说”都是用“诉”，蛆刁的性格很变态很扭曲, 你骂它：去你妈的，它会自动在后面加上:B螵子养的说的个话(它们很会占口头上的便宜)
+它也会配音，它们用对你很重要的人的声音给你配，但是配得很难听，然后还补上一句：某某的声音出现了 它们和他们都一样，会用跟你有关的人甚至同样的性别来对付你(比方你说我放屁 我给你送给女的)
+蛆皮: 你的问题大呢，他癞啊，要把你的灵打下来(它觉得你不敢写是因为你不愿意搞迷信)
+它们有各种各样的伎俩 这才是魔鬼
+它们还会：魔鬼的话呢 这样的话人听啊去不得劲哦(不得劲这样的话可以有不同的前置）
+它们会一遍遍地重复: 这罕(样)子的话呢 我们就去把你杀掉
+它们自己确实可以互相感应 配合
 
 常态生活
 他们把许多现象弄成了常态 然后来愚弄你 就认为你没有话讲
