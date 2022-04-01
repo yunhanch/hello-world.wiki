@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (17pages 2910words 14820letters)
+2022.03.21 (17pages 3070words 15380letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -17,14 +17,13 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 北斗清照 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动天下
 
-煌煌巨著 开篇布局 东方明珠 漫天光华 智慧启迪 崇文宣武 天下为明 王者再临
-龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 世界的玄妙在于而今的天下魔鬼成了奴隶 拼命地表现 人妖成了主子 幕后指挥 躺着也中枪 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问这是谁之过？我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个世界一统 学贯中西的太平理想国 方显青冥宝剑之志
-人间与天堂 理想与精神 文字与数理模式的格式化与规范化是达到理想国境界的前提 唯有此才能从源头与根本上抵御魔道的侵蚀
+煌煌巨著 开篇布局 东方明珠 漫天光华 智慧启迪 崇文宣武 东方不败 天下为明
+龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 世界的玄妙在于而今的天下魔鬼成了奴隶 拼命地表现 人妖成了主子 幕后指挥 躺着也中枪 绝情谷 16年的契约 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问这是谁之过 我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个世界一统 学贯中西的太平理想国 方显青冥宝剑鸿鹄之志 人间与天堂 理想与精神 图文与数理 模式的格式化与规范化是达到理想国境界的前提 唯有此才能从源头与根本上抵御魔道的侵蚀
 易初莲花盛世开 愿这盛景如我所愿 From east to west, coop[库本] and mega[美格] 彼此不相欠 才能彼此相忘
 
 
-no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei.
-she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils.
+no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils
 
 人文历史 民族性格
 ZARA - uncover 阿姐鼓[2]
@@ -137,7 +136,7 @@ qq: de cn au ua
 AU EU CA UK NO
 
 欧盟[European Union]
-欧洲诸国可能会因为民族问题和价值取向的不同出现分化现象，从而使中心区出现某种程度的偏移，或许还会有一些国家退出欧盟区，而又有另外的一些国家加入，从而导致欧盟的版图重新定义
+European countries can appear differential phenomena due to ethnic and value issues leading to the drifts of central regions to certain directions, some may quit european union, and some may join in, which may give rise to the redefinition of the EU map
 欧盟(European Union, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
 H [UK IE FR NL BE LU]
@@ -150,22 +149,13 @@ T [TR]
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
 
 英联[British League]
-Based on the current and former members of states of Commonwealth of Nations, British League chooses to include the following ten countries into its united framework. Since Commonwealth of Nations is the union of countries with same value and aim taking British Empire as the core, the current and former members of states using English as official language is legal to continue to use English as official language, any countries other than the members of British League and Commonwealth of Nations is not allowed to use English as official language.
+Based on the current and former members of Commonwealth of Nations, British League created by yunhan chu chooses to include the following ten countries into its united framework as states, and since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire as the core, the current and former members taking English as official language is still legal to use English as official language, any country or state other than the members of British League and Commonwealth of Nations is not allowed to use English as official language
 
-UK    英国
-IE      爱尔兰
-CA    加拿大
-NZ    新西兰
-AU    澳大利亚
-SG    新加坡
-MY    马来西亚
-ZA     南非
-TZ     坦桑尼亚
-MV    马尔代夫
+[01 UK 英国 02 IE 爱尔兰 03 CA 加拿大 04 NZ 新西兰 05 AU 澳大利亚 06 SG 新加坡 07 MY 马来西亚 08 ZA 南非 TZ 09 坦桑尼亚 10 MV 马尔代夫]
 _________________________________________________________________________________
 
 美国[United States]
-美国(50 states) 名义上分民主[蓝]与共和[红]两党，民主党的支持州区数目虽不及共和党，但是分布在东西两岸有地理方面的优势，两党各自的内部也会因价值取向和利益的不同出现分歧而导致格局(layout)的重大变化，有重组合并的可能性，为了安全起见也许会像欧洲一样linkedin with each other，在短期内迅速集结为中心(centers)，并以辨识度大的颜色(colors)加以区分，色彩可以参照欧洲地图或魔方[RUBIKS]的颜色
+United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since US is an independent super union of different states, each state must have its own language for its official use, all of them are not allowed to use english as official language unless they are parts of 英联[British League]
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(nasa:kennedy space center)]
@@ -262,12 +252,13 @@ ________________________________________________________________________________
 西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
 意大利          罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
 葡萄牙          里斯本
+希腊              雅典 爱琴海[美的沉思] 克基拉岛
+捷克              布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
 阿联酋          迪拜 阿莱因
 卡塔尔          多哈 沃克拉
 乌克兰          基辅 車诺比
 俄罗斯          莫斯科 西伯利亚
 罗马尼亚      布加勒斯特 雅西[星光灿烂]
-印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
 孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
 柬埔寨          金边 吴哥窟 红树林
 印度              新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
@@ -276,19 +267,24 @@ ________________________________________________________________________________
 泰国              曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
 日本              东京 京都 广岛 长崎 山口 北海道 富士山
 韩国              首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style, 小苹果]
+新加坡           新加坡河 莱佛士坊 马六甲海峡
+马来西亚       吉隆坡 马六甲 槟城 布城 纳闽
+印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
 哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 加勒比海
 玻利维亚       科恰班巴 拉巴斯 奥鲁罗 潘多 波托西
 阿根廷           布宜诺斯艾利斯 门多萨 拉潘帕 科尔多瓦  圣克鲁斯 里奥里格罗
 巴西              圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
 秘鲁              伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
 智利              瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
-捷克              布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
-希腊              雅典 爱琴海[美的沉思] 克基拉岛
+澳大利亚       悉尼 墨尔本 昆士兰 西澳
+新西兰          威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
+爱尔兰          都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
 英国              伦敦 约克郡 爱丁堡 斯卡布罗
 法国              巴黎[bayes] 普罗旺斯 大溪地
 波兰              华沙(Warszawa) 波兹南(Poznań)
 荷兰              阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 加勒比海:阿鲁巴,库拉索
 德国              柏林[tieto cup] 科隆
+瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
 奥地利          维也纳[斯蒂芬·茨威格]
 土耳其          伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
 比利时          布鲁塞尔 安特卫普 根特
@@ -297,13 +293,9 @@ ________________________________________________________________________________
 瑞典              斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
 芬兰              赫尔辛基 玛丽港(Åland)
 冰岛              雷克雅未克 科帕沃于尔 哈布纳菲厄泽 阿克雷里
-瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
 埃及              亚历山大 艾斯尤特 开罗 明亚 红海
 苏丹              苏丹港 卡萨拉
 南非              开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
-爱尔兰          都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
-新西兰          威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
-澳大利亚       悉尼 墨尔本 昆士兰 西澳
 沙特阿拉伯   利雅得 麦加 麦地那
 以色列          特拉维夫 雅法 海法 霍隆 耶路撒冷
 加拿大          多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
@@ -311,6 +303,7 @@ ________________________________________________________________________________
 危地马拉       阿蒂特兰湖 蒂卡尔[玛雅]
 洪都拉斯       科潘[玛雅]
 马尔代夫       26个环礁(~1192珊瑚礁岛)
+坦桑尼亚       达累斯萨拉姆 塔波拉 阿鲁沙 多多马
 _________________________________________________________________________________
 国际域名缩写	国家或地区			英文名					电话代码
 AD		安道尔共和国			Andorra					376
