@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (17pages 3070words 15390letters)
+2022.03.21 (18pages 3180words 16420letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -23,7 +23,9 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
-she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils 
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils
+
+Google头顶着一顶八品芝麻官的帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的卢恩山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她正在写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo Kindle在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
 
 人文历史 民族性格
 ZARA - uncover 阿姐鼓[2]
@@ -69,7 +71,15 @@ trøndertaxi 07373
 燃烧的女子肖像
 可可西里
 西西里的美丽传说
-钢琴家 钢琴课 海上钢琴师(1900)
+钢琴家 钢琴课
+海上钢琴师(1900)
+
+
+印象·日出(Claude Monet 1872)
+
+海牙的屋顶(Vincent Willem van Gogh 1882)
+
+鸦群飞过麦田(Vincent Willem van Gogh 1890)
 看不见的客人
 遗传厄运
 我心永恒
@@ -157,7 +167,7 @@ ________________________________________________________________________________
 美国[United States]
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since US is an independent super union of different states, each state must have its own language for its official use, all of them are not allowed to use english as official language unless they are parts of 英联[British League]
 
-[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺斯州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(nasa:kennedy space center)]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
@@ -168,7 +178,7 @@ M | 民主
 02 Michigan 密西根州 Vermont 佛蒙特州
 03 Massachusetts 马萨诸塞州
 04 Rhode Island 罗德岛州 Wisconsin 威斯康星州
-05 Connecticut 康涅狄格州 Illinois 伊利诺斯州
+05 Connecticut 康涅狄格州 Illinois 伊利诺伊州
 06 Marine 缅因州 New Jersey 新泽西州 Minnesota 明尼苏达州
 07 Delaware 德拉华州
 08 Maryland 马里兰州
@@ -212,7 +222,7 @@ G | 共和
 02 Vermont 佛蒙特州 (M) Michigan 密西根州 (M)
 03 Massachusetts 马萨诸塞州 (M) North Carolina 北卡罗来纳州 (G) Kentucky 肯塔基州 (G) Wyoming 怀俄明州 (G)
 04 Rhode Island 罗德岛州 (M) Virginia 弗吉尼亚州 (C)  Wisconsin 威斯康星州 (M)  Montana 蒙他拿州 (G)
-05 Connecticut 康涅狄格州 (M) Illinois 伊利诺斯州 (M)
+05 Connecticut 康涅狄格州 (M) Illinois 伊利诺伊州 (M)
 06 New Jersey 新泽西州 (M) Marine 缅因州 (M) Minnesota 明尼苏达州 (M) Arizona 亚利桑那州 (G)
 07 Delaware 德拉华州 (M) Ohio 俄亥俄州 (A) Nebraska 内布拉斯加州 (G) Idaho 爱达荷州 (G)
 08 Maryland 马里兰州 (M)
