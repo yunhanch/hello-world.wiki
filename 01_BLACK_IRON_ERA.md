@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (18pages 3180words 16420letters)
+2022.03.21 (18pages 3230words 16660letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -246,11 +246,11 @@ G | 共和
 _________________________________________________________________________________
 
 中国[China of Nations]
-陈兵百万 屯兵千里 从广东开始 向全中国推进 将美國人妖势力从中国的领土范围内彻底清除出去 我计划如下:
-1) 获得广东以色列理工学院(GTIIT)和汕头大学(STU)的校长位置
-2) 将广东以色列理工学院和汕头大学合并为云汕大学
-3) 获得广东州长位置和广东军区的军权，广东州大小事务归我所管
-4) 后续计划
+陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly get rid of USA BEAST force from the domain of China, I have the following plan:
+1) To become the head of both Guangdong Technion-Israel Institute of Technology(GTIIT) and SHANTOU University(STU)
+2) Merge GTIIT and SHANTOU University into YUNSHAN University[云汕大学]
+3) To become the head of Guangdong province and get the full military power to be in charge of whole Guangdong
+4) Further plan
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安富平 秦岭]
 江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
