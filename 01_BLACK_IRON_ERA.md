@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (19pages 3500words 18440letters)
+2022.03.21 (19pages 3510words 18460letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -169,7 +169,7 @@ ________________________________________________________________________________
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since US is an independent super union of different states, each state must have its own language for its official use, all of them are not allowed to use english as official language unless they are parts of 英联[British League]
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
-[A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(nasa:kennedy space center)]
+[A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
 [G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
@@ -285,7 +285,7 @@ ________________________________________________________________________________
 印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
 哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 加勒比海
 玻利维亚       科恰班巴 拉巴斯 奥鲁罗 潘多 波托西
-阿根廷           布宜诺斯艾利斯 科尔多瓦 门多萨 圣菲(罗萨里奥 圣菲)
+(x)阿根廷      布宜诺斯艾利斯 科尔多瓦 门多萨 圣菲(罗萨里奥 圣菲)
 巴西              圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
 秘鲁              伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
 智利              瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
@@ -293,15 +293,15 @@ ________________________________________________________________________________
 新西兰           威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
 (x)爱尔兰       都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
 (x)英国          伦敦 约克郡 爱丁堡 斯卡布罗
-法国              巴黎[bayes] 普罗旺斯 大溪地
+(x)法国          巴黎[bayes] 普罗旺斯 大溪地
 波兰              华沙(Warszawa) 波兹南(Poznań)
 (x)荷兰          阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 加勒比海:阿鲁巴,库拉索
 (x)德国          柏林[tieto cup] 科隆
 瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
 奥地利          维也纳[斯蒂芬·茨威格]
 土耳其          伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
-比利时          布鲁塞尔 安特卫普 根特
-丹麦              哥本哈根 欧登塞
+(x)比利时      布鲁塞尔 安特卫普 根特
+(x)丹麦          哥本哈根 欧登塞
 (x)挪威          奥斯陆, 卑尔根, Stavanger, Kristiansand, Vestland, Molde, Kristiansund, Lofoten, 特隆赫姆
 (x)瑞典          斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
 芬兰              赫尔辛基 玛丽港(Åland)
