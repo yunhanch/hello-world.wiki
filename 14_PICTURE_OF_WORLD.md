@@ -1,8 +1,7 @@
 世界群像 (PICTURE OF WORLD)
-2022.04.01 (1pages 70words 500letters)
+2022.04.01 (1pages 60words 430letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
-[https://zh.wikipedia.org/wiki/User:Chuyunhan password: kiwi1995]
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
