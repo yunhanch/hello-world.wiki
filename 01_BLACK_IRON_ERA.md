@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (19pages 3480words 18340letters)
+2022.03.21 (19pages 3500words 18440letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -133,14 +133,15 @@ qq: de cn au ua
 魔方 [RUBIKS]
 白[#FFFFFF] 绿[#006400] 橙[#EE7942] 蓝[#3A5FCD] 红[#FF0000] 黄[#EEC900] 黑[#2B2B2B] 银[#666666] 紫[#9F79EE]
 白 white, garlic
-绿 artemisinin[cn se]
-橙 violin[il no cn], table tennis, mind[cn nl]
+绿 artemisinin[cn se], green code
+
 蓝 blue fruits tea
 红 forest fruit tea, google, all bright with hibiscus[uk]
+橙 violin[il no cn], table tennis, mind[cn nl]
 黄 omega-3, lemon tea
-黑 blackcurrant tea[nl be se fi dk no]
 银 apple, spotify[de], quicktime, zither[cn de]
 紫 triple age renewal with purple orchid[uk], mood[cn uk]
+铅 blackcurrant tea[nl be se fi dk no]
 
 五子棋 [GOBANG]
 AU EU CA UK NO
@@ -247,7 +248,7 @@ ________________________________________________________________________________
 
 中国[China of Nations]
 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly get rid of USA HUMAN BEAST force from the domain of China, I have the following plan:
-1) Lockdown the following districts for security reason: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
+1) Lockdown the following districts for security reason: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
 2) To become the head of Technion - Israel Institute of Technology (Haifa, Guangdong, New York, New Jersey, etc.) and SHANTOU University(STU), respectively
 3) Merge Technion and SHANTOU University into YUNSHAN University[云汕大学]
 4) To become the head of Guangdong province and have the military power of the whole Guangdong district
@@ -261,24 +262,25 @@ ________________________________________________________________________________
 世界城市和地区
 摩洛哥          卡萨布兰卡
 西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
-意大利          罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
+(x)意大利      罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
 葡萄牙          里斯本
-希腊              雅典 爱琴海[美的沉思] 克基拉岛
-捷克              布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
+(x)希腊         雅典 爱琴海[美的沉思] 克基拉岛
+(x)捷克         布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
 阿联酋          迪拜 阿莱因
 卡塔尔          多哈 沃克拉
-乌克兰          基辅 車诺比
-俄罗斯          莫斯科 西伯利亚
-罗马尼亚      布加勒斯特 雅西[星光灿烂]
+(x)乌克兰      基辅 車诺比
+(x)俄罗斯      莫斯科 西伯利亚
+罗马尼亚       布加勒斯特 雅西[星光灿烂]
 孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
 柬埔寨          金边 吴哥窟 红树林
-印度              新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
+(x)印度          新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
+(x)伊朗          德黑兰 库姆 伊斯法罕 布什尔 胡齐斯坦
 缅甸              仰光省 克钦邦 掸邦
 越南              胡志明市(西贡) 湄公河
 泰国              曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
 日本              东京 京都 广岛 长崎 山口 北海道 富士山
 韩国              首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style, 小苹果]
-新加坡           新加坡河 莱佛士坊 马六甲海峡
+(x)新加坡       新加坡河 莱佛士坊 马六甲海峡
 马来西亚       吉隆坡 马六甲 槟城 布城 纳闽
 印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
 哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 加勒比海
@@ -287,34 +289,34 @@ ________________________________________________________________________________
 巴西              圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
 秘鲁              伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
 智利              瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
-澳大利亚       悉尼 墨尔本 昆士兰 西澳
+(x)澳大利亚   悉尼 墨尔本 昆士兰 西澳
 新西兰           威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
-爱尔兰          都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
-英国              伦敦 约克郡 爱丁堡 斯卡布罗
+(x)爱尔兰       都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
+(x)英国          伦敦 约克郡 爱丁堡 斯卡布罗
 法国              巴黎[bayes] 普罗旺斯 大溪地
 波兰              华沙(Warszawa) 波兹南(Poznań)
-荷兰              阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 加勒比海:阿鲁巴,库拉索
-德国              柏林[tieto cup] 科隆
+(x)荷兰          阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 加勒比海:阿鲁巴,库拉索
+(x)德国          柏林[tieto cup] 科隆
 瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
 奥地利          维也纳[斯蒂芬·茨威格]
 土耳其          伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
 比利时          布鲁塞尔 安特卫普 根特
 丹麦              哥本哈根 欧登塞
-挪威              奥斯陆, 卑尔根, Stavanger, Kristiansand, Vestland, Molde, Kristiansund, Lofoten, 特隆赫姆
-瑞典              斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
+(x)挪威          奥斯陆, 卑尔根, Stavanger, Kristiansand, Vestland, Molde, Kristiansund, Lofoten, 特隆赫姆
+(x)瑞典          斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
 芬兰              赫尔辛基 玛丽港(Åland)
 冰岛              雷克雅未克 科帕沃于尔 哈布纳菲厄泽 阿克雷里
 埃及              亚历山大 艾斯尤特 开罗 明亚 红海
 苏丹              苏丹港 卡萨拉
-南非              开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
-沙特阿拉伯   利雅得 麦加 麦地那
-以色列          特拉维夫 雅法 海法 霍隆 耶路撒冷
-加拿大          多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
-墨西哥          杜兰戈州 奇琴伊察,帕伦克,乌斯马尔,亚斯奇兰[玛雅] 加勒比海
-危地马拉       阿蒂特兰湖 蒂卡尔[玛雅]
-洪都拉斯       科潘[玛雅]
-马尔代夫       26个环礁(~1192珊瑚礁岛)
-坦桑尼亚       达累斯萨拉姆 塔波拉 阿鲁沙 多多马
+(x)南非          开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
+沙特阿拉伯    利雅得 麦加 麦地那
+(x)以色列       特拉维夫 雅法 海法 霍隆 耶路撒冷
+(x)加拿大          多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
+墨西哥              杜兰戈州 奇琴伊察,帕伦克,乌斯马尔,亚斯奇兰[玛雅] 加勒比海
+危地马拉           阿蒂特兰湖 蒂卡尔[玛雅]
+洪都拉斯           科潘[玛雅]
+(x)马尔代夫       26个环礁(~1192珊瑚礁岛)
+坦桑尼亚           达累斯萨拉姆 塔波拉 阿鲁沙 多多马
 _________________________________________________________________________________
 国际域名缩写	国家或地区			英文名					电话代码
 AD		安道尔共和国			Andorra					376
