@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (20pages 3680words 19650letters)
+2022.04.04 (20pages 3720words 19870letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -18,7 +18,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 北斗清照 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动天下
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
-龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 绝情谷 16年的契约 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在倾情表演 试问这是谁之过 我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个举世统一 学贯中西的太平理想国 方显青冥宝剑鸿鹄之志 人间与天堂 理想与精神 图文与数理 模式的正规化是抵达理想世界的前提 唯有此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 若长此以往 国将不国 唯有武力 才能消除心头燃烧的熊熊怒火 
+龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 绝情谷 16年的契约 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在倾情表演 试问这是谁之过 我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个举世统一 学贯中西的太平理想国 方显青冥宝剑鸿鹄之志 人间与天堂 理想与精神 图文与数理 模式的正规化是抵达理想世界的前提 唯有此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 国将不国 唯有武力 方能解家仇国恨 引领世界走向光明 黑铁是一个黑暗的时代 也是大显身手的时代 百家争鸣 百花齐放 八仙过海 各显神通
 易初莲花盛世开 愿这盛景如我所愿 From east to west, coop[库本] and mega[美格] 彼此不相欠 才能彼此相忘
 
 
@@ -160,13 +160,13 @@ T [TR]
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
 
 英联[British League]
-Based on the current and former members of Commonwealth of Nations, British League created by yunhan chu chooses to include the following 12 countries into its united framework as states, and since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire as the core, the current and former members taking English as official language is still legal to use English as official language, any country or state other than the members of British League and Commonwealth of Nations is not allowed to use English as official language
+Based on the current and former members of Commonwealth of Nations, British League created by yunhan chu chooses to include the following 12 countries into its united framework as states, and since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire as the core, the current and former members taking English as official language is still legal to use English as official language, any country or state other than the members of British League and Commonwealth of Nations is not allowed to use English as official language starting from 2022.04.04(Monday)
 
 [01 UK 英国 02 IE 爱尔兰 03 CA 加拿大 04 NZ 新西兰 05 AU 澳大利亚 06 SG 新加坡 07 MY 马来西亚 08 ZA 南非 09 TZ 坦桑尼亚 10 MV 马尔代夫 11 IL 以色列 12 NO 挪威]
 _________________________________________________________________________________
 
 美国[United States]
-United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since US is an independent super union of different states, each state must have its own language for its official use, all of them are not allowed to use english as official language unless they are parts of 英联[British League]
+United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since US is an independent super union of different states, each state must have its own language for official use, which can be common for the country, and is not allowed to use english as official language unless that it’s a part of 英联[British League]
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
@@ -247,8 +247,8 @@ G | 共和
 _________________________________________________________________________________
 
 中国[China of Nations]
-陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly get rid of USA HUMAN BEAST force from the domain of China, I have the following plan:
-1) Lockdown the following districts for security reason: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
+陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly expel the USA SNAKE HUMAN force from the domain of China, ideally drive them to sahara desert, I have following plan:
+1) Lockdown the following districts for security reason which can also be a template for European Union and British League: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
 2) To become the head of Technion - Israel Institute of Technology (Haifa, Guangdong, New York, New Jersey, etc.) and SHANTOU University(STU), respectively
 3) Merge Technion and SHANTOU University into YUNSHAN University[云汕大学]
 4) To become the head of Guangdong province and have the military power of the whole Guangdong district
@@ -264,13 +264,13 @@ ________________________________________________________________________________
 西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
 (x)意大利      罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
 葡萄牙          里斯本
-(x)希腊         雅典 爱琴海[美的沉思] 克基拉岛
-(x)捷克         布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
+(x)希腊          雅典 爱琴海[美的沉思] 克基拉岛
+(x)捷克          布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
 阿联酋          迪拜 阿莱因
 卡塔尔          多哈 沃克拉
 (x)乌克兰      基辅 車诺比
 (x)俄罗斯      莫斯科 西伯利亚
-罗马尼亚       布加勒斯特 雅西[星光灿烂]
+(x)罗马尼亚  布加勒斯特 雅西[星光灿烂]
 孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
 柬埔寨          金边 吴哥窟 红树林
 (x)印度          新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
@@ -280,7 +280,7 @@ ________________________________________________________________________________
 泰国              曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
 日本              东京 京都 广岛 长崎 山口 北海道 富士山
 韩国              首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style, 小苹果]
-(x)新加坡       新加坡河 莱佛士坊 马六甲海峡
+(x)新加坡      新加坡河 莱佛士坊 马六甲海峡
 马来西亚       吉隆坡 马六甲 槟城 布城 纳闽
 印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
 哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 加勒比海
@@ -311,12 +311,12 @@ ________________________________________________________________________________
 (x)南非          开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
 沙特阿拉伯    利雅得 麦加 麦地那
 (x)以色列       特拉维夫 雅法 海法 霍隆 耶路撒冷
-(x)加拿大          多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
-墨西哥              杜兰戈州 奇琴伊察,帕伦克,乌斯马尔,亚斯奇兰[玛雅] 加勒比海
-危地马拉           阿蒂特兰湖 蒂卡尔[玛雅]
-洪都拉斯           科潘[玛雅]
-(x)马尔代夫       26个环礁(~1192珊瑚礁岛)
-坦桑尼亚           达累斯萨拉姆 塔波拉 阿鲁沙 多多马
+(x)加拿大       多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
+墨西哥           杜兰戈州 奇琴伊察,帕伦克,乌斯马尔,亚斯奇兰[玛雅] 加勒比海
+危地马拉        阿蒂特兰湖 蒂卡尔[玛雅]
+洪都拉斯        科潘[玛雅]
+(x)马尔代夫    26个环礁(~1192珊瑚礁岛)
+坦桑尼亚        达累斯萨拉姆 塔波拉 阿鲁沙 多多马
 _________________________________________________________________________________
 国际域名缩写	国家或地区			英文名					电话代码
 AD		安道尔共和国			Andorra					376
@@ -637,37 +637,38 @@ FILM: INTO THE WILD
 
 
 _________________________________________________________________________________
-Defamed District	Keywords		Country		Remark
+Defamed District	Keywords		Country	Remark
 Germany		living and death		DE		threat by devils
 Italy			living and death		IT		threat by devils
 _________________________________________________________________________________
-Polluted District		Keywords		Country		Remark
+Polluted District	Keywords		Country	Remark
 Trondheim		sky, water, traffic	NO		smog, water, traffic and light
 Nederland		sky			NL		smog
 Xiamen			sky, traffic		CN		smog, traffic, hotel and light
 Shantou		sky, water, traffic	CN		smog, water(gtiit), traffic and light
 _________________________________________________________________________________
-Defamed Human	Keywords		Country		Remark
+Defamed Human	Keywords		Country	Remark
 习近平(Xi Jinping)	living and death		CN		threat by devils
-张惠妹(Zhang Huimei)	living and death		CN		threat by devils 窗外哭砂(男)
+张惠妹(Zhang Huimei)	living and death		CN		threat by devils 窗外哭砂(女)(男)
 朴树			living and death		CN		threat by devils 窗口 生如夏花
-赵雅芝(Zhao Yazhi)				CN		梦中的幻景 by devils
+赵雅芝(Zhao Yazhi)				CN		梦中的幻景 by devils, nardo center
 巩俐(Gong Li)					CN		梦中的幻景 by devils
 章子怡						CN		梦中的幻景 by devils
-李想			living and death		CN		threat by devils
-张晓黎			living and death		CN		threat by devils
+李想			living and death		CN		threat by devils(厦), lslx
+张晓黎			living and death		CN		threat by devils(厦)
+李英						CN		两女共侍一夫  育儿资讯(存满娱乐网)
 _________________________________________________________________________________
 Defamed Company	Keywords		Headquarter	Remark
 Apple			laptop, mobile		US
 Microsoft		windows		US
 Lenovo			laptop			CN
 Nokia			mobile			FI	
-Google						US		
-腾讯(Tencent)		weixin, qq		CN
+Google								
+腾讯(Tencent)		weixin, qq, weiyun	CN
 百度(Baidu)					CN
 网易(Netease)					CN
 _________________________________________________________________________________
-Defamed Organization	Keywords		Country		Remark
+Defamed Organization	Keywords		Country	Remark
 Hague Court					NL
 Wikipedia
 Princeton University				US	
