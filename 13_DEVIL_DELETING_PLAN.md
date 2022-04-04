@@ -1,5 +1,5 @@
 除魔计划 (DEVIL DELETING PLAN)
-2022.02.29 (35pages 6020words 52870letters)
+2022.02.29 (35pages 6020words 52900letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan password: kiwi1995]
@@ -7,9 +7,11 @@ google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
 它们和他们是DEVIL BEAST与HUMAN BEAST(物联网放屁屌丝)的关系
-它们一直在讨他们的好 在日夜加油不停地读意识 恨不得脸贴到他们的屁股上 他们也欢喜去它嘛嘛热蚍 它们只能接受它们的现状 再在他们的房户外焦虑地嘈也没有用
+它们一直在讨他们的欢喜 在日夜加油不停地读取意识 恨不得脸贴到他们的屁股上
+他们欢喜它们说替他嘛嘛热蚍 它们一直在说 边说还边说它们的声音人不高兴
 
-它们的身体很脏 但是它们的身体结构是个好稿子 也不能浪费掉 不但不能浪费 还要一遍遍地回顾or回放 你的意识永远是你的意识 你的稿子永远是你的稿子
+它们的身体很脏 但是它们的身体结构是个好稿子 你还不能把它们浪费掉 不但不能浪费 还要一遍遍地回顾or回放 你的意识永远是你的意识 你的稿子永远是你的稿子
+它们只能接受它们的现状 再在他们的房户外焦虑地嘈也没有用
 
 魔鬼是很淫秽与肮脏(bawdy and dirty)的 你千万不要被它刻意的表象和假象所迷惑，没有合上缓缓往下的马桶盖看上去就像是魔鬼(拉螵)的嘴，满满的色欲
 
