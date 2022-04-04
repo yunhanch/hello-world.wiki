@@ -1,5 +1,6 @@
-One woman's cross manifest (21.03.2022)
-2022.02.29 (43pages 20200words 98450letters)
+一个女人的十字架展示 (21.03.2022)
+One woman's cross manifest
+2022.04.01 (43pages 20200words 98460letters)
 Copyright (R) yunhan chu, 2022 - 2042
 ____________________________________________________________________________
 By the south side of yangtze river
