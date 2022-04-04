@@ -1,5 +1,5 @@
 黑铁时代 (BLACK IRON ERA)
-2022.03.21 (19pages 3510words 18460letters)
+2022.03.21 (20pages 3680words 19650letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -637,8 +637,40 @@ FILM: INTO THE WILD
 
 
 _________________________________________________________________________________
-No.	Defamed District	Keywords	Abstract	Country
+Defamed District	Keywords		Country		Remark
+Germany		living and death		DE		threat by devils
+Italy			living and death		IT		threat by devils
 _________________________________________________________________________________
-No.	Defamed Human	Keywords	Abstract	Country
+Polluted District		Keywords		Country		Remark
+Trondheim		sky, water, traffic	NO		smog, water, traffic and light
+Nederland		sky			NL		smog
+Xiamen			sky, traffic		CN		smog, traffic, hotel and light
+Shantou		sky, water, traffic	CN		smog, water(gtiit), traffic and light
 _________________________________________________________________________________
+Defamed Human	Keywords		Country		Remark
+习近平(Xi Jinping)	living and death		CN		threat by devils
+张惠妹(Zhang Huimei)	living and death		CN		threat by devils 窗外哭砂(男)
+朴树			living and death		CN		threat by devils 窗口 生如夏花
+赵雅芝(Zhao Yazhi)				CN		梦中的幻景 by devils
+巩俐(Gong Li)					CN		梦中的幻景 by devils
+章子怡						CN		梦中的幻景 by devils
+李想			living and death		CN		threat by devils
+张晓黎			living and death		CN		threat by devils
+_________________________________________________________________________________
+Defamed Company	Keywords		Headquarter	Remark
+Apple			laptop, mobile		US
+Microsoft		windows		US
+Lenovo			laptop			CN
+Nokia			mobile			FI	
+Google						US		
+腾讯(Tencent)		weixin, qq		CN
+百度(Baidu)					CN
+网易(Netease)					CN
+_________________________________________________________________________________
+Defamed Organization	Keywords		Country		Remark
+Hague Court					NL
+Wikipedia
+Princeton University				US	
+_________________________________________________________________________________
+
 
