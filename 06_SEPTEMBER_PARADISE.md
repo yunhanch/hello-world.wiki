@@ -60,7 +60,7 @@ There is no Shakespeare, there is no Beethoven; certainly and emphatically there
 But she does adore vita — every part from heel to hair — the flowers have come, adorable, dusky, tortured, passionate like her, the corner of the sofa is haunted by her presence, the air is filled with the smell of perfume from her, the whole flat seems full of her, her charming hair, her pleasant voice, her naughty white, her lovely yellow, her equal marks and symmetric symbols — every detail about her and every look in her eyes.
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
  
-东部是一首辽远苍茫的诗 (161rows)
+东部是一首辽远苍茫的诗 (162rows)
 东南形胜 江吴都会 大海 生我养我的故乡
 朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
 纤云异巧 飞星传恨 故垒西边 名成八阵图
@@ -134,10 +134,10 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 南山南 阆苑仙葩 越秀清远 北海北 泰坦尼克 我心永恒
 静静的顿河 战争与和平 扶桑记事 生命中不能承受之轻
 苏乞 在梁山监狱修炼爱情 笔耕不辍 武松 你记得也好
-雅法 耶路撒冷 胡狼嗥叫的地方 从头计算法 爱与黑暗
+雅法 神树 耶路撒冷 侏罗纪 胡狼嗥叫 爱与黑暗 从头计算
+神曲 海的女儿 意识流 美人鱼 白龙马 漂流瓶 西游降魔篇
 汕头大学 卢恩周易 圆周率 地动仪 素描本 维度 叠拓
 库本美格 一颗开花的树 罗曼罗兰 青蒿素 内涵与外延
-海的女儿 意识流 漂流瓶 西游记 白龙马 降魔伏妖篇
 神雕侠侣 卧虎藏龙 萍踪侠影 七巧板 弹指神通
 天龙八部 笑傲江湖 武穆遗书 五子棋 围魏救赵
 异度空间 变形金刚 东方快车 声纳网 品绘格局
@@ -171,6 +171,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 北非谍影 战地钟声 煤气灯下 欲望号街车 王国的钥匙
 再回首 厦门 凝望深渊 鲁冰花 风暴眼 永远有多远
 蜀山传 峨嵋 青城 窗外小白 人散去 一弯新月天如水
+古茶树思念荠菜 阶前繁花 银河织女 天堂里有没有车来车往
 灰先生潜藏在树的影子里 废墟上开出了时间花
 爱那么重 伤痕 越过山丘 光阴的故事 往事并不如烟
 吻别 情网 花开花落 来生缘 梦里共醉 甜蜜蜜
