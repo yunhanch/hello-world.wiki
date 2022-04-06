@@ -3,29 +3,41 @@
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
-qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
+qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil  
 
-叶陈东西 各表一枝 普天之下 莫非龙土
+
+叶陈东西 各表一枝 普天之下 莫非龙土  
 天下形势 观其大略 我中有你 你中有我
 一战归来 气贯长虹 二战当时 如日中天
 田忌赛马 以小博大 十面埋伏 天马行空
 奥林匹克 纵横四海 何日天明 尚未可知
 智慧除魔 双管齐下 调兵遣将 收复河山
 
+
+
+
 黑铁时代 魔道猖獗 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球是个狩猎场
+
 
 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ|荷-包淤泥不染 杠杆|跷板|QC|的-白色塑料勺 莱因|滑梯|BQ|LiftOver|黑-撒旦的样子
 北斗清照 赵 林 巩 张 李 章 朱(武) 孙(陈) 朱(周) 她们已名动天下
 
+
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
-龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 绝情谷 16年的契约 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在倾情表演 试问这是谁之过 我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个举世统一 学贯中西的太平理想国 方显青冥宝剑鸿鹄之志 人间与天堂 理想与精神 图文与数理 模式的正规化是抵达理想世界的前提 唯有此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 国将不国 唯有武力 方能报家仇国恨 引领世界歌德飞升走向光明 黑铁是一个黑暗俗气画作装裱的时代 也是一个绝地反击再现传奇的时代 百家争鸣 百花齐放 八仙过海 各显神通
+龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 绝情谷 16年的契约 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在倾情表演 试问这是谁之过 我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个举世统一 学贯中西的太平理想国 方显青冥宝剑鸿鹄之志 人间与天堂 理想与精神 图文与数理 模式的正规化是抵达理想世界的前提 唯有此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 国将不国 唯有武力 方能报家仇国恨 引领世界歌德飞升走向光明 黑铁时代是一个黑暗俗气画作装裱的时代 也是一个绝地反击再现传奇的时代 百家争鸣 百花齐放 八仙过海 各显神通
 易初莲花盛世开 愿这盛景如我所愿 From east to west, coop[库本] and mega[美格] 彼此不相欠 才能彼此相忘
+  
+  
+  
+
 
 
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
-she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils  
+
 
 Google头顶着一顶八品芝麻官的帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的卢恩山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她正在写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo Kindle在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
+
 
 人文历史 民族性格
 ZARA - uncover 阿姐鼓[2]
@@ -75,9 +87,13 @@ trøndertaxi 07373
 海上钢琴师(1900)
 
 
+  
+
 印象·日出(Claude Monet 1872)
+  
 
 海牙的屋顶(Vincent Willem van Gogh 1882)
+  
 
 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 看不见的客人
@@ -90,6 +106,7 @@ Heavy metal never dies
 Megatropolis
 [youtube] big hero 6 - immortals(i am mo, r ta list)
 
+
 R: rigid, elegant, qc:quality control, qq
 python: flexible, smart, machine learning, gwas
 java: topological, graphical, molecular modeling[cdk, chemaxon]
@@ -99,6 +116,7 @@ biology: genetics, psychiatric or mental disorders, cellulose
 energy: biomass, hydrogen, carbon membrane
 molegear: chemistry, topology, molecular modeling
 genegear: mathematics, statistics, genetics, gwas
+
 
 chess: cn ca no
 sudo: cn tw jp
@@ -113,6 +131,7 @@ shell: cn no uk
 cup: cz[lid] es[10th wcce, barcelona] de[berlin] us[acs] [bayes]
 bell: us fi[nokia]
 cloud: cn se no us br
+x-mas tree： no uk
 football: br[ronaldo] pt[ronaldo] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
 shuffle: ru[python] cn[java]
@@ -120,6 +139,8 @@ computer: apple[macbook air, 苹果, 智慧树] lenovo[thinkbook, 联想] asus[�
 monitor: acer[宏基]
 mobile: apple[iphone] se[sony ericsson] fi[nokia]
 kindle: us(无声告白) gr(沉默的病人) jp(消失的13级台阶) pl(机器人大师)
+  
+  
 
 R: de ru us
 python: cn ru no[telenor:dict] us
@@ -128,12 +149,23 @@ genegear: cn uk no us ru de [dell]
 apple: us uk cn[u take pop, I take apple] no
 google: us il cn kr fi
 qq: de cn au ua
+  
+  
+  
+  
+  
+  
+  
+  
+
 
 
 魔方 [RUBIKS]
 白[#FFFFFF] 绿[#006400] 橙[#EE7942] 蓝[#3A5FCD] 红[#FF0000] 黄[#EEC900] 黑[#2B2B2B] 银[#666666] 紫[#9F79EE]
 白 white, garlic
 绿 artemisinin[cn se], green code
+  
+  
 
 蓝 blue fruits tea
 红 forest fruit tea, google, all bright with hibiscus[uk]
@@ -143,12 +175,15 @@ qq: de cn au ua
 紫 triple age renewal with purple orchid[uk], mood[cn uk]
 铅 blackcurrant tea[nl be se fi dk no]
 
+
 五子棋 [GOBANG]
 AU EU CA UK NO
+
 
 欧盟[European Union]
 European countries can appear differential phenomena due to ethnic and value issues leading to the drifts of central regions to certain directions, some may quit european union, and some may join in, which may give rise to the redefinition of the EU map
 欧盟(European Union, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
+  
 
 H [UK IE FR NL BE LU]
 L [DE PL CZ SK AT CH]
@@ -157,22 +192,28 @@ G [PT IT GR ES RO BG RS]
 O [RU LV LT BY UA]
 T [TR]
 
+
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
+
 
 英联[British League]
 Based on the current and former members of Commonwealth of Nations, British League created by yunhan chu chooses to include the following 12 countries into its united framework as states, and since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire as the core, the current and former members taking English as official language is still legal to use English as official language, any country or state other than the members of British League and Commonwealth of Nations is not allowed to use English as official language starting from 2022.04.04(Monday)
 
+
 [01 UK 英国 02 IE 爱尔兰 03 CA 加拿大 04 NZ 新西兰 05 AU 澳大利亚 06 SG 新加坡 07 MY 马来西亚 08 ZA 南非 09 TZ 坦桑尼亚 10 MV 马尔代夫 11 IL 以色列 12 NO 挪威]
 _________________________________________________________________________________
 
+
 美国[United States]
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since US is an independent super union of different states, each state must have its own language for official use, which can be common for the country, and is not allowed to use english as official language unless that it’s a part of 英联[British League]
+
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
 [C 04 Virginia 弗吉尼亚州]
 [T 15 Oregon 俄勒冈州(gates)]
 [G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
+  
 
 M | 民主
 01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
@@ -187,18 +228,22 @@ M | 民主
 14 California 加利福尼亚州 New Mexico 新墨西哥州
 20 Washington 华盛顿州
 
+
 A
 07 Ohio 俄亥俄州
 11 Colorado 科罗拉多州
 13 Iowa 爱荷华州
 23 Florida 佛罗里达州
 
+
 T
 01 Nevada 内华达州
 15 Oregon 俄勒冈州
 
+
 C
 04 Virginia 弗吉尼亚州
+
 
 G | 共和
 01 Arkansas 阿肯色州 South Dakota 南达科他州
@@ -218,6 +263,7 @@ G | 共和
 23 Alaska 阿拉斯加州
 24 Kansas 堪萨斯州 Hawaii 夏威夷州
 25 Georgia 乔治亚州 Oklahoma 俄克拉荷马州
+
 
 01 New hampshire 新罕布什州 (M) Pennsylvania 宾夕法尼亚州 (M) Arkansas 阿肯色州 (G) South Dakota 南达科他州 (G) Nevada 内华达州 (T)
 02 Vermont 佛蒙特州 (M) Michigan 密西根州 (M)
@@ -246,6 +292,7 @@ G | 共和
 25 Georgia 乔治亚州 (G) Oklahoma 俄克拉荷马州 (G)
 _________________________________________________________________________________
 
+
 中国[China of Nations]
 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly expel the USA SNAKE HUMAN force from the domain of China, ideally drive them to sahara desert, I have following plan:
 1) Lockdown the following districts for security reason which can also be a template for European Union and British League: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
@@ -253,11 +300,13 @@ ________________________________________________________________________________
 3) Merge Technion and SHANTOU University into YUNSHAN University[云汕大学]
 4) To become the head of Guangdong province and have the military power of the whole Guangdong district
 5) Further plan
+  
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安 富平 秦岭]
 江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES DELICIOUS FROM MACAU] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
 甘肃[兰州 读者 花儿 敦煌]
 新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
+
 
 世界城市和地区
 摩洛哥          卡萨布兰卡
@@ -318,360 +367,363 @@ ________________________________________________________________________________
 (x)马尔代夫    26个环礁(~1192珊瑚礁岛)
 坦桑尼亚        达累斯萨拉姆 塔波拉 阿鲁沙 多多马
 _________________________________________________________________________________
-国际域名缩写	国家或地区			英文名					电话代码
-AD		安道尔共和国			Andorra					376
-AE		阿拉伯联合酋长国		United Arab Emirates			971
-AF		阿富汗				Afghanistan				93
-AG		安提瓜和巴布达			Antigua and Barbuda			1268
-AI		安圭拉岛			Anguilla					1264
-AL		阿尔巴尼亚			Albania					355
-AM		亚美尼亚			Armenia				374
-NAN		阿森松				Ascension				247
-AO		安哥拉				Angola					244
-AR		阿根廷				Argentina				54
-AT		奥地利				Austria					43
-AU		澳大利亚			Australia				61
-AZ		阿塞拜疆			Azerbaijan				994
-BB		巴巴多斯			Barbados				1246
-BD		孟加拉国			Bangladesh				880
-BE		比利时				Belgium				32
-BF		布基纳法索			Burkina-faso				226
-BG		保加利亚			Bulgaria				359
-BH		巴林				Bahrain					973
-BI		布隆迪				Burundi					257
-BJ		贝宁				Benin					229
-BL		巴勒斯坦			Palestine				970
-BM		百慕大群岛			Bermuda Islands			1441
-BN		文莱				Brunei					673
-BO		玻利维亚			Bolivia					591
-BR		巴西				Brazil					55
-BS		巴哈马				Bahamas				1242
-BW		博茨瓦纳			Botswana				267
-BY		白俄罗斯			Belarus					375
-BZ		伯利兹				Belize					501
-CA		加拿大				Canada					1
-NAN		开曼群岛			Cayman Islands				1345
-CF		中非共和国			Central African Republic			236
-CG		刚果				Congo					242
-CH		瑞士				Switzerland				41
-CK		库克群岛			Cook Is.				682
-CL		智利				Chile					56
-CM		喀麦隆				Cameroon				237
-CN		中国				China					86
-CO		哥伦比亚			Colombia				57
-CR		哥斯达黎加			Costa Rica				506
-CS		捷克				Czech					420
-CU		古巴				Cuba					53
-CY		塞浦路斯			Cyprus					357
-CZ		捷克				Czech Republic				420
-DE		德国				Germany				49
-DJ		吉布提				Djibouti					253
-DK		丹麦				Denmark				45
-DO		多米尼加共和国			Dominican Republic			1890
-DZ		阿尔及利亚			Algeria					213
-EC		厄瓜多尔			Ecuador				593
-EE		爱沙尼亚			Estonia					372
-EG		埃及				Egypt					20
-ES		西班牙				Spain					34
-ET		埃塞俄比亚			Ethiopia				251
-FI		芬兰				Finland					358
-FJ		斐济				Fiji					679
-FR		法国				France					33
-GA		加蓬				Gabon					241
-GB		英国				United Kingdom				44
-GD		格林纳达			Grenada				1809
-GE		格鲁吉亚			Georgia					995
-GF		法属圭亚那			French Guiana				594
-GH		加纳				Ghana					233
-GI		直布罗陀			Gibraltar				350
-GM		冈比亚				Gambia					220
-GN		几内亚				Guinea					224
-GR		希腊				Greece					30
-GT		危地马拉			Guatemala				502
-GU		关岛				Guam					1671
-GY		圭亚那				Guyana					592
-HK		中国香港特别行政区		Hongkong				852
-HN		洪都拉斯			Honduras				504
-HT		海地				Haiti					509
-HU		匈牙利				Hungary				36
-ID		印度尼西亚			Indonesia				62
-IE		爱尔兰				Ireland					353
-IL		以色列				Israel					972
-IN		印度				India					91
-IQ		伊拉克				Iraq					964
-IR		伊朗				Iran					98
-IS		冰岛				Iceland					354
-IT		意大利				Italy					39
-NAN		科特迪瓦			Ivory Coast				225
-JM		牙买加				Jamaica				1876
-JO		约旦				Jordan					962
-JP		日本				Japan					81
-KE		肯尼亚				Kenya					254
-KG		吉尔吉斯坦			Kyrgyzstan				331
-KH		柬埔寨				Kampuchea				855
-KP		朝鲜				North Korea				850
-KR		韩国				Korea					82
-KT		科特迪瓦共和国			Republic of Ivory Coast			225
-KW		科威特				Kuwait					965
-KZ		哈萨克斯坦			Kazakhstan				327
-LA		老挝				Laos					856
-LB		黎巴嫩				Lebanon				961
-LC		圣卢西亚			St.Lucia				1758
-LI		列支敦士登			Liechtenstein				423
-LK		斯里兰卡			Sri Lanka				94
-LR		利比里亚			Liberia					231
-LS		莱索托				Lesotho					266
-LT		立陶宛				Lithuania				370
-LU		卢森堡				Luxembourg				352
-LV		拉脱维亚			Latvia					371
-LY		利比亚				Libya					218
-MA		摩洛哥				Morocco				212
-MC		摩纳哥				Monaco					377
-MD		摩尔多瓦			Moldova				373
-MG		马达加斯加			Madagascar				261
-ML		马里				Mali					223
-MM		缅甸				Burma					95
-MN		蒙古				Mongolia				976
-MO		中国澳门特别行政区		Macao					853
-MS		蒙特塞拉特岛			Montserrat Island			1664
-MT		马耳他				Malta					356
-NAN		马里亚那群岛			Mariana Islands				1670
-NAN		马提尼克			Martinique				596
-MU		毛里求斯			Mauritius				230
-MV		马尔代夫			Maldives				960
-MW		马拉维				Malawi					265
-MX		墨西哥				Mexico					52
-MY		马来西亚			Malaysia				60
-MZ		莫桑比克			Mozambique				258
-NA		纳米比亚			Namibia				264
-NE		尼日尔				Niger					977
-NG		尼日利亚			Nigeria					234
-NI		尼加拉瓜			Nicaragua				505
-NL		荷兰				Nederland				31
-NO		挪威				Norway					47
-NP		尼泊尔				Nepal					977
-NAN		荷属安的列斯			Netherlands Antilles			599
-NR		瑙鲁				Nauru					674
-NZ		新西兰				New Zealand				64
-OM		阿曼				Oman					968
-PA		巴拿马				Panama				507
-PE		秘鲁				Peru					51
-PF		法属玻利尼西亚			French Polynesia			689
-PG		巴布亚新几内亚			Papua New Guinea			675
-PH		菲律宾				Philippines				63
-PK		巴基斯坦			Pakistan				92
-PL		波兰				Poland					48
-PR		波多黎各			Puerto Rico				1787
-PT		葡萄牙				Portugal				351
-PY		巴拉圭				Paraguay				595
-QA		卡塔尔				Qatar					974
-NAN		留尼旺				Reunion				262
-RO		罗马尼亚			Romania				40
-RU		俄罗斯				Russia					7
-SA		沙特阿拉伯			Saudi Arabia				966
-SB		所罗门群岛			Solomon Is				677
-SC		塞舌尔				Seychelles				248
-SD		苏丹				Sudan					249
-SE		瑞典				Sweden				46
-SG		新加坡				Singapore				65
-SI		斯洛文尼亚			Slovenia				386
-SK		斯洛伐克			Slovakia				421
-SL		塞拉利昂			Sierra Leone				232
-SM		圣马力诺			San Marino				378
-NAN		东萨摩亚(美)			Samoa Eastern				684
-NAN		西萨摩亚			San Marino				685
-SN		塞内加尔			Senegal				221
-SO		索马里				Somali					252
-SR		苏里南				Suriname				597
-ST		圣多美和普林西比		Sao Tome and Principe			239
-SV		萨尔瓦多			EI Salvador				503
-SY		叙利亚				Syria					963
-SZ		斯威士兰			Swaziland				268
-TD		乍得				Chad					235
-TG		多哥				Togo					228
-TH		泰国				Thailand				66
-TJ		塔吉克斯坦			Tajikistan				992
-TM		土库曼斯坦			Turkmenistan				993
-TN		突尼斯				Tunisia					216
-TO		汤加				Tonga					676
-TR		土耳其				Turkey					90
-TT		特立尼达和多巴哥		Trinidad and Tobago			1809
-TW		中国台湾省			Taiwan					886
-TZ		坦桑尼亚			Tanzania				255
-UA		乌克兰				Ukraine					380
-UG		乌干达				Uganda					256
-US		美国				United States of America		1
-UY		乌拉圭				Uruguay				598
-UZ		乌兹别克斯坦			Uzbekistan				233
-VC		圣文森特岛			Saint Vincent				1784
-VE		委内瑞拉			Venezuela				58
-VN		越南				Vietnam				84
-YE		也门				Yemen					967
-YU		南斯拉夫			Yugoslavia				381
-ZA		南非				South Africa				27
-ZM		赞比亚				Zambia					260
-ZR		扎伊尔				Zaire					243
-ZW		津巴布韦			Zimbabwe				263
+国际域名缩写        国家或地区                        英文名                                        电话代码
+AD                安道尔共和国                        Andorra                                        376
+AE                阿拉伯联合酋长国                United Arab Emirates                        971
+AF                阿富汗                                Afghanistan                                93
+AG                安提瓜和巴布达                        Antigua and Barbuda                        1268
+AI                安圭拉岛                        Anguilla                                        1264
+AL                阿尔巴尼亚                        Albania                                        355
+AM                亚美尼亚                        Armenia                                374
+NAN                阿森松                                Ascension                                247
+AO                安哥拉                                Angola                                        244
+AR                阿根廷                                Argentina                                54
+AT                奥地利                                Austria                                        43
+AU                澳大利亚                        Australia                                61
+AZ                阿塞拜疆                        Azerbaijan                                994
+BB                巴巴多斯                        Barbados                                1246
+BD                孟加拉国                        Bangladesh                                880
+BE                比利时                                Belgium                                32
+BF                布基纳法索                        Burkina-faso                                226
+BG                保加利亚                        Bulgaria                                359
+BH                巴林                                Bahrain                                        973
+BI                布隆迪                                Burundi                                        257
+BJ                贝宁                                Benin                                        229
+BL                巴勒斯坦                        Palestine                                970
+BM                百慕大群岛                        Bermuda Islands                        1441
+BN                文莱                                Brunei                                        673
+BO                玻利维亚                        Bolivia                                        591
+BR                巴西                                Brazil                                        55
+BS                巴哈马                                Bahamas                                1242
+BW                博茨瓦纳                        Botswana                                267
+BY                白俄罗斯                        Belarus                                        375
+BZ                伯利兹                                Belize                                        501
+CA                加拿大                                Canada                                        1
+NAN                开曼群岛                        Cayman Islands                                1345
+CF                中非共和国                        Central African Republic                        236
+CG                刚果                                Congo                                        242
+CH                瑞士                                Switzerland                                41
+CK                库克群岛                        Cook Is.                                682
+CL                智利                                Chile                                        56
+CM                喀麦隆                                Cameroon                                237
+CN                中国                                China                                        86
+CO                哥伦比亚                        Colombia                                57
+CR                哥斯达黎加                        Costa Rica                                506
+CS                捷克                                Czech                                        420
+CU                古巴                                Cuba                                        53
+CY                塞浦路斯                        Cyprus                                        357
+CZ                捷克                                Czech Republic                                420
+DE                德国                                Germany                                49
+DJ                吉布提                                Djibouti                                        253
+DK                丹麦                                Denmark                                45
+DO                多米尼加共和国                        Dominican Republic                        1890
+DZ                阿尔及利亚                        Algeria                                        213
+EC                厄瓜多尔                        Ecuador                                593
+EE                爱沙尼亚                        Estonia                                        372
+EG                埃及                                Egypt                                        20
+ES                西班牙                                Spain                                        34
+ET                埃塞俄比亚                        Ethiopia                                251
+FI                芬兰                                Finland                                        358
+FJ                斐济                                Fiji                                        679
+FR                法国                                France                                        33
+GA                加蓬                                Gabon                                        241
+GB                英国                                United Kingdom                                44
+GD                格林纳达                        Grenada                                1809
+GE                格鲁吉亚                        Georgia                                        995
+GF                法属圭亚那                        French Guiana                                594
+GH                加纳                                Ghana                                        233
+GI                直布罗陀                        Gibraltar                                350
+GM                冈比亚                                Gambia                                        220
+GN                几内亚                                Guinea                                        224
+GR                希腊                                Greece                                        30
+GT                危地马拉                        Guatemala                                502
+GU                关岛                                Guam                                        1671
+GY                圭亚那                                Guyana                                        592
+HK                中国香港特别行政区                Hongkong                                852
+HN                洪都拉斯                        Honduras                                504
+HT                海地                                Haiti                                        509
+HU                匈牙利                                Hungary                                36
+ID                印度尼西亚                        Indonesia                                62
+IE                爱尔兰                                Ireland                                        353
+IL                以色列                                Israel                                        972
+IN                印度                                India                                        91
+IQ                伊拉克                                Iraq                                        964
+IR                伊朗                                Iran                                        98
+IS                冰岛                                Iceland                                        354
+IT                意大利                                Italy                                        39
+NAN                科特迪瓦                        Ivory Coast                                225
+JM                牙买加                                Jamaica                                1876
+JO                约旦                                Jordan                                        962
+JP                日本                                Japan                                        81
+KE                肯尼亚                                Kenya                                        254
+KG                吉尔吉斯坦                        Kyrgyzstan                                331
+KH                柬埔寨                                Kampuchea                                855
+KP                朝鲜                                North Korea                                850
+KR                韩国                                Korea                                        82
+KT                科特迪瓦共和国                        Republic of Ivory Coast                        225
+KW                科威特                                Kuwait                                        965
+KZ                哈萨克斯坦                        Kazakhstan                                327
+LA                老挝                                Laos                                        856
+LB                黎巴嫩                                Lebanon                                961
+LC                圣卢西亚                        St.Lucia                                1758
+LI                列支敦士登                        Liechtenstein                                423
+LK                斯里兰卡                        Sri Lanka                                94
+LR                利比里亚                        Liberia                                        231
+LS                莱索托                                Lesotho                                        266
+LT                立陶宛                                Lithuania                                370
+LU                卢森堡                                Luxembourg                                352
+LV                拉脱维亚                        Latvia                                        371
+LY                利比亚                                Libya                                        218
+MA                摩洛哥                                Morocco                                212
+MC                摩纳哥                                Monaco                                        377
+MD                摩尔多瓦                        Moldova                                373
+MG                马达加斯加                        Madagascar                                261
+ML                马里                                Mali                                        223
+MM                缅甸                                Burma                                        95
+MN                蒙古                                Mongolia                                976
+MO                中国澳门特别行政区                Macao                                        853
+MS                蒙特塞拉特岛                        Montserrat Island                        1664
+MT                马耳他                                Malta                                        356
+NAN                马里亚那群岛                        Mariana Islands                                1670
+NAN                马提尼克                        Martinique                                596
+MU                毛里求斯                        Mauritius                                230
+MV                马尔代夫                        Maldives                                960
+MW                马拉维                                Malawi                                        265
+MX                墨西哥                                Mexico                                        52
+MY                马来西亚                        Malaysia                                60
+MZ                莫桑比克                        Mozambique                                258
+NA                纳米比亚                        Namibia                                264
+NE                尼日尔                                Niger                                        977
+NG                尼日利亚                        Nigeria                                        234
+NI                尼加拉瓜                        Nicaragua                                505
+NL                荷兰                                Nederland                                31
+NO                挪威                                Norway                                        47
+NP                尼泊尔                                Nepal                                        977
+NAN                荷属安的列斯                        Netherlands Antilles                        599
+NR                瑙鲁                                Nauru                                        674
+NZ                新西兰                                New Zealand                                64
+OM                阿曼                                Oman                                        968
+PA                巴拿马                                Panama                                507
+PE                秘鲁                                Peru                                        51
+PF                法属玻利尼西亚                        French Polynesia                        689
+PG                巴布亚新几内亚                        Papua New Guinea                        675
+PH                菲律宾                                Philippines                                63
+PK                巴基斯坦                        Pakistan                                92
+PL                波兰                                Poland                                        48
+PR                波多黎各                        Puerto Rico                                1787
+PT                葡萄牙                                Portugal                                351
+PY                巴拉圭                                Paraguay                                595
+QA                卡塔尔                                Qatar                                        974
+NAN                留尼旺                                Reunion                                262
+RO                罗马尼亚                        Romania                                40
+RU                俄罗斯                                Russia                                        7
+SA                沙特阿拉伯                        Saudi Arabia                                966
+SB                所罗门群岛                        Solomon Is                                677
+SC                塞舌尔                                Seychelles                                248
+SD                苏丹                                Sudan                                        249
+SE                瑞典                                Sweden                                46
+SG                新加坡                                Singapore                                65
+SI                斯洛文尼亚                        Slovenia                                386
+SK                斯洛伐克                        Slovakia                                421
+SL                塞拉利昂                        Sierra Leone                                232
+SM                圣马力诺                        San Marino                                378
+NAN                东萨摩亚(美)                        Samoa Eastern                                684
+NAN                西萨摩亚                        San Marino                                685
+SN                塞内加尔                        Senegal                                221
+SO                索马里                                Somali                                        252
+SR                苏里南                                Suriname                                597
+ST                圣多美和普林西比                Sao Tome and Principe                        239
+SV                萨尔瓦多                        EI Salvador                                503
+SY                叙利亚                                Syria                                        963
+SZ                斯威士兰                        Swaziland                                268
+TD                乍得                                Chad                                        235
+TG                多哥                                Togo                                        228
+TH                泰国                                Thailand                                66
+TJ                塔吉克斯坦                        Tajikistan                                992
+TM                土库曼斯坦                        Turkmenistan                                993
+TN                突尼斯                                Tunisia                                        216
+TO                汤加                                Tonga                                        676
+TR                土耳其                                Turkey                                        90
+TT                特立尼达和多巴哥                Trinidad and Tobago                        1809
+TW                中国台湾省                        Taiwan                                        886
+TZ                坦桑尼亚                        Tanzania                                255
+UA                乌克兰                                Ukraine                                        380
+UG                乌干达                                Uganda                                        256
+US                美国                                United States of America                1
+UY                乌拉圭                                Uruguay                                598
+UZ                乌兹别克斯坦                        Uzbekistan                                233
+VC                圣文森特岛                        Saint Vincent                                1784
+VE                委内瑞拉                        Venezuela                                58
+VN                越南                                Vietnam                                84
+YE                也门                                Yemen                                        967
+YU                南斯拉夫                        Yugoslavia                                381
+ZA                南非                                South Africa                                27
+ZM                赞比亚                                Zambia                                        260
+ZR                扎伊尔                                Zaire                                        243
+ZW                津巴布韦                        Zimbabwe                                263
 _________________________________________________________________________________
+  
+  
+  
+
+________________
 
 
 FILM: INTO THE WILD
 美国
-5
-4
-英国
-0
-2
-巴西
-1
-1
-加拿大
-1
-2
-希腊
-3
-0
-瑞典
-1
-1
-挪威
-1
-1
-新西兰
-0
-1
-印度尼西亚
-1
-0
-比利时
-0
-1
-法国
-1
-0
-摩纳哥
-1
-0
-摩洛哥
-0
-1
-突尼斯
-1
-0
-意大利
-2
-0
-西班牙
-0
-1
-德国
-1
-0
-葡萄牙
-0
-1
-冰岛
-1
-0
-阿根廷
-0
-1
-丹麦
-1
-0
-科威特
-0
-1
-匈牙利
-1
-0
-芬兰
-0
-1
-波兰
-1
-0
-土耳其
-0
-1
-墨西哥
-1
-0
-捷克
-0
-1
-荷兰
-1
-0
-斯洛伐克
-0
-1
-日本
-0
-1
-罗马尼亚
-1
-0
-澳大利亚
-0
-1
+	5
+	4
+	英国
+	0
+	2
+	巴西
+	1
+	1
+	加拿大
+	1
+	2
+	希腊
+	3
+	0
+	瑞典
+	1
+	1
+	挪威
+	1
+	1
+	新西兰
+	0
+	1
+	印度尼西亚
+	1
+	0
+	比利时
+	0
+	1
+	法国
+	1
+	0
+	摩纳哥
+	1
+	0
+	摩洛哥
+	0
+	1
+	突尼斯
+	1
+	0
+	意大利
+	2
+	0
+	西班牙
+	0
+	1
+	德国
+	1
+	0
+	葡萄牙
+	0
+	1
+	冰岛
+	1
+	0
+	阿根廷
+	0
+	1
+	丹麦
+	1
+	0
+	科威特
+	0
+	1
+	匈牙利
+	1
+	0
+	芬兰
+	0
+	1
+	波兰
+	1
+	0
+	土耳其
+	0
+	1
+	墨西哥
+	1
+	0
+	捷克
+	0
+	1
+	荷兰
+	1
+	0
+	斯洛伐克
+	0
+	1
+	日本
+	0
+	1
+	罗马尼亚
+	1
+	0
+	澳大利亚
+	0
+	1
+	
 
+	26
+	24
+	
 
-26
-24
+	21
+	20
+	意大利
+	19
+	20
+	
 
+	28
+	13
+	
 
-21
-20
-意大利
-19
-20
-
-
-28
-13
-
-
-19
-20
-
+	19
+	20
+	
 
 _________________________________________________________________________________
-Defamed District	Keywords		Country	Remark
-Germany		living and death		DE		threat by devils
-Italy			living and death		IT		threat by devils
+Defamed District        Keywords                Country        Remark
+Germany                living and death                DE                threat by devils
+Italy                        living and death                IT                threat by devils
 _________________________________________________________________________________
-Polluted District	Keywords		Country	Remark
-Trondheim		sky, water, traffic	NO		smog, water, traffic and light
-Nederland		sky			NL		smog
-Xiamen			sky, traffic		CN		smog, traffic, hotel and light
-Shantou		sky, water, traffic	CN		smog, water(gtiit), traffic and light
+Polluted District        Keywords                Country        Remark
+Trondheim                sky, water, traffic        NO                smog, water, traffic and light
+Nederland                sky                        NL                smog
+Xiamen                        sky, traffic                CN                smog, traffic, hotel and light
+Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
 _________________________________________________________________________________
-Defamed Human	Keywords		Country	Remark
-习近平(Xi Jinping)	living and death		CN		threat by devils
-张惠妹(Zhang Huimei)	living and death		CN		threat by devils 窗外哭砂(女)(男)
-朴树			living and death		CN		threat by devils 窗口 生如夏花
-赵雅芝(Zhao Yazhi)				CN		梦中的幻景 by devils, nardo center
-巩俐(Gong Li)					CN		梦中的幻景 by devils
-章子怡						CN		梦中的幻景 by devils
-李想			living and death		CN		threat by devils(厦), lslx
-张晓黎			living and death		CN		threat by devils(厦)
-李英						CN		两女共侍一夫  育儿资讯(存满娱乐网)
+Defamed Human        Keywords                Country        Remark
+习近平(Xi Jinping)        living and death                CN                threat by devils
+张惠妹(Zhang Huimei)        living and death                CN                threat by devils 窗外哭砂(女)(男)
+朴树                        living and death                CN                threat by devils 窗口 生如夏花
+赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
+巩俐(Gong Li)                                        CN                梦中的幻景 by devils
+章子怡                                                CN                梦中的幻景 by devils
+李想                        living and death                CN                threat by devils(厦), lslx
+张晓黎                        living and death                CN                threat by devils(厦)
+李英                                                CN                两女共侍一夫  育儿资讯(存满娱乐网)
 _________________________________________________________________________________
-Defamed Company	Keywords		Headquarter	Remark
-Apple			laptop, mobile		US
-Microsoft		windows		US
-Lenovo			laptop			CN
-Nokia			mobile			FI	
-Google								
-腾讯(Tencent)		weixin, qq, weiyun	CN
-百度(Baidu)					CN
-网易(Netease)					CN
+Defamed Company        Keywords                Headquarter        Remark
+Apple                        laptop, mobile                US
+Microsoft                windows                US
+Lenovo                        laptop                        CN
+Nokia                        mobile                        FI        
+Google                                                                
+腾讯(Tencent)                weixin, qq, weiyun        CN
+百度(Baidu)                                        CN
+网易(Netease)                                        CN
 _________________________________________________________________________________
-Defamed Organization	Keywords		Country	Remark
-Hague Court					NL
+Defamed Organization        Keywords                Country        Remark
+Hague Court                                        NL
 Wikipedia
-Princeton University				US	
+Princeton University                                US        
 _________________________________________________________________________________
-
-
