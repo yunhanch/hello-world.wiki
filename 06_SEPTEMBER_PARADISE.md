@@ -60,7 +60,7 @@ There is no Shakespeare, there is no Beethoven; certainly and emphatically there
 But she does adore vita — every part from heel to hair — the flowers have come, adorable, dusky, tortured, passionate like her, the corner of the sofa is haunted by her presence, the air is filled with the smell of perfume from her, the whole flat seems full of her, her charming hair, her pleasant voice, her naughty white, her lovely yellow, her equal marks and symmetric symbols — every detail about her and every look in her eyes.
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
  
-东部是一首辽远苍茫的诗 (162rows)
+东部是一首辽远苍茫的诗 (163rows)
 东南形胜 江吴都会 大海 生我养我的故乡
 朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
 纤云异巧 飞星传恨 故垒西边 名成八阵图
@@ -158,6 +158,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 书剑恩仇录 射雕英雄传 紫焰火尖枪 九龙金钟罩
 太平天国 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
 士兵突击 相对论 宇宙学 时间简史 从大爆炸到奇点
+机械原理 量子纠缠 永不磨灭的记忆镜像化烟 图像穿越森林
 风云 大地 海阔天空 张李 文曲 又见飞刀 云栖汕头
 圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
 一九八四 半生缘 末世情 看朱成碧 追忆似水年华
