@@ -20,7 +20,7 @@ They received hard chinese dialect sentence implantation from G1 and person spec
 
 Men de er redd for norsk som synes som rart som dem som er kydelig å lære etter deres påvirkning.
 
-They(G3) are a generation of snake human made by G2 through cross-breeding of human and snake with mixed blood through cloning technique stolen from somewhere.
+They(G3) are a generation of snake human made by G2 through cross-breeding of human and snake with mixed blood through cloning technique stolen from somewhere, they have blood problem, their life time are short, that's also the reason why they are of distorted character.
 
 They are biomass, their bodies plugged with a magnet inner containing a core of heart in the middle are hollow fiber membranes with stable cellulose structure naturally with strong hydrogen bonds without need of spinning from dissolved cellulose with broken hydrogen bonds, which can be decomposed through green chemistry (such as, ionic liquid) to break the hydrogen bonds, or directly carbonized into carbon nanotubes, which is close to their current status at transition state after the burning at Xiamen by strong wind and fire, as they are constantly and slowly decaying along the time and may reach their limit in a seeable future, after the burning, they started to be separated, and G2_3 was back to G2_2 which contains the generations(G2_1 and G2_2) that did evil at eden, they are all old comparable to the grandparent generation of human.  
 
@@ -36,7 +36,7 @@ sponge absorb thermal energy (fuel[petrol, diesel] and gas[natural gas, biogas] 
 
 They(G2) can read mind outside the brain within short distance from general people, this way is not able to last long to make sure that the mind of interest is read due to security and stability issue, and what's more, they are not able to push human to always think, though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
 
-A more stable way is to use the means of technology to drill one or holes on the brain, one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart, and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other, thus the consciousness stream is drawn steadily, and they enjoy the pleasant feeling of stealing the mind of powerful thinking, which cause horrible mental issues for the persons who are suffering from the mind drawing.
+A more stable way is to use the means of technology to drill one or holes on the brain, one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart, and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠, quantum entanglement), thus the consciousness stream is drawn steadily, and they enjoy the pleasant feeling of stealing the mind of powerful thinking, which cause horrible mental issues for the persons who are suffering from the mind drawing.
 
 For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
 
