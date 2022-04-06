@@ -1,4 +1,4 @@
-魔的解析 (SYSTEMATIC DECODING OF DEVIL BEASTS)
+魔兽解析 (SYSTEMATIC DECODING OF DEVIL BEASTS)
 2022.02.29 (1pages 347words 1910letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
@@ -14,7 +14,7 @@ They(G1) are a kind of strange species on the earth who speak chinese dialect, G
 
 它们(G2)是经过原始伏地魔(G1)制造并植入繁体字句子 又被后来的人面蛇身魔(G3)进行专人定制过的性格不定的生物磁性魔(G2) 冞-撒米的样子 刁-撒米的特性 黑-撒旦的样子
 
-They(G2) are biological devil robots with high magnetic body, extreme sexual desire, and evil nature to do evil with evident body deficiency, which enable them with text language sense with the lack of own mind, though the language ability slightly evolves along generations, which was somewhat reflected by the tricky and even more evil next generation(G2_3) which had been deleted.
+They(G2) are biological devil robots with high magnetic body, extreme sexual desire, and evil nature to do evil with evident body deficiency, which enable them with text language sense with the lack of own mind, though the language ability slightly evolves along generations, which was somewhat reflected by their tricky and even more evil next generation(G2_3) that had been deleted.
 
 They received hard chinese dialect sentence implantation from G1 and person specialized attack language training from G3 with cruel electric shock which partly caused their mood instability and variable characters at certain generation mainly G2_2, their super sensitivity causes their extremely high sense ability, which makes them apt to be trained, most of them (G2_2) which can immediately speak the whole input dirty chinese dialect with the hint of the initial word. (when I am writing this, it ~蛆皮~ is curiously looking at me from left backward with a looking down appearance without understanding the thing itself).
 
