@@ -150,18 +150,8 @@ apple: mac cn[u take pop, I take apple] 两棵苹果树
 google: il cn
 qq: de cn au
 
-#-----------------------------------------------------------#
   
   
-  
-  
-  
-  
-  
-  
-
-
-
 魔方 [RUBIKS]
 白[#FFFFFF] 绿[#006400] 橙[#EE7942] 蓝[#3A5FCD] 红[#FF0000] 黄[#EEC900] 黑[#2B2B2B] 银[#666666] 紫[#9F79EE]
 白 white, garlic
