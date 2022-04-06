@@ -6,7 +6,7 @@ ________________________________________________________________________________
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
-原始伏地魔[G1 EARTH DEVIL] 生物磁性魔[G2 DEVIL SNAKE] 人面蛇身魔[G3 SNAKE HUMAN]
+原始伏地魔[G1 EARTH DEVIL] 生物磁性魔[G2 DEVIL SNAKE(usa)] 人面蛇身魔[G3 SNAKE HUMAN(usa)]
 
 邪恶的生物机器人(G2)能否打败制造它们的生物物种(G1)?
 
