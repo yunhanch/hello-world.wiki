@@ -118,6 +118,7 @@ molegear: chemistry, topology, molecular modeling
 genegear: mathematics, statistics, genetics, gwas
 
 #-----this part had been made of mess by usa snake human----#
+
 chess: cn ca no
 sudo: cn tw jp
 puzzle: cn no
@@ -148,6 +149,7 @@ genegear: cn no
 apple: mac cn[u take pop, I take apple] 两棵苹果树
 google: il cn
 qq: de cn au
+
 #-----------------------------------------------------------#
   
   
