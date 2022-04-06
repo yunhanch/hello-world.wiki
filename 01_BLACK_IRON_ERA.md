@@ -56,7 +56,7 @@ any man of mine
 feeling good
 brightest blue[1]
 like me like you do
-avicii - hey brother
+hey brother
 飘洋过海来看你
 穿过大半个中国
 Friday forest walk
@@ -89,7 +89,7 @@ trøndertaxi 07373
 
   
 
-印象·日出(Claude Monet 1872)
+印象日出(Claude Monet 1872)
   
 
 海牙的屋顶(Vincent Willem van Gogh 1882)
@@ -117,38 +117,38 @@ energy: biomass, hydrogen, carbon membrane
 molegear: chemistry, topology, molecular modeling
 genegear: mathematics, statistics, genetics, gwas
 
-
+#-----this part had been made of mess by usa snake human----#
 chess: cn ca no
 sudo: cn tw jp
-puzzle: cn no uk pl
-english: us uk ca tw
+puzzle: cn no
+english: uk[bbc 6min] [ca tw classroom studio] [走遍美国]
 violin: no cn il
-line: au cn ru
-circle: cn ua ru
-ellipse: cn ru au uk
-square: uk cn[g口口gle] no
-shell: cn no uk
-cup: cz[lid] es[10th wcce, barcelona] de[berlin] us[acs] [bayes]
-bell: us fi[nokia]
-cloud: cn se no us br
-x-mas tree： no uk
+line: au cn
+circle: cn ua
+ellipse: cn ru au
+square: uk[virginia woolf] cn[g口口gle]
+shell: chemportal sinosoft mood oslo nl(petroleum)
+cup: cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes]
+bell: 贝尔实验室
+cloud: cn se->no amazon
+x-mas tree: no uk
 football: br[ronaldo] pt[ronaldo] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
-shuffle: ru[python] cn[java]
-computer: apple[macbook air, 苹果, 智慧树] lenovo[thinkbook, 联想] asus[华硕]
-monitor: acer[宏基]
+shuffle: python] java
+computer: apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
 mobile: apple[iphone] se[sony ericsson] fi[nokia]
-kindle: us(无声告白) gr(沉默的病人) jp(消失的13级台阶) pl(机器人大师)
+kindle: 无声告白 gr(沉默的病人) jp(消失的13级台阶) 机器人大师
   
   
 
-R: de ru us
-python: cn ru no[telenor:dict] us
-molegear: cn tw[asus] no uk nl hu ch
-genegear: cn uk no us ru de [dell]
-apple: us uk cn[u take pop, I take apple] no
-google: us il cn kr fi
-qq: de cn au ua
+R: de ru cn au
+python: cn ru no[telenor:dict]
+molegear: cn no uk(cdk) nl(cosmo) hu(chemaxon) multidisciplinary
+genegear: cn no
+apple: mac cn[u take pop, I take apple] 两棵苹果树
+google: il cn
+qq: de cn au
+#-----------------------------------------------------------#
   
   
   
