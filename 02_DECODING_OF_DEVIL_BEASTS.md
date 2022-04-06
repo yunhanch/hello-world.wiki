@@ -20,9 +20,9 @@ They received hard chinese dialect sentence implantation from G1 and person spec
 
 Men de er redd for norsk som synes som rart som dem som er kydelig å lære etter deres påvirkning.
 
-They(G3) are a generation of snake human made by G2 through cross-breeding of human and snake with cloning technique stolen from somewhere.
+They(G3) are a generation of snake human made by G2 through cross-breeding of human and snake with mixed blood through cloning technique stolen from somewhere.
 
-They are biomass, their bodies plugged with a magnet inner containing a core of heart in the middle are hollow fiber membranes with stable cellulose structure naturally with strong hydrogen bonds without need of spinning from dissolved cellulose with broken hydrogen bonds, which can be decomposed through green chemistry (such as, ionic liquid) to break the hydrogen bonds, or directly carbonized into carbon nanotubes, which is close to their current status at transition state after the burning at Xiamen by strong wind and fire, as they are constantly and slowly decaying along the time and may reach their limit in a seeable future, after the burning, they started to be separated, and G2_3 was back to G2_2 which contains the generations(G2_1 and G2_2) that did evil at eden.  
+They are biomass, their bodies plugged with a magnet inner containing a core of heart in the middle are hollow fiber membranes with stable cellulose structure naturally with strong hydrogen bonds without need of spinning from dissolved cellulose with broken hydrogen bonds, which can be decomposed through green chemistry (such as, ionic liquid) to break the hydrogen bonds, or directly carbonized into carbon nanotubes, which is close to their current status at transition state after the burning at Xiamen by strong wind and fire, as they are constantly and slowly decaying along the time and may reach their limit in a seeable future, after the burning, they started to be separated, and G2_3 was back to G2_2 which contains the generations(G2_1 and G2_2) that did evil at eden, they are all old comparable to the grandparent generation of human.  
 
 Their nature tends to be conservative and timid, they can do evil because of their strong body structures, while their extreme sex desire are due to the limit of their body structures
 
