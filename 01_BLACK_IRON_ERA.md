@@ -694,17 +694,18 @@ Polluted District        Keywords                Country        Remark
 4]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
 _________________________________________________________________________________
 Defamed Human        Keywords                Country        Remark
-1] 习近平(Xi Jinping)   	living and death                CN                threat by devils
+1] 习近平(Xi Jinping)   	living and death                CN                threat by devils，gtiit bus
 2] 何雪忠(He Xuezhong)	living and death		CN or No			threat by devils
 3] 何苏彤(He Sutong)	living and death		CN or No			threat by devils
-4] 张惠妹(Zhang Huimei)        living and death                CN                threat by devils 窗外哭砂(女)(男)
-5] 赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
-6] 巩俐(Gong Li)                                        CN or SG               梦中的幻景 by devils
-7] 章子怡                                                CN                梦中的幻景 by devils
-8] 李想                        living and death                CN                threat by devils(厦), lslx
-9] 张晓黎                        living and death                CN                threat by devils(厦)
-10]李英                                                CN                两女共侍一夫  育儿资讯(存满娱乐网)
-12]朴树                        living and death                CN                threat by devils 窗口 生如夏花
+4] 赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
+5] 巩俐(Gong Li)                                        CN or SG               梦中的幻景 by devils
+6] 章子怡                                                CN                梦中的幻景 by devils
+7] 姜鸿(平克)                        living and death                CN                threat by devils, 流行都市
+8] 李想                        living and death                CN                threat by devils, lslx 声纳网
+9] 张晓黎                        living and death                CN                threat by devils, 读书人
+10]张惠妹(Zhang Huimei)        living and death                CN                threat by devils 窗外哭砂(女)(男)
+11]朴树                        living and death                CN                threat by devils 窗口 生如夏花
+12]李英                                                CN                两女共侍一夫 育儿资讯(存满娱乐网) 英儿(顾城)
 13]Elizabeth Alexandra Mary Windsor living and death	UK		threat by devils
 14]Barack Hussein Obama		living and death 	US		threat by devils
 _________________________________________________________________________________
