@@ -16,7 +16,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 
 
-黑铁时代 魔道猖獗 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球是个狩猎场 未曾想USA还有这样一群阴险的蛇人(他们监控着我的电脑我的手机我的网络 我已经无法从电脑登陆GOOGLE DRIVE编辑文档)
+黑铁时代 魔道猖獗 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球是个狩猎场 未曾想USA还有这样一群阴险的蛇生(cross-breeding of human and snake with mixed blood through stolen clone technique by MAGNET DEVIL) 他们的概念里只有黑与白 他们虚黄虚黄的脸上带着隐形有色眼镜 他们的出身卑劣但野心很大 他们御用了制造他们的磁性魔蛇(MAGNET DEVIL)-它们不是魔术而是磁术 它们不是魔方而是磁圆(他们监控着我的电脑我的手机我的网络 我已经无法从电脑登陆GOOGLE DRIVE编辑文档)
 
 
 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ|荷-包淤泥不染 杠杆|跷板|QC|的-白色塑料勺 莱因|滑梯|BQ|LiftOver|黑-撒旦的样子
@@ -44,6 +44,7 @@ ZARA - uncover 阿姐鼓[2]
 雍正王朝 人间四月天
 一剪梅 千里之外 菊花台
 挪威的森林
+可是, 朋友[cn no]
 笑傲江湖琴箫合奏曲
 heart beating
 The last emperor
@@ -133,6 +134,7 @@ cup: cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes]
 bell: 贝尔实验室
 cloud: cn se->no amazon
 x-mas tree: no uk
+merry christmas: de tw 
 football: br[ronaldo] pt[ronaldo] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
 shuffle: python] java
@@ -714,7 +716,7 @@ Defamed Company        Keywords                Headquarter        Remark
 02]Microsoft                windows                US
 03]Lenovo                        laptop                        CN
 04]Nokia                        mobile android                 FI
-05]Google                      search engine, drive, doc, chrome 
+05]Google                      search engine, drive, doc, chrome                                       
 06]百度(Baidu)                  search engine             CN		莆田 崔健(女)
 07]腾讯(Tencent)                weixin, qq, weiyun        CN
 08]网易(Netease)                                        CN
