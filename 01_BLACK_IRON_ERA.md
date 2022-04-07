@@ -555,10 +555,7 @@ ZR                扎伊尔                                Zaire                
 ZW                津巴布韦                        Zimbabwe                                263
 _________________________________________________________________________________
   
-  
-  
 
-________________
 
 
 FILM: INTO THE WILD
@@ -716,11 +713,12 @@ Defamed Company        Keywords                Headquarter        Remark
 01]Apple                        laptop, mobile                US
 02]Microsoft                windows                US
 03]Lenovo                        laptop                        CN
-04]Nokia                        mobile                        FI        
-05]Google                                                                
-06]百度(Baidu)                                        CN
+04]Nokia                        mobile android                 FI
+05]Google                      search engine, drive, doc, chrome 
+06]百度(Baidu)                  search engine             CN		莆田 崔健(女)
 07]腾讯(Tencent)                weixin, qq, weiyun        CN
 08]网易(Netease)                                        CN
+09]华为				mobile android		CN
 10]京东				Weixin 购物		CN
 _________________________________________________________________________________
 Defamed Organization        Keywords                Country        Remark
