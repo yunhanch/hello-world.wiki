@@ -684,44 +684,47 @@ FILM: INTO THE WILD
 
 _________________________________________________________________________________
 Defamed District        Keywords                Country        Remark
-1]Germany                living and death                DE                threat by devils
-2]Italy                        living and death                IT                threat by devils
+01]Germany                living and death                DE                threat by devils
+02]Norway                        living and death                NO                threat by devils
+02]Sweden                        living and death                SE                threat by devils
+02]Italy                        living and death                IT                threat by devils
 _________________________________________________________________________________
 Polluted District        Keywords                Country        Remark
-1]Trondheim                sky, water, traffic        NO                smog, water, traffic and light
-2]Nederland                sky                        NL                smog
-3]Xiamen                        sky, traffic                CN                smog, traffic, hotel and light
-4]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
+01]Trondheim                sky, water, traffic        NO                smog, water, traffic and light
+02]Amsterdam                sky                        NL                smog
+03]Xiamen                        sky, traffic                CN                smog, traffic, hotel and light
+04]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
 _________________________________________________________________________________
 Defamed Human        Keywords                Country        Remark
-1] 习近平(Xi Jinping)   	living and death                CN                threat by devils，gtiit bus
-2] 何雪忠(He Xuezhong)	living and death		CN or No			threat by devils
-3] 何苏彤(He Sutong)	living and death		CN or No			threat by devils
-4] 赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
-5] 巩俐(Gong Li)                                        CN or SG               梦中的幻景 by devils
-6] 章子怡                                                CN                梦中的幻景 by devils
-7] 姜鸿(平克)                        living and death                CN                threat by devils, 流行都市
-8] 李想                        living and death                CN                threat by devils, lslx 声纳网
-9] 张晓黎                        living and death                CN                threat by devils, 读书人
+01]习近平(Xi Jinping)   	living and death                CN                threat by devils，gtiit bus
+02]何雪忠(He Xuezhong)	living and death		CN or No			threat by devils
+03]何苏彤(He Sutong)	living and death		CN or No			threat by devils
+04]赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
+05]巩俐(Gong Li)                                        CN or SG               梦中的幻景 by devils
+06]章子怡                                                CN                梦中的幻景 by devils
+07]姜鸿(平克)                        living and death                CN                threat by devils, 流行都市
+08]李想                        living and death                CN                threat by devils, lslx 声纳网
+09]张晓黎                        living and death                CN                threat by devils, 读书人
 10]张惠妹(Zhang Huimei)        living and death                CN                threat by devils 窗外哭砂(女)(男)
 11]朴树                        living and death                CN                threat by devils 窗口 生如夏花
 12]李英                                                CN                两女共侍一夫 育儿资讯(存满娱乐网) 英儿(顾城)
 13]Elizabeth Alexandra Mary Windsor living and death	UK		threat by devils
-14]Barack Hussein Obama		living and death 	US		threat by devils
+14]Zara Larsson  living and death	SE		Radio, threat by devils
+15]Barack Hussein Obama		living and death 	US		threat by devils
 _________________________________________________________________________________
 Defamed Company        Keywords                Headquarter        Remark
-Apple                        laptop, mobile                US
-Microsoft                windows                US
-Lenovo                        laptop                        CN
-Nokia                        mobile                        FI        
-Google                                                                
-腾讯(Tencent)                weixin, qq, weiyun        CN
-百度(Baidu)                                        CN
-网易(Netease)                                        CN
-京东				Weixin			CN
+01]Apple                        laptop, mobile                US
+02]Microsoft                windows                US
+03]Lenovo                        laptop                        CN
+04]Nokia                        mobile                        FI        
+05]Google                                                                
+06]百度(Baidu)                                        CN
+07]腾讯(Tencent)                weixin, qq, weiyun        CN
+08]网易(Netease)                                        CN
+10]京东				Weixin 购物		CN
 _________________________________________________________________________________
 Defamed Organization        Keywords                Country        Remark
-Hague Court                                        NL
-Wikipedia
-Princeton University                                US        
+01]Hague Court                                        NL
+02]Wikipedia
+03]Princeton University                                US        
 _________________________________________________________________________________
