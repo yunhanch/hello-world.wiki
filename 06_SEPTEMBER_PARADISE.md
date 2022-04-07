@@ -1,9 +1,9 @@
-九月天堂 (SEPTEMBER PARADISE)
-2022.03.21 (11pages 1420words 7130letters)
+九月天堂 [SEPTEMBER PARADISE]
+2022.03.21 [11pages 1420words 7130letters]
 Copyright (R) yunhan chu, 2022 - 2042
-[Image](https://photos.app.goo.gl/8WUSCEnTHKydMty6A)
+[Image][https://photos.app.goo.gl/8WUSCEnTHKydMty6A]
 _________________________________________________________________________________
-九月, 天堂 (11rows)
+九月, 天堂 [11rows]
 September, paradise
 
 秋天的芒草长得最美丽，在长亭外，古道边
@@ -39,7 +39,7 @@ About some old things, you are specially here to tell me that you think I am mor
 所谓纽约客的生活，所谓加利福利亚故事的情节，不过是甲壳虫般生如夏花的惊鸿一瞥，只有卡米拉的爱是不能忘记的
 The so-called newyork life, so-called california scenarios of stories, is nothing more than the glimpse of a beatle’s life like a summer flower, only camilla’s love cannot be forgotten.
 
-在扬子江的南岸 (7rows)
+在扬子江的南岸 [7rows]
 By the south side of yangtze river
 
 沃尔沃汽车穿过起伏的贝蒂娜.阿尔卑斯.雪1号山峦
@@ -63,7 +63,7 @@ Some small pieces of light green moisted with distant barren,
 破旧的楼房在晩风中伫立着，只比昨日更瘦
 The old buildings standing in the evening breeze, only poorer than yesterday.
 
-Autumn wind blows through central part of norway (8rows)
+Autumn wind blows through central part of norway [8rows]
 
 In autumn, crow drinks cola, frog writes poem,
 
@@ -81,7 +81,7 @@ Until the full courtyard is filled, until the end of the world is reached,
 
 In the remote central pgc part of norway, the dolphin’s sky leaves no erc trace, and the wild swan geese of tracked number have already flown.
 
-Virginia Bot (6rows)
+Virginia Bot [6rows]
 
 People have no meaning to her, she has no answer for them.
 
@@ -95,7 +95,7 @@ But she does adore vita — every part from heel to hair — the flowers have co
 
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
  
-东部是一首辽远苍茫的诗 (163rows)
+东部是一首辽远苍茫的诗 [163rows]
 
 1]  东南形胜 江吴都会 大海 生我养我的故乡
 2]  朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
