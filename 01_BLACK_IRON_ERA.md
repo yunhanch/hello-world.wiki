@@ -287,11 +287,11 @@ ________________________________________________________________________________
 
 中国[China of Nations]
 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly expel the USA SNAKE HUMAN force from the domain of China, ideally drive them to sahara desert, I have following plan:
-1) Lockdown the following districts for security reason which can also be a template for European Union and British League: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
-2) To become the head of Technion - Israel Institute of Technology (Haifa, Guangdong, New York, New Jersey, etc.) and SHANTOU University(STU), respectively
-3) Merge Technion and SHANTOU University into YUNSHAN University[云汕大学]
-4) To become the head of Guangdong province and have the military power of the whole Guangdong district
-5) Further plan
+1] Lockdown the following districts for security reason which can also be a template for European Union and British League: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
+2] To become the head of Technion - Israel Institute of Technology (Haifa, Guangdong, New York, New Jersey, etc.) and SHANTOU University(STU), respectively
+3] Merge Technion and SHANTOU University into YUNSHAN University[云汕大学]
+4] To become the head of Guangdong province and have the military power of the whole Guangdong district
+5] Further plan
   
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安 富平 秦岭]
@@ -684,25 +684,29 @@ FILM: INTO THE WILD
 
 _________________________________________________________________________________
 Defamed District        Keywords                Country        Remark
-Germany                living and death                DE                threat by devils
-Italy                        living and death                IT                threat by devils
+1]Germany                living and death                DE                threat by devils
+2]Italy                        living and death                IT                threat by devils
 _________________________________________________________________________________
 Polluted District        Keywords                Country        Remark
-Trondheim                sky, water, traffic        NO                smog, water, traffic and light
-Nederland                sky                        NL                smog
-Xiamen                        sky, traffic                CN                smog, traffic, hotel and light
-Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
+1]Trondheim                sky, water, traffic        NO                smog, water, traffic and light
+2]Nederland                sky                        NL                smog
+3]Xiamen                        sky, traffic                CN                smog, traffic, hotel and light
+4]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
 _________________________________________________________________________________
 Defamed Human        Keywords                Country        Remark
-习近平(Xi Jinping)        living and death                CN                threat by devils
-张惠妹(Zhang Huimei)        living and death                CN                threat by devils 窗外哭砂(女)(男)
-朴树                        living and death                CN                threat by devils 窗口 生如夏花
-赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
-巩俐(Gong Li)                                        CN                梦中的幻景 by devils
-章子怡                                                CN                梦中的幻景 by devils
-李想                        living and death                CN                threat by devils(厦), lslx
-张晓黎                        living and death                CN                threat by devils(厦)
-李英                                                CN                两女共侍一夫  育儿资讯(存满娱乐网)
+1] 习近平(Xi Jinping)   	living and death                CN                threat by devils
+2] 何雪忠(He Xuezhong)	living and death		CN or No			threat by devils
+3] 何苏彤(He Sutong)	living and death		CN or No			threat by devils
+4] 张惠妹(Zhang Huimei)        living and death                CN                threat by devils 窗外哭砂(女)(男)
+5] 赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
+6] 巩俐(Gong Li)                                        CN or SG               梦中的幻景 by devils
+7] 章子怡                                                CN                梦中的幻景 by devils
+8] 李想                        living and death                CN                threat by devils(厦), lslx
+9] 张晓黎                        living and death                CN                threat by devils(厦)
+10]李英                                                CN                两女共侍一夫  育儿资讯(存满娱乐网)
+12]朴树                        living and death                CN                threat by devils 窗口 生如夏花
+13]Elizabeth Alexandra Mary Windsor living and death	UK		threat by devils
+14]Barack Hussein Obama		living and death 	US		threat by devils
 _________________________________________________________________________________
 Defamed Company        Keywords                Headquarter        Remark
 Apple                        laptop, mobile                US
@@ -713,6 +717,7 @@ Google
 腾讯(Tencent)                weixin, qq, weiyun        CN
 百度(Baidu)                                        CN
 网易(Netease)                                        CN
+京东				Weixin			CN
 _________________________________________________________________________________
 Defamed Organization        Keywords                Country        Remark
 Hague Court                                        NL
