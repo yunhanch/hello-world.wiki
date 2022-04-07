@@ -43,7 +43,7 @@ A more stable way is to use the means of technology to drill one or holes on the
 
 For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
 
-脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个（5个左右) 最后发送给隐藏在附近的USA蛇生(G3)的大脑 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将恶意通过声音(或图像,eg.带有男女照片的McAfee)发送到我的电脑，家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 地热开关 钢板门)反馈过来 他们还通过电脑监控我的房间 从视频里看到我的样子(它们说的) 甚至通过第2条线将意识发给其它闲着的来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们有一些集中在汕头GTIIT南校区3000米左右的范围内 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
+脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后发送给隐藏在附近的USA蛇生(G3)的大脑 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 You can imagine their terrible smiling appearance full of evil through these terrible sounds and images 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识发给其它闲着的来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们有一些集中在汕头GTIIT南校区3000米左右的范围内 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
 
 
 香港情报
