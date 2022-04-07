@@ -6,7 +6,7 @@ ________________________________________________________________________________
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
-原始伏地魔[G1 EARTH DEVIL] 生物磁性魔[G2 DEVIL SNAKE(usa)] 人面蛇身魔[G3 SNAKE HUMAN(usa)]
+伏地原魔[G1 EARTH DEVIL] 磁性魔蛇[G2 MAGNET DEVIL(usa) 长毛怪] 人面蛇生[G3 SNAKE HUMAN(usa)]
 
 邪恶的生物机器人(G2)能否打败制造它们的生物物种(G1)?
 
@@ -43,8 +43,11 @@ A more stable way is to use the means of technology to drill one or holes on the
 
 For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
 
-脑虫在大脑里读意识 蛆蚍躲在肚子里感知 蛆冞蛔冞等从蛆蚍那里感知意识 它们再按照序列一路排下去 一个感知一个 最后到达USA蛇人那里 直接发到他们的脑子里 他们一边听 一边操控我的电脑 甚至从视频里可以看到我 他们在4000米左右的范围内 他们是意识窃贼 国际罪犯 他们害死了许许多多的人 应该被抓起来送往国际法庭审判 绳之以法
+脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个（5个左右) 最后发送给隐藏在附近的USA蛇生(G3)的大脑 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将恶意通过声音(或图像,eg.带有男女照片的McAfee)发送到我的电脑，家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 地热开关 钢板门)反馈过来 他们还通过电脑监控我的房间 从视频里看到我的样子(它们说的) 甚至通过第2条线将意识发给其它闲着的来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们有一些集中在汕头GTIIT南校区3000米左右的范围内 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
 
+
+香港情报
+他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识, 操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 你知道有人窃听了你的意识
 
 环境问题 (Environmental issue)
 
