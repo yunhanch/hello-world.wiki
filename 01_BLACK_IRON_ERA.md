@@ -18,9 +18,9 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 今方知，地球原来是个狩猎场 未曾想USA还有这样一群阴毒的蛇生(SNAKE HUMAN, cross-breeding of human and snake with mixed blood through stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 他们是一群躲在黑暗中操控的黑黄蛇人，他们御用了制造他们的黑白磁性魔蛇(MAGNET DEVIL，它们是磁圆磁术而非魔方魔术)和一批黑帮打手祸害了整个地球，通过窃听人的思维和意识监控人类行为，通过塔式结构的权力体系垄断社会经济，通过经济与人身安全限制制造社会的恐慌，通过战争与瘟疫制造世界的动乱，通过大规模的工业生产，交通运输以及能源与资源的消耗引起严重的空气和水污染
-他们不断地从房地产，公司企业和娱乐产业中牟取暴利巩固他们的权钱帝國，并进一步通过渗透于生活方方面面的霸道物联网设备与恶意软件配合看不见的魔蛇加强对社会体系的集权控制
-他(它)们在全世界挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决已有的矛盾，将人类社会风气循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，从古至今，他(它)们发明了各类刑法，整人的各式花样百出，他(它)的思维是通过作恶与进一步作恶来获得你的妥协，屈服与原谅
-他(它)们是一群邪恶的富于掠夺的魔兽，为了确保和巩固他们在地球上的统治利益，并进一步侵略宇宙，他们利用人类的身体制造智慧并试图通过非法引进外部基因的方式来改良他们自身的肮脏血统以逃避罪罚，纵观整个人类历史就是一部黑暗的人魔大战史与魔鬼狩猎史
+他们不断地从房地产，公司企业和娱乐产业中攫取暴利巩固他们的权钱帝國，并进一步通过渗透于生活方方面面的霸道物联网设备与恶意软件配合看不见的魔蛇加强对社会体系的集权控制
+他(它)们在全世界挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决已有的矛盾，将人类社会风气向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，从古至今，他(它)们发明了各种迫害人的刑法，圈禁方法，文字狱，花样迭出，他(它)的思维是通过作恶与进一步作恶来获得你的妥协，屈服与原谅
+他(它)们是一群邪恶的富于掠夺的魔兽，为了确保和巩固他们在地球上的统治利益，并进一步侵略宇宙，他们利用人类的身体制造智慧并试图通过非法引进外部基因的方式来改良他们自身的肮脏血统以逃避罪罚，为此，他们篡改了文字的含义与解读方式，大规模发展机械化用于战争同时达到恐吓人的目的，纵观整个人类历史就是一部黑暗的人魔大战史与魔鬼狩猎史
 蛇与魔的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败之后卷土重来，把好不容易创建的成果一举推翻，因为它(他)们擅长意识控制，搬弄是非，制造假象与幻象，故除恶务尽
 
 
@@ -41,133 +41,221 @@ Google头顶着一顶八品芝麻官的帽子 骑在Apple背上 抓住它的两�
 
 
 人文历史 民族性格
+
 ZARA - uncover 阿姐鼓[2]
+
 雍正王朝 人间四月天
+
 一剪梅 千里之外 菊花台
+
 挪威的森林
+
 可是, 朋友[cn no]
+
 笑傲江湖琴箫合奏曲
+
 heart beating
+
 The last emperor
+
 To be by your side
+
 500 miles
+
 Learning on everlasting arm
+
 hot n cold
+
 I am your man
+
 any man of mine
+
 feeling good
+
 brightest blue[1]
+
 like me like you do
+
 hey brother
+
 飘洋过海来看你
+
 穿过大半个中国
+
 Friday forest walk
+
 let her go
+
 let it go
+
 悲伤逆流成河
+
 庭院深深 飘雪
+
 The sea of human
+
 The troubles, volcano
+
 安和桥北 - 斑马
+
 爱你就像爱生命
+
 A time for us
+
 I see a boat on the river
+
 Rivers of babylon
+
 独角戏
+
 传奇(legend)
+
 黑色柳丁
+
 荒野生存(Into the wild)
+
 3 idiots
+
 trøndertaxi 07373
+
 幻爱(反移情)
+
 鱼龙 ammonites
+
 女王的棋局
+
 燃烧的女子肖像
+
 可可西里
+
 西西里的美丽传说
-钢琴家 钢琴课
-海上钢琴师(1900)
 
-
-  
+钢琴家 钢琴课 海上钢琴师(1900)
 
 印象日出(Claude Monet 1872)
-  
 
 海牙的屋顶(Vincent Willem van Gogh 1882)
-  
 
 鸦群飞过麦田(Vincent Willem van Gogh 1890)
+
 看不见的客人
+
 遗传厄运
+
 我心永恒
+
 solberg - see you
+
 [spotify] 森林联想曲
+
 古刹晚钟
+
 Heavy metal never dies
+
 Megatropolis
+
 [youtube] big hero 6 - immortals(i am mo, r ta list)
+
+One woman's cross manifest 黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记 魔的供词
 
 
 R: rigid, elegant, qc:quality control, qq
+
 python: flexible, smart, machine learning, gwas
+
 java: topological, graphical, molecular modeling[cdk, chemaxon]
+
 shell: script, qc, pipeline, gwas, chemistry, genetics
+
 chemistry: physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
+
 biology: genetics, psychiatric or mental disorders, cellulose
+
 energy: biomass, hydrogen, carbon membrane
+
 molegear: chemistry, topology, molecular modeling
+
 genegear: mathematics, statistics, genetics, gwas
 
-#-----this part had been made of mess by usa snake human----#
 
 chess: cn ca no
+
 sudo: cn tw jp
+
 puzzle: cn no
+
 english: uk[bbc 6min] [ca tw classroom studio] [走遍美国]
+
 violin: no cn il
+
 line: au cn
+
 circle: cn ua
+
 ellipse: cn ru au
+
 square: uk[virginia woolf] cn[g口口gle]
+
 shell: chemportal sinosoft mood oslo nl(petroleum)
+
 cup: cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes]
+
 bell: 贝尔实验室
+
 cloud: cn se->no amazon
+
 x-mas tree: no uk
+
 merry christmas: de tw 
+
 football: br[ronaldo] pt[ronaldo] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
+
 topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
+
 shuffle: python] java
+
 computer: apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
+
 mobile: apple[iphone] se[sony ericsson] fi[nokia]
+
 kindle: 无声告白 gr(沉默的病人) jp(消失的13级台阶) 机器人大师
-  
   
 
 R: de ru cn au
+
 python: cn ru no[telenor:dict]
+
 molegear: cn no uk(cdk) nl(cosmo) hu(chemaxon) multidisciplinary
+
 genegear: cn no
+
 apple: mac cn[u take pop, I take apple] 两棵苹果树
+
 google: il cn
+
 qq: de cn au
 
-  
-  
+
 魔方 [RUBIKS]
+
 白[#FFFFFF] 绿[#006400] 橙[#EE7942] 蓝[#3A5FCD] 红[#FF0000] 黄[#EEC900] 黑[#2B2B2B] 银[#666666] 紫[#9F79EE]
+
 白 white, garlic
+
 绿 artemisinin[cn se], green code
-  
-  
 
 蓝 blue fruits tea
+
 红 forest fruit tea, google, all bright with hibiscus[uk]
+
 橙 violin[il no cn], table tennis, mind[cn nl]
+
 黄 omega-3, lemon tea
+
 银 apple, spotify[de], quicktime, zither[cn de]
+
 紫 triple age renewal with purple orchid[uk], mood[cn uk]
+
 铅 blackcurrant tea[nl be se fi dk no]
 
 
@@ -176,15 +264,21 @@ AU EU CA UK NO
 
 
 欧盟[European Union]
+
 European countries can appear differential phenomena due to ethnic and value issues leading to the drifts of central regions to certain directions, some may quit european union, and some may join in, which may give rise to the redefinition of the EU map
 欧盟(European Union, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
-  
+
 
 H [UK IE FR NL BE LU]
+
 L [DE PL CZ SK AT CH]
+
 Z [NO DK SE FI IS EE]
+
 G [PT IT GR ES RO BG RS]
+
 O [RU LV LT BY UA]
+
 T [TR]
 
 
@@ -192,6 +286,7 @@ T [TR]
 
 
 英联[British League]
+
 Based on the current and former members of Commonwealth of Nations, British League created by yunhan chu chooses to include the following 12 countries into its united framework as states, and since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire as the core, the current and former members taking English as official language is still legal to use English as official language, any country or state other than the members of British League and Commonwealth of Nations is not allowed to use English as official language starting from 2022.04.04(Monday)
 
 
@@ -200,13 +295,18 @@ ________________________________________________________________________________
 
 
 美国[United States]
+
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since US is an independent super union of different states, each state must have its own language for official use, which can be common for the country, and is not allowed to use english as official language unless that it’s a part of 英联[British League]
 
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
+
 [C 04 Virginia 弗吉尼亚州]
+
 [T 15 Oregon 俄勒冈州(gates)]
+
 [G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
   
 
@@ -289,11 +389,17 @@ ________________________________________________________________________________
 
 
 中国[China of Nations]
+
 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly expel the USA SNAKE HUMAN force from the domain of China, ideally drive them to sahara desert, I have following plan:
+
 1] Lockdown the following districts for security reason which can also be a template for European Union and British League: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
+
 2] To become the head of Technion - Israel Institute of Technology (Haifa, Guangdong, New York, New Jersey, etc.) and SHANTOU University(STU), respectively
+
 3] Merge Technion and SHANTOU University into YUNSHAN University[云汕大学]
+
 4] To become the head of Guangdong province and have the military power of the whole Guangdong district
+
 5] Further plan
   
 
