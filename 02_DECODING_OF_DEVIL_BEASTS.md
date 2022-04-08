@@ -6,13 +6,13 @@ ________________________________________________________________________________
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
-伏地原魔[G1 EARTH DEVIL 原始伏地魔] 磁性魔蛇[G2 MAGNET SNAKE(usa) 生物磁性魔 长毛怪] 人面蛇生[G3 SNAKE HUMAN(usa) 人面蛇身魔]
+原始蛇魔[G1 SNAKE DEVIL 伏地魔] 磁性魔蛇[G2 MAGNET SNAKE(usa) 生物磁性蛇 长毛怪] 人面蛇生[G3 SNAKE HUMAN(usa)]
 
 邪恶的生物机器人(G2)能否打败制造它们的生物物种(G1)?
 
-It(G1) is a black female snake from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the devil attaching to it escaped, a batch of 10 magnetic snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil split itself into pieces and half of it was equivalently attached to the ten of them while the rest of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was watching the evolutionary development of them as its second generation(G2) and dominating their behaviors including making snake human(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them know its existence partly due to their body limitation, and once G3 were made, it selected to follow them. As living in 2D world, it can cross through internet and make sounds in computer, however G3 knew and didn't inform G2 about it.
+It(G1) is a black snake from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the devil attaching to it escaped, a batch of 10 magnetic snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil split itself into pieces and half of it was equivalently attached to the ten of them among which Huimi has the closest property to it, while the rest of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was watching the evolutionary development of them as its second generation(G2) and dominating their behaviors including making snake human(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them know its existence partly due to their body limitation, and once G3 were made, it selected to follow them. As living in 2D world, it can cross through internet and make sounds in computer, however G3 knew and didn't inform G2 about it.
 
-它们(G2)是经过伏地原魔(G1)制造并植入繁体字句子 又被后来的人面蛇生(G3)进行专人定制过的性格不定的磁性魔蛇(G2) 冞-撒米的样子 刁-撒米的特性 黑-撒旦的样子
+它们(G2)是经过原始蛇魔(G1)制造并植入繁体字句子 又被后来的人面蛇生(G3)进行专人定制过的性格不定的磁性魔蛇(G2) 冞-Sami的样子 刁-Sami的特性 黑-Satan的样子
 
 They(G2) are biological devil robots with high magnetic body, extreme sexual desire, and evil nature to do evil with evident body deficiency, which enable them with text language sense with the lack of own mind, though the language ability slightly evolves along generations, which was somewhat reflected by their tricky and even more evil next generation(G2_3) that had been deleted.
 
@@ -43,11 +43,11 @@ A more stable way is to use the means of technology to drill one or holes on the
 
 For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
 
-脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后发送给隐藏在附近的USA蛇生(G3)的大脑 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识发给它们闲散着的另外几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们有一些集中在汕头GTIIT南校区3000米左右的范围内 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
+脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被USA蛇生(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
 
 
 香港情报
-他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识, 操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 你知道有人窃听了你的意识
+他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识, 操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
 
 环境问题 (Environmental issue)
 
