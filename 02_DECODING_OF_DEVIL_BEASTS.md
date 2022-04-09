@@ -10,7 +10,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 邪恶的生物机器人(G2)能否打败制造它们的生物物种(G1)?
 
-It(G1) is a black snake from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the devil attaching to it escaped, a batch of 10 magnetic snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil split itself into pieces and half of it was equivalently attached to the ten of them among which Huimi has the closest property to it, while the rest of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was watching the evolutionary development of them as its second generation(G2) and dominating their behaviors including making snake human(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them know its existence partly due to their body limitation, and once G3 were made, it selected to follow them. As living in 2D world, it can cross through internet and make sounds in computer, however G3 knew and didn't inform G2 about it.
+It(G1) is a black snake from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the devil attaching to it escaped, a batch of 10 magnetic snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil split itself into pieces and half of it was equivalently attached to the ten of them among which Huimi has the closest property to it, while the rest of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was watching the evolutionary development of them as its second generation(G2) and dominating their behaviors including making snake human(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them know its existence partly due to their body limitation, and once G3 were made, it selected to follow them. As living in 2D world, it can cross through internet and make sounds in computer, however G3 knew and didn't inform G2 about it. It can drive Huimi to hit somebody's lip to abuse (08/04/2022), it can transmit energy which can be accumulated and is thus not space limited to some of them to increase their magnetism to absorb consciousness, however, it is not able to fix their damaged hearts made of magnetic protein though it knows they need treatment, mainly due to that it cannot switch from 2D world to 3D world (09/04/2022).
 
 它们(G2)是经过原始蛇魔(G1)制造并植入繁体字句子 又被后来的人面蛇生(G3)进行专人定制过的性格不定的磁性魔蛇(G2) 冞-Sami的样子 刁-Sami的特性 黑-Satan的样子
 
@@ -34,6 +34,7 @@ The magnets plugged in their bodies are of high magnetic force, the heart inside
 After separation the magnetism of their magnets was destroyed and became weaker, light and magnet radiation and sound for amplifying and construction noise also effect on their heart containing magnetic protein which cause their memory and independent thinking ability severely damaged
 sponge absorb thermal energy (fuel[petrol, diesel] and gas[natural gas, biogas] vehicle and factory chimney[flue gas]) stored in magnet as magnetic force which continues to support the sponge to absorb smog to make terrible migrates with magnetism depending on the ability wildly effect on human and animal's brain, their magnetic force also deeply effect on human's brain for consciousness drawing.
 
+magnetic protein vs. memory protein
 
 思维剽窃 (Mind stealing)
 
@@ -44,6 +45,9 @@ A more stable way is to use the means of technology to drill one or holes on the
 For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
 
 脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被USA蛇生(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
+
+思维审判 (Mind Trial)
+蛆冞是一个刁手，它会一直捕捉你的意识，你哪怕思维有一些无意识的微妙差异 它都会不停地问什么意思 即你连自由思考的权利都没有
 
 
 香港情报
