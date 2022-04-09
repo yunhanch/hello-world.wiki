@@ -95,7 +95,7 @@ But she does adore vita — every part from heel to hair — the flowers have co
 
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
  
-东部是一首辽远苍茫的诗 [167rows]
+东部是一首辽远苍茫的诗 [168rows]
 
 01] 东南形胜 江吴都会 大海 生我养我的故乡
 02] 朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
@@ -157,7 +157,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 13] 空心菜 解密 连城诀 钱塘望海潮 大江东去 人淡如菊
 14] 北京 华星 失眠的夜 滴答 听说爱情曾来过 故里允文
 15] 十月 南方周末 人民广场 音乐会 读者 新浪 星星诗刊
-16】 收获 人民文学 今晚报 新京报 中国青年报 利群 黄页
+16] 收获 人民文学 今晚报 新京报 中国青年报 利群 黄页
 17] 漫长的夏夜 忽至深林深处 黑暗之花 穿透烟雾的记忆
 18] 古墓丽影 沙漠 仿佛古红色的幡 辽远成无边无际的海
 19] 盗墓笔记 芙蓉 连同街道荒芜的山脉 仿佛遥远的梦境
@@ -220,7 +220,8 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 76] 夜未央 圣母颂 星星知我心 如果爱 雅卫路 我去听你的演唱会
 77] 江湖行 姑苏城外 一曲新词 霜叶红于二月花
 78] 流星雨 武曌则天 智巧美雅 爱胭脂更爱乾坤
-79] 东部 是一部跌宕起伏的贞观长歌
+79] 月光爱人 一生爱你千百回 如果时间剩一秒 我愿意是急流
+80] 东部 是一部跌宕起伏的贞观长歌
  
 01] 青玉案 一曲金缕成绝响 半生寂寞抚琴弦
 02] 凤栖梧 初闻不知曲中意 再闻已是曲中人
@@ -231,9 +232,9 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 07] 妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
 08] 苏武牧云 珠穆拉玛 香山射鼓 茉莉花白
 09] 汉宫秋月 寒鸦戏水 梅花三弄 禅院钟声
-10] 古刹晚钟 渔舟唱晚 武又明空 二泉映月
-11] 念去去 云涵艾雅 苏彤 千里烟波 暮霭沉沉楚天阔
-12] 冬季 寂静岭 鸟巢 心情 鸿雁从南方来 水立方筑草为城
+10] 古刹晚钟 渔舟唱晚 二泉映月 武又明空
+11] 乌篷船 念去去 千里烟波 苏彤 云涵艾雅 暮霭沉沉楚天阔
+12] 寂静岭 冬季 鸟巢 心情 鸿雁从南方来 水立方 筑草为城
 13] 知春路 那些未曾言说的事 在岁月深处独自寂寞
 14] 渺万里层云 千山暮雪 问世间情为何物 一往而深
 15] 圆明园内 鹧鸪声里 断井颓垣 原来姹紫嫣红开遍
