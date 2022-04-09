@@ -16,8 +16,8 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 黑铁时代 魔道猖獗 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史
 
-今方知，地球原来是个狩猎场 未曾想USA还有这样一群阴毒的蛇生(cross-breeding of human and snake with mixed blood through stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
-他们是一群躲在黑暗中操控的黑黄蛇人(SNAKE HUMAN)，他们利用了制造他们的黑白磁性魔蛇(MAGNET SNAKE，它们是磁圆磁术而非魔方魔术)和一批黑帮打手祸害了整个地球，通过窃听人的思维和意识监控人类行为，通过塔式结构的权力体系垄断社会经济，通过经济与人身安全限制制造社会的恐慌，通过战争与瘟疫制造世界的动乱，通过大规模的工业生产，交通运输以及能源与资源的消耗引起严重的空气和水污染
+今方知，地球原来是个狩猎场 未曾想USA还有这样一群阴毒的人面蛇刁(products of cross-breeding of human and snake with mixed blood through stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
+他们是一群躲在黑暗中操控的黑黄人面蛇(HUMAN SNAKE)，他们利用了制造他们的黑白磁性蛇(MAGNET SNAKE，它们是磁圆磁术而非魔方魔术)和一批黑帮打手祸害了整个地球，通过窃听人的思维和意识监控人类行为，通过塔式结构的权力体系垄断社会经济，通过经济与人身安全限制制造社会的恐慌，通过战争与瘟疫制造世界的动乱，通过大规模的工业生产，交通运输以及能源与资源的消耗引起严重的空气和水污染
 他们不断地从房地产，公司企业和娱乐产业中攫取暴利巩固他们的权钱帝國，并进一步通过渗透于生活方方面面的霸道物联网设备与恶意软件配合看不见的魔蛇加强对社会体系的集权控制
 他(它)们在全世界挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决已有的矛盾，将人类社会风气向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，从古至今，他(它)们发明了各种迫害人的刑法，圈禁方法，文字狱，花样迭出，他(它)的思维是通过作恶与进一步作恶来获得你的妥协，屈服与原谅
 他(它)们是一群邪恶的富于掠夺的魔兽，为了确保和巩固他们在地球上的统治利益，并进一步侵略宇宙，他们利用人类的身体制造智慧并试图通过非法引进外部基因的方式来改良他们自身的肮脏血统以逃避罪罚，为此，他们篡改了文字的含义与解读方式，大规模发展机械化用于战争同时达到恐吓人的目的，纵观整个人类历史就是一部黑暗的人魔大战史与魔鬼狩猎史
@@ -392,7 +392,7 @@ ________________________________________________________________________________
 
 中国[China of Nations]
 
-陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly expel the USA SNAKE HUMAN force from the domain of China, ideally drive them to sahara desert, I have following plan:
+陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly expel the HUMAN SNAKE force from the domain of China, ideally drive them to sahara desert, I have following plan:
 
 1] Lockdown the following districts for security reason which can also be a template for European Union and British League: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
 
