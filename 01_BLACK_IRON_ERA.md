@@ -16,7 +16,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 黑铁时代 魔道猖獗 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史
 
-今方知，地球原来是个野蛮的狩猎场 未曾想USA还有这样一群阴毒的人面蛇刁(products of cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
+今方知，地球原来是个野蛮的狩猎场 未曾想USA还有这样一群阴毒的人面手机蛇刁(hand machine hook products of cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 
 他们是一群隐藏在黑暗中操控的黑黄人面蛇(HUMAN SNAKE, black and yellow)，他们利用了在元始蛇魔(SNAKE DEVIL, black)监控下制造他们的黑白磁性蛇(MAGNET SNAKE, black and white)和一批黑帮打手祸害了整个地球，通过窃听人意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济限制与人身安全威胁致使社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
 
@@ -83,7 +83,7 @@ brightest blue[1], like me like you do
 
 I am your man, any man of mine, feeling good
 
-hey brother 飘洋过海来看你 三朵花 你在他乡还好吗
+hey brother 飘洋过海来看你 约克郡三朵花 你在他乡还好吗
 
 Friday forest walk 穿过大半个中国
 
