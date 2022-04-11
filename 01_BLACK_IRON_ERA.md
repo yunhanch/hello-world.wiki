@@ -49,77 +49,97 @@ Google戴着一顶八品芝麻官的Dell帽子 骑在Apple背上 抓住它的两
 
 人文历史 民族性格
 
-ZARA - uncover 阿姐鼓[2]
+Coffee cat, Childhood memory
 
-雍正王朝 人间四月天
+镜花缘 引子 红楼梦 序曲 紫菱洲 枉凝眉
 
-一剪梅 千里之外 菊花台
+Only you, ZARA - uncover 阿姐鼓[2]
 
-挪威的森林[jp cn] 可是，朋友[cn no]
+雍正王朝 人间四月天 夜太黑 追梦人
 
-笑傲江湖琴箫合奏曲
+一代女皇 李清照 1981
 
-The last emperor, BBC - heart beating
+斯卡布罗集市 卡萨布兰卡
 
-To be by your side
+可可西里 西西里的美丽传说
 
-500 miles, lemon tree, the answer is blowing in the wind
+千里之外 不告而别 菊花台 一剪梅 细说往事
 
-Learning on everlasting arm, country road, taking me home
+挪威的森林[jp cn] 可是, 朋友[cn no 无印良品]
+
+笑傲江湖琴箫合奏曲 The last emperor
+
+500 miles, angel, to be by your side
+
+Lemon tree, the answer is blowing in the wind
+
+Country road, taking me home
+
+Learning on everlasting arm
 
 California hotel, hot n cold
 
-I am your man, any man of mine, feeling good
-
 brightest blue[1], like me like you do
 
-hey brother 飘洋过海来看你
+I am your man, any man of mine, feeling good
+
+hey brother 飘洋过海来看你 三朵花 你在他乡还好吗
 
 Friday forest walk 穿过大半个中国
 
-let her go, let it go
+paw patrol, let her go, peppa pig, let it go
+
+后来 盛夏的果实 独角戏
 
 千千阙歌 庭院深深 城里的月光 飘雪 相思的债 逆流成河
 
 音乐心语 都市夜归人 流行都市 蓝色理想 生活新概念 中国歌曲排行榜
 
-coffee cat, childhood memory
+Tennessee Waltz (1959)
+
+神的传说 铁血丹心
+
+乱世香港 东方之珠 我可以抱你吗 大海
+
+东山顶上 古月照今尘 不装饰你的梦
+
+月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
 蝴蝶梦 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
 
 孔雀蓝 情人 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
 
-致爱丽丝 爱丽丝的仙境
-
-哈利波特 查令十字街84号
+查令十字街84号 哈利波特 致爱丽丝的仙境
 
 波洛 尼罗河的惨案 东方快车谋杀案
 
-沉香屑 再别康桥 霜叶红于二月花 滚滚红尘
+沉香屑 再别康桥 霜叶红于二月花
 
-The sea of human
+人海 滚滚红尘 从前慢 殇 太多 爱就爱了
+
+BBC - heart beating, virginia Woolf's voice craftmanship 1937
 
 The troubles, volcano
 
-黄金时代 安和桥北 - 斑马 爱你就像爱生命
+黄金时代 安和桥北 - 斑马, 爱你就像爱生命
 
 魂断蓝桥 A time for us
 
-Rivers of babylon
+清华 我和我的祖国
 
-I see a boat on the river
+Rivers of babylon, I see a boat on the river
 
-后来 盛夏的果实 独角戏
+特洛伊 太平天国
 
-特洛伊 传奇(legend) 黑色柳丁
+大鱼 左手指月 萨顶顶
+
+传奇(legend) 黑色柳丁
 
 生死劫 荒野生存(Into the wild) 密室逃生 盗梦空间
 
 2 lions, 3 idiots, trøndertaxi 07373
 
 女王的棋局 幻爱(反移情) 鱼龙(ammonites) 燃烧的女子肖像
-
-可可西里 西西里的美丽传说
 
 钢琴家 钢琴课 海上钢琴师(1900)
 
@@ -129,19 +149,25 @@ I see a boat on the river
 
 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-白色 看不见的客人 遗传厄运 我心永恒
+一九八四 动物庄园
+
+白色 看不见的客人
+
+遗传厄运 我心永恒
 
 solberg - see you[volvo radio]
 
-森林联想曲[spotify] 天籁的声音[youtube]
+森林联想曲[spotify] 天籁所在的地方[youtube]
 
 古刹晚钟 寒鸦戏水
 
 Megatropolis, Heavy metal never dies
 
-big hero 6 - immortals(i am mo, r ta list)
+big hero 6 - immortals(i am mo, r ta list), take five
 
-One woman's cross manifest 黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记 魔的供词
+One woman's cross manifest
+
+黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记 魔的供词
 
 
 R: rigid, elegant, qc:quality control, qq
