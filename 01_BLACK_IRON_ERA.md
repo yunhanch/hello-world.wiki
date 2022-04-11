@@ -61,7 +61,7 @@ A]] HISTORY CULTURE CHARACTER
 
 02] only you, ZARA - uncover 阿姐鼓[2]
 
-03] 人间四月天 笑傲江湖
+03] 人间四月天 笑傲江湖 清明上河图密码
 
 04] 雍正王朝 镜花缘 引子 红楼梦 序曲
 
@@ -129,7 +129,7 @@ A]] HISTORY CULTURE CHARACTER
 
 36] 人海 滚滚红尘 从前慢 殇 太多 爱就爱了
 
-37] BBC - heart beating, virginia Woolf's voice craftmanship 1937
+37] BBC - heart beating, Virginia Woolf's voice craftmanship 1937
 
 38] The troubles, volcano
 
@@ -237,7 +237,7 @@ computer: apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
 
 mobile: apple[iphone] se[sony ericsson] fi[nokia]
 
-kindle: 无声告白 gr(沉默的病人) jp(消失的13级台阶) 机器人大师 解忧杂货店
+kindle: 古龙文集 无声告白 gr(沉默的病人) jp(消失的13级台阶) 机器人大师 解忧杂货店 字母表谜案
 
 
 R: de ru cn au
