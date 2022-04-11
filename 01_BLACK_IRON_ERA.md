@@ -54,14 +54,14 @@ Google戴着Dell帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP
 
 A]] HISTORY CULTURE CHARACTER
 
-秋风忽起 吹乱了岁月的青丝 群鸟振翅 惊动了静谧的森林
-天空高远 飞舞着漫天的红叶 流泉淙淙 映照着迷离的村庄
+00] 秋风忽起 吹乱了岁月的青丝 群鸟振翅 惊动了静谧的森林
+    天空高远 飞舞着漫天的红叶 流泉淙淙 映照着迷离的村庄
 
 01] coffee cat, childhood memory
 
 02] only you, ZARA - uncover 阿姐鼓[2]
 
-03] 人间四月天 笑傲江湖 清明上河图密码
+03] 人间四月天 笑傲江湖 风声 清明上河图密码
 
 04] 雍正王朝 镜花缘 引子 红楼梦 序曲
 
@@ -143,7 +143,7 @@ A]] HISTORY CULTURE CHARACTER
 
 43] 生死劫 荒野生存(Into the wild) 密室逃生 盗梦空间
 
-44] 2 lions, 3 idiots, trøndertaxi 07373
+44] 2 lions, 3 idiots, trøndertaxi 07373, seven-eleven
 
 45] 女王的棋局 幻爱(反移情) 鱼龙(ammonites) 燃烧的女子肖像
 
