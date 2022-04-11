@@ -32,7 +32,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 
 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ|荷-包淤泥不染 杠杆|跷板|QC|的-白色塑料勺 莱因|滑梯|BQ|LiftOver|黑-撒旦的样子
-北斗清照三星 赵 林 巩 张 李 章 朱(武)[智慧美雅] 孙(陈) 朱(周)[智慧 文曲 数理] 哪吒[双子] 卓越 她们已名动天下
+北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 孙(陈) 朱(周)[智慧 文曲 数理] 哪吒[双子] 卓越 她们已名动天下
 
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
@@ -44,7 +44,7 @@ no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passi
 she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils  
 
 
-Google头顶着一顶八品芝麻官的帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的卢恩山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她正在写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo Kindle在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
+Google戴着一顶八品芝麻官的Dell帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她正在写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo Kindle在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
 
 
 人文历史 民族性格
@@ -55,87 +55,69 @@ ZARA - uncover 阿姐鼓[2]
 
 一剪梅 千里之外 菊花台
 
-挪威的森林
-
-可是, 朋友[cn no]
+挪威的森林[jp cn] 可是，朋友[cn no]
 
 笑傲江湖琴箫合奏曲
 
-heart beating
-
-The last emperor
+The last emperor, BBC - heart beating
 
 To be by your side
 
-500 miles
+500 miles, lemon tree, the answer is blowing in the wind
 
-Learning on everlasting arm
+Learning on everlasting arm, country road, taking me home
 
-hot n cold
+California hotel, hot n cold
 
-I am your man
+I am your man, any man of mine, feeling good
 
-any man of mine
+brightest blue[1], like me like you do
 
-feeling good
+hey brother 飘洋过海来看你
 
-brightest blue[1]
+Friday forest walk 穿过大半个中国
 
-like me like you do
+let her go, let it go
 
-hey brother
-
-飘洋过海来看你
-
-穿过大半个中国
-
-Friday forest walk
-
-let her go
-
-let it go
-
-悲伤逆流成河
+相思的债 悲伤逆流成河
 
 庭院深深 飘雪
+
+蝴蝶梦 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
+
+孔雀蓝 情人 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
+
+致爱丽丝 爱丽丝的仙境
+
+哈利波特 查令十字街84号
+
+波洛 尼罗河的惨案 东方快车谋杀案
+
+沉香屑 再别康桥 霜叶红于二月花 滚滚红尘
 
 The sea of human
 
 The troubles, volcano
 
-安和桥北 - 斑马
+黄金时代 安和桥北 - 斑马 爱你就像爱生命
 
-爱你就像爱生命
-
-A time for us
-
-I see a boat on the river
+魂断蓝桥 A time for us
 
 Rivers of babylon
 
-独角戏
+I see a boat on the river
 
-传奇(legend)
+后来 盛夏的果实 独角戏
 
-黑色柳丁
+特洛伊 传奇(legend) 黑色柳丁
 
-荒野生存(Into the wild)
+生死劫 荒野生存(Into the wild) 密室逃生 盗梦空间
 
-3 idiots
+2 lions, 3 idiots, trøndertaxi 07373
 
-trøndertaxi 07373
+女王的棋局 幻爱(反移情) 鱼龙(ammonites) 燃烧的女子肖像
 
-幻爱(反移情)
-
-鱼龙 ammonites
-
-女王的棋局
-
-燃烧的女子肖像
-
-可可西里
-
-西西里的美丽传说
+可可西里 西西里的美丽传说
 
 钢琴家 钢琴课 海上钢琴师(1900)
 
@@ -145,25 +127,17 @@ trøndertaxi 07373
 
 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-白色
+白色 看不见的客人 遗传厄运 我心永恒
 
-看不见的客人
+solberg - see you[volvo radio]
 
-遗传厄运
+森林联想曲[spotify] 天籁的声音[youtube]
 
-我心永恒
+古刹晚钟 寒鸦戏水
 
-solberg - see you
+Megatropolis, Heavy metal never dies
 
-[spotify] 森林联想曲
-
-古刹晚钟
-
-Heavy metal never dies
-
-Megatropolis
-
-[youtube] big hero 6 - immortals(i am mo, r ta list)
+big hero 6 - immortals(i am mo, r ta list)
 
 One woman's cross manifest 黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记 魔的供词
 
@@ -217,7 +191,7 @@ x-mas tree: no uk
 
 merry christmas: de tw 
 
-football: br[ronaldo] pt[ronaldo] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
+football: br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 
 topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
 
