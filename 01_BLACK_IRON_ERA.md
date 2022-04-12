@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11
+2022.04.11 (20pages 3720words 19870letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -19,9 +19,9 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 黑铁时代 魔道猖獗 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史
 
-今方知，地球原来是个野蛮的狩猎场 未曾想United States还有这样一群阴毒的人面手机蛇刁(hand machine hook products of cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
+今方知，地球原来是个野蛮的狩猎场 未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face of cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 
-他们是一群隐藏在黑暗中操控的黑黄人面蛇(HUMAN SNAKE, black and yellow)，他们利用了在元始蛇魔(SNAKE DEVIL, black)监控下制造他们的黑白磁性蛇(MAGNET SNAKE, black and white)和一批黑帮打手祸害了整个地球，通过窃听人意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济限制与人身安全威胁致使社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
+他们是一群隐藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow face)，他们利用了在元始黑白蛇魔(SNAKE DEVIL, originally black and white alternately but later only white after cutting itself into 2D slice)监控下制造他们的黑白磁性魔蛇(DEVIL SNAKE, magnetic, black and white)和一批黑帮打手祸害了整个地球，通过窃听人意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济限制与人身安全威胁致使社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
 
 他们不断地从房地产，公司企业和娱乐产业中疯狂地攫取暴利来巩固他们的权钱帝國，并进一步通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的魔蛇加强对社会体系丧心病狂的控制
 
@@ -46,7 +46,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
-she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilizes pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils  
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils  
 
 
 Google戴着Dell帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她正在写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo Kindle在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
@@ -416,7 +416,7 @@ ________________________________________________________________________________
 
 4] China of Nations [CN, 中国]
 
-陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly expel the HUMAN SNAKE force of United States from China, ideally drive them to sahara desert, I have the following plan:
+陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
 
 1] Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
 
@@ -692,84 +692,84 @@ ________________________________________________________________________________
   
 
 
-FILM:		INTO THE WILD
+FILM:       INTO THE WILD
 
-美国		5	4
+美国        5   4
 
-英国		0	2
+英国        0   2
 
-巴西		1	1
+巴西        1   1
 
-加拿大		1	2
+加拿大      1   2
 
-希腊		3	0
+希腊        3   0
 
-瑞典		1	1
+瑞典        1   1
 
-挪威		1	1
+挪威        1   1
 
-新西兰		0	1
+新西兰      0   1
 
-印度尼西亚	1	0
+印度尼西亚  1   0
 
-比利时		0	1
+比利时      0   1
 
-法国		1	0
+法国        1   0
 
-摩纳哥		1	0
+摩纳哥      1   0
 
-摩洛哥		0	1
+摩洛哥      0   1
 
-突尼斯		1	0
+突尼斯      1   0
 
-意大利		2	0
+意大利      2   0
 
-西班牙		0	1
+西班牙      0   1
 
-德国		1	0
+德国        1   0
 
-葡萄牙		0	1
+葡萄牙      0   1
 
-冰岛		1	0
+冰岛        1   0
 
-阿根廷		0	1
+阿根廷      0   1
 
-丹麦		1	0
+丹麦        1   0
 
-科威特		0	1
+科威特      0   1
 
-匈牙利		1	0
+匈牙利      1   0
 
-芬兰		0	1
+芬兰        0   1
 
-波兰		1	0
+波兰        1   0
 
-土耳其		0 	1
+土耳其      0   1
 
-墨西哥		1	0
+墨西哥      1   0
 
-捷克		0	1
+捷克        0   1
 
-荷兰		1	0
+荷兰        1   0
 
-斯洛伐克		0	1
+斯洛伐克        0   1
 
-日本		0	1
+日本        0   1
 
-罗马尼亚		1	0
+罗马尼亚        1   0
 
-澳大利亚		0	1
+澳大利亚        0   1
 
-		26	24
-	
-		21	20
+        26  24
+    
+        21  20
 
-意大利		19	20
+意大利      19  20
 
-		28	13
+        28  13
 
-		19	20
-	
+        19  20
+    
 
 _________________________________________________________________________________
 Defamed District        Keywords                Country        Remark
@@ -785,9 +785,9 @@ Polluted District        Keywords                Country        Remark
 04]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
 _________________________________________________________________________________
 Defamed Human        Keywords                Country        Remark
-01]习近平(Xi Jinping)   	living and death                CN                threat by devils，gtiit bus
-02]何雪忠(He Xuezhong)	living and death		CN or No			threat by devils
-03]何苏彤(He Sutong)	living and death		CN or No			threat by devils
+01]习近平(Xi Jinping)       living and death                CN                threat by devils，gtiit bus
+02]何雪忠(He Xuezhong)  living and death        CN or No            threat by devils
+03]何苏彤(He Sutong)    living and death        CN or No            threat by devils
 04]赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
 05]巩俐(Gong Li)                                        CN or SG               梦中的幻景 by devils
 06]章子怡                                                CN                梦中的幻景 by devils
@@ -797,9 +797,9 @@ Defamed Human        Keywords                Country        Remark
 10]张惠妹(Zhang Huimei)        living and death                CN                threat by devils
 11]朴树                        living and death                CN                threat by devils
 12]李英                                                CN                英儿(顾城)
-13]Elizabeth Alexandra Mary Windsor living and death	UK		threat by devils
-14]Zara Larsson  living and death	SE		radio, threat by devils
-15]Barack Hussein Obama		living and death 	US		threat by devils
+13]Elizabeth Alexandra Mary Windsor living and death    UK      threat by devils
+14]Zara Larsson  living and death   SE      radio, threat by devils
+15]Barack Hussein Obama     living and death    US      threat by devils
 _________________________________________________________________________________
 Defamed Company        Keywords                Country        Remark
 01]Apple               laptop, mobile
@@ -810,11 +810,18 @@ Defamed Company        Keywords                Country        Remark
 06]百度(Baidu)          search engine, baike    CN
 07]腾讯(Tencent)        weixin, qq, weiyun      CN
 08]网易(Netease)        email                   CN
-09]华为		       mobile android	       CN
-10]京东		       weixin   	       CN
+09]华为            mobile android          CN
+10]京东            weixin              CN
 _________________________________________________________________________________
 Defamed Organization        Keywords                Country        Remark
 01]Hague Court                                        NL
 02]Wikipedia
 03]Princeton University                                US        
 _________________________________________________________________________________
+
+The crimes committed by devil snakes/snake hooks
+1] The devil snakes hurt the leg of Lisu a French neighbour living in brown house in Nardo Trondheim with cutting wound and drove her to behave not so normal when she was weeding aside the road
+
+2] The devil snakes drove the neighbours of a Belgian couple living in yellow house in Nardo Trondheim to demonstrate personal life scenes or keywords (branches of trees, birth of daughter Eva with ~2.5kg at home, frequent visits of midwife, facebook:reading, glasses, blue clothes, movie:50 fifty shades of gray), they sent us a santa clause skiing card when they moved in, a dog was seen in the yard from time to time, they are not seen living there every day, through the window the red lamp in their kitchen often shows waring light according to my mind.
+
+3] The white house at the left side of the yellow house has two outside lamps with strong white light radiation which was difficult to avoid, so does the street light against the kitchen
