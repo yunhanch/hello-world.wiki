@@ -823,6 +823,6 @@ The crimes committed by devil snakes/snake hooks
 
 1] The devil snakes hurt the leg of Lisu a French neighbour living in brown house in Nardo Trondheim with cutting wound and drove her to behave not so normal when she was weeding aside the road
 
-2] The devil snakes drove the neighbours of a Belgian couple living in yellow house in Nardo Trondheim to demonstrate personal life scenes or keywords (branches of trees, birth of daughter Eva with ~2.5kg at home, frequent visits of midwife, facebook:reading, glasses, blue clothes, movie:50 fifty shades of gray), they sent us a santa clause skiing card when they moved in, a dog was seen in the yard from time to time, they are not seen living there every day, through the window the red lamp in their kitchen often shows waring light according to my mind.
+2] The devil snakes drove the neighbours of a Belgian couple living in yellow house in Nardo Trondheim to demonstrate personal life scenes or keywords (branches of trees, birth of daughter Eva with ~2.5kg at home, frequent visits of midwife, facebook:reading, glasses, blue clothes, movie:50 fifty shades of gray), they sent us a santa clause skiing card when they moved in, a dog was seen in the yard from time to time, they are not seen living there every day, through the window the red lamp in their kitchen often shows waring light according to mind
 
 3] The white house at the left side of the yellow house has two outside lamps with strong white light radiation which was difficult to avoid, so does the street light against the kitchen
