@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (18pages 5450words 32780letters)
+2022.03.21 (413Ln 18pages 5450words 32780letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -161,7 +161,7 @@ d. patterns with association showing up more than one time within 2 miles : eina
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
 
-中国的脊梁: 苏武 鲁迅 梁启超 李叔同
+中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
 
 
 Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
@@ -240,13 +240,15 @@ They used salary and fake good environment to restrict a large number of talent 
 
 辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291)
 纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
+1995.08.30-09.20 北约轰炸波黑 (F-16C Markale)
+1999.05.07 美國轰炸驻扎南斯拉夫大使馆
 2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
 2004.03.11 马德里311连环爆炸案
 2005.07.07 伦敦七七爆炸案
 2011.07.22 奥斯陆爆炸和于特岛枪击事件(枪手不赞成外来移民 放过了一个3岁的孩子)
 2011.07.23 温州动车追尾事件(D301 -> D3115)
 2014.03.01 301昆明火车站暴力恐怖袭击事件
-2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)
+2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)(About 2012, Papy家的聚餐 跟中东地区的人聊过关于女人工作与否的话题)
 2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
 
 
