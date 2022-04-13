@@ -1,9 +1,11 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (20pages 3720words 19870letters)
+2022.04.11 (822Ln 20pages 3720words 19870letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
-Email: yunhanch@gmail.com yunshan.zhu@qq.com
+MOBILE:  (0086)19880847074
+EMAIL:   yunhanch@gmail.com yunshan.zhu@qq.com
+ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT) south campus, 515063, China [广东省汕头市金平区光华街道广东以色列理工学院南校区, 515063, 中国]
 _________________________________________________________________________________
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil  
@@ -27,7 +29,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 他(它)们在全世界挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决先前的矛盾，将人类社会向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，自古至今，他(它)们发明了各种迫害人的刑法，圈禁方法，文字狱，花样迭出，他(它)的思维是通过作恶与进一步作恶迫使你妥协，屈服，不敢报复
 
-他(它)们是一群荒淫无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是“好”的人身上，希望用他被塑造起来的形象去支配另一个人的命运，通过窃取她的意识从中获得感官的刺激体验，虽然他从未答应做他(它)们的代言人，因为他从未代他(它)们出现，这是一种钓鱼式的骗局，他(它)们设定与监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并期望能一步步地简化程序，他们从未真正出现，但他们一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞的是满满的低级的膨化的色欲，哪怕是他们偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音图片传到他们想骚扰的对象那里 他们的本质是魔，他们和它们都是魔制造出来的
+他(它)们是一群荒淫无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是"好"的人身上，希望用他被塑造起来的形象去支配另一个人的命运，通过窃取她的意识从中获得感官的刺激体验，虽然他从未答应做他(它)们的代言人，因为他从未代他(它)们出现，这是一种钓鱼式的骗局，他(它)们设定与监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并期望能一步步地简化程序，他们从未真正出现，但他们一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞的是满满的低级的膨化的色欲，哪怕是他们偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音图片传到他们想骚扰的对象那里 他们的本质是蛇，他们和它们都是蛇制造出来的 他们与生俱来的自卑感让他们不遗余力地捉弄嘲讽人 他们以为他们笑的是你 其实他们笑的是他们自己内心的黑暗
 
 他(它)们是一群邪恶的穷于掠夺的魔兽，为了确保和巩固他们在地球上的统治利益，并进一步侵略宇宙，他们利用人类的身体制造智慧来帮助他(它)们发展，并试图通过非法引进外部基因的方式来改良他们自身肮脏的血统，用于逃避罪罚，为此，他们篡改了文字的含义和解读方式，将大规模的机械化用于战争同时达到恐吓人的目的，纵观全球，整个人类的历史就是一部黑暗的人魔大战史与魔鬼狩猎史
 
@@ -35,7 +37,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 
 夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver
-北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 孙(陈) 朱(周)[智慧 文曲 数理] Nezha 卓越 她们已名动天下
+北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 孙(陈) 朱(周)[文曲] Nezha[天狼 数理 几何] 卓越[天马 记忆 想象 模式] 她们已名动天下
 
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
@@ -180,81 +182,73 @@ A]] HISTORY CULTURE CHARACTER
 
 B]] SCIENCE TOOLS PATTERNS
 
-R: rigid, elegant, qc:quality control, qq
+01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB[membrane modeling, orthogonal collocation(mollocator)]
 
-python: flexible, smart, machine learning, gwas
+02] PYTHON cn ru no[telenor:dict] [flexible, smart, machine learning, gwas] [大数据文摘]
 
-java: topological, graphical, molecular modeling[cdk, chemaxon]
+03] JAVA topology, graph, molecular modeling[cdk, chemaxon] VB[人脸识别 语义分析]
 
-shell: script, qc, pipeline, gwas, chemistry, genetics
+04] SHELL qc, pipeline, gwas, chemistry, genetics
 
-chemistry: physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
+05] DATABASE [mysql, informix(IBM), sql-server(microsoft), oracle(SQL-PLSQL)]
 
-biology: genetics, psychiatric or mental disorders, cellulose
+06] LOGIC[逻辑思维 quiz] LOCK[tieto(L) einar(111)]
 
-energy: biomass, hydrogen, carbon membrane
+07] CHEMISTRY physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
 
-molegear: chemistry, topology, molecular modeling
+08] BIOLOGY [au cn uk nl genetics, gene] [cn uk mental disorders, mood, mind, cognition(memory, reaction education)] | 圖谟学 DEVIL SNAKE HOOK PSYCHIATRY[cn uk fr no] PSYCHOLOGY[cn au ua ru] 
 
-genegear: mathematics, statistics, genetics, gwas
+09] ENERGY biomass[cellulose, lignin], hydrogen, carbon membrane
 
+10] MOLEGEAR cn no uk(cdk) hu(chemaxon) [chemistry, topology, molecular modeling]
 
-chess: cn ca no
+11] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
-sudo: cn tw jp
+12] CHESS cn ca no
 
-puzzle: cn no
+13] SUDO cn tw jp
 
-english: uk[bbc 6min] [ca tw classroom studio] [走遍美国]
+14] PUZZLE cn no
 
-violin: no cn il
+15] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-line: au cn
+16] VIOLIN il cn no
 
-circle: cn ua
+17] WEIXIN [麦田音乐网 为你读诗]
 
-ellipse: cn ru au
+18] LINE au cn
 
-square: uk[virginia woolf] cn[g口口gle]
+19] CIRCLE cn ua
 
-shell: chemportal sinosoft mood oslo nl(petroleum)
+20] ELLIPSE cn au ru
 
-cup: cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes]
+21] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
 
-bell: 贝尔实验室
+22] SHELL chemportal sinosoft molegear yunhoop modoop(cosmo)
 
-cloud: cn se->no amazon
+23] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes]
 
-x-mas tree: no uk
+24] BELL 贝尔实验室
 
-merry christmas: de tw 
+25] CLOULD cn se->no amazon
 
-football: br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
+26] X-MAS no->uk de->tw
 
-topology: [molegear] fi,se[tieto(knowledge, 叠拓): calculation network(cn) - we work together]
+27] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 
-shuffle: python] java
+28] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together]
 
-computer: apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
+29] SHUFFLE [cn ru python java]
 
-mobile: apple[iphone] se[sony ericsson] fi[nokia]
+30] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
 
-kindle: 古龙文集 无声告白 gr(沉默的病人) jp(消失的13级台阶) 机器人大师 解忧杂货店 字母表谜案
+31] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP]
 
+32] KINDLE 古龙文集 无声告白 gr(沉默的病人) jp(消失的13级台阶) 机器人大师 解忧杂货店 字母表谜案 
 
-R: de ru cn au
+33] APPLE cn[u take pop, I take apple] mac 两棵苹果树
 
-python: cn ru no[telenor:dict]
-
-molegear: cn no uk(cdk) nl(cosmo) hu(chemaxon) multidisciplinary
-
-genegear: cn no
-
-apple: mac cn[u take pop, I take apple] 两棵苹果树
-
-google: il cn
-
-qq: de cn au
+34] GOOGLE il cn us
 
 
 魔方 [RUBIKS]
@@ -318,7 +312,7 @@ Based on the current and former members of Commonwealth of Nations, British Unio
 [01 UK 英国 02 IE 爱尔兰 03 CA 加拿大 04 NZ 新西兰 05 AU 澳大利亚 06 SG 新加坡 07 MY 马来西亚 08 ZA 南非 09 TZ 坦桑尼亚 10 MV 马尔代夫 11 IL 以色列 12 NO 挪威]
 
 
-The British Royal Family of United Kingdom[UK] is supposed to transfer power to Yunhan Chu[Passport No. EG1767261, Country: China] by 17.05.2022
+United Kingdom[UK] is supposed to transfer the absolute country power as the queen representing independent thought and free spirit[独立之思想 自由之精神] to Yunhan Chu[PASSPORT NO. EG1767261, China] through british royal family by 17.05.2022
 _________________________________________________________________________________
 
 
@@ -327,7 +321,7 @@ ________________________________________________________________________________
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use english as official language unless that it’s a part of British Union
 
 
-[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker ibm Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
 
@@ -804,11 +798,11 @@ Defamed Human        Keywords                Country        Remark
 15]Barack Hussein Obama     living and death    US      threat by devils
 _________________________________________________________________________________
 Defamed Company        Keywords                Country        Remark
-01]Apple               laptop, mobile
-02]Microsoft           windows
+01]Apple               laptop, mobile	CN
+02]Microsoft           windows	CN or US
 03]Lenovo              laptop                  CN
 04]Nokia               mobile android          FI
-05]Google              search engine, drive, doc, chrome
+05]Google              search engine, drive, doc, chrome	CN or US
 06]百度(Baidu)          search engine, baike    CN
 07]腾讯(Tencent)        weixin, qq, weiyun      CN
 08]网易(Netease)        email                   CN
