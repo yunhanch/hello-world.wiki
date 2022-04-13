@@ -2,7 +2,7 @@ CONFESSION OF DEVILS
 2022.03.26 (3pages 270words 3310letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
-它们: DEVIL SNAKE(美國) 他们: SNAKE HUMAN(美國)
+它们: DEVIL SNAKE(美國) 他们: SNAKE HOOK(美國)
 
 
 25.03.2022
