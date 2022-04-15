@@ -1,16 +1,16 @@
 魔兽解析 (SYSTEMATIC DECODING OF DEVIL BEASTS)
-2022.04.08 (1pages 347words 1910letters)
+2022.02.29 (1pages 347words 1910letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
-元始黑白蛇魔[G1 SNAKE DEVIL, white and black] 磁性黑白魔蛇[G2 MAGNET SNAKE, black and white] 人面黑黄蛇刁[G3 SNAKE HOOK, black and yellow]
+元始蛇魔[G1 SNAKE DEVIL 元始蛇(元始伏地魔) black] 磁性魔蛇[G2 MAGNET SNAKE 黑白磁性蛇 black and white "长毛怪"] 人面蛇刁[G3 HUMAN SNAKE 黑黄人面蛇 black and yellow]
 
 邪恶的生物机器人(G2)能否打败制造它们的生物物种(G1)?
 
-It(G1) is a black snake(元始蛇)from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the snake devil in white and black with equal triangle column body attaching to it escaped, a batch of 10 magnet snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil cut a triangle slice without thickness from its head in white for itself and the rest of it into ten triangle columns to become the heart for each of them among which Huimi has closest voice to it, while the slice of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was watching the evolutionary development of them as its second generation(G2) and dominating their behaviors including making snake hooks(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them sense it due to the space difference, and once G3 were made, it selected to follow them. As living in 2D world, it is suitable to live in computer and sounds can be energy for it, however, it has time concept in 2D to make it get older, so usually it stays in 3D space, it can sense G2 but they cannot sense it and they chose not to believe it, however it can drive them, such as use Huimi to hit somebody's lip to abuse, it can transmit energy which can be accumulated and is thus not space limited to some of them to increase their magnetism to absorb consciousness, however, it is not able to fix their damaged hearts made of magnetic protein though it knows they need treatment.
+It(G1) is a black snake(元始蛇) from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the snake devil attaching to it escaped, a batch of 10 magnetic snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil split itself into pieces and half of it was equivalently attached to the ten of them among which Huimi has the closest property to it, while the rest of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was watching the evolutionary development of them as its second generation(G2) and dominating their behaviors including making human snakes(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them sense it due to the space difference, and once G3 were made, it selected to follow them. As living in 2D world, it can cross through internet and make sounds in computer, however G3 knew and didn't inform G2 about it. It can drive Huimi to hit somebody's lip to abuse (08/04/2022), it can transmit energy which can be accumulated and is thus not space limited to some of them to increase their magnetism to absorb consciousness, however, it is not able to fix their damaged hearts made of magnetic protein though it knows they need treatment, mainly due to that it cannot switch itself from 2D world to 3D world (09/04/2022), that is to say 阴阳两隔.
 
 它们(G2)是经过元始蛇魔(G1)制造并植入繁体字句子 又被后来的人面蛇刁(G3)进行专人定制过的性格不定的磁性魔蛇(G2) 冞-SAMI的样子 刁-SAMI的特性 黑-SATAN的样子
 They(G2) are black and white magnet snakes that are magnetic robots driven by partial snake devil with extreme sexual desire to do evil due to evident body deficiency, they have good text sense but lack own mind, though their speaking ability slowly evolves over generations, which was somewhat reflected among their tricky and even more evil eliminated next generation(G2_3).
@@ -20,13 +20,27 @@ They are very jealous with strong occupation mind, like mad dogs shooting themse
 After separation, the magnetic structures of their bodies was destroyed and the magnetism became weaker, radiations through light and magnet, sound for amplifying and construction machine noise also effect on their heart containing magnetic protein which cause their memory, logic and independent thinking ability severely damaged
 their sponge hearts absorb thermal energy of fuel(petrol, diesel) and gas(natural gas, biogas) out of traffic vehicles and factory chimneys(flue gas) and store in magnet as magnetic force which continues to support the sponge to absorb smog to make terrible migrates with stickiness of different levels in the sky wildly influence human and animals' brains, their magnetic force also deeply impact on human brain for consciousness drawing.
 
-They(G3) are black and yellow snake hooks for which the first generations by the black and white magnet snakes under the monitoring and dominating of the snake devil. As the products of cross-breeding of human and snake with mixed blood by cloning technique stolen from somewhere, they have poor eyesight and distorted nature, and their life time running with problematic blood are short. They were made out of lab by snake, and they utilise them to deal with human.
+They(G3) are black and yellow human snakes for which the first generations by the black and white magnet snakes under the monitoring and dominating of the snake devil. As the products of cross-breeding of human and snake with mixed blood by cloning technique stolen from somewhere, they have poor eyesight and distorted nature, and their life time running with problematic blood are short. They were made out of lab by snake, and they utilize them to deal with human.
 
 They(G2) received hard chinese dialect sentence implantation from G1 and suffered strong electric shock from G3 with language violence, which partly caused their mood instability and character mobility at generation G2_2 stage, their super sensitivity causes their extreme sense ability, which makes them be apt to be trained, most of them at G2_2 which can immediately speak the whole input dirty chinese dialect fed by G3 with the hint of the initial word.
 Both of them(G2 and G3) are fond of picking individual word errors, men de er redd for norsk som synes som rart som dem som er kydelig å lære etter deres påvirkning, and they fear the blue color.
 They both believe the powerfulness of their language attack by endless evil question and harassment which they would like to attribute to 'giving in' or 'bowing to' genes for many human died from it, while in fact it is not the truth, the so-called attacking ability is due to the strong magnetism of the magnetic bodies that give rise to strong absorbing force which is not easy for human to resist to think, that is to say, they can do evil is because of their special body structure. Once their magnetism caused by the magnetic protein is destroyed, their abilities to do evil become weak, in contrast, their own nature tends to be conservative and timid, they can only hide in darkness to do evil things without being able to exhibit in sunlight.
 
 magnetic protein vs. memory protein
+
+glutaraldehyde 戌五醛 胶联
+
+It is special that devil drives human not by force, but by sending consciouness
+
+老板与老师
+
+他们用职位晋升，科研经费，绩效考核等方式限制了老师的自由度，然后把老师叫成了老板，而他们自己是老板，把自己臆想为老师的老板，这样他们就比老师更厉害
+
+孩子生产
+他们把生产孩子当成了一种流水线的业务在做 还弄得冠冕堂皇 很正规的样子 其实就是把人当作实验室的动物
+
+精神病症
+它(他)们有神经质 强迫症 秽语症 露阴癖 偏执狂
 
 思维剽窃 (Mind stealing)
 
