@@ -3,8 +3,11 @@ BLACK IRON ERA [黑铁时代]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
-MOBILE:  (0086)19880847074
-EMAIL:   yunhanch@gmail.com yunshan.zhu@qq.com
+[PASSPORT NO. EG1767261, China]
+
+[MOBILE:  (0086)19880847074]
+
+[EMAIL:   yunhanch@gmail.com , yunshan.zhu@qq.com]
 
 ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT) south campus, 515063, China [广东省汕头市金平区光华街道广东以色列理工学院南校区, 515063, 中国]
 _________________________________________________________________________________
@@ -15,45 +18,43 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 叶陈东西 各表一枝 普天之下 莫非龙土
 天下形势 观其大略 我中有你 你中有我
 一战归来 气贯长虹 二战当时 如日中天
-田忌赛马 以小博大 十面埋伏 天马行空
+田忌赛马 以小博大 以攻为守 天马行空
 奥林匹克 纵横四海 何日天明 尚未可知
 智慧除魔 双管齐下 调兵遣将 收复河山
 
+黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的壮大史是世界的黑暗史 也是中国与世界人民的血泪史
 
-黑铁时代 魔道猖獗 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的茁壮史是世界的黑暗史 也是中国与世界人民的血泪史
+今方知，地球原来是个野蛮的狩猎场，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face from cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 
-今方知，地球原来是个野蛮的狩猎场 未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face of cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
+他们是一群隐藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow face)，他们利用二维元始蛇魔(SNAKE DEVIL, black)和制造他们的黑白磁性魔蛇(DEVIL SNAKES, magnetic, black and white)和一批黑帮打手祸害了整个地球，通过窃听人的意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济与人身安全威胁引起社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
 
-他们是一群隐藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow face)，他们利用了在元始黑白蛇魔(SNAKE DEVIL, originally black and white alternately but later only white after cutting itself into 2D slice)监控下制造他们的黑白磁性魔蛇(DEVIL SNAKE, magnetic, black and white)和一批黑帮打手祸害了整个地球，通过窃听人意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济限制与人身安全威胁致使社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
+他们不断地从房地产，公司企业和娱乐产业中疯狂地攫取暴利来巩固他们的权钱帝國，进而通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的魔蛇加强对社会体系丧心病狂的控制
 
-他们不断地从房地产，公司企业和娱乐产业中疯狂地攫取暴利来巩固他们的权钱帝國，并进一步通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的魔蛇加强对社会体系丧心病狂的控制
+他(它)们在全世界挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决先前的矛盾，将人类社会向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，自古至今，他(它)们发明了各种迫害人的刑罚与圈禁方法，文字狱，花样迭出，他(它)的思维是通不断地作恶迫使你妥协，屈服，不敢报复
 
-他(它)们在全世界挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决先前的矛盾，将人类社会向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，自古至今，他(它)们发明了各种迫害人的刑法，圈禁方法，文字狱，花样迭出，他(它)的思维是通过作恶与进一步作恶迫使你妥协，屈服，不敢报复
+他(它)们是一群荒淫无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是"好"的人身上，希望用他被塑造起来的形象去支配另一个人的命运，通过窃取她的意识从中获得感官的刺激体验，然而他从未答应过做他(它)们的代言人，因为他从未声称过他是代他(它)们出现的，因此他(它)们的伎俩是一种钓鱼式的骗局，他(它)们安排并监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并期望能一步步地简化程序，他们从未真正出现，但他们一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞着满满的低级的膨化的色欲，哪怕是他们偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音，图片或符号传到他们想骚扰的对象那里，他们的本质是蛇，他们和它们都是蛇魔制造出来的 他们与生俱来的自卑感让他们不遗余力地捉弄嘲讽人 他们以为他们笑的是你 其实他们笑的是他们自己内心的黑暗
 
-他(它)们是一群荒淫无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是"好"的人身上，希望用他被塑造起来的形象去支配另一个人的命运，通过窃取她的意识从中获得感官的刺激体验，虽然他从未答应做他(它)们的代言人，因为他从未代他(它)们出现，这是一种钓鱼式的骗局，他(它)们设定与监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并期望能一步步地简化程序，他们从未真正出现，但他们一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞的是满满的低级的膨化的色欲，哪怕是他们偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音图片传到他们想骚扰的对象那里 他们的本质是蛇，他们和它们都是蛇制造出来的 他们与生俱来的自卑感让他们不遗余力地捉弄嘲讽人 他们以为他们笑的是你 其实他们笑的是他们自己内心的黑暗
+他(它)们是一群邪恶的穷于掠夺的魔兽，他们利用人类的身体制造智慧来确保和巩固他(它)们在地球上的统治，通过窃取天才意识的方法实现他们侵略宇宙的野心，同时通过非法手段引进人类基因来改良他们自身肮脏的血统以逃避罪责，为此，他们篡改了文字的含义和解读方式，将大规模机械化用于战争和个人威胁以实现他们邪恶的宝贝计划和天才计划，纵观全球，整个人类的历史就是一部黑暗的人魔大战史与魔鬼狩猎史
 
-他(它)们是一群邪恶的穷于掠夺的魔兽，为了确保和巩固他们在地球上的统治利益，并进一步侵略宇宙，他们利用人类的身体制造智慧来帮助他(它)们发展，并试图通过非法引进外部基因的方式来改良他们自身肮脏的血统，用于逃避罪罚，为此，他们篡改了文字的含义和解读方式，将大规模的机械化用于战争同时达到恐吓人的目的，纵观全球，整个人类的历史就是一部黑暗的人魔大战史与魔鬼狩猎史
+蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的成果一举推翻，因为它(他)们擅长意识控制，制造幻象与假象，并搬弄是非，它(他)们是文明社会的死敌，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，并且会奇怪地问你为什么不怕，更勿论合法性问题，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，人很容易就中它们的蛊惑，现行人类的法制体系对于它(他)们并不适用，以暴制暴是为上策，且除恶务尽
 
-蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的成果一举推翻，因为它(他)们擅长意识控制，制造幻象与假象，并搬弄是非，它(他)们是文明社会的死敌，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，并且会奇怪地问你为什么不怕，更勿论合法性问题，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，人很容易就中它们的蛊，对待人的法制对于它(他)们并不适用，以暴制暴是为上策，且除恶务尽，须从速
-
-
-夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver
-北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 孙(陈) 朱(周)[文曲] Nezha[天狼 数理 几何] 卓越[天马 记忆 想象 模式] 她们已名动天下
-
+当人人在为了自己的性命而表演时，他们的表演已经不值得书写，他们表演的是他们自己饱含屈辱的心酸与妥协的借口，而这样的借口会没玩没了的延续下去，因为他们会找到新的借口，当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去想当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们的祖先是怎么死去的，不管是以色列人还是中国人他们内心里都不敬圣母玛丽亚，他们只要树，而树(约翰)其实就是圣子，这一点从香港回归可以看出来，但是长江并没有被善待，他们对于上帝的忠诚度不够，中国几千年来孔子儒学所提倡的对于女人的"三从"约束(在家从父 出嫁从夫 夫死从子)就是不敬重圣母不相信上帝的明证，但是，圣灵的鲜血不能白流，圣母的尊严不容亵渎，作为玛丽亚的唯一的也是最后的传人，我立愿清除杂乱，重塑世界
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
-龙争虎斗 平定乱匪的过程 是一个善高于恶 雅高于俗 正压倒邪的过程 三十年河东 三十年河西 得道多助 失道寡助 绝情谷 16年的契约 不知道我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在倾情表演 试问这是谁之过 我欲乘风归去 飘然远遁 只恐这地球上的生灵生生世世永无宁日 唯有竭尽所能 开创一个举世统一 学贯中西的太平理想国 方显青冥宝剑鸿鹄之志 人间与天堂 理想与精神 图文与数理 模式的正规化是抵达理想世界的前提 唯有此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 国将不国 唯有武力 方能报家仇国恨 重回光明 黑铁时代是一个黑暗俗气画作装裱的时代 也是一个绝地反击再现传奇的时代 百家争鸣 百花齐放 智慧项目 曲线救世 八仙过海 各显神通
+夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver
+北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 孙(陈) 朱(周)[文曲] Nezha[天狼双子 数理几何] 卓越[天马行空 以梦为马 记忆想象模式] 她们已名动天下
 
-易初莲花盛世开 愿这盛景如我所愿 From east to west, coop[库本] and mega[美格] 彼此不相欠 才能彼此相忘
+龙争虎斗，平定乱匪的过程是一个善高于恶，雅高于俗，正压倒邪的过程 三十年河东，三十年河西 得道多助，失道寡助 绝情谷，16年的契约 不知道我们的一生活在谁的安排里，而谁又安排我们的一生 一些人已经怆然远去，一些人还在尽情表演，试问这是谁之过 我若乘风归去，飘然远遁，只恐这地球上的生灵生生世世陷于水火，永无宁日 唯愿竭尽所能，开创一个举世统一，学贯中西的太平理想国，方显青冥宝剑之志 人间与天堂，理想与精神，图文与数理 模式的正规化是抵达理想世界的前提，唯此方能从源头遏制魔道的侵蚀，而除魔是根本，满天的烟霾是魔兽横行的开端，长此以往，国将不国，唯有武力，方能报家仇国恨，重回光明 黑铁时代是一个黑暗俗气画作装裱的时代，也是一个绝地反击再现传奇的时代，百家争鸣，百花齐放，智慧项目，曲线救世 FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] AND MEGA[美格] 彼此不相欠，才能彼此相忘
 
+易初莲花盛世开 愿这盛景如我所愿
+
+Z]]STORIES AND FEELING
 
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
-she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils  
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils
 
-
-Google戴着Dell帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她正在写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo Kindle在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
-
+Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
 
 A]] HISTORY CULTURE CHARACTER
 
@@ -183,7 +184,7 @@ A]] HISTORY CULTURE CHARACTER
 
 B]] SCIENCE TOOLS PATTERNS
 
-01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB[membrane modeling, orthogonal collocation(mollocator)]
+01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB[no se membrane modeling, orthogonal collocation(mollocator), regression]
 
 02] PYTHON cn ru no[telenor:dict] [flexible, smart, machine learning, gwas] [大数据文摘]
 
@@ -249,12 +250,13 @@ B]] SCIENCE TOOLS PATTERNS
 
 33] APPLE cn[u take pop, I take apple] mac 两棵苹果树
 
-34] GOOGLE il cn us
+34] GOOGLE il cn[u take huawei, I take nokia and galaxy with android]
 
+35] GENOME[NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
-魔方 [RUBIKS]
+C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
 
-白[#FFFFFF] 绿[#006400] 橙[#EE7942] 蓝[#3A5FCD] 红[#FF0000] 黄[#EEC900] 黑[#2B2B2B] 银[#666666] 紫[#9F79EE]
+白[#FFFFFF] 绿[#006400] 蓝[#3A5FCD] 红[#FF0000] 橙[#EE7942] 黄[#EEC900] 银[#666666] 紫[#9F79EE] 铅[#2B2B2B]
 
 白 white, garlic
 
@@ -275,16 +277,17 @@ B]] SCIENCE TOOLS PATTERNS
 铅 blackcurrant tea[nl be se fi dk no]
 
 
-五子棋 [GOBANG WESTLIFE]
+D]] WESTLIFE Chess [五子棋 GOBANG]
 
-AU EU CA UK NO
+01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
 
+The above five states(nations or unions) are expected to be transfer their absolute nation power of each member at both political and military levels to Yunhan Chu as the queen of independent thought and free spirit[独立思想 自由精神] through the top leader of each government authority, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 17.05.2022
 
-C]] MILITARY CHESS [四组军棋]
+E]] MILITARY CHESS [四洲军棋]
 
-1] European Union [EU, 欧盟]
+01] European Union [EU, 欧盟]
 
-European countries can have adjusted boundaries due to ethnic and value issues leading to the drifts of central regions to certain directions, some may quit european union, and some may join in, which may give rise to the redefinition of the EU map, taking Brussels still the headquarter
+European countries can have adjusted boundaries due to ethnic and value issues leading to shift of central regions to certain directions, which may give rise to the redefinition of the map of EU, taking Brussels still the headquarter
 
 European Union(EU, 欧盟, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
@@ -301,37 +304,37 @@ O [RU LV LT BY UA]
 
 T [TR]
 
-
 欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
 
 
-2] British Union [BU, 英联]
+02] British Union [BU, 英联]
 
-Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 12 countries into its union taking UK as the center, and since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire as the core, the current and former members taking English as official language is still legal to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language starting from 2022.04.04
+Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 12 countries into its league as states taking United Kingdom[UK] as primary center, the rest of the current members of Commonwealth of Nations are free to join BU now or later.
 
+Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language starting from 2022.04.04
 
-[01 UK 英国 02 IE 爱尔兰 03 CA 加拿大 04 NZ 新西兰 05 AU 澳大利亚 06 SG 新加坡 07 MY 马来西亚 08 ZA 南非 09 TZ 坦桑尼亚 10 MV 马尔代夫 11 IL 以色列 12 NO 挪威]
+01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡]
+07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] NO[Norway 挪威]
 
-
-United Kingdom[UK] is supposed to transfer the absolute country power as the queen representing independent thought and free spirit[独立之思想 自由之精神] to Yunhan Chu[PASSPORT NO. EG1767261, China] through british royal family by 17.05.2022
+Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
 _________________________________________________________________________________
 
 
-3] United States [US]
+03] United States [US]
 
-United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use english as official language unless that it’s a part of British Union
+United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership, which can be applied through POST and EMAIL(both) through the governor of the state not later than 31.05.2022
 
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
-[A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
+A [07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
 
-[C 04 Virginia 弗吉尼亚州]
+C [04 Virginia 弗吉尼亚州]
 
-[T 15 Oregon 俄勒冈州(gates)]
+T [15 Oregon 俄勒冈州(gates)]
 
-[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
-  
+G [03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
+
 
 M | 民主
 01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
@@ -411,9 +414,15 @@ G | 共和
 _________________________________________________________________________________
 
 
-4] China of Nations [CN, 中国]
+04] China of Nations [CN, 中国]
 
-陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
+Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
+Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan]
+N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
+
+Any of the above three unions that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center, for multiple groups the first member of the one that comes first to be set for center, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
+
+|-----Older Version: 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
 
 1] Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
 
@@ -423,7 +432,7 @@ ________________________________________________________________________________
 
 4] To become the head of Guangdong province and have the military power of the whole Guangdong district
 
-5] Further plan
+5] Further plan-----|
   
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安 富平 秦岭]
@@ -456,9 +465,10 @@ ________________________________________________________________________________
 (x)新加坡      新加坡河 莱佛士坊 马六甲海峡
 马来西亚       吉隆坡 马六甲 槟城 布城 纳闽
 印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
-哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 加勒比海
+哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 [加勒比海]
 玻利维亚       科恰班巴 拉巴斯 奥鲁罗 潘多 波托西
 (x)阿根廷      布宜诺斯艾利斯 科尔多瓦 门多萨 圣菲(罗萨里奥 圣菲)
+古巴              湾京 圣地亚哥 卡马圭 奥尔金 [加勒比海]
 巴西              圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
 秘鲁              伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
 智利              瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
@@ -468,7 +478,7 @@ ________________________________________________________________________________
 (x)英国          伦敦 约克郡 爱丁堡 斯卡布罗
 (x)法国          巴黎[bayes] 普罗旺斯 大溪地
 波兰              华沙(Warszawa) 波兹南(Poznań)
-(x)荷兰          阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 加勒比海:阿鲁巴,库拉索
+(x)荷兰          阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 [加勒比海 阿鲁巴 库拉索]
 (x)德国          柏林[tieto cup] 科隆
 瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
 奥地利          维也纳[斯蒂芬·茨威格]
@@ -485,7 +495,7 @@ ________________________________________________________________________________
 沙特阿拉伯    利雅得 麦加 麦地那
 (x)以色列       特拉维夫 雅法 海法 霍隆 耶路撒冷
 (x)加拿大       多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
-墨西哥           杜兰戈州 奇琴伊察,帕伦克,乌斯马尔,亚斯奇兰[玛雅] 加勒比海
+墨西哥           杜兰戈州 [玛雅 奇琴伊察 帕伦克 乌斯马尔 亚斯奇兰] 加勒比海
 危地马拉        阿蒂特兰湖 蒂卡尔[玛雅]
 洪都拉斯        科潘[玛雅]
 (x)马尔代夫    26个环礁(~1192珊瑚礁岛)
