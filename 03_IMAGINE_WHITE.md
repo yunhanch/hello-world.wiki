@@ -20,7 +20,7 @@ Look at the pictures taken by your camera, how many of them are clean, you think
 
 English cannot be official language of USA, USA must have its own official language, Chinese cannot serve for USA
 _________________________________________________________________________________
-I love you, I just can’t deal with you - pissa boss
+I love you, I just can't deal with you - pissa boss
 
 
 I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
@@ -129,7 +129,7 @@ d) 爱德华·蒙克(Edvard Munch, 1863.12.12－1944.01.23) [呐喊]
 纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel, Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana, Princess of Wales, 1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
 天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
 
-e) 图灵 ENIGAMA
+e) 艾伦·图灵 ENIGAMA
 
 5) 解码 (Decode)
 Decode of gwascatalogue
@@ -213,12 +213,12 @@ dia da
 
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
-一些单词的含义出现了错位的现象，比如，“得罪”与“冒犯”， 魔鬼喜欢用“得罪”
+一些单词的含义出现了错位的现象，比如，"得罪"与"冒犯"， 魔鬼喜欢用"得罪"
 一些单词出现了多重没有关联的含义，比如letter(字母，信), character(字母，性格), piolet(飞行员, 中试)，它们的含义因此会在一些不恰当的场合被作为恶意的置换利用(e.g., 车上印着的‘piolet’到底是什么含义，e.g. 印着'posten - ingen kjenner norge bedre'的邮车在住宅区频繁地出现，e.g., hoeggen教堂被贴着'HENT'标语的钢管栏杆圈起来)比如SAS，既然是一个航空公司的简称，就不应该把它用作一个袭卷全球的病毒的简称，比如Turkey明明是一个国家名称，美国感恩节居然把火鸡也命名为turkey，这不是霸权是什么
 既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了(e.g., 'k o pp' or 'pop'), 而且每一个字母(letter)必须要有明确的含义, for instance, what does 'king' mean, for instance, 'i da' 和 ‘i dia'应该是两个不同的含义，不能混淆
 
 
-大西洋路(no) kristiansund eide: 脸谱, 3 girls, oil station “屌丝”(35-40), coast “凶神恶煞”
+大西洋路(no) kristiansund eide: 脸谱, 3 girls, oil station "屌丝"(35-40), coast "凶神恶煞"
 2个: 长江|香港(john/johan/yunhan 翰林院), moon
 天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
 梦中幻景: 巩章赵, MH&周, Hunting 龙华站, 八月初四 八月初五, 魔童降世, 两只凤凰就这样没了:根龙水珍,大明连芳, 小鸡奄奄一息, oc(oslo), arne, 地下室的灯(关与不关 都有辐射) landlord’s cat: 我知道你们要杀我 但是杀我不是那么容易的
@@ -271,7 +271,7 @@ They (美國) deliver virus generated from lab to other countries over the world
 
 
 语言, 话语权与说话权
-语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如“國” 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 
+语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如"國" 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 
 
 
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
@@ -299,18 +299,18 @@ They also need education, they choose application disciplines, such as computer,
 
 
 行为与动机
-同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色”Five”的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
+同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色"Five"的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
 什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质都是状 所有的物都是质 所有的能都是量
 
 
 意识的传输
-Snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building, the receptor who the senders don’t have to know pronounces all what it gets to record into audio, it pronounce all because it has to catch up with the steps and also the snake’s greedy property decides that it doesn’t want to miss any word, so all the snake voices sensed will be included in the audio, afterwards, they do dubbing and voice translation like a “nokia google assistant” with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable “draft” big book to the ones who they want to share though they might already had the original ones with the snake’s voice, the snakes’ skin can sense the airflow and heat, sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly, some of them are not able to speak, they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge, devices on construction sites to make voice, they even enter into human mouth to utilize their teeth to make voice, that is to say, they simply commit their mind to things without any techniques such as changing ways of touching, changing the wave of sounds, which is not easy to be captured by machine but alive bodies with special functions, the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers, cellphone, ipad and home devices like fridge, geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness, they don’t know when they are monitoring others' machines and committing evils through their internet of things, their own machines and networks are in the control and monitors of others.
+Snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building, the receptor who the senders don’t have to know pronounces all what it gets to record into audio, it pronounce all because it has to catch up with the steps and also the snake’s greedy property decides that it doesn’t want to miss any word, so all the snake voices sensed will be included in the audio, afterwards, they do dubbing and voice translation like a "nokia google assistant" with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable "draft" big book to the ones who they want to share though they might already had the original ones with the snake’s voice, the snakes’ skin can sense the airflow and heat, sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly, some of them are not able to speak, they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge, devices on construction sites to make voice, they even enter into human mouth to utilize their teeth to make voice, that is to say, they simply commit their mind to things without any techniques such as changing ways of touching, changing the wave of sounds, which is not easy to be captured by machine but alive bodies with special functions, the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers, cellphone, ipad and home devices like fridge, geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness, they don’t know when they are monitoring others' machines and committing evils through their internet of things, their own machines and networks are in the control and monitors of others.
 The snakes can send your consciousness directly to the brains of the individuals who they do evil with to let them know what you are thinking and planning, that’s the reason why they can react immediately to block or trick you, this way requires intensive energy, so usually they only send your key consciousness to notify them to put into action, and this must happen within short distance, so they are nearby.
 They can also send their own bad and dirty words about you to the people surrounding you to let them have negative consciousness about you, that’s why they always say people dislike you, and that’s why nobody shows you good face wherever you are, and this can be expanded to the people around them, and that’s why you later don’t require good face from anyone, because indeed the snakes can sow discord with lies, and human on the earth are used to receive consciousness committed by them.
 
 
 配音与翻译
-As the all the words are spoken through the “mouth” of snakes, it’s not easy for the people who do dubbing to distinguish whose mind are they from, snakes used a lot of dirty, evil words to abuse and threaten individuals, countries, like “they are going to send you to hague court”, “you are going to be cut head”, “in this way, we are going to shoot your spirit”, they automatically attach a long string of dirty words to single mind and add some mark in the end like “(...raised by bitch)...(this sentence) I don’t dare to say” or “...this sentence we won’t say” as well as some other phrases they are used to repetitively use like “what’s the meaning of …?”, “don’t say unmeaningful words”, “this sentence human is uncomfortable (dislike) to listen”, “what’s the reason why people don’t like you?”, “you are really like this”, “you don’t have a cunning gene”, “that’s where you are cunning”, “could you feed me a good word to eat?” to hint that those are from them which should not to be dubbed so they are free to keep using them to bother, stain and terrify the human, but the absurd words gone through the human consciousness will be dubbed and translated, as the text size is big every day, it’s difficult track, they also mark some key places that maybe of interest with keywords like “you always have a solution”, “she doesn’t believe the stuff she doesn’t believe”, “through this they are testing your cognition” so it’s easy for them to search what kind of solution was applied and what kind of stuff was not believed, by this way, they use hiding devils to steal human mind and exhibit them in other places.
+As the all the words are spoken through the "mouth" of snakes, it’s not easy for the people who do dubbing to distinguish whose mind are they from, snakes used a lot of dirty, evil words to abuse and threaten individuals, countries, like "they are going to send you to hague court", "you are going to be cut head", "in this way, we are going to shoot your spirit", they automatically attach a long string of dirty words to single mind and add some mark in the end like "(...raised by bitch)...(this sentence) I don’t dare to say" or "...this sentence we won’t say" as well as some other phrases they are used to repetitively use like "what’s the meaning of …?", "don’t say unmeaningful words", "this sentence human is uncomfortable (dislike) to listen", "what’s the reason why people don’t like you?", "you are really like this", "you don’t have a cunning gene", "that’s where you are cunning", "could you feed me a good word to eat?" to hint that those are from them which should not to be dubbed so they are free to keep using them to bother, stain and terrify the human, but the absurd words gone through the human consciousness will be dubbed and translated, as the text size is big every day, it’s difficult track, they also mark some key places that maybe of interest with keywords like "you always have a solution", "she doesn’t believe the stuff she doesn’t believe", "through this they are testing your cognition" so it’s easy for them to search what kind of solution was applied and what kind of stuff was not believed, by this way, they use hiding devils to steal human mind and exhibit them in other places.
 
 
 思维剽窃 (Mind stealing)
@@ -341,7 +341,7 @@ acid rain, wastewater, artificial rain
 厦门红楼 汕头火灾 广州 东莞 金华 义乌 凡是被他(它)们非法侵占的地方好像都好不起来
 
 
-空间维度 光 时间 文字 数理 感知 阐释 体悟  
+空间维度 光速 时间 文字 数理 感知 阐释 体悟  
 如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
 在四维或更高维空间存活必须具备该空间的形态
 三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
@@ -353,8 +353,8 @@ acid rain, wastewater, artificial rain
 Music and art widely exist in different dimensional space depending on complexity out of specific shape
 龙游通感天下 high power, endless flexible extension, at least 3 circles (赤道, 南北回归线) around the earth to approach 1D
 二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
-精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟
-图像化烟 图像穿越
+光的速度随着维度的增加而降低，所以在高维空间时间流淌的速度要比低维慢，低维的生物体活在高维的空间里是透明的，可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越，没有维度就没有时间的概念，二维的物体在三维空间没有厚度，没有厚度就等于透明或者虚无，虚无可以在三维空间内自由穿越，达到光速，让时间静止，所以低维的物体活在高维会让生命延长，但是要到达更高维的空间，首先要达到零维，也即完全意义上的虚无，二维空间包含一维空间，三维空间包含二维空间，高维空间包含低维空间
+精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 图像化烟 图像穿越 多阶魔方 多阶导数
 
 
 真实与幻象
@@ -400,7 +400,7 @@ Music and art widely exist in different dimensional space depending on complexit
 拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte, 1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
 维克多·雨果(Victor Hugo, 1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
 马塞尔普·鲁斯特(Marcel Proust, 1871.07.10－1922.11.18) 意识流作家, 1913-1927, 追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
-让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词“他人，就是地狱”) Huis-clos NO EXIT, 1964年诺贝尔文学奖,  1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
+让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT, 1964年诺贝尔文学奖,  1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
 阿尔伯特·加缪(Albert Camus, 1913.11.07 - 1960.01.04) 作家, 哲学家, 存在主义文学, 1957年诺贝尔文学奖, 1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落, 1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
 勒内·笛卡尔 (René Descartes, 1596.03.31 - 1650.02.11) 哲学家, 数学家, 解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
 
@@ -408,16 +408,16 @@ Music and art widely exist in different dimensional space depending on complexit
 伯特兰·亚瑟·威廉·罗素 (Bertrand Arthur William Russell, 3rd Earl Russell, 1872.05.18－1970.02.02) 哲学家，数学家，逻辑学家, 1901 罗素悖论(数理逻辑), 1913 数学原理, 1945 西方哲学史, 1950年诺贝尔文学奖, 在数学哲学上採取戈特洛布·弗雷格(Friedrich Ludwig Gottlob Frege, 1848.11.08 - 1925.07.26, 数理逻辑, 分析哲学, 语言分析, 1897 概念文字)的逻辑主义立場，认为数学是逻辑的延伸，逻辑是数学的原型，哲学可以像逻辑一樣形式系統化，主张逻辑原子论 路德维希·维特根斯坦 (Ludwig Josef Johann Wittgenstein, 1889.04.26－1951.04.29) 1921 逻辑哲学论
 1948年10月2日，搭小飞机坠毁，机上19人伤亡，罗素竟完好无伤
 1954年氢弹爆破成功，罗素进一步意识到核武器将可能给人类带来的灾难
-1954年4月，罗素发表了著名的《罗素—爱因斯坦宣言》，“号召世界各政府体会并公开宣布它们的目的不能发展成世界大战，而我们号召它们，因此在解决它们之间的任何争执应该用和平手段”。除了爱因斯坦在临终前数天签了字外，汤川秀树和萊納斯·鮑林(Linus Carl Pauling；1901.02.28－1994.08.19, 1954年诺贝尔化学奖(化学键), 电负度、共振论、价键理论、混成軌域、蛋白质二級结构), 1962年诺贝尔和平奖, 等多位科学家也都在宣言上签字
-在肯尼迪遇刺事件发生后，罗素是最早几个对官方的事件版本提出异议的人之一，并罗列出了案件的16个疑点。他反对越南战争，和让-保罗·萨特一起于1967年5月成立了一个民间法庭(后來称为“罗素法庭”)，揭露美国的战争罪行
-西方哲学史通常分为三大时期：古代(柏拉图 苏格拉底 亚里斯多德)、中世纪、和近代。古代时期到罗马陷落为止，包括希腊哲学家比如柏拉图。中世纪大致到十五世纪晚期和文艺复兴为止。近代大约指从十六世纪晚期至十九世纪早期。当代哲学包括自十九世纪后半叶、二十世纪以来的哲学。
-德谟克利特(希腊语：Δημόκριτος ，前460年 - 前370年或前356年，英語：Democritus)來自古希腊爱琴海北部海岸的自然派哲学家, “原子论”的创始者，由原子论入手，建立了认识论
+1954年4月，罗素发表了著名的《罗素—爱因斯坦宣言》，"号召世界各政府体会并公开宣布它们的目的不能发展成世界大战，而我们号召它们，因此在解决它们之间的任何争执应该用和平手段"。除了爱因斯坦在临终前数天签了字外，汤川秀树和萊納斯·鮑林(Linus Carl Pauling；1901.02.28－1994.08.19, 1954年诺贝尔化学奖(化学键), 电负度、共振论、价键理论、混成軌域、蛋白质二級结构), 1962年诺贝尔和平奖, 等多位科学家也都在宣言上签字
+在肯尼迪遇刺事件发生后，罗素是最早几个对官方的事件版本提出异议的人之一，并罗列出了案件的16个疑点。他反对越南战争，和让-保罗·萨特一起于1967年5月成立了一个民间法庭(后來称为"罗素法庭")，揭露美国的战争罪行
+西方哲学史通常分为三大时期: 古代(柏拉图 苏格拉底 亚里斯多德)、中世纪、和近代。古代时期到罗马陷落为止，包括希腊哲学家比如柏拉图。中世纪大致到十五世纪晚期和文艺复兴为止。近代大约指从十六世纪晚期至十九世纪早期。当代哲学包括自十九世纪后半叶、二十世纪以来的哲学。
+德谟克利特(希腊语：Δημόκριτος ，前460年 - 前370年或前356年，英語：Democritus)來自古希腊爱琴海北部海岸的自然派哲学家, "原子论"的创始者，由原子论入手，建立了认识论
 爱因斯坦于1922年曾兩次途经上海，停留不足3天。1920年代，他应日本「改造社」邀請，赴日本講学。他乘日本船「北野丸」号出发的途中曾於1922年11月13日上午10時抵达上海。那日，瑞典驻上海总领事正式通知爱因斯坦，他獲得了1921年诺贝尔物理学奖
 
 
 乔治·奥威尔 [卯](George Orwell, 1903.06.25－1950.01.21, 埃里克·亚瑟·布莱尔 Eric Arthur Blair)，英国左翼作家，新闻记者和社会评论家。他的作品以清晰的散文、尖锐的社会批评、反对极权主义和直言不讳地支持民主社会主义为特点
 《动物庄园》和《一九八四》為奥威尔的传世作品，他在书中以辛辣的笔触讽刺泯灭人性的极权主义社会和追逐权力者；而小说中对极权主义政权的预言在之后的五十年中也不断地与历史相印证，所以两部作品堪称世界文坛政治讽喻小说的经典之作，其影响绝不仅仅局限于文学界。
-1948年，奥威尔写成了他的传世名著《一九八四》。在这部作品中，奥威尔描绘了一个极权主义达到顶峰的可怕的社会，在这个社会中思想自由是一种死罪，独立自主的个人被消灭干净，每一个人的思想都受到严密的控制，掌握权力的人们以追逐权力为终极目标并对权力顶礼膜拜。《一九八四》出版之后奥威尔在给朋友的信中曾经提到过他撰写这本书的初衷：“我并不相信我在书中所描述的社会必定会到来，但是，我相信某些与其相似的事情可能会发生。还相信，极权主义思想已经在每一个地方的知识分子心中扎下了根，我试图从这些极权主义思想出发，通过逻辑推理，引出其发展下去的必然结果。”《一九八四》耗尽了奥威尔的全部精力，在1949年该书出版后不久，1950年一月，奥威尔去世于伦敦大学医院。 1949 麦卡锡主义
+1948年，奥威尔写成了他的传世名著《一九八四》。在这部作品中，奥威尔描绘了一个极权主义达到顶峰的可怕的社会，在这个社会中思想自由是一种死罪，独立自主的个人被消灭干净，每一个人的思想都受到严密的控制，掌握权力的人们以追逐权力为终极目标并对权力顶礼膜拜。《一九八四》出版之后奥威尔在给朋友的信中曾经提到过他撰写这本书的初衷："我并不相信我在书中所描述的社会必定会到来，但是，我相信某些与其相似的事情可能会发生。还相信，极权主义思想已经在每一个地方的知识分子心中扎下了根，我试图从这些极权主义思想出发，通过逻辑推理，引出其发展下去的必然结果。"《一九八四》耗尽了奥威尔的全部精力，在1949年该书出版后不久，1950年一月，奥威尔去世于伦敦大学医院。 1949 麦卡锡主义
 1984(子 mari)， 云南 西双版纳 文山 (Apple 恩恩合影 沱茶 果茶) 
 1984年，首台麦金塔电脑推出，苹果公司打出电视广告《1984》，广告模仿乔治·奥威尔的著作《一九八四》(Nineteen Eighty-Four, George Orwellian 乔治·奥威尔) 史蒂夫·乔布斯(史蒂夫·保罗·賈伯斯 Steven Paul Jobs, 1955.02.24 - 2011.10.05)
 1984年, 微软和IBM開始合作開發一款不同以往的作业系統OS/2。1985年11月20日，微软推出了首款Microsoft Windows的零售版 (冲出你的窗口 朴树) 盖茨 西雅图 湖滨中学 波特兰的信息科学公司 俄勒冈州(旧译柯利近州 欢乐数学 井字棋(Tic–Tac-Toe) 碳中和
@@ -429,4 +429,4 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 伊扎克·拉宾 (Yitzhak Rabin, 希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理(1974 -1977, 1992-1995)
 奧斯陆协议(Oslo I Accord，Oslo-avtalen，阿拉伯语：اتفاقية أوسلو‎)，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奧斯陆秘密会面后达成的和平协议
 沙特阿拉伯政府于2018年6月起允许女性驾车，并希望借此决策改善国家形象，同时促进经济发展
-古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典, 被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为“苏拉”，节句则被称为"阿亞"
+古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典, 被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为"苏拉"，节句则被称为"阿亞"
