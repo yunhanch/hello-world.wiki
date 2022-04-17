@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (413Ln 18pages 5450words 32780letters)
+2022.03.21 (432Lines 18pages 5450words 32780letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -20,7 +20,7 @@ Look at the pictures taken by your camera, how many of them are clean, you think
 
 English cannot be official language of USA, USA must have its own official language, Chinese cannot serve for USA
 _________________________________________________________________________________
-I love you, I just can’t deal with you - pizza boss
+I love you, I just can’t deal with you - pissa boss
 
 
 I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
@@ -73,10 +73,10 @@ b) 神雕侠侣 (杨|yang(M) -> 龙(F))
 龙: mentor(师)
 李(li): child (25/02)
 chemistry: 化学
-卧虎藏龙(李(M) -> 龙(F))
+卧虎藏龙(李(M) -> 龙(F))(F !-> M)
 李(li): mentor(师)
 龙: student(学)
-结论: child or mentor, can child be mentor? F !-> M
+结论: child or mentor, can child be mentor? mentor != professor
 总结: the history is not destiny, the artificial reality is not coincidence, and emphatically not truth
 
 
@@ -129,6 +129,7 @@ d) 爱德华·蒙克(Edvard Munch, 1863.12.12－1944.01.23) [呐喊]
 纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel, Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana, Princess of Wales, 1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
 天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
 
+e) 图灵 ENIGAMA
 
 5) 解码 (Decode)
 Decode of gwascatalogue
@@ -259,7 +260,6 @@ They used salary and fake good environment to restrict a large number of talent 
 SARS, Coronavirus, Influ
 They (美國) deliver virus generated from lab to other countries over the world through secret way, e.g. conference, and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus, if they have control of some key parts of those countries such as local institutes of virology, they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human, SARS and coronavirus are both such case.
 
-
 雾霾与沙尘暴
 他们(美國)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
 他们(美國)让它们去御人砍伐树木，造成北方的水土流失和沙漠化，生产出大量的尘土和黄沙，然后它们去调度，将天空弄得昏天暗地，2000年左右，天津的沙尘暴天气很剧烈，从教室走到宿舍几百米的距离，鞋子里全是沙子
@@ -291,7 +291,7 @@ many languages are in need of cleaning and purification, dirty meanings must be 
 
 
 教育与学科
-They also need education, they choose application disciplines, such as computer, they won’t choose to learn chemicals, materials, mechanicals, mathematics, physics, they didn’t choose basic disciplines, they may choose biology, but it requires high mathematical and statistical mind, their intelligence is not high enough to understand the principle, so for astronomy and aerospace, they prefer management and trade, but look down administration work and human resource, they don’t have the mind of business rules, they don’t know how human society run and have no idea of real politics, they like economy and earning money, but they cannot master the world economy because they don’t understand theories of economics which cause financial crisis. They don’t care about the environment of earth, they dislike cleaning processes, they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering, they understand energy as privilege through power at term level. They like to use power and sound to control, but they don’t know electricity, light, and acoustics. They like to manage but they don’t understand the underlying architecture, even for computer science, they don’t have the knowledge of the basic mechanism and infrastructure, they don’t understand the principle and mechanism of internet transmission, they don’t have enough knowledge of hardware, and they cannot do software programing themselves, they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs, the have a lot of ads on their desktop, their knowledge structure is limited, they don’t have strong scientific basis, even they go to famous universities such as ivy league, they mind the names of education institution, they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time, their time is spent on money, beauty, car, web, video, dress, watches, they cannot appreciate music, drama and performance art, they don’t have interest in literature and philosophy, they don’t have the talent of literature and art, they believe superstition and cult, they don’t have the conception of science of culture, they don’t learn hard at high school, they don’t learn abroad, they don’t know what the real outside world is. They have wishful thinking, they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships, they don’t understand what normal human think, they don’t have psychology of normal human, they lack humor sense. They are curious about human brain structure, but don’t understand how the structure works. They are interested in human bodies, but they are not good at sports, they have health and psychiatric problems, they occupy best rest home, but they don’t know medicine and afraid of hospital. They like houses, they are not able to build themselves. They cannot do scientific research, they cannot be actors, singers, lecturers and doctors, they can only be web bugs, they cannot build internet of things and search engines themselves.
+They also need education, they choose application disciplines, such as computer, they won’t choose to learn chemicals, materials, mechanicals, mathematics, physics, they didn’t choose basic disciplines, they may choose biology, but it requires high mathematical and statistical mind, their intelligence is not high enough to understand the principle, so for astronomy and aerospace, they prefer management and trade, but look down administration work and human resource, they don’t have the mind of business rules, they don’t know how human society run and have no idea of real politics, they like economy and earning money, but they cannot master the world economy because they don’t understand theories of economics which cause financial crisis. They don’t care about the environment of earth, they dislike cleaning processes, they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering, they understand energy as privilege through power at term level. They like to use power and sound to control, but they don’t know electricity, light, and acoustics. They like to manage but they don’t understand the underlying architecture, even for computer science, they don’t have the knowledge of the basic mechanism and infrastructure, they don’t understand the principle and mechanism of internet transmission, they don’t have enough knowledge of hardware, and they cannot do software programing themselves, they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs, the have a lot of ads on their desktop, their knowledge structure is limited, they don’t have strong scientific basis, even they go to famous universities such as ivy league, they mind the names of education institution, they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time, their time is spent on money, beauty, car, web, video, dress, watches, they cannot appreciate music, drama and performance art, they don’t have interest in literature and philosophy, they don’t have the talent of literature and art, they believe superstition and cult, they don’t have conception of science and culture, they don’t learn hard at high school, they don’t learn abroad, they don’t know what the real outside world is. They have wishful thinking, they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships, they don’t understand what normal human think, they don’t have psychology of normal human, they lack humor sense. They are curious about human brain structure, but don’t understand how the structure works. They are interested in human bodies, but they are not good at sports, they have health and psychiatric problems, they occupy best rest home, but they don’t know medicine and afraid of hospital. They like houses, they are not able to build themselves. They cannot do scientific research, they cannot be actors, singers, lecturers and doctors, they can only be web bugs, crossing through internet of things and search themselves on engines, they cannot be politician, they should not be that fun.
 
 
 心理与心术
@@ -313,10 +313,30 @@ They can also send their own bad and dirty words about you to the people surroun
 As the all the words are spoken through the “mouth” of snakes, it’s not easy for the people who do dubbing to distinguish whose mind are they from, snakes used a lot of dirty, evil words to abuse and threaten individuals, countries, like “they are going to send you to hague court”, “you are going to be cut head”, “in this way, we are going to shoot your spirit”, they automatically attach a long string of dirty words to single mind and add some mark in the end like “(...raised by bitch)...(this sentence) I don’t dare to say” or “...this sentence we won’t say” as well as some other phrases they are used to repetitively use like “what’s the meaning of …?”, “don’t say unmeaningful words”, “this sentence human is uncomfortable (dislike) to listen”, “what’s the reason why people don’t like you?”, “you are really like this”, “you don’t have a cunning gene”, “that’s where you are cunning”, “could you feed me a good word to eat?” to hint that those are from them which should not to be dubbed so they are free to keep using them to bother, stain and terrify the human, but the absurd words gone through the human consciousness will be dubbed and translated, as the text size is big every day, it’s difficult track, they also mark some key places that maybe of interest with keywords like “you always have a solution”, “she doesn’t believe the stuff she doesn’t believe”, “through this they are testing your cognition” so it’s easy for them to search what kind of solution was applied and what kind of stuff was not believed, by this way, they use hiding devils to steal human mind and exhibit them in other places.
 
 
+思维剽窃 (Mind stealing)
+
+They(G2) can read mind outside the brain within short distance from general people, this way is not able to last long to make sure that the mind of interest is read due to security and stability issue, and what's more, they are not able to push human to always think, though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
+
+A more stable way is to use the means of technology to drill one or holes on the brain, one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart, and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠, quantum entanglement), thus the consciousness stream is drawn steadily, and they enjoy the pleasant feeling of stealing the mind of powerful thinking, which cause horrible mental issues for the persons who are suffering from the mind drawing.
+
+For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
+
+脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
+看不见的东西也会害人 细菌 病毒 肉眼也看不见 你不能说它们不存在
+
+密码(Password) 国家机密 ENIGAMA
+When human input password on computer, devil snakes steal it through human mind and pass to snake hooks, it also applies to 国家机密, 他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
+二战期间英国用破译专家破译密码 图灵 有毒的苹果
+他们(G3)直接派DEVIL SNAKES(G2)去盗取，如果不能从编码方盗取，就从译码方盗
+
+香港情报
+他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识, 操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
+
+环境问题 (Environmental issue)
+acid rain, wastewater, artificial rain
+
 影视产业
 电视网络化 线上收费 横店影视(徐)是美國在中国开设的影视娱乐圈钱场所 他们在中国南方圈了大面积的地 盖房子劳民伤财 从房地产影视娱乐业捞钱 建筑风格以zoom-out的形式依葫芦画瓢粗俗不堪 演员结构参差不齐，多以普通群众为主 的杂牌军，缺乏基本的专业素养，产品粗制滥造， 捞钱的同时还要去腐蚀人心，通过展示各式各样的家庭矛盾，社会矛盾，国家矛盾，潜移默化中用肤浅粗俗充满暴力的语言将人的思维向负面的单一化的方向引导，让你每天关注的就是生老病死，柴米油盐，工作住房，子女教育，福利保险，根本想不到去仰望苍穹，改善地球环境，追问存在与虚无的意义，探寻宇宙的奥秘，他们通过经济手段不断地打压中国人的生存空间，有专业素养的真正的演员歌手明星过得不如意，他们的生活中魔影重重，有一些从演艺业转向娱乐业，有一些从电视台转向了经商性质的自媒体，有一些还得街头卖唱，万达(王)家也一度由国民老公变成了负债累累
-
-
 从演艺业到娱乐业，从广播学院到传媒大学，从警察到公安，一些行业的名称在不知不觉中发生了演变
 厦门红楼 汕头火灾 广州 东莞 金华 义乌 凡是被他(它)们非法侵占的地方好像都好不起来
 
@@ -345,7 +365,6 @@ Music and art widely exist in different dimensional space depending on complexit
 
 
 魔道三部曲: 常态生活 心里映射 强制思维
-
 
 中国人为什么喜欢武侠
 武当 峨嵋 崆峒 嵩山 华山
@@ -410,4 +429,4 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 伊扎克·拉宾 (Yitzhak Rabin, 希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理(1974 -1977, 1992-1995)
 奧斯陆协议(Oslo I Accord，Oslo-avtalen，阿拉伯语：اتفاقية أوسلو‎)，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奧斯陆秘密会面后达成的和平协议
 沙特阿拉伯政府于2018年6月起允许女性驾车，并希望借此决策改善国家形象，同时促进经济发展
-古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典, 被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为“苏拉”，节句则被称为“阿亞”
+古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典, 被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为“苏拉”，节句则被称为"阿亞"
