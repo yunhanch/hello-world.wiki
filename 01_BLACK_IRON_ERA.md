@@ -18,7 +18,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 叶陈东西 各表一枝 普天之下 莫非龙土
 天下形势 观其大略 我中有你 你中有我
 一战归来 气贯长虹 二战当时 如日中天
-田忌赛马 以小博大 以攻为守  将计就计
+田忌赛马 以小博大 以攻为守 将计就计
 奥林匹克 纵横四洲 何日天明 尚未可知
 智慧除魔 双管齐下 调兵遣将 收复河山
 
@@ -32,7 +32,6 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 他们通过磁性魔蛇非法读取人的意识，从他们那里获取有用的信息和情报包括密码，通过直接灌输意念操纵他们去做它(他)们想让他们做的事，对于听得见它们声音的人，它们会使用具体的甚至恶毒的脏话不停地骚扰与攻击，并进行假的意识审判，即你连自由思考的权利都没有，当然就更没有隐私
 
-
 他(它)们在全世界制造矛盾挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决先前的矛盾，将人类社会向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，自古至今，他(它)们发明了各种迫害人的刑罚与圈禁方法，文字狱，花样迭出，他(它)的思维是通不断地作恶迫使你妥协，屈服，不报复
 
 他(它)们是一群无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是"好"的人身上，希望用他被塑造起来的形象去支配另一个人的命运，通过窃取她的意识从中获得感官的刺激体验，然而他从未答应过做他(它)们的代言人，因为他从未声称过他是代他(它)们出现的，因此他(它)们的伎俩是一种钓鱼式的骗局，他(它)们安排并监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并期望能一步步地简化程序，他们从未真正出现，但他们一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞得满满的是低级的膨化的色欲，哪怕是他们偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音，图片或符号传到他们想骚扰的对象那里，他们的本质是蛇，他们和它们都是蛇魔制造出来的 他们与生俱来的自卑感让他们不遗余力地捉弄嘲讽人 他们以为他们笑的是你 其实他们笑的是他们自己内心的黑暗
@@ -41,7 +40,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的成果一举推翻，因为它(他)们擅长意识控制，制造幻象与假象，并搬弄是非，它(他)们是文明社会的死敌，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，并且会奇怪地问你为什么不怕，更勿论合法性问题，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，人很容易就中它们的蛊惑，现行人类的法制体系对于它(他)们并不适用，以暴制暴是为上策，且除恶务尽
 
-当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，他们的苦有一部分原因是他们这种古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门回归却不那么急切可以用来作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子耶稣的灵魂飞升，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教作法破坏风水，各式水利大坝发电站，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还将它称为母亲河，这是一种典型的绥靖心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，几千年来中国崇尚的孔子儒学提倡对于女人的"三从"(在家从父 出嫁从夫 夫死从子)就是不敬重圣母不相信上帝的明证，但是，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
+当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，他们的苦有一部分原因是他们这种古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门回归却不那么急切可以用来作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子耶稣的灵魂飞升，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教作法破坏风水，各式水利大坝发电站，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还将它称为母亲河，这是一种典型的绥靖心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，几千年来中国崇尚的孔子儒学提倡对于女人的'三从'要求(在家从父 出嫁从夫 夫死从子)就是不敬重圣母不相信上帝的明证，但是，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
@@ -97,7 +96,7 @@ A]] HISTORY CULTURE CHARACTER
 
 15] country road, taking me home
 
-16] Learning on everlasting arm
+16] Leaning on everlasting arm
 
 17] California hotel, hot n cold
 
@@ -204,7 +203,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 07] CHEMISTRY physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
 
-08] BIOLOGY [au cn uk nl genetics, gene] [cn uk mental disorders, mood, mind, cognition(memory, reaction education)] 
+08] BIOLOGY [au cn uk nl no ua ru genetics, gene] [cn uk no mental disorders, mood, mind, cognition(memory, reaction education)] 
 
 09] 圖谟学 DEVIL SNAKE HOOK PSYCHIATRY [cn uk fr no] PSYCHOLOGY [cn au ua ru]
 
@@ -226,7 +225,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 18] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
 
-19] CLOULD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw]
+19] CLOUD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw]
 
 20] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 
@@ -317,7 +316,6 @@ ________________________________________________________________________________
 03] United States [US]
 
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership, which can be applied through POST and EMAIL(both) through the governor of the state not later than 31.05.2022
-
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
@@ -828,6 +826,6 @@ The crimes committed by devil snakes/snake hooks
 
 1] The devil snakes hurt the leg of Lisu a French neighbour living in brown house in Nardo Trondheim with cutting wound and drove her to behave not so normal when she was weeding aside the road
 
-2] The devil snakes drove the neighbours of a Belgian couple living in yellow house in Nardo Trondheim to demonstrate personal life scenes or keywords (branches of trees, birth of daughter Eva with ~2.5kg at home, frequent visits of midwife, facebook:reading, glasses, blue clothes, movie:50 fifty shades of gray), they sent us a santa clause skiing card when they moved in, a dog was seen in the yard from time to time, they are not seen living there every day, through the window the red lamp in their kitchen often shows waring light according to mind
+2] The devil snakes drove the neighbours of a Belgian couple living in yellow house in Nardo Trondheim to demonstrate personal life scenes or keywords (branches of trees, birth of daughter Eva with ~2.5kg at home, frequent visits of midwife, facebook:reading, glasses, blue clothes, movie:50 fifty shades of gray), they sent us a santa claus skiing card when they moved in, a dog was seen in the yard from time to time, they are not seen living there every day, through the window the red lamp in their kitchen often shows warning light according to mind
 
 3] The white house at the left side of the yellow house has two outside lamps with strong white light radiation which was difficult to avoid, so does the street light against the kitchen
