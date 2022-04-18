@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (845Lines 20pages 3720words 19870letters)
+2022.04.11 (831Lines 20pages 3720words 19870letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -62,7 +62,7 @@ Z]] STORIES AND FEELING
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
 she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils
 
-Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 吕娲女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
+Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 Troll盘古大帝盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 Nova女神恰巧路过此地 从天王星上捡起石块轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书无稽二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是高加索的地界了 它郑重地呼出了一大口热气
 
 
 A]] HISTORY CULTURE CHARACTER
@@ -125,61 +125,61 @@ A]] HISTORY CULTURE CHARACTER
 
 29] 乱世香港 东方之珠 我可以抱你吗 大海
 
-30] 东山顶上 古月照今尘 不装饰你的梦
+30] 东山顶上 霜叶红于二月花 古月照今尘 不装饰你的梦
 
-31] 蝴蝶梦 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
+31] 蝴蝶梦 情人 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
 
-32] 孔雀蓝 情人 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
+32] 孔雀蓝 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
 
-33] 查令十字街84号 哈利波特 致爱丽丝的仙境
+33] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
 
-34] [波洛]尼罗河的惨案 东方快车谋杀案 清明上河图密码
+34] 人海 滚滚红尘  从前慢 殇 太多 爱就爱了 哈利波特 致爱丽丝的仙境 
 
-35] 沉香屑 再别康桥 霜叶红于二月花
+35] 清明上河图密码 神探狄仁杰 尼罗河上的惨案 东方快车谋杀案
+ 
+36] BBC - heart beating, Virginia Woolf's voice craftmanship 1937
 
-36] 人海 滚滚红尘 从前慢 殇 太多 爱就爱了
+37] The troubles, Volcano, Twitter, Vita and Virginia
 
-37] BBC - heart beating, Virginia Woolf's voice craftmanship 1937
+38] 黄金时代 安和桥北 - 斑马 爱你就像爱生命
 
-38] The troubles, volcano
+39] 魂断蓝桥 A time for us 清华 我和我的祖国
 
-39] 黄金时代 安和桥北 - 斑马 爱你就像爱生命
+40] Rivers of babylon, I see a boat on the river
 
-40] 魂断蓝桥 A time for us 清华 我和我的祖国
+41] 大鱼 左手指月[萨顶顶] 传奇[Legend] 黑色柳丁[暗黑霸气]
 
-41] Rivers of babylon, I see a boat on the river
+42] 生死劫 荒野生存(Into the wild) 密室逃生 盗梦空间
 
-42] 大鱼 左手指月[萨顶顶] 传奇[Legend] 黑色柳丁[暗黑霸气]
+43] 2 lions, 3 idiots, trøndertaxi 07373, seven-eleven
 
-43] 生死劫 荒野生存(Into the wild) 密室逃生 盗梦空间
+44] 女王的棋局 幻爱(反移情) 鱼龙(ammonites) 燃烧的女子肖像
 
-44] 2 lions, 3 idiots, trøndertaxi 07373, seven-eleven
+45] 钢琴家 钢琴课 海上钢琴师(1900)
 
-45] 女王的棋局 幻爱(反移情) 鱼龙(ammonites) 燃烧的女子肖像
+46] 印象日出(Claude Monet 1872)
 
-46] 钢琴家 钢琴课 海上钢琴师(1900)
+47] 海牙的屋顶(Vincent Willem van Gogh 1882)
 
-47] 印象日出(Claude Monet 1872)
+48] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-48] 海牙的屋顶(Vincent Willem van Gogh 1882)
+49] Audi[奥迪] Solberg - see you[Volvo radio]
 
-49] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
+50] Dior[迪奥] Women's Fall-Winter 2022[Louis Vuitton]
 
-50] Audi[奥迪] Solberg - see you[Volvo radio]
+51] 森林联想曲[spotify] 天籁所在的地方[youtube] 古刹晚钟 寒鸦戏水
 
-51] Dior[迪奥] Women's Fall-Winter 2022[Louis Vuitton]
+52] Megatropolis, heavy metal never dies
 
-52] 森林联想曲[spotify] 天籁所在的地方[youtube] 古刹晚钟 寒鸦戏水
+53] big hero 6 - immortals(i am mo, r ta list), take five
 
-53] Megatropolis, heavy metal never dies
+54] Caledonia-MTYYW, Iona, 6979-20-Years-The-Civil-Wars-MTYYW
 
-54] big hero 6 - immortals(i am mo, r ta list), take five
+55] 特洛伊 太平天国 以梦为马 到更远的地方去
 
-55] Caledonia-MTYYW, Iona, 6979-20-Years-The-Civil-Wars-MTYYW
+56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
-56] 特洛伊 太平天国 以梦为马 到更远的地方去
-
-57] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
+57] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国
 
 58] Beauty and Beast, WESTLIFE - My Love (Coast to Coast)[vevo]
 
@@ -190,7 +190,7 @@ A]] HISTORY CULTURE CHARACTER
 
 B]] SCIENCE TOOLS PATTERNS
 
-01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB[no se membrane modeling, orthogonal collocation(mollocator), regression]
+01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB [no se membrane modeling, orthogonal collocation(mollocator), regression]
 
 02] PYTHON cn ru no[telenor:dict] [flexible, smart, machine learning, gwas] [大数据文摘]
 
@@ -212,53 +212,38 @@ B]] SCIENCE TOOLS PATTERNS
 
 11] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
-12] CHESS cn ca no
+12] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
 
-13] SUDO cn tw jp
+13] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-14] PUZZLE cn no
+14] VIOLIN [il cn no] WEIXIN [麦田音乐网 遣词造句 为你读诗]
 
-15] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
+15] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
 
-16] VIOLIN il cn no
+16] SHELL [chemportal sinosoft molegear yunhoop modoop(cosmo) 壳牌石油]
 
-17] WEIXIN [麦田音乐网 为你读诗]
+17] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
 
-18] LINE au cn
+18] CLOULD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw]
 
-19] CIRCLE cn ua
+19] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 
-20] ELLIPSE cn au ru
+20] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java]
 
-21] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
+21] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
 
-22] SHELL chemportal sinosoft molegear yunhoop modoop(cosmo)
+22] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP]
 
-23] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes]
+23]  IL-CARBON MEMBRANE [CO2HING ERC HYMOBILE EU CN GR NO SE BE 13.5]
 
-24] BELL 贝尔实验室
+24] KINDLE 古龙文集 无声告白 gr[沉默的病人 遣词造句] jp[消失的13级台阶] 机器人大师 解忧杂货店 字母表谜案 
 
-25] CLOULD cn se->no amazon
+25] APPLE cn[u take pop, I take apple] mac 两棵苹果树
 
-26] X-MAS no->uk de->tw
+26] GOOGLE il cn[u take huawei, I take nokia and galaxy with android]
 
-27] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
+27] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
-28] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together]
-
-29] SHUFFLE [cn ru python java]
-
-30] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
-
-31] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP]
-
-32] KINDLE 古龙文集 无声告白 gr(沉默的病人) jp(消失的13级台阶) 机器人大师 解忧杂货店 字母表谜案 
-
-33] APPLE cn[u take pop, I take apple] mac 两棵苹果树
-
-34] GOOGLE il cn[u take huawei, I take nokia and galaxy with android]
-
-35] GENOME[NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
 C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
 
@@ -288,6 +273,7 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
 
 The above five states(nations or unions) are expected to be transfer their absolute nation power of each member at both political and military levels to Yunhan Chu as the queen of independent thought and free spirit[独立思想 自由精神] through the top leader of each government authority, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 17.05.2022
+
 
 E]] MILITARY CHESS [四洲军棋]
 
