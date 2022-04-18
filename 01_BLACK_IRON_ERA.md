@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (831Lines 20pages 3720words 19870letters)
+2022.04.11 (833Lines 20pages 3720words 19870letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -204,45 +204,47 @@ B]] SCIENCE TOOLS PATTERNS
 
 07] CHEMISTRY physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
 
-08] BIOLOGY [au cn uk nl genetics, gene] [cn uk mental disorders, mood, mind, cognition(memory, reaction education)] | 圖谟学 DEVIL SNAKE HOOK PSYCHIATRY[cn uk fr no] PSYCHOLOGY[cn au ua ru] 
+08] BIOLOGY [au cn uk nl genetics, gene] [cn uk mental disorders, mood, mind, cognition(memory, reaction education)] 
 
-09] ENERGY biomass[cellulose, lignin], hydrogen, carbon membrane
+09] 圖谟学 DEVIL SNAKE HOOK PSYCHIATRY[cn uk fr no] PSYCHOLOGY[cn au ua ru]
 
-10] MOLEGEAR cn no uk(cdk) hu(chemaxon) [chemistry, topology, molecular modeling]
+10] ENERGY biomass[cellulose, lignin], hydrogen, carbon membrane
 
-11] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
+11] MOLEGEAR cn no uk(cdk) hu(chemaxon) [chemistry, topology, molecular modeling]
 
-12] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
+12] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
-13] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
+13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
 
-14] VIOLIN [il cn no] WEIXIN [麦田音乐网 遣词造句 为你读诗]
+14] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-15] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
+15] VIOLIN [il cn no] WEIXIN [麦田音乐网 遣词造句 为你读诗]
 
-16] SHELL [chemportal sinosoft molegear yunhoop modoop(cosmo) 壳牌石油]
+16] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
 
-17] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
+17] SHELL [chemportal sinosoft molegear yunhoop modoop(cosmo) 壳牌石油]
 
-18] CLOULD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw]
+18] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
 
-19] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
+19] CLOULD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw]
 
-20] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java]
+20] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 
-21] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
+21] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java]
 
-22] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP]
+22] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
 
-23]  IL-CARBON MEMBRANE [CO2HING ERC HYMOBILE EU CN GR NO SE BE 13.5]
+23] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP]
 
-24] KINDLE 古龙文集 无声告白 gr[沉默的病人 遣词造句] jp[消失的13级台阶] 机器人大师 解忧杂货店 字母表谜案 
+24]  CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
 
-25] APPLE cn[u take pop, I take apple] mac 两棵苹果树
+25] KINDLE 古龙文集 无声告白 gr[沉默的病人 遣词造句] jp[消失的13级台阶] 机器人大师 解忧杂货店 字母表谜案 
 
-26] GOOGLE il cn[u take huawei, I take nokia and galaxy with android]
+26] APPLE cn[u take pop, I take apple] mac 两棵苹果树
 
-27] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
+27] GOOGLE il cn[u take huawei, I take nokia and galaxy with android]
+
+28] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
 
 C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
@@ -416,7 +418,7 @@ N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 
 
 Any of the above three unions that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center, for multiple groups the first member of the one that comes first to be set for center, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
 
-|-----Older Version: 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
+{-----Older Version: 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
 
 1] Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
 
@@ -426,7 +428,7 @@ Any of the above three unions that would take Yunhan Chu as the queen of indepen
 
 4] To become the head of Guangdong province and have the military power of the whole Guangdong district
 
-5] Further plan-----|
+5] Further plan-----}
   
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安 富平 秦岭]
