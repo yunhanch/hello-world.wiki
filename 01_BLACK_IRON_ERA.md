@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (833Lines 24pages 4930words 28300letters)
+2022.04.11 (833Lines 24pages 4940words 28350letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -26,7 +26,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 今方知，地球原来是个野蛮的狩猎场，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face from cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 
-他们是一群隐藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow face)，他们利用二维元始蛇魔(SNAKE DEVIL, black and white)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, magnetic, black and white)和一批黑帮打手祸害了整个地球，通过窃听人的意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济与人身安全威胁引起社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
+他们是一群躲藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow face, made in snake)，他们利用二维元始蛇魔(SNAKE DEVIL, black and white)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, magnetic, black and white)和一批黑帮打手祸害了整个地球，通过窃听人的意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济与人身安全威胁引起社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
 
 他们不断地从房地产，公司企业和娱乐产业中疯狂地掠夺财富牟取暴利来巩固他们的权钱帝國，进而通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的魔蛇加强对社会体系丧心病狂的控制
 
@@ -40,9 +40,9 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的成果一举推翻，因为它(他)们擅长意识控制，制造幻象与假象，并搬弄是非，它(他)们是文明社会的死敌，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，并且会奇怪地问你为什么不怕，更勿论合法性问题，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，人很容易就中它们的蛊惑，现行人类的法制体系对于它(他)们并不适用，以暴制暴是为上策，且除恶务尽
 
-SNAKE影响下的社会[清明上河图密码(Food), 金瓶梅(Color)] 总有一些晦暗不清的东西隐藏在社会底层，它们在交头接耳窃窃私语暗中操纵与破坏，将民风逐步向一个恶俗腐化的方向演变，最终导致整个社会系统的堕落与崩溃，当你以为世界太平无事，车来车往的时候，SNAKE就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的社会，HOOKS无处不在，其展示更加多姿多彩，图像里充满了色欲的暧昧，声音里带着诡异的笑
+SNAKE影响下的人类社会[清明上河图密码(Food), 金瓶梅(Color)] 总有一些晦暗不清的东西隐藏在社会底层，它们在交头接耳窃窃私语暗中操纵与破坏，将民风逐步向一个恶俗腐化的方向演变，最终导致整个社会系统的堕落与崩溃，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的社会，HOOKS无处不在，其展示更加多姿多彩，图像里充满了色欲的暧昧，声音里带着诡异的笑
 
-SNAKE的无能 [五十度灰] 蛇对性有着非常强烈的渴望，但是他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他的诉苦的同时，还要被白白地占了便宜
+SNAKE的无能 [五十度灰] 蛇对性有着非常强烈的渴望，但是他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还要被白白地占了便宜
 
 世界群像 当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，他们的苦有一部分原因是他们这种古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门回归却不那么急切可以用来作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子耶稣的灵魂飞升，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教作法破坏风水，各式水利大坝发电站，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还将它称为母亲河，这是一种典型的绥靖心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，几千年来中国崇尚的孔子儒学提倡对于女人的'三从'要求(在家从父 出嫁从夫 夫死从子)就是不敬重圣母不相信上帝的明证，但是，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
 
@@ -65,7 +65,7 @@ Z]] STORIES AND FEELING
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
 she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils to reverse the world
 
-Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝TROLL盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 Nova女神恰巧路过此地 从Jupyter上捡起Jostein轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书'无稽'二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云一个的伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是Caucasia地区了 那里群山环抱 SHUFFLE AND LOOP 重重叠叠 绵延深长 翳翳的林荫 小鸟在鸣啭 群鹿在奔驰 它郑重地呼出了一口热气 Google却迟疑不前 那里水汽蒸腾的矿泉 仿佛一个黑洞 深藏着不可逆的Tieto记忆
+Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝TROLL盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 Nova女神恰巧路过此地 从Jupiter上捡起Jostein轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书'无稽'二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云的一个CLOUD伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是Caucasia地区了 那里群山环抱 SHUFFLE AND LOOP 重重叠叠 绵延深长 翳翳的林荫 小鸟在鸣啭 群鹿在奔驰 它郑重地呼出了一口热气 Google却迟疑不前 那里水汽蒸腾的矿泉 仿佛一个黑洞 深藏着不可逆的Tieto记忆
 
 
 A]] HISTORY CULTURE CHARACTER
@@ -76,7 +76,7 @@ A]] HISTORY CULTURE CHARACTER
 
 03] 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰 中南海保镖
 
-04] 镜花缘 引子 红楼梦 序曲
+04] 镜花缘 引子 红楼梦(神和人的故事) 序曲
 
 05] 千里之外 不告而别 菊花台 一剪梅 细说往事
 
@@ -319,7 +319,7 @@ ________________________________________________________________________________
 
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership, which can be applied through POST and EMAIL(both) through the governor of the state not later than 31.05.2022
 
-[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(schrodinger boston mit harvard broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
 A [07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
 
