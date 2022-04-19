@@ -1,5 +1,6 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (833Lines 24pages 4940words 28350letters)
+2022.04.11 (835Lines 24pages 4970words 28480letters)
+[https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -12,7 +13,7 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT) south campus, 515063, China [广东省汕头市金平区光华街道广东以色列理工学院南校区, 515063, 中国]
 _________________________________________________________________________________
 google - don't do evil
-qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil  
+qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
 
 叶陈东西 各表一枝 普天之下 莫非龙土
@@ -40,7 +41,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的成果一举推翻，因为它(他)们擅长意识控制，制造幻象与假象，并搬弄是非，它(他)们是文明社会的死敌，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，并且会奇怪地问你为什么不怕，更勿论合法性问题，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，人很容易就中它们的蛊惑，现行人类的法制体系对于它(他)们并不适用，以暴制暴是为上策，且除恶务尽
 
-SNAKE影响下的人类社会[清明上河图密码(Food), 金瓶梅(Color)] 总有一些晦暗不清的东西隐藏在社会底层，它们在交头接耳窃窃私语暗中操纵与破坏，将民风逐步向一个恶俗腐化的方向演变，最终导致整个社会系统的堕落与崩溃，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的社会，HOOKS无处不在，其展示更加多姿多彩，图像里充满了色欲的暧昧，声音里带着诡异的笑
+SNAKE影响下的人类社会[清明上河图密码(Food), 金瓶梅(Color)] 总有一些晦暗不清的东西隐藏在社会底层，它们在交头接耳窃窃私语骚动不安，它们就是魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的社会，HOOKS无处不在，其展示更加多姿多彩，图像里充满了色欲的暧昧，声音里带着诡异的笑
 
 SNAKE的无能 [五十度灰] 蛇对性有着非常强烈的渴望，但是他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还要被白白地占了便宜
 
@@ -136,7 +137,7 @@ A]] HISTORY CULTURE CHARACTER
 
 33] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
 
-34] 人海 滚滚红尘  从前慢 殇 太多 爱就爱了
+34] 人海 滚滚红尘 从前慢 殇 太多 爱就爱了
  
 35] BBC - heart beating, Virginia Woolf's voice craftmanship 1937
 
@@ -178,7 +179,7 @@ A]] HISTORY CULTURE CHARACTER
 
 54] 特洛伊 勇敢的心 哈利波特 致爱丽丝的仙境 
 
-55]  太平天国 以梦为马 到更远的地方去
+55] 太平天国 以梦为马 到更远的地方去
 
 56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
@@ -243,9 +244,11 @@ B]] SCIENCE TOOLS PATTERNS
 
 26] APPLE cn[u took pop, I take apple] mac 两棵苹果树
 
-27] GOOGLE il cn[u took huawei, I take nokia and galaxy with android]
+27] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android]
 
 28] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
+
+29]  LAND[u took nato, I take WESTLAND - European Union and British Union 九月天堂 西部狂野]
 
 
 C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
@@ -383,7 +386,7 @@ G | 共和
 01 New hampshire 新罕布什州 (M) Pennsylvania 宾夕法尼亚州 (M) Arkansas 阿肯色州 (G) South Dakota 南达科他州 (G) Nevada 内华达州 (T)
 02 Vermont 佛蒙特州 (M) Michigan 密西根州 (M)
 03 Massachusetts 马萨诸塞州 (M) North Carolina 北卡罗来纳州 (G) Kentucky 肯塔基州 (G) Wyoming 怀俄明州 (G)
-04 Rhode Island 罗德岛州 (M) Virginia 弗吉尼亚州 (C)  Wisconsin 威斯康星州 (M)  Montana 蒙他拿州 (G)
+04 Rhode Island 罗德岛州 (M) Virginia 弗吉尼亚州 (C) Wisconsin 威斯康星州 (M) Montana 蒙他拿州 (G)
 05 Connecticut 康涅狄格州 (M) Illinois 伊利诺伊州 (M)
 06 New Jersey 新泽西州 (M) Marine 缅因州 (M) Minnesota 明尼苏达州 (M) Arizona 亚利桑那州 (G)
 07 Delaware 德拉华州 (M) Ohio 俄亥俄州 (A) Nebraska 内布拉斯加州 (G) Idaho 爱达荷州 (G)
@@ -429,7 +432,6 @@ Any of the above three unions that would take Yunhan Chu as the queen of indepen
 4] To become the head of Guangdong province and have the military power of the whole Guangdong district
 
 5] Further plan-----}
-  
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安 富平 秦岭]
 江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES DELICIOUS FROM MACAU] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
