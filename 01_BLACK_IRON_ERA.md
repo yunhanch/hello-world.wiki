@@ -76,7 +76,7 @@ A]] HISTORY CULTURE CHARACTER
 
 03] 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰 中南海保镖
 
-04] 镜花缘 引子 红楼梦(神和人的故事) 序曲
+04] 镜花缘 引子 红楼梦 序曲
 
 05] 千里之外 不告而别 菊花台 一剪梅 细说往事
 
@@ -788,22 +788,23 @@ Polluted District        Keywords                Country        Remark
 04]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
 _________________________________________________________________________________
 Defamed Human        Keywords                Country        Remark
-01]习近平(Xi Jinping)       living and death                CN                threat by devils，gtiit bus
-02]何雪忠(He Xuezhong)  living and death        CN or No            threat by devils
-03]何苏彤(He Sutong)    living and death        CN or No            threat by devils
-04]赵雅芝(Zhao Yazhi)                                CN                梦中的幻景 by devils, nardo center
-05]巩俐(Gong Li)                                        CN or SG               梦中的幻景 by devils
-06]章子怡                                                CN                梦中的幻景 by devils
-07]姜鸿(平克)                        living and death                CN                threat by devils, 流行都市
-08]李想                        living and death                CN                threat by devils, lslx 声纳网
-09]张晓黎                        living and death                CN                threat by devils, 读书人
-10]张惠妹(Zhang Huimei)        living and death                CN                threat by devils
-11]朴树                        living and death                CN                threat by devils
+01]习近平[Xi Jinping]       living and death                CN                threat by devil，gtiit bus
+02]何雪忠[He Xuezhong]  living and death        CN or No            threat by devil
+03]何苏彤[He Sutong]    living and death        CN or No            threat by devil
+04]赵雅芝[Zhao Yazhi]                                CN                梦中的幻景 by devil, nardo center
+05]巩俐[Gong Li]                                        CN or SG               梦中的幻景 by devil
+06]章子怡[Zhang Ziyi]                                                CN                梦中的幻景 by devil
+07]姜鸿[平克 Pink]                        living and death                CN                threat by devil, 流行都市
+08]李想                        living and death                CN                threat by devil, lslx 声纳网
+09]张晓黎                        living and death                CN                threat by devil, 读书人
+10]张惠妹			     living and death                CN                threat by devil
+11]朴树                        living and death                CN                threat by devil
 12]李英                                                CN                英儿(顾城)
-13]Elizabeth Alexandra Mary Windsor living and death    UK      threat by devils
-14]Zara Larsson  living and death   SE      radio, threat by devils
-15]Barack Hussein Obama     living and death    US      threat by devils
-16]Oddgeir Lingaas Holmen     living and death    NO      threat by devils
+13]Elizabeth Alexandra Mary Windsor living and death    UK      threat by devil
+14]Zara Larsson  living and death   SE      radio, threat by devil
+15]Barack Hussein Obama     living and death    US      threat by devil
+16]Oddgeir Lingaas Holmen   living and death    NO      threat by devil
+17]周杰伦[Jielun Zhou]	        living and death    CN      threat by devil
 
 _________________________________________________________________________________
 Defamed Company        Keywords                Country        Remark
