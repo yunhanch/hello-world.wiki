@@ -1,6 +1,5 @@
-一个女人的十字架展示 (21.03.2022)
-One woman's cross manifest
-2022.04.01 (43pages 20200words 98460letters)
+One woman's cross manifest (21.03.2022)
+2022.04.01 (44pages 20440words 99230letters)
 Copyright (R) yunhan chu, 2022 - 2042
 ____________________________________________________________________________
 By the south side of yangtze river
@@ -8,7 +7,7 @@ By the south side of yangtze river
 Volvo crosses through the vy bettina alps snow-1 mountain,
 童年的星星璀璨在遥远的天边，有一颗是绿色的，像夏天那么温柔
 Stars of childhood twinkle in the depth of remote galaxy, one in green as gentle as summer,
-在富饶的扬子江南岸，二月点着芙蓉镇紫砂茶壶里茫茫的太湖水面而过
+在富饶的扬子江南岸，二月点着芙蓉镇紫砂茶壶内茫茫的太湖水面而过
 On the flourishing south side of yangtze river, february flits the surface of the alfred lake in the purple clay teapot of hibiscus town,
 逆流的绵密的悲伤顺着复活节的飓风穿过善卷洞
 Dense countercurrent sadness was blown through the curvy cave with easter hurricane
@@ -16,7 +15,7 @@ Dense countercurrent sadness was blown through the curvy cave with easter hurric
 Wild trail, rain, blurred with tapering off footprints,
 一些细细碎碎的浅绿，湿润了遥远的荒芜
 Some small pieces of light green moisted with distant barren,
-破旧的楼房在晩风中伫立着，只比昨日更瘦
+晩风中伫立的破旧的楼房，只比昨日更瘦
 The old buildings standing in the evening breeze, only poorer than yesterday.
 In the north
 在旷野里，寂寞的风划过
@@ -113,7 +112,7 @@ Wolves play c60 in ottis football color peps box without goalkeeper in exquisite
 Monkeys cross smooth and fluent equinor fischer-tropsch statoil pipelines in gassco hydrocarbon allocation network in chemical engineering journal in oracle around a copper mine in røros, hiking in dramatic fairly fixed and aged conventional unicef maiken wine in tall wineglass refined from fermentation of abundant biomass through pressure swing absorption along with waste water treatment marked with good fitness score in a new and effective sintef 2-floor cabin on the mountain in soft light without wcling budget per calculator or abacus across weekend,
 Rabbit designs sweet anti-hiv drug donuts as sweet as marilyn monroe on top of calibrated expansion training sets characterised with molecular descriptors out of cdk container and dinners delicious antipsychotic medicine with pdfjam enriched with vitamin and omega — glad that the potato dessert without sugar is so small — to give tremendous unique abcd pharmacological & pharmaceutical contribution to widespread global world clinical use especially colossus norwegian society to secure large-scale normal ridiculous pdftk life induced by quantum gravity in greenhouse towards sea with spring blossoms following gaussian distribution, bearing type error -1 and type II error of minicraft math library with migraine at the district gon court behind the capitol door on honeymoon planted with osmanthus trees without defending love, lost to tortoise in the chemaxon-autodock-vienna marathon,
 Alpacas one by one as image ambassadors curiously stand in setaria weeds on australian queensland like weather vanes, these lovely animals are different species, too young too simple, they and perhaps also their mothers do not need senses of directions,
-Kangaroo of kgj center expert in molecular biology gets pregnant again without much genotyping effort — she is always lucky, can throw the postdoctor out the window now, well in plan of being at least 3 kids’ mom at different old of ages, she doesn’t want to be goat, she doesn’t want to be wild goat, she just wants to be herself, 3 - what a big number, it’s not 1, not 2, but 3, great that she is good at offspring breeding while her husband is good at protein production, they love naturally, do naturally, live a happy c-reactive life in the shade of time with large and small light dots, in the respite and moan of joy and pain in the spring breeze from north blowing through white pines on naked rocks at familiar place with beautiful scenery, discussing membrane craftsmanship, deeply plowing human ethics, and charging oil and electricity day and night, taking train 2046 to kyoto through the fragrance of wild chrysanthemum in the valensia valley passing by 2116 hay balls on valentine's day, 2516, sunrise and sunset, time runs impulsively fast as a punishment for the lust in ice and fire, like the wave spot alike large and small sands in a funnel filled with blue sea water becoming less and less without promise or deny after the washes of tides waves after waves, and naturally she is transitioned from cabbage stage to daylily stage upgraded from a wooden ladle to a stainless steel scoop as a goodbye to the rebellious adolescence, as if yesterday was still in front of the eyes with its eternal mystery smile, in fact, she itself and her kids are a list of mysterious strings and numbers.
+Kangaroo of kgj center expert in molecular biology gets pregnant again without much genotyping effort — she is always lucky, can throw the postdoctor out the window now, well in plan of being at least 3 kids’ mom at different old of ages, she doesn’t want to be goat, she doesn’t want to be wild goat, she just wants to be herself, 3 - what a big number, it’s not 1, not 2, but 3, great that she is good at offspring breeding while her husband is good at protein production, they love naturally, do naturally, live a happy c-reactive life in the shade of time with large and small light dots, in the respite and moan of joy and pain in the spring breeze from north blowing through white pines on naked rocks at familiar place with beautiful scenery, discussing membrane craftmanship, deeply plowing human ethics, and charging oil and electricity day and night, taking train 2046 to kyoto through the fragrance of wild chrysanthemum in the valensia valley passing by 2116 hay balls on valentine's day, 2516, sunrise and sunset, time runs impulsively fast as a punishment for the lust in ice and fire, like the wave spot alike large and small sands in a funnel filled with blue sea water becoming less and less without promise or deny after the washes of tides waves after waves, and naturally she is transitioned from cabbage stage to daylily stage upgraded from a wooden ladle to a stainless steel scoop as a goodbye to the rebellious adolescence, as if yesterday was still in front of the eyes with its eternal mystery smile, in fact, she itself and her kids are a list of mysterious strings and numbers.
 In autumn, golden wheat waves surging under the blue sky far away, wheat curled its objective physical body in the smile of harvest due to subjective physiological and psychological maturity after sustained brewing across seasons in people’s literature, vappodes phalaenopsis blooms and oranges turn red, elves in festive costumes host cnv concert, and play irish noda with sara per scotland bagpipes in music and heart talk box in copenhagen, larks sing, puffin speaks, mushroom comments and fungus listens — hope it will not take long, they ever sang in the fields and longed for spring in winter, but couldn’t wait for the autumn scene under the sunlight, let the old oaths fly with the west wind, just like her seaweed alike microsoft hair ever fragrant in the dream of 1984,
 Ant family facing financial crisis after american praying mantises’ robbery of lillehammer, carrots and chopsticks, dig graves with toothpicks in the long sand html sesame field in the stone home village grown with eggplants and pumpkins on the north side of yi river through seven magic mountains along qu-hang high-speed rail, use ibm directed cas-ipe-xml-mysql search engine mounted on the apache-tomcat server to look for alibaba treasure containing emerald green cabbage and night luminous pearl with the belief that it must be somewhere, and that’s their last way to try rather than discounting on those useless neighbours’ empathy and sympathy,
 Sloth does tidy data harmonisation on handy ukrainian freighter with beautiful kyiv tourist guide without being beaten off the path along silk road, inkscapes concise venn diagrams per mixer with perfect ½ audi circles to quantify polygenic overlap between depression (summer) & cardiovascular disease (fall) , peppa pig & paw patrol, pinnekjøtt & lutefisk, pitaya & flatfish on synthetic inventory with or without gap to provide deep abstractive insight with artistic conception into genetic architecture beyond the genetic correlation measured with concordance of effect directions of causal variants which can cancel each other and reach cdf minimum in likelihood plot to illustrate the intensity of effect sizes per four components in density plot along with finalized power plot of explained snp variance in relation to sample size, etc. etc,
@@ -244,166 +243,173 @@ But she does adore vita — every part from heel to hair — the flowers have co
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
 东部是一首辽远苍茫的诗
  
-东南形胜 江吴都会 大海 生我养我的故乡
-朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
-纤云异巧 飞星传恨 故垒西边 名成八阵图
-乌衣巷口 斜月清照 窗映西岭 落日故人情
-植物园 哭砂 牡丹盛开在潮湿的空气里 国色芳华欲滴
-水云间 二月的水仙独自散发着 淡淡雅雅的芬芳
-岁月的青丝 沈园 圆月弯刀 朦胧的曲巷群鸦唤不醒
-田野的风吹来绿草的清香 故乡的情给你泥土的芬芳
-诗歌 童年时代的一颗星 人海 你对命运所知甚少
-雨 是灵魂物质 随风潜入夜 轻描淡写 不着痕迹
-南方有嘉木 曼生十八式 狮峰 龙井 趵突 云栖 虎跑
-天空泊着永恒的云 魔戒现身 蜻蜓在漫天飞舞
-青春已逝 潮水斑驳 水气浮 浮草丛生 鸡鸭成群
-旧欢如梦 春山清寂 地气沉 渐远了一个王朝的背影
-东风未老 桃花依旧 云珊小雅 杨柳依依
-你的心是小小的寂寞顾城 面朝大海 春暖花开
-撑着油纸伞 穿过悠长又寂寥的雨巷
-看风景的人 依然在蜗居的楼上看你
-仿佛又回到了从前 落英缤纷芳草鲜美的香奈儿梦境
-爱琴海浪 美的沉思 流年似水经过 阿芙萝狄浪花里浮现
-在曼珠沙华的梦里 一切都可以重新开始
-绿杨烟外 风中的拥抱 花雨飞过秋千 春衫薄
-她的美 她的甜蜜 她的典雅 她的细微 她的体察
-电影笔记 风中远去的树木遮住了告别时哀伤的眼神
-爱在西元前 神话 征战 弓箭 矩阵 苏美女神的思念
-纯甄与湘雅 易初莲花 博弈论 洛神赋 森林联想曲
-伯牙与子期 津门渡口 金陵十二钗 二月 石评梅
-莫言与苏童 高密三叔 妻妾成群 摩西 相思的债
-侍书与入画 名门之秀 红袖善舞 只记今朝笑
-香港与传奇 风生水起 惊鸿照影 似是故人来
-黑色玄武岩 元素周期表 美索不达米亚平原
-立春 陌上花开 山坡羊 吴越山青 尘埃也干净
-清明 寒食时节 杨柳岸 花样年华 梨花冷浸溶溶月
-谷雨 苏堤春晓 忆江南 春风十里 五道口 海棠依旧
-端午 雷声隆隆 佩容又见风华 江南甄敏 浮城往事细说
-立夏 小楼一夜 最美年少时的梦 黄昏更著风和雨
-芒种 一川烟草 满城风絮 陆林芳芳 凌波不过横塘
-夏至 明月清风 稻花香里说丰年 听取蛙声一片
-立秋 诗路新雨 小桥流水人家 古道西风瘦马
-白露 绿草苍苍 七八个星天外 潇湘夜雨婉青
-秋分 庭院深深 月朦胧鸟朦胧 留得竹荷听雨声
-寒露 秋风秋雨 落红归处 风流总被雨打风吹去
-冬至 暗香疏影 22年的雪在泛黄的记忆里铺陈漫卷
-东部 是一幅扑朔迷离的清明上河图
+01] 东南形胜 江吴都会 大海 生我养我的故乡
+02] 朱雀桥边 桃花潭水 碧玉妆成 门泊东吴船
+03] 纤云异巧 飞星传恨 故垒西边 名成八阵图
+04] 乌衣巷口 斜月清照 窗映西岭 落日故人情
+05] 植物园 牡丹盛开在潮湿的空气里 国色芳华欲滴
+06] 水云间 二月的水仙独自散发着 淡淡雅雅的芬芳
+07] 岁月的青丝 沈园 圆月弯刀 朦胧的曲巷群鸦唤不醒
+08] 田野的风吹来绿草的清香 故乡的情给你泥土的芬芳
+09] 诗歌 童年时代的一颗星 人海 你对命运所知甚少
+10] 雨 是灵魂物质 随风潜入夜 轻描淡写 不着痕迹
+11] 南方有嘉木 曼生十八式 狮峰 龙井 趵突 云栖 虎跑
+12] 天空泊着永恒的云 魔戒现身 蜻蜓在漫天飞舞
+13] 青春已逝 潮水斑驳 水气浮 浮草丛生 鸡鸭成群
+14] 旧欢如梦 春山清寂 地气沉 渐远了一个王朝的背影
+15] 东风未老 桃花依旧 云珊小雅 杨柳依依
+16] 你的心是小小的寂寞顾城 面朝大海 春暖花开
+17] 撑着油纸伞 穿过悠长又寂寥的雨巷
+18] 看风景的人 依然在蜗居的楼上看你
+19] 仿佛又回到了从前 落英缤纷芳草鲜美的香奈儿梦境
+20] 爱琴海浪 美的沉思 流年似水经过 阿芙罗蒂从浪花里浮现
+21] 在曼珠沙华的梦里 一切都可以重新开始
+22] 绿杨烟外 风中的拥抱 花雨飞过秋千 春衫薄
+23] 她的美 她的甜蜜 她的典雅 她的细微 她的体察
+24] 电影笔记 风中远去的树木遮住了告别时哀伤的眼神
+25] 爱在西元前 神话 征战 弓箭 矩阵 苏美女神的思念
+26] 纯甄与湘雅 易初莲花 博弈论 洛神赋 森林联想曲
+27] 伯牙与子期 津门渡口 金陵十二钗 二月 石评梅
+28] 莫言与苏童 高密三叔 妻妾成群 摩西 相思的债
+29] 侍书与入画 名门之秀 红袖善舞 只记今朝笑
+30] 香港与传奇 风生水起 惊鸿照影 似是故人来
+31] 黑色玄武岩 元素周期表 美索不达米亚平原
+32] 立春 陌上花开 山坡羊 吴越山青 尘埃也干净
+33] 清明 寒食时节 杨柳岸 花样年华 梨花冷浸溶溶月
+34] 谷雨 苏堤春晓 忆江南 春风十里 五道口 海棠依旧
+35] 端午 雷声隆隆 佩容又见风华 江南甄敏 浮城往事细说
+36] 立夏 小楼一夜 最美年少时的梦 黄昏更著风和雨
+37] 芒种 一川烟草 满城风絮 陆林芳芳 凌波不过横塘
+38] 夏至 明月清风 稻花香里说丰年 听取蛙声一片
+39] 立秋 诗路新雨 小桥流水人家 古道西风瘦马
+40] 白露 绿草苍苍 七八个星天外 潇湘夜雨婉青
+41] 秋分 庭院深深 月朦胧鸟朦胧 留得竹荷听雨声
+42] 寒露 秋风秋雨 落红归处 风流总被雨打风吹去
+43] 冬至 暗香疏影 22年的雪在泛黄的记忆里铺陈漫卷
+44] 东部 是一幅扑朔迷离的清明上河图
  
-相遇 三生三世 十里桃花
-西岐 汐辰恋 花千骨 江小鱼 花无缺
-东华 情深深 雨蒙蒙 山无棱 天地合
-武林外传 护花铃 楚留香
-雪山飞狐 铁心兰 霍青桐
-子小维世 陈圆圆 柳如是
-呼啸山庄 夏洛蒂 艾米莉
-风舞九天 玉娇龙 春雪瓶
-上海滩 龙虎门 戏说乾隆 伪装者 潜伏 魔域桃源 极花
-苏州河 人间四月天 孔雀蓝 琅琊榜 忘忧草 风声 飘摇
-幽灵山庄 天外来客 哪吒 天眼 飞碟 风火连天 白鹿原
-告密者 暗算 东风雨 春江花月夜 游园惊梦 林冲夜奔
-空心菜 解密 连城诀 钱塘望海潮 大江东去 人淡如菊
-北京 华星 失眠的夜 滴答 听说爱情曾来过 故里允文
-南方周末 今晚报 读者 新浪 星星诗刊 收获 人民文学
-漫长的夏夜 忽至深林深处 黑暗之花 穿透烟雾的记忆
-沙漠 仿佛古红色的幡 辽远成无边无际的海
-芙蓉 连同街道荒芜的山脉 仿佛遥远的梦境
-斯卡布罗集市 卡萨布兰卡 霍格沃茨魔法学校 镜花缘
-尼罗河 出埃及记 金字塔 地中海 锡安 答案在风中飘
-磨坊 拾穗者 撑洋伞的女人 印象日出 通天塔 创世纪
-故都的秋 新街口 卷珠帘筛进的淡斜阳 小轩窗 正梳妆
-新龙门客栈 屋檐下的风铃 无弦琴 雾里探花 滚滚红尘
-西风烈 雪莱灵山 胡笳十八拍 微信 数独 白板 九宫格
-西西里的美丽传说 即兴街 长恨歌 乱世佳人 伤怀之美
-南山南 阆苑仙葩 越秀清远 北海北 泰坦尼克 我心永恒
-静静的顿河 战争与和平 扶桑记事 生命中不能承受之轻
-苏乞 在梁山监狱修炼爱情 笔耕不辍 武松 你记得也好
-雅法 耶路撒冷 胡狼嗥叫的地方 从头计算法 爱与黑暗
-汕头大学 卢恩周易 圆周率 地动仪 素描本 维度 叠拓
-库本美格 一颗开花的树 罗曼罗兰 青蒿素 内涵与外延
-海的女儿 意识流 漂流瓶 西游记 白龙马 降魔伏妖篇
-神雕侠侣 卧虎藏龙 萍踪侠影 七巧板 弹指神通
-天龙八部 笑傲江湖 武穆遗书 五子棋 围魏救赵
-异度空间 变形金刚 东方快车 声纳网 品绘格局
-黑客帝国 统计分析 语言解析 启示录 模式识别
-分子轨道 量子引力 七色彩虹 感知器 空间缩放
-霓裳羽衣 泛舟西里 青冥宝剑 九连环 证悟空性
-十面埋伏 双城奇兵 虎口脱险 一线天 天马行空
-大光明境 天龙喷火 红光漫天 风火轮 漫天光华
-西部狂野 风吹麦浪 大河之舞 梦工厂 一份守望
-智慧树 龙卷风 魔方杠杆莱因 三叶结 田忌赛马
-分子模拟 海森矩阵 电子云 化学键 密度泛函
-数理逻辑 分析哲学 原子论 纵贯线 语义分析
-人工智能 机器学习 方法论 区块链 排列组合
-解析几何 矩阵 概率分布 影评 分类预测心理
-离子液体 生物质 纤维素 微积分 固定载体膜
-白发魔女传 七剑下天山 红花紫金圈 七尺混天绫
-倚天屠龙记 白马啸西风 紫霞风火轮 轩辕乾坤弓
-书剑恩仇录 射雕英雄传 紫焰火尖枪 九龙金钟罩
-太平天国 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
-士兵突击 相对论 宇宙学 时间简史 从大爆炸到奇点
-风云 大地 海阔天空 张李 文曲 又见飞刀 云栖汕头
-圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
-一九八四 半生缘 末世情 看朱成碧 追忆似水年华
-三叉口 桔子红了 石楠花 简爱 我是不是该安静地走开
-木樨地 金色的大道 春晚 为你读诗 今宵多珍重
-树荫下的默想 沉默如谜的沧浪之水 步履不停
-夜航西飞 波光艳影里的秦淮河 隔江尤唱后庭花
-周渔的火车 千里之外 远情 菊花台 霸王别姬
-魂断蓝桥 病中的姐姐 活着 原来生活可以更美的
-午后红茶 水清木华 曾经最美 罗马之春 情人 爱的代价
-北非谍影 战地钟声 煤气灯下 欲望号街车 王国的钥匙
-再回首 厦门 凝望深渊 鲁冰花 风暴眼 永远有多远
-蜀山传 峨嵋 青城 窗外小白 人散去 一弯新月天如水
-灰先生潜藏在树的影子里 废墟上开出了时间花
-爱那么重 伤痕 越过山丘 光阴的故事 往事并不如烟
-吻别 情网 花开花落 来生缘 梦里共醉 甜蜜蜜
-蝴蝶飞不过沧海 有谁忍心责怪 妈妈再爱你一次
-夜未央 圣母颂 如果爱 雅卫路 我去听你的演唱会
-江湖行 姑苏城外 一曲新词 霜叶红于二月花
-流星雨 武曌则天 智巧美雅 爱胭脂更爱乾坤
-东部 是一部跌宕起伏的贞观长歌
+01] 相遇 三生三世 十里桃花
+02] 西岐 汐辰恋 花千骨 江小鱼 花无缺
+03] 东华 情深深 雨蒙蒙 山无棱 天地合
+04] 武林外传 护花铃 楚留香
+05] 雪山飞狐 铁心兰 霍青桐
+06] 子小维世 陈圆圆 柳如是
+07] 呼啸山庄 夏洛蒂 艾米莉
+08] 风舞九天 玉娇龙 春雪瓶
+09] 上海滩 龙虎门 戏说乾隆 伪装者 潜伏 魔域桃源 极花
+10] 苏州河 人间四月天 孔雀蓝 琅琊榜 忘忧草 风声 飘摇
+11] 幽灵山庄 天外来客 哪吒 天眼 飞碟 风火连天 白鹿原
+12] 告密者 暗算 东风雨 春江花月夜 游园惊梦 林冲夜奔
+13] 空心菜 解密 连城诀 钱塘望海潮 大江东去 人淡如菊
+14] 北京 华星 失眠的夜 滴答 听说爱情曾来过 故里允文
+15] 十月 南方周末 人民广场 音乐会 读者 新浪 星星诗刊
+16] 收获 人民文学 今晚报 新京报 中国青年报 利群 黄页
+17] 漫长的夏夜 忽至深林深处 黑暗之花 穿透烟雾的记忆
+18] 古墓丽影 沙漠 仿佛古红色的幡 辽远成无边无际的海
+19] 盗墓笔记 芙蓉 连同街道荒芜的山脉 仿佛遥远的梦境
+20] 斯卡布罗集市 卡萨布兰卡 霍格沃茨魔法学校 镜花缘
+21] 尼罗河 出埃及记 金字塔 地中海 维京 锡安 答案在风中飘
+22] 网易 磨坊 拾穗者 撑洋伞的女人 印象日出 通天塔 创世纪
+23] 故都的秋 新街口 卷珠帘筛进的淡斜阳 小轩窗 正梳妆
+24] 新龙门客栈 屋檐下的风铃 无弦琴 雾里探花 滚滚红尘
+25] 西风烈 雪莱灵山 胡笳十八拍 微信 数独 白板 九宫格
+26] 西西里的美丽传说 即兴街 长恨歌 乱世佳人 伤怀之美
+27] 南山南 阆苑仙葩 越秀清远 北海北 泰坦尼克 我心永恒
+28] 静静的顿河 战争与和平 扶桑记事 生命中不能承受之轻
+29] 苏宁 在梁山监狱修炼爱情 笔耕不辍 武松 你记得也好
+30] 雅法 神树 耶路撒冷 胡狼嗥叫的地方 爱与黑暗 从头计算
+31] 神曲 海的女儿 意识流 美人鱼 漂流瓶 白龙马 西游降魔篇
+32] 汕头大学 卢恩周易 圆周率 地动仪 素描本 百度叠拓
+33] 库本美格 一颗开花的树 罗曼罗兰 青蒿素 内涵与外延
+34] 智慧树 龙卷风 魔方杠杆莱因 三叶结 田忌赛马
+35] 神雕侠侣 卧虎藏龙 萍踪侠影 七巧板 弹指神通
+36] 天龙八部 笑傲江湖 武穆遗书 五子棋 围魏救赵
+37] 异度空间 变形金刚 东方快车 声纳网 品绘格局
+38] 黑客帝国 统计分析 语言解析 启示录 模式识别
+39] 分子轨道 量子引力 七色彩虹 传感器 空间缩放
+40] 霓裳羽衣 泛舟西里 青冥宝剑 九连环 证悟空性
+41] 十面埋伏 双城奇兵 虎口脱险 一线天 天马行空
+42] 大光明境 天龙喷火 红光漫天 风火轮 漫天光华
+43] 西部狂野 风吹麦浪 大河之舞 梦工厂 一份守望
+44] 分子模拟 海森矩阵 电子云 化学键 全球定位 密度泛函
+45] 人工智能 机器学习 方法论 区块链 精准医学 排列组合
+46] 数理逻辑 分析哲学 原子论 纵贯线 固定载体 语义分析
+47] 机械原理 量子纠缠 过渡态 暗物质 黑洞悖论 霍金辐射
+48] 精密仪器 量子通信 云算力 光催化 金属框架 碳纳米管
+49] 离子液体 绿色化学 生物质 纤维素 氢键 足球 石墨 碳膜分离
+50] 解析几何 空间维度 概率论 微积分 矩阵 心理 影评 分类预测
+51] 白发魔女传 七剑下天山 红花紫金圈 七尺混天绫
+52] 倚天屠龙记 白马啸西风 紫霞风火轮 轩辕乾坤弓
+53] 书剑恩仇录 射雕英雄传 紫焰火尖枪 九龙金钟罩
+54] 太平天国 蜘蛛侠 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
+55] 士兵突击 相对论 宇宙学 时间简史 钻石 从导数大爆炸到奇点
+56] 红外遥感 化烟图 镜像烟 永不磨灭的记忆 图像穿越森林
+57] 空中监狱 分子动力学 魔术脉动 电闪雷鸣 龙游通感天下
+58] 风云 大地 海阔天空 张李 文曲 又见飞刀 云栖汕头
+59] 圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
+60] 一九八四 半生缘 末世情 看朱成碧 追忆似水年华
+61] 三叉口 桔子红了 石楠花 简爱 我是不是该安静地走开
+62] 木樨地 金色的大道 春晚 为你读诗 今宵多珍重
+63] 树荫下的默想 沉默如谜的沧浪之水 步履不停
+64] 夜航西飞 波光艳影里的秦淮河 隔江尤唱后庭花
+65] 暮光之城 周渔的火车 菊花台 阿凡达 千里之外 远情 霸王别姬
+66] 魂断蓝桥 病中的姐姐 活着 原来生活可以更美的
+67] 罗马之春 午后红茶 水清木华 曾经最美 情人 爱的代价
+68] 北非谍影 战地钟声 煤气灯下 欲望号街车 王国的钥匙
+69] 再回首 厦门 凝望深渊 鲁冰花 风暴眼 永远有多远
+70] 侏罗纪 蜀山传 峨嵋青城 窗外小白 人散去 一弯新月天如水
+71] 古茶树思念荠菜 阶前繁花坐看牛郎织女星 天堂里有无车来车往
+72] 蓝色生死恋 灰先生潜藏在树的影子里 废墟上开出了时间花
+73] 爱那么重 伤痕 越过山丘 东方之珠 光阴的故事 往事并不如烟
+74] 吻别 情网 花开花落 昼颜 来生缘 梦里共醉 甜蜜蜜
+75] 蝴蝶飞不过沧海 有谁忍心责怪 迷宫 心房震颤 妈妈再爱你一次
+76] 夜未央 圣母颂 星星知我心 如果爱 雅卫路 我去听你的演唱会
+77] 江湖行 姑苏城外 一曲新词 霜叶红于二月花
+78] 流星雨 武曌则天 智巧美雅 爱胭脂更爱乾坤
+79] 月光爱人 一生爱你千百回 如果时间剩一秒 我愿意是急流
+80] 东部 是一部跌宕起伏的贞观长歌
  
-青玉案 一曲金缕成绝响 半生寂寞抚琴弦
-凤栖梧 初闻不知曲中意 再闻已是曲中人
-蝶恋花 曾经沧海难为水 除却巫山不是云
-碧云深 人生如雾亦如梦 缘生缘灭还自在
-少年不识愁滋味 浣溪沙 为赋新词 雁字回时 月满西楼
-中年听雨客舟中 寒烟翠 江阔云低 天接海浪 星参北斗
-妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
-苏武牧云 珠穆拉玛 香山射鼓 茉莉花白
-汉宫秋月 寒鸦戏水 梅花三弄 禅院钟声
-古刹晚钟 渔舟唱晚 武又明空 二泉映月
-念去去 云涵艾雅 苏彤 千里烟波 暮霭沉沉楚天阔
-冬季 寂静岭 鸟巢 心情 鸿雁从南方来 水立方筑草为城
-知春路 那些未曾言说的事 在岁月深处独自寂寞
-渺万里层云 千山暮雪 问世间情为何物 一往而深
-圆明园内 鹧鸪声里 断井颓垣 原来姹紫嫣红开遍
-夕阳无限好 总是梦开始的地方 沙漠 前世的乡愁
-文化苦旅 阳关雪 道士塔 莫高窟 春城 雅舍 美庐
-穹顶之上 十五的月亮在教科书里读历史的沉痛
-东方明珠 血染的风采在南海春天的故事里画圈
-秋风忽起 礼物 领悟 火烧红莲寺 呐喊 鸦群飞过麦田
-太平山下 乱世风云 逐浪随波非伍所愿
-烟花绚烂 转瞬即逝 只因她比烟花寂寞
-芦苇 野茫茫的一片 顺着风 像心头难以消散的烟愁
-空虚而寒冷的乡村 三重门 你想一叶扁舟随波逐流
-誓鸟 爱的奉献 听雨的夜晚 你哭了一夜 酒干倘卖无
-故宫 我是一朵柳絮 人生若只如初见 等闲变却故人心
-长城 风筝的梦想 悄悄是离别的笙箫 月光照在左手上
-霍营 存在与虚无 钢筋水泥在电子空气中飘来飘去
-龙华 倔强与美丽 漂亮的手表活在语言的魅力里
-苏枕书 沈树枝 翰林院 武林事 京都景物略
-朱约翰 非虚构 关于音乐的记忆碎片 老式电车在旋转
-三十里铺 苍天在上 曾经的你 恋恋风尘
-岁月悠悠 一无所有 那些花儿 再见青春
-昨夜星辰 映照黄花 翡翠白菜 万山千水走过
-小叶清风 易县三思 夜明珠 梦里花落知多少
-桑梓田外 美国工厂 高速公路像剑一样刺向远方
-石头记事 父亲推着小车 与狗消失于衰草斜阳
-红楼梦中 香山层林尽染 南朝烟雨 伏笔千里
-东山顶上 星星点灯 在人间 古月依旧照今尘
-山河故事 天空高远 平凡的世界 多少辛酸话因果
-太虚幻境 因风吹过蔷薇 江南一叶绝色倾城
-境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
-星光灿烂 春风沉醉的夜晚 明朝那些事 千江有水千江月
-东部 是一首辽远苍茫的诗
+01] 青玉案 一曲金缕成绝响 半生寂寞抚琴弦
+02] 凤栖梧 初闻不知曲中意 再闻已是曲中人
+03] 蝶恋花 曾经沧海难为水 除却巫山不是云
+04] 碧云深 人生如雾亦如梦 缘生缘灭还自在
+05] 少年不识愁滋味 浣溪沙 为赋新词 雁字回时 月满西楼
+06] 中年听雨客舟中 寒烟翠 江阔云低 天接海浪 星参北斗
+07] 妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
+08] 苏武牧云 珠穆拉玛 香山射鼓 茉莉花白
+09] 汉宫秋月 寒鸦戏水 梅花三弄 禅院钟声
+10] 古刹晚钟 渔舟唱晚 二泉映月 武又明空
+11] 念去去 千里烟波 云涵艾雅 苏彤 乌篷船 暮霭沉沉楚天阔
+12] 寂静岭 冬季 鸟巢 心情 鸿雁从南方来 水立方 筑草为城
+13] 知春路 那些未曾言说的事 在岁月深处独自寂寞
+14] 渺万里层云 千山暮雪 问世间情为何起 一往而深
+15] 圆明园内 鹧鸪声里 断井颓垣 原来姹紫嫣红开遍
+16] 夕阳无限好 总是梦开始的地方 沙漠 前世的乡愁
+17] 文化苦旅 阳关雪 道士塔 莫高窟 春城 雅舍 美庐
+18] 穹顶之上 十五的月亮在教科书里读历史的沉痛
+19] 东方明珠 血染的风采在南海春天的故事里画圈
+20] 秋风忽起 礼物 领悟 火烧红莲寺 呐喊 鸦群飞过麦田
+21] 特洛伊 太平山下 乱世风云 逐浪随波非伍所愿
+22] 生死劫 烟花绚烂 转瞬即逝 只因她比烟花寂寞
+23] 荒野生存 空虚而寒冷的乡村 三重门 你想一叶扁舟随波逐流
+24] 芦苇 野茫茫的一片 顺着风 像心头难以消散的烟愁
+25] 誓鸟 爱的奉献 听雨的夜晚 你哭了一夜 酒干倘卖无
+26] 故宫 我是一朵柳絮 人生若只如初见 等闲变却故人心
+27] 长城 风筝的梦想 悄悄是离别的笙箫 月光照在左手上
+28] 霍营 盗梦空间 存在与虚无 钢筋水泥在电子空气中飘来飘去
+29] 龙华 密室逃生 倔强与美丽 漂亮的手表活在语言的魅力里
+30] 苏枕书 沈树枝 翰林院 武林事 京都景物略
+31] 朱约翰 非虚构 关于音乐的记忆碎片 老式电车在自由旋转
+32] 三十里铺 苍天在上 曾经的你 恋恋风尘
+33] 岁月悠悠 一无所有 那些花儿 再见青春
+34] 昨夜星辰 映照黄花 翡翠白菜 万山千水走过
+35] 小叶清风 易县三思 夜明珠 梦里花落知多少
+36] 桑梓田外 美国工厂 高速公路像剑一样刺向远方
+37] 石头记事 父亲推着小车 与狗消失于衰草斜阳
+38] 红楼梦中 香山层林尽染 南朝烟雨 伏笔千里
+39] 东山顶上 星星点灯 郁金香 在人间 古月依旧照今尘
+40] 山河故事 天空高远 平凡的世界 百年名校 多少辛酸话因果
+41] 太虚幻境 蒲公英 雏菊 因风吹过蔷薇 江南一叶绝色倾城
+42] 境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
+43] 星光灿烂 春风沉醉的夜晚 明朝那些事 千江有水千江月
+44] 东部 是一首辽远苍茫的诗
