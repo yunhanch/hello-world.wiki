@@ -60,7 +60,7 @@ Wild trail, rain, blurred with tapering off footprints,
 一些细细碎碎的浅绿，湿润了遥远的荒芜
 Some small pieces of light green moisted with distant barren,
 
-晩风中伫立着的破旧的楼房，只比昨日更瘦
+晩风中伫立的破旧的楼房，只比昨日更瘦
 The old buildings standing in the evening breeze, only poorer than yesterday.
 
 Autumn wind blows through central part of norway [8rows]
@@ -105,7 +105,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 04] 乌衣巷口 斜月清照 窗映西岭 落日故人情
 
-05] 植物园 哭砂 牡丹盛开在潮湿的空气里 国色芳华欲滴
+05] 植物园 牡丹盛开在潮湿的空气里 国色芳华欲滴
 
 06] 水云间 二月的水仙独自散发着 淡淡雅雅的芬芳
 
@@ -278,7 +278,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 46] 数理逻辑 分析哲学 原子论 纵贯线 固定载体 语义分析
 
-47] 机械原理 量子纠缠 过渡态 暗物质 黑洞悖论 霍金射线
+47] 机械原理 量子纠缠 过渡态 暗物质 黑洞悖论 霍金辐射
 
 48] 精密仪器 量子通信 云算力 光催化 金属框架 碳纳米管
 
