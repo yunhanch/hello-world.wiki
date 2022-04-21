@@ -197,7 +197,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 02] PYTHON cn ru no[telenor:dict] [flexible, smart, machine learning, gwas] [大数据文摘]
 
-03] JAVA topology, graph, molecular modeling[cdk, chemaxon] VB[人脸识别 语义分析]
+03] JAVA topology, graph, molecular modeling[cdk, chemaxon]
 
 04] SHELL qc, pipeline, gwas, chemistry, genetics
 
@@ -229,7 +229,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 18] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
 
-19] CLOUD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw]
+19] CLOUD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw] Medal [美的沉思 fr->tw]
 
 20] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 
