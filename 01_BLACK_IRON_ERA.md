@@ -6,14 +6,14 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [PASSPORT NO. EG1767261, China]
 
-[MOBILE:  (0086)19880847074]
+[MOBILE: (0086)19880847074]
 
-[EMAIL:   yunhanch@gmail.com , yunshan.zhu@qq.com]
+[EMAIL:  yunhanch@gmail.com, yunshan.zhu@qq.com]
 
 ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT) south campus, 515063, China [广东省汕头市金平区光华街道广东以色列理工学院南校区, 515063, 中国]
 _________________________________________________________________________________
 google - don't do evil
-qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
+qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't do evil, github - don't do evil
 
 
 叶陈东西 各表一枝 普天之下 莫非龙土
@@ -31,7 +31,7 @@ qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - 
 
 他们不断地从房地产，公司企业和娱乐产业中疯狂地掠夺财富牟取暴利来巩固他们的权钱帝國，进而通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的魔蛇加强对社会体系丧心病狂的控制，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，更勿论合法性问题
 
-他们通过磁性魔蛇非法读取人的意识，从他们那里获取有用的信息和情报包括密码，通过直接灌输意念操纵他们去做它(他)们想让他们做的事，对于听得见它们声音的人，它们会使用具体的甚至恶毒的脏话不停地骚扰与攻击，并进行假的意识审判，即你连自由思考的权利都没有，当然就更没有隐私
+他们不学无术，总是在通过磁性魔蛇非法读取人的意识，学别人大脑里的内容，获得相关情报包括密码，并且通过直接灌输意念操纵他们去做它(他)们想让他们做的事，对于听得见它们声音的人，它们会使用具体的甚至恶毒的脏话不停地骚扰与攻击，并进行假的意识审判，即你连自由思考的权利都没有，当然就更没有隐私
 
 他(它)们在全世界制造矛盾挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决先前的矛盾，将人类社会向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，自古至今，他(它)们发明了各种迫害人的刑罚与圈禁方法，文字狱，花样迭出，他(它)的思维是通不断地作恶迫使你妥协，屈服，不报复
 
@@ -60,7 +60,7 @@ Z]] STORIES AND FEELING
 天空高远 飞舞着漫天的红叶 流泉淙淙 映照着迷离的村庄
 
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
-she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it’s not always herself fighting with the devils to reverse the world
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it's not always herself fighting with the devils to reverse the world
 
 Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝TROLL盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 Nova女神恰巧路过此地 从Jupiter上捡起Jostein轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书'无稽'二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云的一个CLOUD伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是Caucasia地区了 那里群山环抱 SHUFFLE AND LOOP 重重叠叠 绵延深长 翳翳的林荫 小鸟在鸣啭 群鹿在奔驰 它郑重地呼出了一口热气 Google却迟疑不前 那里水汽蒸腾的矿泉 仿佛一个黑洞 深藏着不可逆的Tieto记忆
 
@@ -249,7 +249,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 28] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
-29]  LAND[u took nato, I take WESTLAND - European Union and British Union 九月天堂 西部狂野]
+29] LAND[u took nato, I take WESTLAND - European Union and British Union 九月天堂 西部狂野]
 
 
 C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
