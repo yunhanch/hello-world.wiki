@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (837Lines 24pages 5000words 28770letters)
+2022.04.11 (837Lines 24pages 5010words 28850letters)
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
@@ -27,7 +27,7 @@ qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't 
 
 今方知，地球原来是个野蛮的狩猎场，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face from cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 
-他们是一群躲藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow face, made in snake)，他们利用二维元始蛇魔(SNAKE DEVIL, black and white)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, magnetic, black and white)和一批黑帮打手祸害了整个地球，通过窃听人的意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济与人身安全威胁引起社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
+他们是一群躲藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow skin, made in snake)，他们利用二维元始蛇魔(SNAKE DEVIL, blue glue body without skin and hair)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, black or white hair, black skin, magnetic protein, blue glue inner core)和一批黑帮打手祸害了整个地球，通过窃听人的意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济与人身安全威胁引起社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
 
 他们不断地从房地产，公司企业和娱乐产业中疯狂地掠夺财富牟取暴利来巩固他们的权钱帝國，进而通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的魔蛇加强对社会体系丧心病狂的控制，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，更勿论合法性问题
 
