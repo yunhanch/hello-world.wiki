@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (837Lines 24pages 5000words 28740letters)
+2022.04.11 (837Lines 24pages 5000words 28770letters)
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
@@ -203,7 +203,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 05] DATABASE [mysql, informix(IBM), sql-server(microsoft), oracle(SQL-PLSQL)]
 
-06] LOGIC[逻辑思维 quiz] LOCK[tieto(L) einar(111)]
+06] LOGIC[逻辑思维 quiz] LOCK[tieto norway as('L'), einar øfstis veg('111')]
 
 07] CHEMISTRY physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
 
