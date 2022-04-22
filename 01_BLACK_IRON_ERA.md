@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (837Lines 24pages 5010words 28850letters)
+2022.04.11 (833Lines 24pages 5020words 28930letters)
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
@@ -25,21 +25,19 @@ qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't 
 
 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美國的壮大史是世界的黑暗史 也是中国与世界人民的血泪史
 
-今方知，地球原来是个野蛮的狩猎场，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face from cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
+今方知，地球原来是个野蛮的狩猎场，我和许多人活在蛇的算计里，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face from cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 
-他们是一群躲藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow skin, made in snake)，他们利用二维元始蛇魔(SNAKE DEVIL, blue glue body without skin and hair)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, black or white hair, black skin, magnetic protein, blue glue inner core)和一批黑帮打手祸害了整个地球，通过窃听人的意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济与人身安全威胁引起社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
+他们是一群躲藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow skin, made in snake)，他们利用二维元始蛇魔(SNAKE DEVIL, blue glue body without skin and hair)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, black or white skin and hair, black magnetic protein, blue glue inner core)和一批黑帮打手祸害了整个地球，通过窃听人的意识和思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济与人身安全威胁引起社会恐慌，通过战争与瘟疫致使世界动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水污染
 
 他们不断地从房地产，公司企业和娱乐产业中疯狂地掠夺财富牟取暴利来巩固他们的权钱帝國，进而通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的魔蛇加强对社会体系丧心病狂的控制，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产乃至夺走你的生命当成一种理所当然的事，更勿论合法性问题
 
-他们不学无术，总是在通过磁性魔蛇非法读取人的意识，学别人大脑里的内容，获得相关情报包括密码，并且通过直接灌输意念操纵他们去做它(他)们想让他们做的事，对于听得见它们声音的人，它们会使用具体的甚至恶毒的脏话不停地骚扰与攻击，并进行假的意识审判，即你连自由思考的权利都没有，当然就更没有隐私
-
-他(它)们在全世界制造矛盾挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决先前的矛盾，将人类社会向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，自古至今，他(它)们发明了各种迫害人的刑罚与圈禁方法，文字狱，花样迭出，他(它)的思维是通不断地作恶迫使你妥协，屈服，不报复
+他们喜好食色，专营邪术，混迹官场，不学无术，通过磁性魔蛇非法读取人的意识，学别人大脑里的内容，获得相关情报包括密码，并且通过直接灌输意念操纵他们，对于听得见它们声音的人，它们会使用虚假和恶毒的言语甚至脏话不停地骚扰和攻击，强迫他们去做去做它(他)们想让他们做的事，有时会进行假的意识审判，挑你语言表述的错误，即你连自由思考的权利都没有，他(它)们知道你的意识，也就知道你的一切，即你没有隐私可言，很难相信现代社会居然存在这样一群刁手和魔蛇，他(它)们在全世界制造矛盾挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决先前的矛盾，将人类社会向循规蹈矩和共同恶俗的方向大肆演变，犯下了令人发指的滔天罪行，自古至今，他(它)们发明了各种迫害人的刑罚与圈禁方法，文字狱，花样迭出，他(它)的思维是通不断地作恶迫使你妥协，屈服，不报复
 
 他(它)们是一群无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是"好"的人身上，希望用他被塑造起来的形象去支配另一个人的命运，通过窃取她的意识从中获得感官的刺激体验，然而他从未答应过做他(它)们的代言人，因为他从未声称过他是代他(它)们出现的，因此他(它)们的伎俩是一种钓鱼式的骗局，他(它)们安排并监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并期望能一步步地简化程序，他们从未真正出现，但他们一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞得满满的是低级的膨化的色欲，哪怕是他们偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音，图片或符号传到他们想骚扰的对象那里，他们的本质是蛇，他们和它们都是蛇魔制造出来的，他们与生俱来的自卑感让他们不遗余力地捉弄嘲讽人，他们以为他们笑的是你，其实他们笑的是他们自己内心的黑暗
 
-他(它)们是一群邪恶的魔兽，他们利用人类的身体制造智慧来确保和巩固他(它)们在地球上的统治，通过窃取天才意识的方法实现他们侵略宇宙的野心，同时通过非法手段引进人类基因来改良他们自身肮脏的血统以逃避罪责，为此，他们篡改了文字的含义和解读方式，将大规模机械化用于战争和个人威胁以实现他们邪恶的宝贝计划和天才计划，纵观全球，整个人类的历史就是一部黑暗的魔鬼狩猎，人魔混战，天才蒙难与众神死亡的历史，并以人与人斗争的形式呈现，因为它(他)们擅长意识控制，制造幻象与假象，搬弄是非，而人的易感，易怒，免疫力差，追名逐利，争强好胜，缺乏自省的弱点也容易被它们蛊惑和利用
+他(它)们是一群邪恶的魔兽，他们利用人类的身体制造智慧来确保和巩固他(它)们在地球上的统治，通过窃取天才意识的方法实现他们侵略宇宙的野心，同时通过非法手段引进人类基因来改良他们自身肮脏的血统以逃避罪责，为此，他们篡改了文字的含义和解读方式，将大规模机械化用于战争和个人威胁以实现他们邪恶的宝贝计划和天才计划，纵观全球，屹今为止，整个人类的历史是一部黑暗的人魔大战，魔鬼狩猎，天才蒙难，众神死亡，魔鬼追捕防报复的历史，并以人与人，人与蛇的斗争的形式呈现，它(他)们擅长意识捕捉，心理探测，食色引诱，身体恐吓，以及衣食住行购物和就业限制人的生活，并且搬弄是非，制造幻象与假象，而人的脆弱心理以及易感，易怒，免疫力差，追名逐利，争强好胜，缺乏审视的弱点也容易被他(它)们蛊惑，攻击和利用
 
-SNAKE的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的家园一举推翻，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，它(他)们是文明社会的死敌，现行人类的法制体系对于它(他)们并不适用，以暴制暴是为上策，且除恶务尽
+蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的家园一举推翻，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，它(他)们是文明社会的死敌，现行人类的法制体系对于它(他)们并不适用，以暴制暴是为上策，且除恶务尽
 
 世界群像 当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，以色列高校男女教授比例有失平衡，中国几千年来推崇的孔子儒学提倡的对于女人的"三从四德"(在家从父 出嫁从夫 夫死从子)更是不敬重圣母的明证，他们的苦有一部分原因是他们古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门的回归却不那么急切可以用作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子耶稣的灵魂飞升，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教作法破坏风水，各式的水利大坝发电站，纪念碑石刻，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还称它为母亲河，这是一种典型的绥靖心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，然而，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
 
@@ -193,63 +191,61 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 B]] SCIENCE TOOLS PATTERNS
 
-01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB [no se membrane modeling, orthogonal collocation(mollocator), regression]
+01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB [no se membrane modeling, mollocator(orthogonal collocation), regression]
 
 02] PYTHON cn ru no[telenor:dict] [flexible, smart, machine learning, gwas] [大数据文摘]
 
-03] JAVA topology, graph, molecular modeling[cdk, chemaxon]
+03] JAVA chemportal molegear[topology, graph] molecular modeling[cdk, chemaxon]
 
-04] SHELL qc, pipeline, gwas, chemistry, genetics
+04] DATABASE [chemportal sinosoft mysql informix(IBM) oracle(SQL-PLSQL)]
 
-05] DATABASE [mysql, informix(IBM), sql-server(microsoft), oracle(SQL-PLSQL)]
+05] LOGIC[逻辑思维 quiz] LOCK[tieto norway as('L'), einar øfstis veg('111')]
 
-06] LOGIC[逻辑思维 quiz] LOCK[tieto norway as('L'), einar øfstis veg('111')]
+06] CHEMISTRY physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
 
-07] CHEMISTRY physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
+07] BIOLOGY [au cn uk nl no ua ru genetics, gene] [cn uk no mental disorders, emotion(mood), cognition(mind, memory, reaction education)] 
 
-08] BIOLOGY [au cn uk nl no ua ru genetics, gene] [cn uk no mental disorders, mood, mind, cognition(memory, reaction education)] 
+08] 圖谟学 DEVIL SNAKE HOOK PSYCHIATRY [cn uk fr no] PSYCHOLOGY [cn au ua ru]
 
-09] 圖谟学 DEVIL SNAKE HOOK PSYCHIATRY [cn uk fr no] PSYCHOLOGY [cn au ua ru]
+09] ENERGY biomass[cellulose, lignin], hydrogen, carbon membrane
 
-10] ENERGY biomass[cellulose, lignin], hydrogen, carbon membrane
+10] MOLEGEAR cn no uk(cdk) hu(chemaxon) [chemistry, topology, molecular modeling]
 
-11] MOLEGEAR cn no uk(cdk) hu(chemaxon) [chemistry, topology, molecular modeling]
+11] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
-12] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
+12] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
 
-13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
+13] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-14] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
+14] VIOLIN [il cn no] WEIXIN [麦田音乐网 遣词造句 为你读诗]
 
-15] VIOLIN [il cn no] WEIXIN [麦田音乐网 遣词造句 为你读诗]
+15] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
 
-16] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
+16] SHELL pipeline[qc] gwas[yunhoop] chemistry[molegear modoop(cosmo)] [壳牌石油]
 
-17] SHELL [chemportal sinosoft molegear yunhoop modoop(cosmo) 壳牌石油]
+17] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
 
-18] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
+18] CLOUD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw] Medal [美的沉思 fr->tw]
 
-19] CLOUD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw] Medal [美的沉思 fr->tw]
+19] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
 
-20] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
+20] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java]
 
-21] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java]
+21] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
 
-22] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
+22] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP] [cn(0086 139 138 137 136 198 8312) no(+47 7 9 4)]
 
-23] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP]
+23] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
 
-24] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
+24] KINDLE 古龙文集 无声告白 gr[沉默的病人 遣词造句] jp[消失的13级台阶] 机器人大师 解忧杂货店 字母表谜案 
 
-25] KINDLE 古龙文集 无声告白 gr[沉默的病人 遣词造句] jp[消失的13级台阶] 机器人大师 解忧杂货店 字母表谜案 
+25] APPLE cn[u took pop, I take apple] mac 两棵苹果树
 
-26] APPLE cn[u took pop, I take apple] mac 两棵苹果树
+26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android]
 
-27] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android]
+27] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
-28] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
-
-29] LAND[u took nato, I take WESTLAND - European Union and British Union 九月天堂 西部狂野]
+28] LAND[u took nato, I take WESTLAND - European Union and British Union 九月天堂 西部狂野]
 
 
 C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
