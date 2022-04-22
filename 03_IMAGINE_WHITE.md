@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (432Lines 18pages 5450words 32780letters)
+2022.03.21 (434Lines 18pages 5450words 32780letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -239,8 +239,10 @@ They allowed corrupt officials and illegal businessmen to migrate to usa to roll
 They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan, economic threats and personal safety were applied to some important people, they hired a batches of media people and scholars to prettify their face, they hired a bathes of web worms to make fake news and abuse people they hate on internet
 
 
-辽宁陨石 唐山地震 汶川地震 六四事件 十字军东征 (arn, 1096－1291)
+辽宁陨石 唐山地震 汶川地震  十字军东征 (arn, 1096－1291)
 纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
+
+1989.06.03-1989.06.04 六四事件(海子1989.03.26)
 1995.08.30-09.20 北约轰炸波黑 (F-16C Markale)
 1999.05.07 美國轰炸驻扎南斯拉夫大使馆
 2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
