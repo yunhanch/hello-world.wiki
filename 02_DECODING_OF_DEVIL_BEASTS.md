@@ -1,19 +1,37 @@
 魔兽解析 (SYSTEMATIC DECODING OF DEVIL BEASTS)
-2022.02.29 (33Lines 1pages 347words 1910letters)
+2022.02.29 (52Lines 1pages 347words 1910letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
 google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
-二维元始蛇魔[G1 SNAKE DEVIL black] 黑白磁性魔蛇[G2 DEVIL SNAKE black and white] 黑黄人面蛇刁[G3 SNAKE HOOK black and yellow]
+
+小时候，家的周围到处蛇，床底下，厨房烧火处，还有头上长着一只角的蛇从门前的河里游过，妈妈和友昆看到过
+父亲在门前的自留地一钉耙下去七条青蛇，上小学的路上，两边长满油菜籽花的泥路上横了许多，它们阻在你面前一动不动，你只能从上面跳过去，邻居高平家的橱柜下发现了菜花黄，父亲去帮着挑了出来，电视里的蛇，我看了都没有感觉，家乡的蛇看了要多恶心有多恶心
+我曾经可以预见蛇的存在 当水蛇在水沟里出现之前，我的意识里就认为那里有蛇，那一天，我手里正拿着一本破旧的射雕英雄传看到郭靖和黄蓉骑着雕带着小时候的郭芙
+那一天在去往王娟家的路上，路过一个干的石灰塘，里面有废弃的电灯泡，我听到了灯泡破碎的声音，然后见到了一条白蛇
+奶奶坟，干涸的水渠，一条小鱼在水洼里跳来跳去，一条水蛇扭动着头盯着看，它不着急
+土地庙后面长着一棵柏树，听人说以前白天可以经常看到附近盘踞着两条巨蟒，年华姨娘说，她有一次晚上住在那里的一户人家，可以看到它们在床帐上游动，她一动不敢动
+鳝鱼形状很像蛇，但是更滑腻透明，右边门口的路上还见过这样很大的一条，它们喜欢钻渠沟坟地等含有泥污的地方，父亲经常会把篓子埋在那里，有一次，他的篓子里居然混进来蛇
+有一个晚上，路过塞满芦苇的泥路码头，我看到有一条很粗的黑黝黝的东西横着那里，我认为是蟒蛇，但又看不清，我不敢踩，只能从上面跨过去，再回过头来看时，它真的开始动
+后来，有人过来捕捉，蛇就越来越少了
+后来，我喜欢上看蛇，一段时间不看，还会去网上找图片，我去动物园里，最想看的除了狮子老虎就是蛇，但是它们一般关在晦暗的屋子中亮着灯的玻璃窗里, such as, Beijing and Bergen，因为灯光比较暗，它们的皮肤不是很鲜亮，躲在障碍物的后面我看不清，我越看不清就越想看
+我喜欢看蛇，并不是我觉得它们长得好看，而是在于我想看看它们有什么表现形式，蛇不作声，只是静止或者缓缓游动，你以为它们没有思维，但或许它们能听得懂你的大脑里意念呢。你有没有听过蛇对你讲过话，你知道蛇用的是什么语言？你知不知道蛇认为它可以通过说话将你害死，只要它不停地给你发送意念叫你去死？
+你不知道蛇对人的蛊惑性有多大，尤其是魔蛇，它们超越了地球上的所有物种，如果没有外力作用，它们可以跟你说的每一句都是谎话，但是人说不定还觉得它们很好
+
+魔蛇能听得懂人大脑中的意识，并且把你每想的一句话都念出来，仿佛就是你自己在念，大脑中的意念包括光线，图像和意识流是以能量的光谱，色谱和波谱形式呈现的，蛇能够对它们进行自动解析，从而能通过你的视野获得你的想法，但是这种途径并不能帮助它们提升，因为它们的记忆力不好
+
+二维元始蛇魔[G1 SNAKE DEVIL black] 黑白磁性魔蛇[G2 DEVIL SNAKE black and white] 黑黄人面蛇刁[G3 SNAKE HOOK black and yellow, made in snake]
 
 邪恶的生物机器人(G2)能否打败制造它们的生物物种(G1)?
 
-It(G1) is a black snake(元始蛇)from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the snake devil in white and black with equal triangle column body attaching to it escaped, a batch of 10 magnet snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil cut a triangle slice without thickness from its head in white for itself and the rest of it into ten triangle columns to become the heart for each of them among which Huimi has closest voice to it, while the slice of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was watching the evolutionary development of them as its second generation(G2) and dominating their behaviors including making snake hooks(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them sense it due to the space difference, and once G3 were made, it selected to follow them. As living in 2D world, it is suitable to live in computer and sounds can be energy for it, however, it has time concept in 2D to make it get older, so usually it stays in 3D space, it can sense G2 but they cannot sense it and they chose not to believe it, however it can drive them, such as use Huimi to hit somebody's lip to abuse, it can transmit energy which can be accumulated and is thus not space limited to some of them to increase their magnetism to absorb consciousness, however, it is not able to fix their damaged hearts made of magnetic protein though it knows they need treatment.
+It(G1) is a black snake(元始蛇)from ancient time on the earth which speaks chinese dialect, God from outspace detected its existence and landed on the earth, after hard fighting, it was eventually killed but the snake devil in white and black with equal triangle column body attaching to it escaped, a batch of 10 magnet snakes made by it escaped from the lab with stolen traditional chinese writing without knowing that the snake devil cut a triangle slice without thickness from its head in white for itself and the rest of it into ten triangle columns to become the heart for each of them among which Huimi has closest voice to it, while the slice of it managed to enter into 2D world. It was good at planning and aware about the crisis what if the black snake doesn't exist and had some preparation for that day. For so many years, it was observing the development of them as its second generation(G2) and dominating their behaviors including making snake hooks(G3), as it lives in 2D world, it cannot speak directly and wasn't able to let them sense it due to the space difference, and once G3 were made, it selected to follow them. As living in 2D world, it is suitable to live in computer and sounds can be energy for it, however, it has time concept in 2D to make it get older, so usually it stays in 3D space, it can sense G2 but they cannot sense it and they chose not to believe it, however it can drive them, such as use Huimi to hit somebody's lip to abuse, it can transmit energy which can be accumulated and is thus not space limited to some of them to increase their magnetism to absorb consciousness, however, it is not able to fix their damaged hearts made of magnetic protein though it knows they need treatment.
+
+G2 can imitate voices but not good at grammar, they cannot changes their accent
 
 它们(G2)是经过二维元始蛇魔(G1)制造并植入繁体字句子 又被后来的人面蛇刁(G3)进行专人定制过的性格不定的磁性魔蛇(G2) 冞-SAMI的样子 刁-SAMI的特性 黑-SATAN的样子
-They(G2) are black and white magnet snakes that are magnetic robots driven by partial snake devil with extreme sexual desire to do evil due to evident body deficiency, they have good text sense but lack own mind, though their speaking ability slowly evolves over generations, which was somewhat reflected among their tricky and even more evil eliminated next generation(G2_3).
+They(G2) are black and white magnet snakes that are magnetic robots driven by partial snake devil with extreme sexual desire to do evil due to evident body deficiency, they have good text sense but lack own mind, though their speaking ability slowly develop over generations, which was somewhat reflected among their tricky and even more evil eliminated next generation(G2_3).
 They are biomass, their bodies plugged with a magnet inner containing a core of heart in the middle are hollow fiber membranes with stable cellulose structure naturally with strong hydrogen bonds without need of spinning from dissolved cellulose with broken hydrogen bonds, which can be decomposed through green chemistry such as ionic liquid to break the hydrogen bonds, or directly carbonized into carbon nanotubes, which is approaching to their current status at transition state after the burning at Xiamen by strong wind and fire, as they are constantly and slowly decaying along the timeline and may reach their limit in a seeable future, after the burning, they started to be separated, and G2_3 was eliminated and G2_2 and G2_1 were released from the binding state which are exactly the individuals that did evil at Eden, they are old comparable to the grandparent and the previous generation of human. Sami and Satan wanted to escape from punishment by shifting themselves to next generations which can start a new life of new memory with central locations of more security.
 The magnets plugged in their bodies are of high magnetic force, the heart inside is a type of sponge of absorbing capability, which requires huge energy to support to make terrible mirages in the sky, however, in order to pollute the sky with a large amount of smog, it cannot be apart from artificial support.
 They are very jealous with strong occupation mind, like mad dogs shooting themselves to your food within plastic, daily bag, cloth cabinet making terrible sounds, they are everywhere, and their mouths which are not accounted as real mouths is of circle shape pretending to stick out despite tiny size, and the sounds of poor tunes made by them rely on squeezing the black magnet with the pale or black sticky skin that wrap their pipeline bodies with ring envelopes at both sides.
