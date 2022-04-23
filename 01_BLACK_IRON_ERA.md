@@ -836,5 +836,6 @@ Execution List
 I want the ones listed below who did exetreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill tho one(s) who forced you, in this way, it can be tracked back to the top, anyone(s) who cannot make the one(s) above you die must die himself/herself/itself/themselves 
 _________________________________________________________________________________
 People         							Country        Remark
+
 Man who nailed the tree of GTIIT(north)	besides the water	CN		  23.04.2022 MulBERRY_DIARY
 _________________________________________________________________________________
