@@ -137,7 +137,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 20] 爱琴海浪 美的沉思 流年似水经过 阿芙罗蒂从浪花里浮现
 
-21] 在曼珠沙华的梦里 一切都可以重新开始
+21] 临花照影 在曼珠沙华的梦里 一切都可以重新开始
 
 22] 绿杨烟外 风中的拥抱 花雨飞过秋千 春衫薄
 
