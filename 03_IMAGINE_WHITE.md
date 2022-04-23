@@ -239,8 +239,11 @@ They allowed corrupt officials and illegal businessmen to migrate to usa to roll
 They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan, economic threats and personal safety were applied to some important people, they hired a batches of media people and scholars to prettify their face, they hired a bathes of web worms to make fake news and abuse people they hate on internet
 
 
-辽宁陨石 唐山地震 汶川地震  十字军东征 (arn, 1096－1291)
+辽宁陨石 唐山地震 汶川地震  十字军东征 (arn, 1096-1291)
 纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
+厦门特大走私案(红楼) 汕头火灾
+Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978.08.23-2020.01.26）
+2020.01.26，科比搭乘私人直升机从橘郡飞往洛杉矶的途中，和他的二女儿吉安娜、大学棒球教练约翰·阿尔托贝利等共九人，于卡拉巴萨斯郊外山坡坠机遇难而逝世
 
 1989.06.03-1989.06.04 六四事件(海子1989.03.26)
 1995.08.30-09.20 北约轰炸波黑 (F-16C Markale)
@@ -334,6 +337,9 @@ When human input password on computer, devil snakes steal it through human mind 
 香港情报
 他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识, 操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
 
+符号推送
+资料库 图片库 声音库 隐私库 人名搜索 语音识别 人脸识别 模糊匹配(相似度)
+
 环境问题 (Environmental issue)
 acid rain, wastewater, artificial rain
 
@@ -355,7 +361,7 @@ acid rain, wastewater, artificial rain
 Music and art widely exist in different dimensional space depending on complexity out of specific shape
 龙游通感天下 high power, endless flexible extension, at least 3 circles (赤道, 南北回归线) around the earth to approach 1D
 二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
-光的速度随着维度的增加而降低，所以在高维空间时间流淌的速度要比低维慢，低维的生物体活在高维的空间里是透明的，可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越，没有维度就没有时间的概念，二维的物体在三维空间没有厚度，没有厚度就等于透明或者虚无，虚无可以在三维空间内自由穿越，达到光速，让时间静止，所以低维的物体活在高维会让生命延长，但是要到达更高维的空间，首先要达到零维，也即完全意义上的虚无，二维空间包含一维空间，三维空间包含二维空间，高维空间包含低维空间
+光的速度随着维度的增加而降低，所以在高维空间时间流淌的速度要比低维慢，低维的生物体活在高维的空间里是透明的，可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越，没有维度就没有时间的概念，二维的物体在三维空间没有厚度，没有厚度就等于透明或者虚无，虚无可以在三维空间内自由穿越，达到光速，让时间静止，所以低维的物体活在高维会让生命延长，但是要到达更高维的空间，首先要达到零维，也即完全意义上的虚无，二维空间包含一维空间，三维空间包含二维空间，高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀
 精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 图像化烟 图像穿越 多阶魔方 多阶导数
 
 
@@ -395,13 +401,14 @@ Music and art widely exist in different dimensional space depending on complexit
 51) 亚瑟王(King Arthur) 传说中的凯尔特人的国王
 
 
-达芙妮·杜·穆里埃(Daphne du Maurier, 1907.05.13－1989.04.19), 1938 蝴蝶梦 (1997)
-莎拉·布萊曼 (Sarah Brightman, 1960.08.14 - )音乐家, 告别的时刻 歌剧魅影 猫 You and me 今夜无人入睡 爱丽丝漫游仙境
+圣女贞德（Jeanne d'Arc，1412.01.06 - 1431.05.30）"奥尔良的少女" (法文：La Pucelle d'Orléans, 英文：The Maid of Orléans)，法国民族英雄，天主教圣人，英法百年战争中的重要人物
+达芙妮·杜·穆里埃(Daphne du Maurier, 1907.05.13 - 1989.04.19), 1938 蝴蝶梦 (1997)
+莎拉·布莱曼 (Sarah Brightman, 1960.08.14 -)音乐家, 告别的时刻 歌剧魅影 猫 You and me 今夜无人入睡 爱丽丝漫游仙境
 阿嘉莎·克里斯蒂 (Agatha Christie) 1890.09.15 - 1976.01.12) 英国女偵探小説家, 劇作家, 推理文学宗師 波洛 东方快车谋杀案, 尼罗河上的惨案
 乔安娜.罗琳 (Joanne Rowling, 1965.07.31-) 哈利·波特(Harry Potter) 于1997～2007年所著的魔幻文学系列小说。其中前六部以霍格沃茨魔法学校 (Hogwarts School of Witchcraft and Wizardry) 为主要舞台
 拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte, 1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
 维克多·雨果(Victor Hugo, 1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
-马塞尔普·鲁斯特(Marcel Proust, 1871.07.10－1922.11.18) 意识流作家, 1913-1927, 追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
+马塞尔普·鲁斯特(Marcel Proust, 1871.07.10 - 1922.11.18) 意识流作家, 1913-1927, 追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
 让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT, 1964年诺贝尔文学奖,  1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
 阿尔伯特·加缪(Albert Camus, 1913.11.07 - 1960.01.04) 作家, 哲学家, 存在主义文学, 1957年诺贝尔文学奖, 1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落, 1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
 勒内·笛卡尔 (René Descartes, 1596.03.31 - 1650.02.11) 哲学家, 数学家, 解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
