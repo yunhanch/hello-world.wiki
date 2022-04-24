@@ -9,8 +9,8 @@ September, paradise
 秋天的芒草长得最美丽，在长亭外，古道边
 Miscanthus of autumn grows the most beautiful in wildness, outside the long pavilion, beside the ancient road,
 
-远在远方的风比远方的北京更远
-The remote wind far away is farther than beijing far in remoteness,
+远在远方的卑尔根的风比远方的北京更远
+The remote wind far away in bergen is farther than beijing far in remoteness,
 
 从埃菲尔铁塔到凯旋门穿过香榭丽舍大街伊丽莎白神秘园的繁花似锦
 From eiffel tower to arc de triomphe through blooming elizabeth secret garden of avenue des champs elysees,
