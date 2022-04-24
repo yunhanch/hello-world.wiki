@@ -422,7 +422,7 @@ Any of the above three unions that would take Yunhan Chu as the queen of indepen
 
 1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively
 
-2] Merge GTIIT and SHANTOU University into YUNSHAN University[汕州大学]
+2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
 
 3] To become the head of Guangdong province and have the military power of the whole Guangdong district
 
