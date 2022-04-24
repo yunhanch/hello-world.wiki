@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (434Lines 18pages 5450words 32780letters)
+2022.03.21 (440Lines 18pages 5450words 32780letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -34,7 +34,8 @@ I can deal with you, I just can't love you, you can hate me, you don't have to d
 错与对 不能说得那么绝对 无所谓但也有所谓
 既然你认同我说你是错的 我可以证明你是错的 你要证明你是对的
 我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
-I don't worry u do, I only worry u dare not to do - logic issue of god (pop apple)
+logic issue of god
+(I don't worry u do, I only worry u dare not to do)
 
 
 2) 选择 (choice)
@@ -101,7 +102,7 @@ Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
 [https://www.youtube.com/watch?v=jYySvYKGong&list=PLrScLNvDqA-an3mEvadEDCE4WIQd96rVn&index=1]
 
 
-b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [宇宙学 时间简史: 从大爆炸到黑洞, 奇点 singularity]
+b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
 [https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
 霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose, 1931.08.08-, 2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
 黑洞悖論：由於黑洞发射霍金輻射的頻譜如同理想热輻射，當黑洞因霍金輻射而最终消失之時，所有信息也会不可逆地遗失
@@ -117,19 +118,19 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [
 玛丽·居里 (Maria Skłodowska-Curie, 1867.11.07 - 1934.07.04) 1903年诺贝尔物理学奖[镭],1911年诺贝尔化学奖, Radioactivity (1935) [Solvay_conference_1927 电子和光子] 
 
 
-c) 杜普雷·杰奎琳(Jacqueline Mary du Pré, 1945.01.26－1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
+c) 杜普雷·杰奎琳(Jacqueline Mary du Pré, 1945.01.26 - 1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
 「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏, 恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
 42岁去世, 失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century, she didn't change surname 
 
 
-d) 爱德华·蒙克(Edvard Munch, 1863.12.12－1944.01.23) [呐喊]
-文森特·威廉·梵高(Vincent Willem van Gogh, 1853.03.30－1890.07.29) [鸦群飞过麦田]
-纳什·福布斯·约翰(John Forbes Nash，1928.06.13－2015.05.23) [博弈论 美丽心灵]
+d) 爱德华·蒙克(Edvard Munch, 1863.12.12 - 1944.01.23) [呐喊]
+文森特·威廉·梵高(Vincent Willem van Gogh, 1853.03.30 - 1890.07.29) [鸦群飞过麦田]
+纳什·福布斯·约翰(John Forbes Nash，1928.06.13 - 2015.05.23) [博弈论 美丽心灵]
 [https://zh.wikipedia.org/wiki/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98]
 纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel, Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana, Princess of Wales, 1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
 天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
 
-e) 艾伦·图灵 ENIGAMA
+e) 艾伦·图灵(Alan Mathison Turing, 1912.06.23 - 1954.06.07 数学 逻辑学 计算机科学 普林斯顿 剑桥) [ENIGAMA 以序数为基础的逻辑系统 论数字计算在决断难题中的应用 机器能思考吗 苹果 图灵机 人工智能 模仿游戏]
 
 5) 解码 (Decode)
 Decode of gwascatalogue
@@ -152,12 +153,12 @@ d. patterns with association showing up more than one time within 2 miles : eina
         2) 叶 -> 仲 七仙女 宿舍老八的姓 朱丽叶
 
 
-两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任|壬(9)]
-西岐[jew 武] 东华[east 王]
-(周氏三兄弟 朱安 鲁氏)
-张爱玲(2nd姑) 陈懋平|三毛(1st送) 张盈盈
-林徽因 朱松山 [顾城:林朱] [(顾李)朱李] [顾巧珍:(顾曾)朱巩] [巩周]
-金庸|查良镛 朱玫(2nd姑)|朱英(1st姑) 查海生|顾巧珍
+两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
+西岐[jew 周] 东华[east 王]
+鲁迅(周氏三兄弟 朱安 鲁氏)
+陈平(三毛)(母1st送) 张爱玲(姑2) 张盈盈
+林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
+查良镛(金庸) 朱玫(2nd姑)  查海生(海子 巧珍)
 小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
@@ -180,12 +181,13 @@ piolet(2), posten(ingen kjenner norge bedre), allocation(2), chancellor(2), lett
 apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
 du er ikke do, du er you, do er toilet
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
-only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
+xyon only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
 
 
-grey <-> gray,  F 夫
-se -> ze
-modelling -> modeling
+green gray F 夫
+se ze
+modelling modeling
+
 木 -> 禾 -> 朱
 土 -> 士 -> 壬
 田 -> 苗 -> 猫
@@ -207,9 +209,6 @@ modelling -> modeling
 雲 云
 空 红
 ho he
-lia la
-dia da
-
 
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
