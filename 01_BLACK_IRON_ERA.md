@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (833Lines 24pages 5020words 28930letters)
+2022.04.11 (842Lines 24pages 5020words 28930letters)
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
@@ -178,7 +178,7 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 54] 特洛伊 勇敢的心 哈利波特 致爱丽丝的仙境 
 
-55] 太平天国 以梦为马 到更远的地方去
+55] 时间简史 模仿游戏 太平天国 以梦为马 到更远的地方去
 
 56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
@@ -836,5 +836,6 @@ Execution List
 I want the ones listed below who did exetreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill tho one(s) who forced you, in this way, it can be tracked back to the top, anyone(s) who cannot make the one(s) above you die must die himself/herself/itself/themselves 
 _________________________________________________________________________________
 People         							Country        Remark
+
 Man who nailed the tree of GTIIT(north)	besides the water	CN		  23.04.2022 MULBERRY_DIARY
 _________________________________________________________________________________
