@@ -833,9 +833,11 @@ The crimes committed by devil snakes/snake hooks
 
 _________________________________________________________________________________
 Execution List
-I want the ones listed below who did exetreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill tho one(s) who forced you, in this way, it can be tracked back to the top, anyone(s) who cannot make the one(s) above you die must die himself/herself/itself/themselves 
+
+I want the ones listed below who did extreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill the one(s) who forced you, if someone(s) share similar issue(s) with you, you can do it together, in this way, it can be tracked back to the top of the privilege tower of the snake hooks, anyone who cannot make the evil above it die must die itself. 
 
 People         							Country        Remark
 
 Man who nailed the tree of GTIIT(north)	besides the water	CN		  23.04.2022 MULBERRY_DIARY
+
 _________________________________________________________________________________
