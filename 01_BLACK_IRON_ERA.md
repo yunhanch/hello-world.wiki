@@ -178,7 +178,7 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 54] 特洛伊 勇敢的心 哈利波特 致爱丽丝的仙境 
 
-55] 时间简史 模仿游戏 太平天国 以梦为马 到更远的地方去
+55] 时间简史 美丽心灵 模仿游戏 太平天国 以梦为马 到更远的地方去
 
 56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
@@ -308,8 +308,7 @@ Based on the current and former members of Commonwealth of Nations, British Unio
 
 Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language starting from 2022.04.04
 
-01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡]
-07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] NO[Norway 挪威]
+01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
 
 Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
 _________________________________________________________________________________
@@ -832,9 +831,10 @@ The crimes committed by devil snakes/snake hooks
 
 3] The white house at the left side of the yellow house has two outside lamps with strong white light radiation which was difficult to avoid, so does the street light against the kitchen
 
+_________________________________________________________________________________
 Execution List
 I want the ones listed below who did exetreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill tho one(s) who forced you, in this way, it can be tracked back to the top, anyone(s) who cannot make the one(s) above you die must die himself/herself/itself/themselves 
-_________________________________________________________________________________
+
 People         							Country        Remark
 
 Man who nailed the tree of GTIIT(north)	besides the water	CN		  23.04.2022 MULBERRY_DIARY
