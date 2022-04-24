@@ -164,15 +164,15 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 47] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-48] Audi[奥迪] Solberg - see you[Volvo radio]
+48] ONLY HM Audi[奥迪] Solberg - see you[Volvo radio]
 
-49] Dior[迪奥] Women's Fall-Winter 2022[Louis Vuitton]
+49] IKEA Dior[迪奥] Women's Fall-Winter 2022[Louis Vuitton]
 
-50] 森林联想曲[spotify] 古月照今尘[youtube] 古刹晚钟 寒鸦戏水
+50] SPOTIFY de cn[u takes shopify, I take spotify] 森林联想曲 古刹晚钟 YOUTUBE 古月照今尘 天籁所在的地方
 
 51] Megatropolis, heavy metal never dies
 
-52] big hero 6 - immortals(i am mo, r ta list), take five
+52] big hero 6 - immortals(i am mo, r ta list)[youtube], take five
 
 53] Caledonia-MTYYW, Iona, 6979-20-Years-The-Civil-Wars-MTYYW
 
@@ -239,7 +239,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 24] KINDLE 古龙文集 无声告白 gr[沉默的病人 遣词造句] jp[消失的13级台阶] 机器人大师 解忧杂货店 字母表谜案 
 
-25] APPLE cn[u took pop, I take apple] mac 两棵苹果树
+25] APPLE cn[u took pop king, I take apple mac ios] 两棵苹果树
 
 26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android]
 
