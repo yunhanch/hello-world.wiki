@@ -1,5 +1,5 @@
 BLACK IRON ERA [黑铁时代]
-2022.04.11 (842Lines 24pages 5020words 28930letters)
+2022.04.11 (844Lines 24pages 5020words 28930letters)
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
@@ -37,7 +37,7 @@ qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't 
 
 他(它)们是一群邪恶的魔兽，他们利用人类的身体制造智慧来确保和巩固他(它)们在地球上的统治，通过窃取天才意识的方法实现他们侵略宇宙的野心，同时通过非法手段引进人类基因来改良他们自身肮脏的血统以逃避罪责，为此，他们篡改了文字的含义和解读方式，将大规模机械化用于战争和个人威胁以实现他们邪恶的宝贝计划和天才计划，纵观全球，屹今为止，整个人类的历史是一部黑暗的人魔大战，魔鬼狩猎，天才蒙难，众神死亡，魔鬼追捕防报复的历史，并以人与人，人与蛇的斗争的形式呈现，它(他)们擅长意识捕捉，心理探测，食色引诱，身体恐吓，以及衣食住行购物和就业限制人的生活，并且搬弄是非，制造幻象与假象，而人的脆弱心理以及易感，易怒，免疫力差，追名逐利，争强好胜，缺乏审视的弱点也容易被他(它)们蛊惑，攻击和利用
 
-蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的家园一举推翻，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，它(他)们是文明社会的死敌，现行人类的法制体系对于它(他)们并不适用，只能以暴制暴，以毒攻毒，以恶除恶，且除恶至顶
+蛇的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的家园一举推翻，与生俱来的生理缺陷和严重的精神病使它(他)们无法像正常人一样思维，其畸形变态的本质决定了它(他)们根本不会对曾经犯下的罪行忏悔，它(他)们身上的兽性与魔性很重，它(他)们是文明社会的死敌，现行人类的法制体系对于它(他)们并不适用，以暴制暴，以毒攻毒，以恶除恶是一种途径，但是用扩音，精密仪器放大的手段让它(他)们现原形，说它(他)们想说的话，也未偿不可
 
 世界群像 当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，以色列高校男女教授比例有失平衡，中国几千年来推崇的孔子儒学提倡的对于女人的"三从四德"(在家从父 出嫁从夫 夫死从子)更是不敬重圣母的明证，他们的苦有一部分原因是他们古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门的回归却不那么急切可以用作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子耶稣的灵魂飞升，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教作法破坏风水，各式的水利大坝发电站，纪念碑石刻，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还称它为母亲河，这是一种典型的绥靖心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，然而，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
 
@@ -191,61 +191,61 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 B]] SCIENCE TOOLS PATTERNS
 
-01] R de ru cn au [rigid, elegant, quality control(qc), qq] QQ de cn au MATLAB [no se membrane modeling, mollocator(orthogonal collocation), regression]
+01] R [de ru cn au rigid, elegant, quality control(qc)] QQ [de cn(腾讯), cn au(genetic analysis, QQ plot)] MATLAB [cn no se(interview) membrane modeling, mollocator(orthogonal collocation), regression]
 
-02] PYTHON cn ru no[telenor:dict] [flexible, smart, machine learning, gwas] [大数据文摘]
+02] PYTHON [cn(gwascatalog, sudo) ru(sample select, websocket) no(telenor:dict) flexible, smart, machine learning, gwas, 大数据文摘]
 
-03] JAVA chemportal molegear[topology, graph] molecular modeling[cdk, chemaxon]
+03] JAVA [chemportal, molegear(topology, graph, cdk, chemaxon)]
 
 04] DATABASE [chemportal sinosoft mysql informix(IBM) oracle(SQL-PLSQL)]
 
 05] LOGIC[逻辑思维 quiz] LOCK[tieto norway as('L'), einar øfstis veg('111')]
 
-06] CHEMISTRY physical, quantum[cosmo, mopac], catalyst, drug design, ionic liquid
+06] CHEMISTRY [physical, quantum(cosmo, mopac, gaussian), catalyst, drug design, ionic liquid]
 
-07] BIOLOGY [au cn uk nl no ua ru genetics, gene] [cn uk no mental disorders, emotion(mood), cognition(mind, memory, reaction education)] 
+07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders, emotion(mood), cognition(mind, memory, reaction education)] 
 
-08] 圖谟学 DEVIL SNAKE HOOK PSYCHIATRY [cn uk fr no] PSYCHOLOGY [cn au ua ru]
+08] 圖谟学 [DEVIL SNAKE, PSYCHIATRY cn uk fr no, PSYCHOLOGY cn au ua ru]
 
-09] ENERGY biomass[cellulose, lignin], hydrogen, carbon membrane
+09] ENERGY [biomass cellulose lignin, hydrogen, carbon membrane]
 
-10] MOLEGEAR cn no uk(cdk) hu(chemaxon) [chemistry, topology, molecular modeling]
+10] MOLEGEAR [cn no uk(cdk) hu(chemaxon) chemistry, topology, molecular modeling]
 
 11] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
 12] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
 
-13] ENGLISH uk[bbc 6min] [ca tw classroom studio] [疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
+13] ENGLISH [uk bbc 6min, ca tw classroom studio, 疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-14] VIOLIN [il cn no] WEIXIN [麦田音乐网 遣词造句 为你读诗]
+14] VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]
 
-15] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE uk[virginia woolf, cage breaking] cn[g口口gle]
+15] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE [uk life in squares(cage breaking, virginia woolf), cn g口口gle广场]
 
-16] SHELL pipeline[qc] gwas[yunhoop] chemistry[molegear modoop(cosmo)] [壳牌石油]
+16] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo, 壳牌石油]
 
-17] CUP cz[lid] es[10th wcce, barcelona] de[berlin] [acs] [bayes] BELL [贝尔实验室]
+17] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
 
-18] CLOUD cn se->no amazon X-MAS [tree no->uk] [biscuit de->tw] Medal [美的沉思 fr->tw]
+18] CLOUD [cn se->no, amazon] X-MAS [tree no->uk, biscuit de->tw] Medal [美的沉思 fr->tw]
 
-19] FOOTBALL br[ronaldo] pt[ronaldo(c)] fr[zidane] de[ballack] es[alonso] en[lampard, gerrard] c60
+19] FOOTBALL [br ronaldo, pt ronaldo(c), fr zidane, de ballack, es alonso, en lampard gerrard, c60]
 
-20] TOPOLOGY [molegear] [fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java]
+20] TOPOLOGY [molegear, fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java]
 
-21] COMPUTER apple[macbook air, 苹果] lenovo[thinkbook, 联想] asus[华硕]
+21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus]
 
-22] MOBILE apple[iphone] se[sony ericsson] fi[nokia] de[MobileVOIP] [cn(0086 139 138 137 136 198 8312) no(+47 7 9 4)]
+22] MOBILE [apple iphone, se sony ericsson, fi nokia, de MobileVOIP, cn(0086 139 138 137 136 198 8312), no(+47 7 9 4)]
 
 23] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
 
-24] KINDLE 古龙文集 无声告白 gr[沉默的病人 遣词造句] jp[消失的13级台阶] 机器人大师 解忧杂货店 字母表谜案 
+24] KINDLE [古龙文集, 无声告白, gr 沉默的病人 遣词造句, jp 消失的13级台阶, 机器人大师, 解忧杂货店, 字母表谜案] 
 
-25] APPLE cn[u took pop king, I take apple mac ios] 两棵苹果树
+25] APPLE cn[u took pop king, I take apple mac ios] [两棵苹果树]
 
-26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android]
+26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back]
 
 27] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
-28] LAND[u took nato, I take WESTLAND - European Union and British Union 九月天堂 西部狂野]
+28] LAND [u took nato, I take WESTLAND - European Union(EU) and British Union(BU) 九月天堂 西部狂野]
 
 
 C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
