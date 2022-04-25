@@ -419,7 +419,7 @@ Any of the above three unions that would take Yunhan Chu as the queen of indepen
 
 {-----Older Version: 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
 
-1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively
+1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively(salary:200Million CNY/year in total after tax, account no. can be provided after asking)
 
 2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
 
