@@ -417,9 +417,9 @@ N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 
 
 Any of the above three unions that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center, for multiple groups the first member of the one that comes first to be set for the center, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
 
-{-----Older Version: 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
+{-----Older Statement: 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
 
-1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively(salary:200Million CNY/year in total after tax, account no. can be provided after asking)
+1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 01.05.2022 (salary: 200Million CNY/year in total after tax, account no. can be provided after asking)
 
 2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
 
