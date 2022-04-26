@@ -25,7 +25,7 @@ qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't 
 
 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史
 
-######################################## FOR MORE DETAILS (In Edition) ########################################
+############################## FOR MORE DETAILS (In Edition) ##############################
 
 今方知，地球原来是个野蛮的狩猎场，我和许多人活在蛇的算计里，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face from cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，蛇的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣个性，他们的控制欲极强，心理阴暗，胆小怯懦同时又心思歹毒
 
@@ -43,7 +43,7 @@ qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't 
 
 世界群像 当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，以色列高校男女教授比例有失平衡，中国几千年来推崇的孔子儒学提倡的对于女人的"三从四德"(在家从父 出嫁从夫 夫死从子)更是不敬重圣母的明证，他们的苦有一部分原因是他们古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门的回归却不那么急切可以用作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子耶稣的灵魂飞升，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教作法破坏风水，各式的水利大坝发电站，纪念碑石刻，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还称它为母亲河，这是一种典型的绥靖心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，然而，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
 
-###############################################################################################################
+###########################################################################################
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
@@ -195,7 +195,7 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 B]] SCIENCE TOOLS PATTERNS
 
-01] R [de ru cn au rigid, elegant, quality control(qc)] QQ [de cn(腾讯), cn au(genetic analysis, QQ plot)] MATLAB [cn no se(interview) membrane modeling, mollocator(orthogonal collocation), regression]
+01] R [de ru cn au rigid, elegant, quality control(qc)] QQ [cn(腾讯 634522290), cn au(genetic analysis, QQ plot)] MATLAB [cn no se(interview) membrane modeling, mollocator(orthogonal collocation), regression]
 
 02] PYTHON [cn(gwascatalog, sudo) ru(sample select, websocket) no(telenor:dict) flexible, smart, machine learning, gwas, 大数据文摘]
 
@@ -203,7 +203,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 04] DATABASE [chemportal sinosoft mysql informix(IBM) oracle(SQL-PLSQL)]
 
-05] LOGIC[逻辑思维 quiz] LOCK[tieto norway as('L'), einar øfstis veg('111')]
+05] LOGIC [逻辑思维 quiz] LOCK [tieto norway as('L'), einar øfstis veg('111')]
 
 06] CHEMISTRY [physical, quantum(cosmo, mopac, gaussian), catalyst, drug design, ionic liquid]
 
