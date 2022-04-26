@@ -1,5 +1,5 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (440Lines 18pages 5450words 32780letters)
+2022.03.21 (446Lines 18pages 5450words 32780letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 google - don't do evil
@@ -183,6 +183,7 @@ du er ikke do, du er you, do er toilet
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
 xyon only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
 
+Flashplayer(闪玩) download
 
 green gray F 夫
 se ze
@@ -217,7 +218,12 @@ ho he
 既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了(e.g., 'k o pp' or 'pop'), 而且每一个字母(letter)必须要有明确的含义, for instance, what does 'king' mean, for instance, 'i da' 和 'i dia'应该是两个不同的含义，不能混淆
 
 
-大西洋路(no) kristiansund eide: 脸谱, 3 girls, oil station "屌丝"(35-40), coast "凶神恶煞"
+表演 大西洋路(no) kristiansund eide 脸谱, 3 girls, oil station "屌丝"(35-40), coast "凶神恶煞"
+
+送孩子上学，停车时，后面有车顶了过来，回来的路上, 车门被人打开，HUNT送的"鹿"的羊毛垫子被扔在地上
+
+电磁辐射 物联网噪音 魔蛇攻击
+
 2个: 长江|香港(john/johan/yunhan 翰林院), moon
 天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
 梦中幻景: 巩章赵, MH&周, Hunting 龙华站, 八月初四 八月初五, 魔童降世, 两只凤凰就这样没了:根龙水珍,大明连芳, 小鸡奄奄一息, oc(oslo), arne, 地下室的灯(关与不关 都有辐射) landlord's cat: 我知道你们要杀我 但是杀我不是那么容易的
