@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (850Lines 24pages 5020words 28930letters)
+2022.04.11 (861Lines 24pages 5020words 28930letters)
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
@@ -844,4 +844,17 @@ People         							Country        Remark
 
 Man who nailed the tree of GTIIT(north)	besides the water	CN		  23.04.2022 MULBERRY_DIARY
 
+Men who put poison in the juice placed in the car at Trondheim in citysyd	NO	Magnet Snakes always say that there is no poison in your food, but。。。
+
+Men who harmed my eyes to itche in 2017 and 2021 for allergy at Trondheim	NO 
+
+Man threw the whool pad of HUNT inside the volvo car to the ground on the way to school of child	NO 
+
+Men who monitored my house, used button noise to bother my life, and used electricity and magnet to radiate my head and brain in Trondheim	NO
+
+Men who used electricity and magnet to radiate my head and brain on the flight from Amsterdam to Xiamen and in Xiamen Wanjia Hotel	CN
+
+Men who used electricity and magnet to radiate my head and brain both in GTIIT south and north campus	CN
+
+Men who sent machines and devil snakes to attack my brain by sounds From Norway to China (Trondheim, Oslo, Amsterdam, Xiamen, Shantou	NO & CN
 _________________________________________________________________________________
