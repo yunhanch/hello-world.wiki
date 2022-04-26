@@ -848,13 +848,13 @@ Men who put poison in the juice placed in the car at Trondheim in citysyd	NO	Mag
 
 Men who harmed my eyes to itche in 2017 and 2021 for allergy at Trondheim	NO 
 
-Man threw the whool pad of HUNT inside the volvo car to the ground on the way to school of child	NO 
+Man threw the whool pad of HUNT inside the volvo car to the ground on the way to sending child to school	NO 
 
-Men who monitored my house, used button noise to bother my life, and used electricity and magnet to radiate my head and brain in Trondheim	NO
+Men who monitored my house, used strong sounds(highway) and noise(doors, dishwashers, buttons), electricity and magnet to damage my head and brain in Trondheim	NO
 
-Men who used electricity and magnet to radiate my head and brain on the flight from Amsterdam to Xiamen and in Xiamen Wanjia Hotel	CN
+Men who used electricity and magnet to radiate my head and brain on the flight from Amsterdam to Xiamen and Wanjia Hotel in Xiamen and GTIIT(sound and north campus) in Shantou	CN
 
-Men who used electricity and magnet to radiate my head and brain both in GTIIT south and north campus	CN
+Men who sent devil snakes and amplifying machines to attack my brain and memory through sounds From Norway to China (also attack to heart and feet) (Trondheim, Oslo, Amsterdam, Xiamen, Shantou	NO & CN
 
-Men who sent machines and devil snakes to attack my brain, heart, feet From Norway to China (Trondheim, Oslo, Amsterdam, Xiamen, Shantou	NO & CN
+Men who allocated heavy traffic vehicles to terrify and disturb my life	both in Norway and China	NO & CN
 _________________________________________________________________________________
