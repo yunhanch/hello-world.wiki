@@ -247,7 +247,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back]
 
-27] GOOGLE il cn[u have hook, I take google] GITHUB cn[u have gitlab, I take github]
+27] GOOGLE il cn[u are hook, I take google] GITHUB cn[u have gitlab, I take github]
 
 28] LAND [u took nato, I take WESTLAND - European Union(EU) and British Union(BU) 九月天堂 西部狂野]
 
