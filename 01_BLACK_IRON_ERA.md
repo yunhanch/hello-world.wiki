@@ -209,25 +209,25 @@ B]] SCIENCE TOOLS PATTERNS
 
 07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders, emotion(mood), cognition(mind, memory, reaction education)] 
 
-08] 圖谟学 [DEVIL SNAKE, PSYCHIATRY cn uk fr no, PSYCHOLOGY cn au ua ru]
+08] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
-09] ENERGY [biomass cellulose lignin, hydrogen, carbon membrane]
+09] 圖谟学 [DEVIL SNAKE, PSYCHIATRY cn uk fr no, PSYCHOLOGY cn au ua ru]
 
-10] MOLEGEAR [cn no uk(cdk) hu(chemaxon) chemistry, topology, molecular modeling]
+10] ENERGY [biomass, cellulose lignin, hydrogen, carbon membrane]
 
-11] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
+11] MOLEGEAR [cn no uk(cdk) hu(chemaxon) chemistry, topology, molecular modeling]
 
-12] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
+12] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
-13] ENGLISH [uk bbc 6min, ca tw classroom studio, 疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
+13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
 
-14] VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]
+14] ENGLISH [uk bbc 6min, ca tw classroom studio, 疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-15] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE [uk life in squares(cage breaking, virginia woolf), cn g口口gle广场]
+15] VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]
 
-16] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo, 壳牌石油]
+16] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE [uk life in squares(cage breaking, virginia woolf), cn g口口gle广场]
 
-17] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
+17] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo, 壳牌石油] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
 
 18] CLOUD [cn se->no, amazon] X-MAS [tree no->uk, biscuit de->tw] Medal [美的沉思 fr->tw]
 
@@ -247,7 +247,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back]
 
-27] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
+27] GOOGLE il cn[u have hook, I take google] GITHUB cn[u have gitlab, I take github]
 
 28] LAND [u took nato, I take WESTLAND - European Union(EU) and British Union(BU) 九月天堂 西部狂野]
 
@@ -838,7 +838,7 @@ The crimes committed by devil snakes/snake hooks
 _________________________________________________________________________________
 Execution List
 
-I want the ones listed below who did extreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill the one(s) who forced you, if someone(s) share similar issue(s) with you, you can do it together, in this way, it can be tracked back to the top of the privilege tower of the snake hooks, anyone who cannot make the evil above it die must die itself. 
+I want the ones listed below who did extreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill the one(s) who forced you good by same means, if someone(s) share similar issue(s) with you, you can do it together, in this way, it can be tracked back to the top of the privilege tower of the snake hooks, anyone who cannot make the evil above it die must die itself. 
 
 People         							Country        Remark
 
@@ -856,5 +856,5 @@ Men who used electricity and magnet to radiate my head and brain on the flight f
 
 Men who used electricity and magnet to radiate my head and brain both in GTIIT south and north campus	CN
 
-Men who sent machines and devil snakes to attack my brain by sounds From Norway to China (Trondheim, Oslo, Amsterdam, Xiamen, Shantou	NO & CN
+Men who sent machines and devil snakes to attack my brain, heart, feet From Norway to China (Trondheim, Oslo, Amsterdam, Xiamen, Shantou	NO & CN
 _________________________________________________________________________________
