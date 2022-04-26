@@ -361,7 +361,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 07] 妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
 
-08] 苏武牧云 珠穆拉玛 香山射鼓 茉莉花白
+08] 苏武牧云 喜马拉雅 香山射鼓 茉莉花白
 
 09] 汉宫秋月 寒鸦戏水 梅花三弄 禅院钟声
 
