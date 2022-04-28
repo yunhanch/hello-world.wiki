@@ -1,9 +1,11 @@
 扶桑记事 (MULBERRY DIARY)
-2022.02.29 (1190Lines 50pages 4240words 44050letters)
+2022.02.29 (1199Lines 50pages 4240words 44050letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
-google - don't do evil
-qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't do evil, github - don't do evil
+
+SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
+
+google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
 
 我中有你 你中有我 得道多助 失道寡助 你们渗透到我们这里来，我们也可以渗透到你们那里去，你们把航空母舰开到中国来，我们也可以把航空母舰从其他国家开到你们那里去
@@ -947,6 +949,7 @@ Luhn algorithm 卢恩算法  周易  圆周率 汕头大学
 解析几何 矩阵 概率分布 分类预测 影评 心理
 结构力学 流体力学 量子力学
 光合作用 光催化 石墨烯 富勒烯(足球)
+太空战士 光年正传
 艰难时刻 关键时刻
 大河之舞 西部狂野 风吹麦浪
 丝绸之路 茶马古道
