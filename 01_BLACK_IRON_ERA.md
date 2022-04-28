@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (861Lines 24pages 5020words 28930letters)
+2022.04.11 (865Lines 24pages 5020words 28930letters)
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
@@ -12,9 +12,10 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT) south campus, 515063, China [广东省汕头市金平区光华街道广东以色列理工学院南校区, 515063, 中国]
 _________________________________________________________________________________
-google - don't do evil
-qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't do evil, github - don't do evil
 
+SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
+
+google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
 叶陈东西 各表一枝 普天之下 莫非龙土
 天下形势 观其大略 我中有你 你中有我
@@ -116,7 +117,7 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 21] Friday forest walk 穿过大半个中国
 
-22] paw patrol, let her go, peppa pig, let it go
+22] paw patrol, let her go, peppa pig, [disney]let it go
 
 23] 后来 盛夏的果实 独角戏 用心良苦
 
