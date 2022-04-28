@@ -1,9 +1,11 @@
 证悟空性 (IMAGINE WHITE)
-2022.03.21 (447Lines 18pages 5450words 32780letters)
+2022.03.21 (449Lines 18pages 5450words 32780letters)
 Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
-google - don't do evil
-qq - don't do evil, weixin - don't do evil, baidu - don't do evil, wiki - don't do evil, github - don't do evil
+
+SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
+
+google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
 
 证悟空性 洞察本质: 明空 悟空 证空 破空
