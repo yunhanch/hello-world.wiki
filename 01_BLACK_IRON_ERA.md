@@ -47,10 +47,10 @@ ________________________________________________________________________________
 
 煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
-夜观星象 紫微西北 中欧美三叶结 魔方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver
+夜观星象 紫微西北 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver
 北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙) 朱(周)[文曲] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[诗经小雅 天马行空 记忆想象模式] 她们已名动天下
 
-龙争虎斗，平定乱匪的过程是一个善高于恶，雅高于俗，正压倒邪的过程 三十年河东，三十年河西，得道多助，失道寡助 绝情谷，16年的契约 不知道我们的一生活在谁的安排里，谁又安排我们的一生 一些人已经怆然远去，一些人还在尽情表演，试问这是谁之过 我若乘风归去，飘然远遁，只恐这地球上的生灵生生世世陷于水火，永无宁日 唯愿竭尽所能，开创一个举世统一，学贯中西的太平理想国，方显青冥宝剑出鞘之志 人间与天堂，理想与精神，图文与数理 模式的正规化是抵达理想世界的前提，唯此方能从源头遏制魔道的侵蚀，而除魔是根本，满天的烟霾是魔兽横行的开端，长此以往，国将不国，唯有武力，方能报家仇国恨，重回光明 黑铁时代是一个黑暗俗气画作装裱的时代，也是一个绝地反击再现传奇的时代，百家争鸣，百花齐放，智慧项目，曲线救世 FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] AND MEGA[美格] 彼此不相欠，才能彼此相忘
+龙争虎斗，平定乱匪的过程是一个善高于恶，雅高于俗，正压倒邪的过程 三十年河东，三十年河西，得道多助，失道寡助 绝情谷，16年的契约 不知道我们的一生活在谁的安排里，谁又安排我们的一生 一些人已经怆然远去，一些人还在尽情表演，试问这是谁之过 我若乘风归去，飘然远遁，只恐这地球上的生灵生生世世陷于水火，永无宁日 唯愿竭尽所能，开创一个举世统一，学贯中西的太平理想國，方显青冥宝剑出鞘之志 人间与天堂，理想与精神，图文与数理 模式的正规化是抵达理想世界的前提，唯此方能从源头遏制魔道的侵蚀，而除魔是根本，满天的烟霾是魔兽横行的开端，长此以往，国将不国，唯有武力，方能报家仇国恨，重回光明 黑铁时代是一个黑暗俗气画作装裱的时代，也是一个绝地反击再现传奇的时代，百家争鸣，百花齐放，智慧项目，曲线救世 FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] AND MEGA[美格] 彼此不相欠，才能彼此相忘
 
 易初莲花盛世开 愿这盛景如我所愿
 
@@ -71,7 +71,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 01] coffee cat, childhood memory
 
 0A] 清明上河图密码(Food) 金瓶梅(Color)
-SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们在交头接耳窃窃私语骚动不安，它们就是魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS无处不在，他们的图像里充满了色欲的暧昧，声音里带着诡异的笑
+SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们在探头探脑交头接耳窃窃私语骚动不安，它们就是魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS无处不在，他们的图像里充满了色欲的暧昧，声音里带着诡异的笑
 
 0B] 五十度灰(Fifty Shades)
 西方世界，SNAKE的无能，SNAKE对性有着非常强烈的欲望，但是他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
@@ -80,7 +80,7 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 03] 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰 中南海保镖
 
-04] 镜花缘 引子 红楼梦 序曲
+04] 镜花缘 引子 红楼梦 序曲 猫和老鼠[cat and mouse]
 
 05] 千里之外 不告而别 菊花台 一剪梅 细说往事
 
@@ -182,7 +182,7 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 54] 特洛伊 勇敢的心 哈利波特 致爱丽丝的仙境 
 
-55] 时间简史 美丽心灵 模仿游戏 太平天国 以梦为马 到更远的地方去
+55] 时间简史 美丽心灵 模仿游戏 太平天國 以梦为马 到更远的地方去
 
 56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
@@ -252,7 +252,7 @@ B]] SCIENCE TOOLS PATTERNS
 28] LAND [u took nato, I take WESTLAND - European Union(EU) and British Union(BU) 九月天堂 西部狂野]
 
 
-C]] 九连环魔方 [NINE LINKED RINGS RUBIKS]
+C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 白[#FFFFFF] 绿[#006400] 蓝[#3A5FCD] 红[#FF0000] 橙[#EE7942] 黄[#EEC900] 银[#666666] 紫[#9F79EE] 铅[#2B2B2B]
 
@@ -427,7 +427,7 @@ Any of the above three unions that would take Yunhan Chu as the queen of indepen
 
 2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
 
-3] To become the head of Guangdong province and have the military power of the whole Guangdong district
+3] To become the head of Guangdong province and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
 
 4] Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
 
@@ -838,7 +838,7 @@ The crimes committed by devil snakes/snake hooks
 _________________________________________________________________________________
 Execution List
 
-I want the ones listed below who did extreme evil to die, if you don't want to die because it's someone else who forced you to do it, you kill the one(s) who forced you good by same means, if someone(s) share similar issue(s) with you, you can do it together, in this way, it can be tracked back to the top of the privilege tower of the snake hooks, anyone who cannot make the evil above it die must die itself. 
+I want the ones listed below who did extreme evil to die within 3 months, if you don't want to die because it's someone else who forced you to do it, you kill the one(s) who forced you good by same means, if someone(s) share similar issue(s) with you, you can do it together, in this way, it can be tracked back to the top of the privilege tower of the snake hooks, anyone who cannot make the evil above it die must die itself. 
 
 People         							Country        Remark
 
@@ -854,7 +854,11 @@ Men who monitored my house, used strong sounds(highway) and noise(doors, dishwas
 
 Men who used electricity and magnet to radiate my head and brain on the flight from Amsterdam to Xiamen and Wanjia Hotel in Xiamen and GTIIT(sound and north campus) in Shantou	CN
 
-Men who sent devil snakes and amplifying machines to attack my brain and memory through sounds From Norway to China (also attack to heart and feet) (Trondheim, Oslo, Amsterdam, Xiamen, Shantou	NO & CN
+Men who sent devil snakes and amplifying machines to attack my brain and memory through sounds From Norway to China (also attack to heart and feet) (Trondheim, Oslo, Amsterdam, Xiamen, Shantou)	NO & CN
 
 Men who allocated heavy traffic vehicles to terrify and disturb my life	both in Norway and China	NO & CN
 _________________________________________________________________________________
+
+Plan to kill snake hooks
+
+Fine to fulfill available agreement, but meanwhile it is not conflict to start to kill snake hooks all over the world, because if you don't do it, they will not let you live well, thus it's good to have competition between countries, and count the numbers of cut heads of snake hooks, which helps decide the capital of 太平天國, figure and number analyses of death due to coronavirus, especially USA, may helps to locate their positions.  
