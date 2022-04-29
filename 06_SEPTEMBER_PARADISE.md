@@ -290,7 +290,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 52] 倚天屠龙记 白马啸西风 紫霞风火轮 轩辕乾坤弓
 
-53] 书剑恩仇录 射雕英雄传 紫焰火尖枪 九龙金钟罩
+53] 书剑恩仇录 射雕英雄传 紫金红焰枪 九龙金钟罩
 
 54] 太平天国 蜘蛛侠 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
 
