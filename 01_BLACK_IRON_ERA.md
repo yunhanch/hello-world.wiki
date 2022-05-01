@@ -5,12 +5,6 @@ BLACK IRON ERA [黑铁时代]
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
-
-[PASSPORT NO. EG1767261, China]
-
-[MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com, yunshan.zhu@qq.com]
-
-ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT) south campus, 515063, China [广东省汕头市金平区光华街道广东以色列理工学院南校区, 515063, 中国]
 _________________________________________________________________________________
 
 SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
