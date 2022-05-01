@@ -1,51 +1,33 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (865Lines 24pages 5020words 28930letters)
+2022.04.11 (757Lines 24pages 5020words 28930letters)
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
 Copyright (R) Yunhan Chu, 2022 - 2042
+
+[PASSPORT NO. EG1767261, China]
+
+[MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com, yunshan.zhu@qq.com]
+
+ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong Province, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
 
 SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
 
 google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
-叶陈东西 各表一枝 普天之下 莫非龙土
-天下形势 观其大略 我中有你 你中有我
-一战归来 气贯长虹 二战当时 如日中天
-田忌赛马 以小博大 以攻为守 将计就计
-奥林匹克 纵横四洲 何日天明 尚未可知
-智慧除魔 双管齐下 调兵遣将 收复河山
+叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
-黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史
+证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史
 
-############################## FOR MORE DETAILS (In Edition) ##############################
+夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
-今方知，地球原来是个野蛮的狩猎场，我和许多人活在蛇的算计里，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human face from cross-breeding of human and snake with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，SNAKE的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣特征，他们的心理阴暗，控制欲极强，胆小怯懦同时又心思歹毒
+煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 16年的契约 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 记忆与想象 模式与心理 模式的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
 
-他们是一群躲藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow skin, made in snake)，他们利用二维元始蛇魔(SNAKE DEVIL, blue triangular pillar glue body)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, black or white skin with black magnet inside integrated with blue triangular pillar glue chip body)和一批黑帮打手祸害了整个地球，通过窃听人的意识与思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济财产与人身安全的威胁引发社会的恐慌，通过战争与瘟疫导致世界的动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水源污染
+黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
-他们不断地从房地产，公司企业和娱乐产业中疯狂地掠夺财富牟取暴利来巩固他们的权钱帝國，进而通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的磁性魔蛇加强对社会系统丧心病狂的控制，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产当成一种理所当然的事，轻而易举地夺走你的生命哪怕是仅仅因为一个人的名字不合他(它)们的意，远远超出了合法性问题的范畴
-
-他们喜好食色，专营邪术，混迹官场，不学无术，通过磁性魔蛇非法读取人的意识，学别人大脑里的内容，获得相关情报包括密码，并且通过直接灌输意念操纵人，对于听得见它们声音的，它们会使用虚假欺骗的言语和恶毒的粗话脏话不停地骚扰和攻击，强迫他们去做去做他(它)们想让他们做的事，有时会进行假的意识审判，挑你语言表述的错误，即你连自由思考的权利都没有，他(它)们知道你的意识，也就知道你的一切，也即你没有隐私可言，很难相信现代社会居然存在这样一群刁手和魔蛇，他(它)们在全世界制造矛盾挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决旧的矛盾，用愚民政策将人类社会大幅度向顺从和共同恶俗的方向演变，对于不服从的则施以各种迫害方法，通过不断作恶迫使你妥协，屈服，不报复，他们有很强的文字迷信心理，尤其是近代社会通过文字符号安插恶意，并进行心理映射实现居心叵测的意图，哪怕是偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音，图片或符号传到他们想骚扰的对象那里
-
-他(它)们是一群无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是"好"的人身上他没有声称过做他(它)们的代言人，希望用他被塑造起来的形象去支配一个女人(dame)的命运，他(它)们安排并监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过钓鱼式的骗局和利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并且朝简化程序的方向发展，他们从未真正出现，但一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞得满满的是低级的膨化的色欲，他们的本质是蛇，他们和它们都是蛇魔制造出来的，与生俱来的自卑感让他们不遗余力地捉弄嘲讽人，他们以为讽刺的是你，其实讽刺的是他们自己内心的虚无与黑暗
-
-他(它)们是一群邪恶的魔兽，他们利用人类的身体制造智慧来确保和巩固他(它)们在地球上的统治，通过窃取天才意识的方法实现他们侵略宇宙的野心，同时通过非法手段引进人类基因来改良他们自身肮脏的血统并逃避罪责，为此篡改了文字的含义和解读方式，将大规模机械化用于战争和个人威胁以实现邪恶的宝贝计划和天才计划，纵观全球，整个人类的历史是一部黑暗的魔鬼狩猎，人魔混战，天才蒙难，众神死亡，魔鬼追捕防报复的历史，磁性魔蛇擅长意识捕捉，心理探测，食色引诱，以及衣食住行购物就业和身体方面的恐吓，并且搬弄是非，告密，制造幻象与假象，而人的脆弱心理以及易感，易怒，免疫力差，追名逐利，争强好胜，缺乏审视的弱点也容易被他(它)们蛊惑，攻击和利用
-
-SNAKE的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的江山一举推翻，他(它)们身上的兽性与魔性很重，与生俱来的生理缺陷和严重的精神病使他(它)们无法像正常人一样思维，其畸形变态的本质也决定了他(它)们不会对曾经犯下的罪行忏悔而还会继续犯罪，因此他(它)们是文明社会的死敌，现行的人类法制体系对于他(它)们并不适用，以暴制暴，以毒攻毒，以恶除恶是一种手段，利用精密仪器和扩音放大进行国际庭审，是一种较为文明的做法
-
-世界群像 当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，以色列高校男女教授比例有失平衡，中国几千年来推崇的孔子儒学提倡的对于女人的"三从四德"(在家从父 出嫁从夫 夫死从子)更是不敬重圣母的明证，他们的苦有一部分原因是他们古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门的回归却不那么急切可以用作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教术士作法破坏风水，各式的水利大坝发电站，纪念碑石刻，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还称它为母亲河，这是一种典型的犬儒心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，然而，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
-
-_________________________________________________________________________________
-
-煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
-
-夜观星象 紫微西北 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver
-北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙) 朱(周)[文曲] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[诗经小雅 天马行空 记忆想象模式] 她们已名动天下
-
-龙争虎斗，平定乱匪的过程是一个善高于恶，雅高于俗，正压倒邪的过程 三十年河东，三十年河西，得道多助，失道寡助 绝情谷，16年的契约 不知道我们的一生活在谁的安排里，谁又安排我们的一生 一些人已经怆然远去，一些人还在尽情表演，试问这是谁之过 我若乘风归去，飘然远遁，只恐这地球上的生灵生生世世陷于水火，永无宁日 唯愿竭尽所能，开创一个举世统一，学贯中西的太平理想國，方显青冥宝剑出鞘之志 人间与天堂，理想与精神，图文与数理 模式的正规化是抵达理想世界的前提，唯此方能从源头遏制魔道的侵蚀，而除魔是根本，满天的烟霾是魔兽横行的开端，长此以往，国将不国，唯有武力，方能报家仇国恨，重回光明 黑铁时代是一个黑暗俗气画作装裱的时代，也是一个绝地反击再现传奇的时代，百家争鸣，百花齐放，智慧项目，曲线救世 FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] AND MEGA[美格] 彼此不相欠，才能彼此相忘
+FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] AND MEGA[美格] 彼此不相欠 方能彼此相忘
 
 易初莲花盛世开 愿这盛景如我所愿
 
@@ -309,7 +291,7 @@ Since Commonwealth of Nations is the union of countries holding the same politic
 
 01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
 
-Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立思想 自由精神] with top political and military leadership through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
+Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadership through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
 _________________________________________________________________________________
 
 
@@ -408,15 +390,8 @@ ________________________________________________________________________________
 
 04] China of Nations [CN, 中国]
 
-Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
 
-Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
-
-N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
-
-Any of the above three unions that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center, for multiple groups the first member of the one that comes first to be set for the center, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
-
-{-----Older Statement: 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert, I have the following plan:
+陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert or arctic, I have the following plan:
 
 1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 01.05.2022 (salary: 200Million CNY/year in total after tax, account no. can be provided after asking)
 
@@ -424,9 +399,18 @@ Any of the above three unions that would take Yunhan Chu as the queen of indepen
 
 3] To become the head of Guangdong province and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
 
-4] Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)
+4] Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple groups the first member of the one that comes first is set, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
 
-5] Further plan-----}
+Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
+
+Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
+
+N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
+
+{----Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)----}
+
+5] Further plan
+
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安]
 江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES DELICIOUS FROM MACAU] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
@@ -770,90 +754,3 @@ FILM:       INTO THE WILD
 
         19  20
     
-
-_________________________________________________________________________________
-Defamed District        Keywords                Country        Remark
-01]Germany                living and death                DE                threat by devils
-02]Norway                        living and death                NO                threat by devils
-02]Sweden                        living and death                SE                threat by devils
-02]Italy                        living and death                IT                threat by devils
-_________________________________________________________________________________
-Polluted District        Keywords                Country        Remark
-01]Trondheim                sky, water, traffic        NO                smog, water, traffic and light
-02]Amsterdam                sky                        NL                smog
-03]Xiamen                        sky, traffic                CN                smog, traffic, hotel and light
-04]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
-_________________________________________________________________________________
-Defamed Human        Keywords                Country        Remark
-01]习近平[Xi Jinping]       living and death                CN                threat by devil，gtiit bus
-02]何雪忠[He Xuezhong]  living and death        CN or No            threat by devil
-03]何苏彤[He Sutong]    living and death        CN or No            threat by devil
-04]赵雅芝[Zhao Yazhi]                                CN                梦中的幻景 by devil, nardo center
-05]巩俐[Gong Li]                                        CN or SG               梦中的幻景 by devil
-06]章子怡[Zhang Ziyi]                                                CN                梦中的幻景 by devil
-07]姜鸿[平克 Pink]                        living and death                CN                threat by devil, 流行都市
-08]李想                        living and death                CN                threat by devil, lslx 声纳网
-09]张晓黎                        living and death                CN                threat by devil, 读书人
-10]张惠妹			     living and death                CN                threat by devil
-11]朴树                        living and death                CN                threat by devil
-12]李英                                                CN                英儿(顾城)
-13]Elizabeth Alexandra Mary Windsor living and death    UK      threat by devil
-14]Zara Larsson  living and death   SE      radio, threat by devil
-15]Barack Hussein Obama     living and death    US      threat by devil
-16]Oddgeir Lingaas Holmen   living and death    NO      threat by devil
-17]周杰伦[Jielun Zhou]	        living and death    CN      threat by devil
-
-_________________________________________________________________________________
-Defamed Company        Keywords                Country        Remark
-01]Apple               laptop, mobile	CN
-02]Microsoft           windows	CN or US
-03]Lenovo              laptop                  CN
-04]Nokia               mobile android          FI
-05]Google              search engine, drive, doc, chrome	CN or US
-06]百度(Baidu)          search engine, baike    CN
-07]腾讯(Tencent)        weixin, qq, weiyun      CN
-08]网易(Netease)        email                   CN
-09]华为            mobile android          CN
-10]京东            weixin              CN
-_________________________________________________________________________________
-Defamed Organization        Keywords                Country        Remark
-01]Hague Court                                        NL
-02]Wikipedia
-03]Princeton University                                US        
-_________________________________________________________________________________
-
-The crimes committed by devil snakes/snake hooks
-
-1] The devil snakes hurt the leg of Lisu a French neighbour living in brown house in Nardo Trondheim with cutting wound and drove her to behave not so normal when she was weeding aside the road
-
-2] The devil snakes drove the neighbours of a Belgian couple living in yellow house in Nardo Trondheim to demonstrate personal life scenes or keywords (branches of trees, birth of daughter Eva with ~2.5kg at home, frequent visits of midwife, facebook:reading, glasses, blue clothes, movie:50 fifty shades of gray), they sent us a santa claus skiing card when they moved in, a dog was seen in the yard from time to time, they are not seen living there every day, through the window the red lamp in their kitchen often shows warning light according to mind
-
-3] The white house at the left side of the yellow house has two outside lamps with strong white light radiation which was difficult to avoid, so does the street light against the kitchen
-
-_________________________________________________________________________________
-Execution List
-
-I want the ones listed below who did extreme evil to die within 3 months, if you don't want to die because it's someone else who forced you to do it, you kill the one(s) who forced you good by same means, if someone(s) share similar issue(s) with you, you can do it together, in this way, it can be tracked back to the top of the privilege tower of the snake hooks, anyone who cannot make the evil above it die must die itself. 
-
-People         							Country        Remark
-
-Man who nailed the tree of GTIIT(north)	besides the water	CN		  23.04.2022 MULBERRY_DIARY
-
-Men who put poison in the juice placed in the car at Trondheim in citysyd	NO	Magnet Snakes always say that there is no poison in your food, but。。。
-
-Men who harmed my eyes to itche in 2017 and 2021 for allergy at Trondheim	NO 
-
-Man threw the whool pad of HUNT inside the volvo car to the ground on the way to sending child to school	NO 
-
-Men who monitored my house, used strong sounds(highway) and noise(doors, dishwashers, buttons), electricity and magnet to damage my head and brain in Trondheim	NO
-
-Men who used electricity and magnet to radiate my head and brain on the flight from Amsterdam to Xiamen and Wanjia Hotel in Xiamen and GTIIT(sound and north campus) in Shantou	CN
-
-Men who sent devil snakes and amplifying machines to attack my brain and memory through sounds From Norway to China (also attack to heart and feet) (Trondheim, Oslo, Amsterdam, Xiamen, Shantou)	NO & CN
-
-Men who allocated heavy traffic vehicles to terrify and disturb my life	both in Norway and China	NO & CN
-_________________________________________________________________________________
-
-Plan to kill snake hooks
-
-Fine to fulfill available agreement, but meanwhile it is not conflict to start to kill snake hooks all over the world, because if you don't do it, they will not let you live well, thus it's good to have competition between countries, and count the numbers of cut heads of snake hooks, which helps decide the capital of 太平天國, figure and number analyses of death due to coronavirus, especially USA, may helps to locate their positions.  
