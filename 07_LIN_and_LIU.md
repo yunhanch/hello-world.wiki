@@ -1,5 +1,5 @@
 小雅如是 (LIN and LIU)
-2022.03.21 (460Lines 19pages 980words 7620letters)
+2022.03.21 (515Lines 19pages 980words 7620letters)
 Copyright (R) yunhan chu, 2022 - 2042
 [Image](https://photos.app.goo.gl/QxD52zfUkCadtQrU8)
 _________________________________________________________________________________
@@ -176,6 +176,61 @@ The last emperor  群星荟萃 从低往高 逐层递进
 
 Cross the mental world freely along the up and down stream of consciousness naturally, faster or slower, without leaving anything behind. In many cases, due to lack of carriers of keywords and sentences to rely on, my thoughts most of the time were vague, but sometimes they merged into some blurred but interesting forms, swallowing each other greedily, then live with each other in a compatible and harmonious manner as a spectacular tune chapter of an ensemble, and immediately I forgot them.
 _________________________________________________________________________________
+
+似是故人来
+梅艳芳
+同是过路 同做过梦
+本应是一对
+人在少年 梦中不觉
+醒后要归去
+三餐一宿 也共一双
+到底会是谁
+但凡未得到
+但凡是过去
+总是最登对
+台下你望 台上我做
+你想做的戏
+前世故人 忘忧的你
+可曾记得起
+欢喜伤悲 老病生死
+说不上传奇
+恨台上卿卿
+或台下我我
+不是我跟你
+俗尘渺渺
+天意茫茫
+将你共我分开
+断肠字点点
+风雨声连连
+似是故人来
+何日再追 何地再醉
+说今夜真美
+无份有缘 回忆不断
+生命却苦短
+一种相思 两段苦恋
+半生说没完
+在年月深渊
+望明月远远
+想象你忧郁
+俗尘渺渺
+天意茫茫
+将你共我分开
+断肠字点点
+风雨声连连
+似是故人来
+留下你或留下我
+在世间上终老
+离别以前
+未知相对当日那么好
+执子之手
+却又分手
+爱得有还无
+十年后双双
+万年后对对
+只恨看不到
+十年后双双
+万年后对对
+只恨看不到
 
 
 今宵多珍重
