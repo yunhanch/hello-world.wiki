@@ -10,7 +10,7 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com, yunshan.zhu@qq.com]
 
-ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong Province, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
+ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
 
 SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
@@ -256,7 +256,7 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
 
-The above four states(nations or unions) other than EU are expected to transfer their absolute nation power of each member at both political and military levels to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top leader of each government authority, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 17.05.2022
+The above four states(nations or unions) other than EU are expected to transfer their absolute nation power of each member at both political and military levels to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top authority of each government, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 17.05.2022
 
 
 E]] MILITARY CHESS [四洲军棋]
@@ -291,7 +291,7 @@ Since Commonwealth of Nations is the union of countries holding the same politic
 
 01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
 
-Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadership through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
+Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military power through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
 _________________________________________________________________________________
 
 
@@ -399,7 +399,7 @@ ________________________________________________________________________________
 
 3] To become the head of Guangdong province and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
 
-4] Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple groups the first member of the one that comes first is set, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
+4] Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the first member of the one that comes first is set, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
 
 Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
 
@@ -407,18 +407,18 @@ Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 
 
 N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
 
-{----Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)----}
+{Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)}
 
 5] Further plan
 
+
+世界城市和地区
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安]
 江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES DELICIOUS FROM MACAU] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
 甘肃[兰州 读者 花儿 敦煌]
 新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
 
-
-世界城市和地区
 摩洛哥          卡萨布兰卡
 西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
 (x)意大利      罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
