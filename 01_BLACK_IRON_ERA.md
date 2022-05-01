@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (757Lines 24pages 5020words 28930letters)
+2022.04.11 (752Lines 24pages 5020words 28930letters)
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
@@ -8,14 +8,10 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [PASSPORT NO. EG1767261, China]
 
-[MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com, yunshan.zhu@qq.com]
+[MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com]
 
-ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
+ADDRESS: Prof. Xuezhong He (Yunhan Chu), Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [何雪忠(云涵) 广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
-
-SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
-
-google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
@@ -256,7 +252,7 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
 
-The above four states(nations or unions) other than EU are expected to transfer their absolute nation power of each member at both political and military levels to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top authority of each government, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 17.05.2022
+The above four states(nations or unions) other than EU are expected to transfer their absolute nation power at both political and military levels to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top authority of each government, sending by POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
 
 
 E]] MILITARY CHESS [四洲军棋]
@@ -291,13 +287,13 @@ Since Commonwealth of Nations is the union of countries holding the same politic
 
 01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
 
-Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military power through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
+Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military power through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
 _________________________________________________________________________________
 
 
 03] United States [US]
 
-United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership, which can be applied through POST and EMAIL(both) through the governor of the state not later than 31.05.2022
+United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership, which can be applied through POST and EMAIL through the governor of the state not later than 31.05.2022
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
@@ -393,19 +389,19 @@ ________________________________________________________________________________
 
 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert or arctic, I have the following plan:
 
-1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 01.05.2022 (salary: 200Million CNY/year in total after tax, account no. can be provided after asking)
-
-2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
-
-3] To become the head of Guangdong province and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
-
-4] Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the first member of the one that comes first is set, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
+Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the first member of the one that comes first is set, sending by POST as well as EMAIL with the addresses specified at the beginning of the page by 22.05.2022
 
 Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
 
 Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
 
 N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
+
+1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 11.05.2022 (salary: 200Million CNY/year in total after tax, account no. can be provided after asking), sending by POST as well as EMAIL with the addresses specified at the beginning of the page
+
+2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
+
+3] To become the head and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
 
 {Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)}
 
@@ -753,4 +749,3 @@ FILM:       INTO THE WILD
         28  13
 
         19  20
-    
