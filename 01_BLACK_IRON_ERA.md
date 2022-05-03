@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (750Lines 24pages 5020words 28930letters)
+2022.04.11 (755Lines 24pages 5020words 28930letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -8,7 +8,7 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
-[PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com]
+[PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com yunshan.zhu@qq.com]
 
 [ADDRESS 1] Yunhan Chu, BW501(or BE501), South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
 [ADDRESS 2] Prof. Xuezhong He[何雪忠](Yunhan Chu), Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
@@ -20,11 +20,11 @@ ________________________________________________________________________________
 
 夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
-煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 16年的契约(not each, but total) 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 记忆与想象 模式与心理 模式的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
+煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 16年的契约(not each, but total) 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 逻辑与算法 记忆与想象 模式与心理 结构与属性 语言与行为 语言含义的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
 
 黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
-FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] AND MEGA[美格] 彼此不相欠 方能彼此相忘
+FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] 与 MEGA[美格] 彼此不相欠 方能彼此相忘
 
 易初莲花盛世开 愿这盛景如我所愿
 
@@ -48,7 +48,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们在探头探脑交头接耳窃窃私语骚动不安，它们就是魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS无处不在，他们的图像里充满了色欲的暧昧，声音里带着诡异的笑
 
 0B] 五十度灰(Fifty Shades)
-西方世界，SNAKE的无能，SNAKE对性有着非常强烈的欲望，但是他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
+西方世界，SNAKES的无能，他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
 
 02] only you, ZARA - uncover 阿姐鼓[2]
 
@@ -209,7 +209,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 20] TOPOLOGY [molegear, fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java] LOOP [python visma movie review, shell modoop-cosmo]
 
-21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus]
+21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus] [珠算 1-36] 666
 
 22] MOBILE [apple iphone ipad iwatch, sony ericsson, fi nokia, mobilevoip, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
 
