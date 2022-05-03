@@ -1,12 +1,10 @@
 小雅如是 (LIN and LIU)
 
-2022.03.21 (520Lines 19pages 980words 7620letters)
+2022.03.21 (519Lines 19pages 980words 7620letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
-[https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
-
-[Image](https://photos.app.goo.gl/QxD52zfUkCadtQrU8)
+[https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU] [Image](https://photos.app.goo.gl/QxD52zfUkCadtQrU8)
 _________________________________________________________________________________
 北斗七星 文艺 曲苑林语 赵[西蒙波瓦] 林 巩 张[弗吉尼亚] 李[杜拉斯] 章 朱(武)[智巧美雅] 陈(叶)(孙)[圆圆 意映 梅芳] 朱(周)[文曲] NEZHA[天狼双子 数理几何] 陆(周)[诗经小雅 天马行空]
 
