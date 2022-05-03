@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (754Lines 24pages 5020words 28930letters)
+2022.04.11 (750Lines 24pages 5020words 28930letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -21,7 +21,7 @@ ________________________________________________________________________________
 
 夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
-煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 16年的契约 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 记忆与想象 模式与心理 模式的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
+煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 16年的契约(not each, but total) 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 记忆与想象 模式与心理 模式的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
 
 黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
@@ -254,7 +254,10 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
 
-The above four states(nations or unions) other than EU are expected to transfer their absolute nation power at both political and military levels to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top authority of each government, sending by POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
+The above four states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
+
+Likewise, the countries of EU are expected to transfer their own absolute nation power to Yunhan Chu by 19.07.2022
+
 
 
 E]] MILITARY CHESS [四洲军棋]
@@ -289,13 +292,13 @@ Since Commonwealth of Nations is the union of countries holding the same politic
 
 01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
 
-Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military power through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
+Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadship through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
 _________________________________________________________________________________
 
 
 03] United States [US]
 
-United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership, which can be applied through POST and EMAIL through the governor of the state not later than 31.05.2022
+United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership through sending POST as well as EMAIL with the addresses specified at the beginning of the page by 31.05.2022
 
 [M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
@@ -391,7 +394,7 @@ ________________________________________________________________________________
 
 陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert or arctic, I have the following plan:
 
-Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the first member of the one that comes first is set, sending by POST as well as EMAIL with the addresses specified at the beginning of the page by 22.05.2022
+Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the one comes first is set as center, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 22.05.2022
 
 Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
 
@@ -399,7 +402,7 @@ Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 
 
 N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
 
-1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 11.05.2022 (salary: 200Million CNY/year in total after tax, account no. can be provided after asking), sending by POST as well as EMAIL with the addresses specified at the beginning of the page
+1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 11.05.2022 (salary: 200Million CNY/year in total after tax, account no. can be provided after asking), sending POST as well as EMAIL with the addresses specified at the beginning of the page
 
 2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
 
