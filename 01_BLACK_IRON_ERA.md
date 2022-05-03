@@ -1,471 +1,755 @@
-证悟空性 (IMAGINE WHITE)
-2022.03.21 (472Lines 18pages 5450words 32780letters)
-Copyright (R) yunhan chu, 2022 - 2042
+BLACK IRON ERA [黑铁时代]
+
+2022.04.11 (755Lines 24pages 5020words 28930letters)
+
+Copyright (R) Yunhan Chu, 2022 - 2042
+
+[https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA]
+
+[https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
+
+[PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com yunshan.zhu@qq.com]
+
+[ADDRESS 1] Yunhan Chu, BW501(or BE501), South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
+[ADDRESS 2] Prof. Xuezhong He[何雪忠](Yunhan Chu), Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
 
-SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
+叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
-google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
+证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史
+
+夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
+
+煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 16年的契约(not each, but total) 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 逻辑与算法 记忆与想象 模式与心理 结构与属性 语言与行为 语言含义的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
+
+黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
+
+FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] 与 MEGA[美格] 彼此不相欠 方能彼此相忘
+
+易初莲花盛世开 愿这盛景如我所愿
 
 
-证悟空性 洞察本质: 明空 悟空 证空 破空
-copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
+Z]] STORIES AND FEELING
+
+异动 大地上的事情
+秋风忽起 吹乱了岁月的青丝 群鸟振翅 惊动了静谧的森林
+天空高远 飞舞着漫天的红叶 流泉淙淙 映照着迷离的村庄
+
+no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
+she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it's not always herself fighting with the devils to reverse the world
+
+Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝TROLL盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 Nova女神恰巧路过此地 从Jupiter上捡起Jostein轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书'无稽'二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云的一个CLOUD伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是Caucasia地区了 那里群山环抱 SHUFFLE AND LOOP 重重叠叠 绵延深长 翳翳的林荫 小鸟在鸣啭 群鹿在奔驰 它郑重地呼出了一口热气 Google却迟疑不前 那里水汽蒸腾的矿泉 仿佛一个黑洞 深藏着不可逆的Tieto记忆
+
+A]] HISTORY CULTURE NATIONALITY CHARACTER
+
+01] coffee cat, childhood memory
+
+0A] 清明上河图密码(Food) 金瓶梅(Color)
+SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们在探头探脑交头接耳窃窃私语骚动不安，它们就是魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS无处不在，他们的图像里充满了色欲的暧昧，声音里带着诡异的笑
+
+0B] 五十度灰(Fifty Shades)
+西方世界，SNAKES的无能，他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
+
+02] only you, ZARA - uncover 阿姐鼓[2]
+
+03] 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰[长歌一曲] 中南海保镖
+
+04] 镜花缘 引子 红楼梦 序曲 猫和老鼠[cat and mouse]
+
+05] 千里之外 不告而别 菊花台 一剪梅 细说往事
+
+06] 夜太黑 追梦人 回声 橄榄树 越过山丘
+
+07] 一九八四 动物庄园 白色 看不见的客人
+
+08] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
+
+09] 泰坦尼克号[My heart will go on] 斯卡布罗集市 卡萨布兰卡
+
+10] 可可西里 西西里的美丽传说
+
+11] 挪威的森林[jp cn] 可是，朋友[cn no 无印良品]
+
+12] 笑傲江湖琴箫合奏曲 The last emperor
+
+13] 500 miles, angel, to be by your side
+
+14] Lemon tree, the answer is blowing in the wind
+
+15] country road, taking me home
+
+16] Leaning on everlasting arm
+
+17] California hotel, hot n cold
+
+18] brightest blue[1], like me like you do
+
+19] I am your man, any man of mine, feeling good
+
+20] hey brother 飘洋过海来看你 约克郡三朵花 你在他乡还好吗
+
+21] Friday forest walk 穿过大半个中国
+
+22] paw patrol, let her go, peppa pig, [disney]let it go
+
+23] 后来 盛夏的果实 独角戏 用心良苦
+
+24] 城里的月光 庭院深深 千千阙歌 蓝色理想 飘雪 相思的债 逆流成河
+
+25] 都市夜归人 音乐心语 流行都市 蓝色理想 生活新概念 中国歌曲排行榜
+
+26] Tennessee Waltz(1959)
+
+27] 神的传说 铁血丹心 东邪西毒 华山论剑
+
+28] 一代女皇 李清照(1981)
+
+29] 乱世香港 东方之珠 我可以抱你吗 大海
+
+30] 东山顶上 霜叶红于二月花 古月照今尘 不装饰你的梦
+
+31] 蝴蝶梦 情人 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
+
+32] 孔雀蓝 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
+
+33] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
+
+34] 人海 滚滚红尘 从前慢 殇 太多 爱就爱了
+ 
+35] BBC - heart beating, Virginia Woolf's voice craftmanship 1937
+
+36] The troubles, Volcano, Twitter, Vita and Virginia
+
+37] 黄金时代 安和桥北 - 斑马 爱你就像爱生命
+
+38] 魂断蓝桥 A time for us 清华 我和我的祖国
+
+39] Rivers of babylon, I see a boat on the river
+
+40] 大鱼 左手指月[萨顶顶] 传奇[Legend] 黑色柳丁[暗黑霸气]
+
+41] 生死劫 荒野生存(Into the wild) 密室逃生 盗梦空间
+
+42] 2 lions, 3 idiots, trøndertaxi 07373, seven-eleven
+
+43] 女王的棋局 幻爱(反移情) 鱼龙(ammonites) 燃烧的女子肖像
+
+44] 钢琴家 钢琴课 海上钢琴师(1900)
+
+45] 印象日出(Claude Monet 1872)
+
+46] 海牙的屋顶(Vincent Willem van Gogh 1882)
+
+47] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
+
+48] ONLY HM Audi[奥迪] Solberg - see you[Volvo radio]
+
+49] IKEA Dior[迪奥] Women's Fall-Winter 2022[Louis Vuitton]
+
+50] SPOTIFY de cn[u takes shopify, I take spotify] 森林联想曲 古刹晚钟 YOUTUBE 古月照今尘 天籁所在的地方
+
+51] Megatropolis, heavy metal never dies
+
+52] big hero 6 - immortals(i am mo, r ta list)[youtube], 女神[文艺 农业 战斗 战争 自由], take five
+
+53] Caledonia-MTYYW, Iona, 6979-20-Years-The-Civil-Wars-MTYYW
+
+54] 特洛伊 勇敢的心 哈利波特 致爱丽丝的仙境 
+
+55] 时间简史 美丽心灵 模仿游戏 太平天國 以梦为马 到更远的地方去
+
+56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
+
+57] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国
+
+58] Beauty and Beast, WESTLIFE - My Love (Coast to Coast)[vevo]
+
+59] One woman's cross manifest 黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记
+
+
+B]] SCIENCE TOOLS PATTERNS
+
+01] R [de ru cn au rigid, elegant, quality control(qc)] QQ [cn(腾讯 634522290), cn au(genetic analysis, QQ plot)] MATLAB [cn no se(interview) membrane modeling, mollocator(orthogonal collocation), regression]
+
+02] PYTHON [cn(gwascatalog, sudo) ru(sample select, websocket) no(telenor:dict) flexible, smart, machine learning, gwas, 大数据文摘]
+
+03] JAVA [chemportal, molegear(topology, graph, cdk, chemaxon)]
+
+04] DATABASE [chemportal sinosoft mysql informix(IBM) oracle(SQL-PLSQL)]
+
+05] LOGIC [逻辑思维 quiz] LOCK [tieto norway as('L'), einar øfstis veg('111')]
+
+06] CHEMISTRY [physical, quantum(cosmo, mopac, gaussian), catalyst, drug design, ionic liquid]
+
+07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders, emotion(mood), cognition(mind, memory, reaction education)] 
+
+08] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
+
+09] 圖谟学 [DEVIL SNAKE, PSYCHIATRY cn uk fr no, PSYCHOLOGY cn au ua ru]
+
+10] ENERGY [biomass, cellulose lignin, hydrogen, carbon membrane]
+
+11] MOLEGEAR [cn no uk(cdk) hu(chemaxon) chemistry, topology, molecular modeling]
+
+12] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
+
+13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
+
+14] ENGLISH [uk bbc 6min, ca tw classroom studio, 疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
+
+15] VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]
+
+16] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE [uk life in squares(cage breaking, virginia woolf), cn g口口gle广场]
+
+17] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo, 壳牌石油] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
+
+18] CLOUD [cn se->no, amazon] X-MAS [tree no->uk, biscuit de->tw] Medal [美的沉思 fr->tw]
+
+19] FOOTBALL [br ronaldo, pt ronaldo(c), fr zidane, de ballack, es alonso, en lampard gerrard, c60]
+
+20] TOPOLOGY [molegear, fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java] LOOP [python visma movie review, shell modoop-cosmo]
+
+21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus] [珠算 1-36] 666
+
+22] MOBILE [apple iphone ipad iwatch, sony ericsson, fi nokia, mobilevoip, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
+
+23] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
+
+24] KINDLE [古龙文集, 无声告白, gr 沉默的病人 遣词造句, jp 消失的13级台阶, 机器人大师, 解忧杂货店, 字母表谜案] 
+
+25] APPLE cn[u took pop king, I take apple mac ios] [两棵苹果树]
+
+26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back]
+
+27] GOOGLE il cn[u are hook, I take google] GITHUB cn[u have gitlab, I take github]
+
+28] LAND [u took nato, I take WESTLAND - European Union(EU) and British Union(BU) 九月天堂 西部狂野]
+
+
+C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
+
+白[#FFFFFF] 绿[#006400] 蓝[#3A5FCD] 红[#FF0000] 橙[#EE7942] 黄[#EEC900] 银[#666666] 紫[#9F79EE] 铅[#2B2B2B]
+
+白 white, garlic
+
+绿 [青] artemisinin[cn se], green code
+
+蓝 [兰] blue fruits tea
+
+红 [朱] forest fruit tea, google, all bright with hibiscus[uk]
+
+橙 [桔] ]violin[il no cn], table tennis, mind[cn nl]
+
+黄 [金] omega-3, lemon tea
+
+银 apple, spotify[de], quicktime, zither[cn de]
+
+紫 triple age renewal with purple orchid[uk], mood[cn uk]
+
+铅 blackcurrant tea[nl be se fi dk no]
+
+
+D]] WESTLIFE Chess [五子棋 GOBANG]
+
+01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
+
+The above four states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
+
+Likewise, the countries of EU are expected to transfer respective absolute nation power to Yunhan Chu by 19.07.2022
+
+
+
+E]] MILITARY CHESS [四洲军棋]
+
+01] European Union [EU, 欧盟]
+
+European countries can have adjusted boundaries due to ethnic and value issues leading to shift of central regions to certain directions, which may give rise to the redefinition of the map of EU, taking Brussels still the headquarter
+
+European Union(EU, 欧盟, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
+
+
+H [UK IE FR NL BE LU]
+
+L [DE PL CZ SK AT CH]
+
+Z [NO DK SE FI IS EE]
+
+G [PT IT GR ES RO BG RS]
+
+O [RU LV LT BY UA]
+
+T [TR]
+
+欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
+
+
+02] British Union [BU, 英联]
+
+Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 12 countries into its league as states taking United Kingdom[UK] as primary center, the rest of the current members of Commonwealth of Nations are free to join BU now or later.
+
+Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language after 19.07.2022
+
+01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
+
+Commonwealth of Nations is expected to transfer the union power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadship through the grant of Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
 _________________________________________________________________________________
-Think about that the whole of your life is according to whose arrangement, and who arranged your life.
 
 
-Always be alert about your consciousness, think about whether they represent your own mind, as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have, such as, abuse, anger, bordom, pessimism, suicide, which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils, it's not a good sign.
+03] United States [US]
+
+United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership through sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
+
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+
+A [07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
+
+C [04 Virginia 弗吉尼亚州]
+
+T [15 Oregon 俄勒冈州(gates)]
+
+G [03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
 
 
-Look at the pictures taken by your camera, how many of them are clean, you think the cloud in the sky is cloud, but they are not, they are devils, they are smoke absorbed by snake from air pollution resulted from factory exhaust, motor vehicle emission, they are ugly, dirty and toxic, they are polluting the earth and influencing the brain of human every day.
+M | 民主
+01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
+02 Michigan 密西根州 Vermont 佛蒙特州
+03 Massachusetts 马萨诸塞州
+04 Rhode Island 罗德岛州 Wisconsin 威斯康星州
+05 Connecticut 康涅狄格州 Illinois 伊利诺伊州
+06 Marine 缅因州 New Jersey 新泽西州 Minnesota 明尼苏达州
+07 Delaware 德拉华州
+08 Maryland 马里兰州
+10 New York 纽约州
+14 California 加利福尼亚州 New Mexico 新墨西哥州
+20 Washington 华盛顿州
 
 
-English cannot be official language of USA, USA must have its own official language, Chinese cannot serve for USA
+A
+07 Ohio 俄亥俄州
+11 Colorado 科罗拉多州
+13 Iowa 爱荷华州
+23 Florida 佛罗里达州
+
+
+T
+01 Nevada 内华达州
+15 Oregon 俄勒冈州
+
+
+C
+04 Virginia 弗吉尼亚州
+
+
+G | 共和
+01 Arkansas 阿肯色州 South Dakota 南达科他州
+03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州 Wyoming 怀俄明州
+04 Montana 蒙他拿州
+06 Arizona 亚利桑那州
+07 Nebraska 内布拉斯加州 Idaho 爱达荷州
+09 West Virginia 西弗吉尼亚州 Indiana 印第安纳州 Louisiana 路易斯安那州
+10 North Dakota 北达科他州
+12 South Carolina 南卡罗来纳州
+16 Utah 犹他州
+17 Tennessee 田纳西州
+18 Alabama 阿拿巴马州
+19 Texas 德克萨斯州
+21 Missouri 密苏里州
+22 Mississippi 密西西比州
+23 Alaska 阿拉斯加州
+24 Kansas 堪萨斯州 Hawaii 夏威夷州
+25 Georgia 乔治亚州 Oklahoma 俄克拉荷马州
+
+
+01 New hampshire 新罕布什州 (M) Pennsylvania 宾夕法尼亚州 (M) Arkansas 阿肯色州 (G) South Dakota 南达科他州 (G) Nevada 内华达州 (T)
+02 Vermont 佛蒙特州 (M) Michigan 密西根州 (M)
+03 Massachusetts 马萨诸塞州 (M) North Carolina 北卡罗来纳州 (G) Kentucky 肯塔基州 (G) Wyoming 怀俄明州 (G)
+04 Rhode Island 罗德岛州 (M) Virginia 弗吉尼亚州 (C) Wisconsin 威斯康星州 (M) Montana 蒙他拿州 (G)
+05 Connecticut 康涅狄格州 (M) Illinois 伊利诺伊州 (M)
+06 New Jersey 新泽西州 (M) Marine 缅因州 (M) Minnesota 明尼苏达州 (M) Arizona 亚利桑那州 (G)
+07 Delaware 德拉华州 (M) Ohio 俄亥俄州 (A) Nebraska 内布拉斯加州 (G) Idaho 爱达荷州 (G)
+08 Maryland 马里兰州 (M)
+09 West Virginia 西弗吉尼亚州 (G) Indiana 印第安纳州 (G) Louisiana 路易斯安那州 (G)
+10 New York 纽约州 (M) North Dakota 北达科他州 (G)
+11 Colorado 科罗拉多州 (A)
+12 South Carolina 南卡罗来纳州 (G)
+13 Iowa 爱荷华州 (A)
+14 California 加利福尼亚州 (M) New Mexico 新墨西哥州 (M)
+15 Oregon 俄勒冈州 (T)
+16 Utah 犹他州 (G)
+17 Tennessee 田纳西州 (G)
+18 Alabama 阿拿巴马州 (G)
+19 Texas 德克萨斯州 (G)
+20 Washington 华盛顿州 (M)
+21 Missouri 密苏里州 (G)
+22 Mississippi 密西西比州 (G)
+23 Florida 佛罗里达州 (A) Alaska 阿拉斯加州 (G)
+24 Kansas 堪萨斯州 (G) Hawaii 夏威夷州 (G)
+25 Georgia 乔治亚州 (G) Oklahoma 俄克拉荷马州 (G)
 _________________________________________________________________________________
-I love you, I just can't deal with you - pissa boss
 
 
-I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
+04] China of Nations [CN, 中国]
 
 
-你说我是错的 那你最好证明你是对的 - king of pop
+陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert or arctic, I have the following plan:
+
+Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the one comes first is set as center, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 11.06.2022
+
+Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
+
+Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
+
+N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
+
+1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 22.05.2022 (salary: 200Million CNY/year in total after tax), sending POST as well as EMAIL with the addresses specified at the beginning of the page
+
+2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
+
+3] To become the head and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
+
+{Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)}
+
+5] Further plan
+
+
+世界城市和地区
+
+北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安]
+江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES DELICIOUS FROM MACAU] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
+甘肃[兰州 读者 花儿 敦煌]
+新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
+
+摩洛哥          卡萨布兰卡
+西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
+(x)意大利      罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
+葡萄牙          里斯本
+(x)希腊          雅典 爱琴海[美的沉思] 克基拉岛
+(x)捷克          布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
+阿联酋          迪拜 阿莱因
+卡塔尔          多哈 沃克拉
+(x)乌克兰      基辅 車诺比
+(x)俄罗斯      莫斯科 西伯利亚
+(x)罗马尼亚  布加勒斯特 雅西[星光灿烂]
+孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
+柬埔寨          金边 吴哥窟 红树林
+(x)印度          新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
+(x)伊朗          德黑兰 库姆 伊斯法罕 布什尔 胡齐斯坦
+缅甸              仰光省 克钦邦 掸邦
+越南              胡志明市(西贡) 湄公河
+泰国              曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
+日本              东京 京都 广岛 长崎 山口 北海道 富士山
+韩国              首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style, 小苹果]
+(x)新加坡      新加坡河 莱佛士坊 马六甲海峡
+马来西亚       吉隆坡 马六甲 槟城 布城 纳闽
+印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
+哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 [加勒比海]
+玻利维亚       科恰班巴 拉巴斯 奥鲁罗 潘多 波托西
+(x)阿根廷      布宜诺斯艾利斯 科尔多瓦 门多萨 圣菲(罗萨里奥 圣菲)
+古巴              湾京 圣地亚哥 卡马圭 奥尔金 [加勒比海]
+巴西              圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
+秘鲁              伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
+智利              瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
+(x)澳大利亚   悉尼 墨尔本 昆士兰 西澳
+新西兰           威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
+(x)爱尔兰       都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
+(x)英国          伦敦 约克郡 爱丁堡 斯卡布罗
+(x)法国          巴黎[bayes] 普罗旺斯 大溪地
+波兰              华沙(Warszawa) 波兹南(Poznań)
+(x)荷兰          阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 [加勒比海 阿鲁巴 库拉索]
+(x)德国          柏林[tieto cup] 科隆
+瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
+奥地利          维也纳[斯蒂芬·茨威格]
+土耳其          伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
+(x)比利时      布鲁塞尔 安特卫普 根特
+(x)丹麦          哥本哈根 欧登塞
+(x)挪威          奥斯陆, 卑尔根, Stavanger, Kristiansand, Vestland, Molde, Kristiansund, Lofoten, 特隆赫姆
+(x)瑞典          斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
+芬兰              赫尔辛基 玛丽港(Åland)
+冰岛              雷克雅未克 科帕沃于尔 哈布纳菲厄泽 阿克雷里
+埃及              亚历山大 艾斯尤特 开罗 明亚 红海
+苏丹              苏丹港 卡萨拉
+(x)南非          开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
+沙特阿拉伯    利雅得 麦加 麦地那
+(x)以色列       特拉维夫 雅法 海法 霍隆 耶路撒冷
+(x)加拿大       多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
+墨西哥           杜兰戈州 [玛雅 奇琴伊察 帕伦克 乌斯马尔 亚斯奇兰] 加勒比海
+危地马拉        阿蒂特兰湖 蒂卡尔[玛雅]
+洪都拉斯        科潘[玛雅]
+(x)马尔代夫    26个环礁(~1192珊瑚礁岛)
+坦桑尼亚        达累斯萨拉姆 塔波拉 阿鲁沙 多多马
+_________________________________________________________________________________
+国际域名缩写        国家或地区                        英文名                                        电话代码
+AD                安道尔共和国                        Andorra                                        376
+AE                阿拉伯联合酋长国                United Arab Emirates                        971
+AF                阿富汗                                Afghanistan                                93
+AG                安提瓜和巴布达                        Antigua and Barbuda                        1268
+AI                安圭拉岛                        Anguilla                                        1264
+AL                阿尔巴尼亚                        Albania                                        355
+AM                亚美尼亚                        Armenia                                374
+NAN                阿森松                                Ascension                                247
+AO                安哥拉                                Angola                                        244
+AR                阿根廷                                Argentina                                54
+AT                奥地利                                Austria                                        43
+AU                澳大利亚                        Australia                                61
+AZ                阿塞拜疆                        Azerbaijan                                994
+BB                巴巴多斯                        Barbados                                1246
+BD                孟加拉国                        Bangladesh                                880
+BE                比利时                                Belgium                                32
+BF                布基纳法索                        Burkina-faso                                226
+BG                保加利亚                        Bulgaria                                359
+BH                巴林                                Bahrain                                        973
+BI                布隆迪                                Burundi                                        257
+BJ                贝宁                                Benin                                        229
+BL                巴勒斯坦                        Palestine                                970
+BM                百慕大群岛                        Bermuda Islands                        1441
+BN                文莱                                Brunei                                        673
+BO                玻利维亚                        Bolivia                                        591
+BR                巴西                                Brazil                                        55
+BS                巴哈马                                Bahamas                                1242
+BW                博茨瓦纳                        Botswana                                267
+BY                白俄罗斯                        Belarus                                        375
+BZ                伯利兹                                Belize                                        501
+CA                加拿大                                Canada                                        1
+NAN                开曼群岛                        Cayman Islands                                1345
+CF                中非共和国                        Central African Republic                        236
+CG                刚果                                Congo                                        242
+CH                瑞士                                Switzerland                                41
+CK                库克群岛                        Cook Is.                                682
+CL                智利                                Chile                                        56
+CM                喀麦隆                                Cameroon                                237
+CN                中国                                China                                        86
+CO                哥伦比亚                        Colombia                                57
+CR                哥斯达黎加                        Costa Rica                                506
+CS                捷克                                Czech                                        420
+CU                古巴                                Cuba                                        53
+CY                塞浦路斯                        Cyprus                                        357
+CZ                捷克                                Czech Republic                                420
+DE                德国                                Germany                                49
+DJ                吉布提                                Djibouti                                        253
+DK                丹麦                                Denmark                                45
+DO                多米尼加共和国                        Dominican Republic                        1890
+DZ                阿尔及利亚                        Algeria                                        213
+EC                厄瓜多尔                        Ecuador                                593
+EE                爱沙尼亚                        Estonia                                        372
+EG                埃及                                Egypt                                        20
+ES                西班牙                                Spain                                        34
+ET                埃塞俄比亚                        Ethiopia                                251
+FI                芬兰                                Finland                                        358
+FJ                斐济                                Fiji                                        679
+FR                法国                                France                                        33
+GA                加蓬                                Gabon                                        241
+GB                英国                                United Kingdom                                44
+GD                格林纳达                        Grenada                                1809
+GE                格鲁吉亚                        Georgia                                        995
+GF                法属圭亚那                        French Guiana                                594
+GH                加纳                                Ghana                                        233
+GI                直布罗陀                        Gibraltar                                350
+GM                冈比亚                                Gambia                                        220
+GN                几内亚                                Guinea                                        224
+GR                希腊                                Greece                                        30
+GT                危地马拉                        Guatemala                                502
+GU                关岛                                Guam                                        1671
+GY                圭亚那                                Guyana                                        592
+HK                中国香港特别行政区                Hongkong                                852
+HN                洪都拉斯                        Honduras                                504
+HT                海地                                Haiti                                        509
+HU                匈牙利                                Hungary                                36
+ID                印度尼西亚                        Indonesia                                62
+IE                爱尔兰                                Ireland                                        353
+IL                以色列                                Israel                                        972
+IN                印度                                India                                        91
+IQ                伊拉克                                Iraq                                        964
+IR                伊朗                                Iran                                        98
+IS                冰岛                                Iceland                                        354
+IT                意大利                                Italy                                        39
+NAN                科特迪瓦                        Ivory Coast                                225
+JM                牙买加                                Jamaica                                1876
+JO                约旦                                Jordan                                        962
+JP                日本                                Japan                                        81
+KE                肯尼亚                                Kenya                                        254
+KG                吉尔吉斯坦                        Kyrgyzstan                                331
+KH                柬埔寨                                Kampuchea                                855
+KP                朝鲜                                North Korea                                850
+KR                韩国                                Korea                                        82
+KT                科特迪瓦共和国                        Republic of Ivory Coast                        225
+KW                科威特                                Kuwait                                        965
+KZ                哈萨克斯坦                        Kazakhstan                                327
+LA                老挝                                Laos                                        856
+LB                黎巴嫩                                Lebanon                                961
+LC                圣卢西亚                        St.Lucia                                1758
+LI                列支敦士登                        Liechtenstein                                423
+LK                斯里兰卡                        Sri Lanka                                94
+LR                利比里亚                        Liberia                                        231
+LS                莱索托                                Lesotho                                        266
+LT                立陶宛                                Lithuania                                370
+LU                卢森堡                                Luxembourg                                352
+LV                拉脱维亚                        Latvia                                        371
+LY                利比亚                                Libya                                        218
+MA                摩洛哥                                Morocco                                212
+MC                摩纳哥                                Monaco                                        377
+MD                摩尔多瓦                        Moldova                                373
+MG                马达加斯加                        Madagascar                                261
+ML                马里                                Mali                                        223
+MM                缅甸                                Burma                                        95
+MN                蒙古                                Mongolia                                976
+MO                中国澳门特别行政区                Macao                                        853
+MS                蒙特塞拉特岛                        Montserrat Island                        1664
+MT                马耳他                                Malta                                        356
+NAN                马里亚那群岛                        Mariana Islands                                1670
+NAN                马提尼克                        Martinique                                596
+MU                毛里求斯                        Mauritius                                230
+MV                马尔代夫                        Maldives                                960
+MW                马拉维                                Malawi                                        265
+MX                墨西哥                                Mexico                                        52
+MY                马来西亚                        Malaysia                                60
+MZ                莫桑比克                        Mozambique                                258
+NA                纳米比亚                        Namibia                                264
+NE                尼日尔                                Niger                                        977
+NG                尼日利亚                        Nigeria                                        234
+NI                尼加拉瓜                        Nicaragua                                505
+NL                荷兰                                Nederland                                31
+NO                挪威                                Norway                                        47
+NP                尼泊尔                                Nepal                                        977
+NAN                荷属安的列斯                        Netherlands Antilles                        599
+NR                瑙鲁                                Nauru                                        674
+NZ                新西兰                                New Zealand                                64
+OM                阿曼                                Oman                                        968
+PA                巴拿马                                Panama                                507
+PE                秘鲁                                Peru                                        51
+PF                法属玻利尼西亚                        French Polynesia                        689
+PG                巴布亚新几内亚                        Papua New Guinea                        675
+PH                菲律宾                                Philippines                                63
+PK                巴基斯坦                        Pakistan                                92
+PL                波兰                                Poland                                        48
+PR                波多黎各                        Puerto Rico                                1787
+PT                葡萄牙                                Portugal                                351
+PY                巴拉圭                                Paraguay                                595
+QA                卡塔尔                                Qatar                                        974
+NAN                留尼旺                                Reunion                                262
+RO                罗马尼亚                        Romania                                40
+RU                俄罗斯                                Russia                                        7
+SA                沙特阿拉伯                        Saudi Arabia                                966
+SB                所罗门群岛                        Solomon Is                                677
+SC                塞舌尔                                Seychelles                                248
+SD                苏丹                                Sudan                                        249
+SE                瑞典                                Sweden                                46
+SG                新加坡                                Singapore                                65
+SI                斯洛文尼亚                        Slovenia                                386
+SK                斯洛伐克                        Slovakia                                421
+SL                塞拉利昂                        Sierra Leone                                232
+SM                圣马力诺                        San Marino                                378
+NAN                东萨摩亚(美)                        Samoa Eastern                                684
+NAN                西萨摩亚                        San Marino                                685
+SN                塞内加尔                        Senegal                                221
+SO                索马里                                Somali                                        252
+SR                苏里南                                Suriname                                597
+ST                圣多美和普林西比                Sao Tome and Principe                        239
+SV                萨尔瓦多                        EI Salvador                                503
+SY                叙利亚                                Syria                                        963
+SZ                斯威士兰                        Swaziland                                268
+TD                乍得                                Chad                                        235
+TG                多哥                                Togo                                        228
+TH                泰国                                Thailand                                66
+TJ                塔吉克斯坦                        Tajikistan                                992
+TM                土库曼斯坦                        Turkmenistan                                993
+TN                突尼斯                                Tunisia                                        216
+TO                汤加                                Tonga                                        676
+TR                土耳其                                Turkey                                        90
+TT                特立尼达和多巴哥                Trinidad and Tobago                        1809
+TW                中国台湾省                        Taiwan                                        886
+TZ                坦桑尼亚                        Tanzania                                255
+UA                乌克兰                                Ukraine                                        380
+UG                乌干达                                Uganda                                        256
+US                美国                                United States of America                1
+UY                乌拉圭                                Uruguay                                598
+UZ                乌兹别克斯坦                        Uzbekistan                                233
+VC                圣文森特岛                        Saint Vincent                                1784
+VE                委内瑞拉                        Venezuela                                58
+VN                越南                                Vietnam                                84
+YE                也门                                Yemen                                        967
+YU                南斯拉夫                        Yugoslavia                                381
+ZA                南非                                South Africa                                27
+ZM                赞比亚                                Zambia                                        260
+ZR                扎伊尔                                Zaire                                        243
+ZW                津巴布韦                        Zimbabwe                                263
+_________________________________________________________________________________
   
-  
 
-1) 逻辑 (logic)
-错与对 不能说得那么绝对 无所谓但也有所谓
-既然你认同我说你是错的 我可以证明你是错的 你要证明你是对的
-我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
-logic issue of god
-(I don't worry u do, I only worry u dare not to do)
 
+FILM:       INTO THE WILD
 
-2) 选择 (choice)
-child or mentor god or ghost
-3 star or 3 gold or 3 golden
+美国        5   4
 
+英国        0   2
 
-米 or 十
-毛 or 笔
-王(W, K) or 丰(F, H)
-儒 or 糯
-丁 or 钉
-灰烬 or 尘埃
+巴西        1   1
 
+加拿大      1   2
 
-3) 命运 (destiny, books, stories)
-M: male F: female
-a) 红楼梦(stonebook, steinbok, 羊|yang)
-G (hunt): 陈荷 (3 mothers: H C C)
-叶(F) <- holmen(M): jostein(M,1st), turid(F)(姑, 2nd)
-陈(F) & holmen:jostein(M): oddgeir(M, G, 1st), sister(F, 2nd)
-C(su)：朱周
-林(F) -> (储)朱(M)(兽医): (顾)朱(M)
-(顾)朱(M) & 周(F): (储)朱(F, C)
+希腊        3   0
 
+瑞典        1   1
 
-Far til (储)朱(M) (brother) -> C
-Mo til 叶(F) (sister) -> G
-近亲结婚的智商问题(C父的父母是表亲, C and G has similar problem)
-结论: C G*** (container - 3 daughters) != stonebook (舅舅或姨母家的故事)
+挪威        1   1
 
+新西兰      0   1
 
-b) 神雕侠侣 (杨|yang(M) -> 龙(F)) 
-杨: student(学)
-龙: mentor(师)
-李(li): child (25/02)
-chemistry: 化学
-卧虎藏龙(李(M) -> 龙(F))(F !-> M)
-李(li): mentor(师)
-龙: student(学)
-结论: child or mentor, can child be mentor? mentor != professor
-总结: the history is not destiny, the artificial reality is not coincidence, and emphatically not truth
+印度尼西亚  1   0
 
+比利时      0   1
 
-c) 国籍 (nationality)
-norway immigration (udi) allowed dual citizenship(国籍) from 2020, G (25/02/1979) must have single citizenship(国籍) as norwegian, as his family is important for norway, his father won knight award for his significant contribution to the country in genetic field referring to establishment of biobank, which is of high national security level, this means he is norwegian, he cannot be a king of england, his role and his family background decide that he cannot change nationality(国籍)
+法国        1   0
 
+摩纳哥      1   0
 
-4) 线索 (threads)
-有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
+摩洛哥      0   1
 
+突尼斯      1   0
 
-阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 上帝偏爱疯子(或者是有才华的人) 抑郁症 耶稣的妹妹  尔东陈 陶冬妹 仲培鑫 陶华碧
+意大利      2   0
 
+西班牙      0   1
 
-中国这么大一个国家为什么出不了天才(genius)? – 钱学森
-intelligence manufacture, made in china
+德国        1   0
 
+葡萄牙      0   1
 
-a) 伍尔夫·弗吉尼亚(Virginia Woolf, 1882.01.25－1941.03.28)[意识流, stream of consciousness] [u have a history 2]
-斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
-Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
-[https://www.youtube.com/watch?v=jYySvYKGong&list=PLrScLNvDqA-an3mEvadEDCE4WIQd96rVn&index=1]
+冰岛        1   0
 
+阿根廷      0   1
 
-b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
-[https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
-霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose, 1931.08.08-, 2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
-黑洞悖論：由於黑洞发射霍金輻射的頻譜如同理想热輻射，當黑洞因霍金輻射而最终消失之時，所有信息也会不可逆地遗失
-《上帝创造整数》2006年出版的选集 收录了数学史上最重要数学论文之中的31篇论文
-父亲是法兰克·霍金(1905-1986), 母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300周年
-霍金与洁恩维持了几乎25年的婚姻  最伟大的100名英国人中第25名
-肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis) 渐冻症
-尼古拉·哥白尼(拉丁語: Nicolaus Copernicus, 波兰語: Mikołaj Kopernik, 1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
-伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
-艾萨克·牛顿 (Isaac Newton, 1643.01.04 - 1727.03.31)[牛顿三大定律] [公式之美]
-阿尔伯特·爱因斯坦(Albert Einstein; 1879.03.14 - 1955.04.18) [相对论] [质能方程] [Imagination is more important than knowledge] [不相信上帝是个左撇子]1921年诺贝尔物理学奖(Nobelpriset i fysik)
-马克斯·普朗克 (Max Karl Ernst Ludwig Planck, 1858.04.23 - 1947.10.04) 量子力学, 普朗克常数，1918年诺贝尔物理学奖)
-玛丽·居里 (Maria Skłodowska-Curie, 1867.11.07 - 1934.07.04) 1903年诺贝尔物理学奖[镭],1911年诺贝尔化学奖, Radioactivity (1935) [Solvay_conference_1927 电子和光子] 
+丹麦        1   0
 
+科威特      0   1
 
-c) 杜普雷·杰奎琳(Jacqueline Mary du Pré, 1945.01.26 - 1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
-「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏, 恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
-42岁去世, 失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century, she didn't change surname 
+匈牙利      1   0
 
+芬兰        0   1
 
-d) 爱德华·蒙克(Edvard Munch, 1863.12.12 - 1944.01.23) [呐喊]
-文森特·威廉·梵高(Vincent Willem van Gogh, 1853.03.30 - 1890.07.29) [鸦群飞过麦田]
-纳什·福布斯·约翰(John Forbes Nash，1928.06.13 - 2015.05.23) [博弈论 美丽心灵]
-[https://zh.wikipedia.org/wiki/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98]
-纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel, Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana, Princess of Wales, 1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
-天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
+波兰        1   0
 
-e) 艾伦·图灵(Alan Mathison Turing, 1912.06.23 - 1954.06.07 数学 逻辑学 计算机科学 普林斯顿 剑桥) [ENIGAMA 以序数为基础的逻辑系统 论数字计算在决断难题中的应用 机器能思考吗 苹果 图灵机 人工智能 模仿游戏]
+土耳其      0   1
 
-5) 解码 (Decode)
-Decode of gwascatalogue
-One womon's cross manifest
+墨西哥      1   0
 
+捷克        0   1
 
-Probability 相对论
-a. 2 outstanding british historical figures after same surname: Stephen(斯蒂芬)
-b. 2 persons (1M, 1F) ever sitting besides you having same name: 李涛
-c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
-d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
+荷兰        1   0
 
+斯洛伐克        0   1
 
-湘云(红楼梦) –> 陆芳芳(字) –> 林芳芳
-                     | 
-                     – – – – – > 陆小曼(画)
+日本        0   1
 
+罗马尼亚        1   0
 
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
-        2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
+澳大利亚        0   1
 
+        26  24
+    
+        21  20
 
-两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
-西岐[jew 周] 东华[east 王]
-鲁迅(周氏三兄弟 朱安 鲁氏)
-陈平(三毛)(母1st送) 张爱玲(姑2) 张盈盈
-林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
-查良镛(金庸) 朱玫(2nd姑)  查海生(海子 巧珍)
-小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
-杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
+意大利      19  20
 
+        28  13
 
-中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
-
-
-Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
-echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
-gwas (covariate, phenotype|phsyical property): sex or gender, scientific spirit or surface polite
-huang -> purple -> zi -> odd (3: nardo, kiwi, gtiit) -> singularity
-
-
-radio: mo mo mo …
-kommune: olavhallen, violin, position, mari(3), ila, chorus
-sirkus beheaven torg lade citysyd
-Mcdonald's: supergirl, close
-lenovo: bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
-piolet(2), posten(ingen kjenner norge bedre), allocation(2), chancellor(2), letter: å,ø,æ,Q
-apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
-du er ikke do, du er you, do er toilet
-pop apple | google zoom | gooogle (note) happy2ooo (youtube)
-xyon only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
-
-Flashplayer(闪玩) download
-
-green gray F 夫
-se ze
-modelling modeling
-
-木 -> 禾 -> 朱
-土 -> 士 -> 壬
-田 -> 苗 -> 猫
-问 闻
-國 或
-国 玉
-团 才
-圆 员
-园 元
-田 口
-回 口
-回 田
-糯 需
-儒 需
-佛 弗
-法 弗
-崔 霍
-雷 田
-雲 云
-空 红
-万 方
-ho he
-university universe
-
-6) 方法 (method)
-你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
-一些单词的含义出现了错位的现象，比如，"得罪"与"冒犯"， 魔鬼喜欢用"得罪"
-一些单词出现了多重没有关联的含义，比如letter(字母，信), character(字母，性格), piolet(飞行员, 中试)，它们的含义因此会在一些不恰当的场合被作为恶意的置换利用(e.g., 车上印着的'piolet'到底是什么含义，e.g. 印着'posten - ingen kjenner norge bedre'的邮车在住宅区频繁地出现，e.g., hoeggen教堂被贴着'HENT'标语的钢管栏杆圈起来)比如SAS，既然是一个航空公司的简称，就不应该把它用作一个袭卷全球的病毒的简称，比如Turkey明明是一个国家名称，美国感恩节居然把火鸡也命名为turkey，这不是霸权是什么
-既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了(e.g., 'k o pp' or 'pop'), 而且每一个字母(letter)必须要有明确的含义, for instance, what does 'king' mean, for instance, 'i da' 和 'i dia'应该是两个不同的含义，不能混淆
-
-
-表演 大西洋路(no) kristiansund eide 脸谱, 3 girls, oil station "屌丝"(35-40), coast "凶神恶煞"
-
-送孩子上学，停车时，后面有车顶了过来，回来的路上, 车门被人打开，HUNT送的"鹿"的羊毛垫子被扔在地上
-
-电磁辐射 物联网噪音 魔蛇攻击
-
-
-2个: 长江|香港(john/johan/yunhan 翰林院), moon
-天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
-梦中幻景: 巩章赵, MH&周, Hunting 龙华站, 八月初四 八月初五, 魔童降世, 两只凤凰就这样没了, 根龙水珍 大明连芳, 小鸡奄奄一息, oc(oslo), arne, 地下室的灯(关与不关 都有辐射) landlord's cat: 我知道你们要杀我 但是杀我不是那么容易的
-金刚经 军鼓(民防) 窗外大风 地下室 游泳馆(wave tide venus cupid) 到灯塔去(2)
-声学 高速公路 roundabout fly
-Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculpture of the building, names on the tombstone, chorus on the square
-
-
-品 来自丈夫用火柴棒摆的一个测试题 于是想起了在IPE的课堂上的一个关于发散思维的测试 延长一条线 于是又想起了小时候看过的一个智力测试 一个人带着一只羊，一只鸡和一只狼过河 于是我又想起了在coop超市的那一幕 我拎着一堆东西放到车的后备箱 然后又把一些认为重要的拧了回去 又买了一些东西 倒是我认为不重要的可乐有2罐放在冰箱里 其中有1罐夜里在冰箱里爆炸了 我一想到将它取出来 它就在冰箱里爆炸 于是我将整盒~20易拉罐可乐(该产品来源比较可疑 看上去级别很高)全都洒在雪地里 可乐不再可乐 神女应无恙 (水调歌头) 
-
-
-历史事件
-英法战争 丹麦与瑞典 NO[1813 瑞典入侵丹麦-挪威, 1814 DK -> SE, 1905君主國, cat and mouse]
-
-二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
-They (美國) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan, they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou, nanjing to the middle of jiangsu mainly haian, because snake devils speak dialect, it's not easy to pollute large area, also it's easier for them to do evil secretly in small remote places, similarly taiwan, gran canaria, norway, new zealand, singapore, they used first chinese civil war (1927-1937) to make unrest of china, and second chinese civil war (1945-1950) to politically separate taiwan from mainland, they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish, they used revolution to bend the backbone of chinese intellectuals ans scholars
-They used nature communication and other journals to bribe academic groups ruled under communist government, they used fame and fortune to lure, corrupt and stain people's soul
-They used fake currency underpinned with strong military power to open the economic door of china through cities along southeast coast to corrupt the soul of human
-They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth, they let children of chinese high officials to study abroad to further control the power of china
-They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan, economic threats and personal safety were applied to some important people, they hired a batches of media people and scholars to prettify their face, they hired a bathes of web worms to make fake news and abuse people they hate on internet
-
-
-辽宁陨石 唐山地震 汶川地震  十字军东征 (arn, 1096-1291)
-纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
-厦门特大走私案(红楼) 汕头火灾
-Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978.08.23-2020.01.26）
-2020.01.26，科比搭乘私人直升机从橘郡飞往洛杉矶的途中，和他的二女儿吉安娜、大学棒球教练约翰·阿尔托贝利等共九人，于卡拉巴萨斯郊外山坡坠机遇难而逝世
-
-1989.06.03-1989.06.04 六四事件(海子1989.03.26)
-1995.08.30-09.20 北约轰炸波黑 (F-16C Markale)
-1999.05.07 美國轰炸驻扎南斯拉夫大使馆
-2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
-2004.03.11 马德里311连环爆炸案
-2005.07.07 伦敦七七爆炸案
-2011.07.22 奥斯陆爆炸和于特岛枪击事件(枪手不赞成外来移民 放过了一个3岁的孩子)
-2011.07.23 温州动车追尾事件(D301 -> D3115)
-2014.03.01 301昆明火车站暴力恐怖袭击事件
-2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)(About 2012, Papy家的聚餐 跟中东地区的人聊过关于女人工作与否的话题)
-2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
-
-
-切诺贝利和日本核泄漏
-核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突，导致操作方面的失误
-
-
-SARS, Coronavirus, Influ
-They (美國) deliver virus generated from lab to other countries over the world through secret way, e.g. conference, and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus, if they have control of some key parts of those countries such as local institutes of virology, they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human, SARS and coronavirus are both such case.
-
-雾霾与沙尘暴
-他们(美國)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
-他们(美國)让它们去御人砍伐树木，造成北方的水土流失和沙漠化，生产出大量的尘土和黄沙，然后它们去调度，将天空弄得昏天暗地，2000年左右，天津的沙尘暴天气很剧烈，从教室走到宿舍几百米的距离，鞋子里全是沙子
-
-
-天才的陨落与大师的离世
-梵高 蒙克 伍尔夫 杜普雷 霍金 纳什 奥威尔 顾城 海子 王小波 苇岸 金庸(1924-2018) 钱学森(1911-2009)
-21世纪的第二个十年，可以说是以色列文学遭受重创的十年。期间，十余位不同时代希伯来语犹太作家的领军人物离开人世
-
-
-语言, 话语权与说话权
-语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如"國" 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 繁体字属于中国 认为繁体字属于自己的国家首先要证明自己有繁体字的历史并且会文言文
-
-
-1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
-2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D words) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
-26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'),  however, symmetric shapes were invented in uppercase as much as possible (e.g. A,  H,  I,  M,  O, T, U, V,  W,  X, Y),  and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
-Devils (snake hook) are not good at speaking of language, they used to using symbols to indicate their meanings, they make human fall for their poison(蛊) and drive them to act, their behaviors often look like mime(哑剧), a typical scene on the road from Lade to Nardo, the traffic policemen standing besides the yellow-and-black security warning sign, show how to drive through
-G e C c: G and e was to seal C and c,'e' devil injected evil into it looking like its mouth and even used crocodile as symbol, which is not suitable to be placed at every place, in some words, it's possible to see the shade of devil, such as, 'grey', while 'gray' is better
-'I' represents 'I', while 'i' is not seen with the meaning 'I', 'i' represents 'in' in norsk, thus 'in' means 'inn' eller 'inne', 'm' was shaped in a symbol of two doors of house, while they preferred one door represented by 'n', with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left, 's' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of  'pl.' - it's fine to use abbreviation, but it's important to add a '.', they took the latter, snake and satan also have 's', c(C), o(O), s(S), v(V), z(Z) were kept in same shapes in uppercase, it's not easy to find more suitable symbol for each of them
-they imposed additional marks (Åå, Øø, Ää, Öö) on the letters they had used to pollute other languages, especially chinese, norsk, svensk, nevertheless, the chinese pinyin is in lowercase, so it's good to pronounce 26 english letters with uppercase in regular english way, thus 'Rr' is 'R',  'Bb' is 'B', 'Jj' is 'J', 'Pp' is 'P'
-norsk bokmål is a combination of dansk and english, english could initially use en/ei/et/den/det as articles but switch to a/an/the latter, which become more flexible but lose certain accuracy and add more redundancy, such as 'posten' sounds more accurate and looks more compact than 'post office' as 'post' self is not able to express the meaning of 'posten', english also introduced some words from norsk, such as 'ski', shanghai/hurt is also a word of interest
-3) 字(word) and 词(term): the expression of single word of chinese looks compact telling stories in details, however,  the language sentences of chinese are built upon units of terms as the inaccurate combinations of unassociated words that introduce in confused expressions of things and conceptions, such as, 魔鬼, 魔幻 vs. 魔术, 魔方, leading to conflicts of understanding, on the contrary, the character languages, such as english is build upon single words more independent and abstract that help to reduce redundancy and vagueness
-4) language highly determines the degree of the complexity of human thoughts and influence the culture of a country a lot, the more complicated the language, the more detailed the human thoughts, while devils are good at capturing mind, they prefer chinese better because chinese is easier for sensing feeling and describing psychology as it is complicated and detailed, it's easier for them to detect their psychology and absorb their feeling, because they are cold-blood and greedy, they don't have their own sense, they want to be parasitic on human to obtain their feeling through consciousness and take them as their own experience, that is also the reason that chinese are more susceptible, it has be polluted to contain a lot of dirty words, devils are thirsty for sex, but it's not easy for them acquire sex sense, they rely on dirty words to gain the sex experience -  you can take them as patients and refer their symptom to disease, however the degree of their evil and harm cannot be underestimated and ignored, they use dirty words to attack human, human behavior is dominated by language, that's also part of the reason the environment of east is worse than west, english is a good language to create distance and boundaries between human and ghost, devils are bad at character-wise languages, they draw consciousness much faster in chinsese than in english, suppose they migrate to europe, they can force people there to learn chinese, as they used to use language to read, drive and attack mind besides physical drive
-susceptibility doesn't distinguish between races, but scientific language does make sense, suppose chinese started to speak english long time it may avoid many tragedies, though a powerful mind is more important to defeat devils, devils is not good at science, they are not used to rational, abstract, regular and logic thinking, they love leisure and hate labour, english is an accurate and concise language useful for scientific expression to beat devils, as they are not good at grammar, they prefer language with loose structure, they prefer obscure expression, they hate to be graceful and elegant, chinese poems especially traditional poems have more rigid structure with restrict rhythms, music and poem are useful tools to beat the hearts of devils, on the other side, to encode your thinking to make it more abstract is very important
-devils are snobbish and deceitful, they use use colorful glass to watch people through the gap of door, they have no exact idea of science, their mind are full of illusion, but they know that science can be borrowed to beat their enemies especially people who master it well, that's why they worship people who have leadership to manage and control doing their best to please their needs, they are easy to pass pessimistic mood to human to influence their emotion
-scientific and logic language helps to purify mind and limit human to do evil, simple and concise languages fasten the conceptions of democracy, freedom, human right come true, as the consequence, the politic systems are facilitated to allocate the power in rational ways, however, some character-wise languages (e.g., english, pinyin) have been polluted by the entering of dirty definitions of words of some other languages, they polluted chinese first by defining and attaching dirty meanings to available chinese words, then they corresponded the dirty meanings of the dirty words to characters with approximate pronunciations, such as b, p, r, caucasian american are sons of bitches, they occupy best resources and tools, but they trade with devils and did worst things
-many languages are in need of cleaning and purification, dirty meanings must be removed from being attached to words with original clean meaning, words cannot be defined with completely different meanings, such as, piolet(pilot), additional words should not to be added to dictionary - especially according to informal stories - for available meanings which have been explained by available words unless they are more suitable to replace, for instance, wc or toilet. It's not recommended to learn chinese unless devils are completely eliminated
-
-教育与学科
-They also need education, they choose application disciplines, such as computer, they won't choose to learn chemicals, materials, mechanicals, mathematics, physics, they didn't choose basic disciplines, they may choose biology, but it requires high mathematical and statistical mind, their intelligence is not high enough to understand the principle, so for astronomy and aerospace, they prefer management and trade, but look down administration work and human resource, they don't have the mind of business rules, they don't know how human society run and have no idea of real politics, they like economy and earning money, but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth, they dislike cleaning processes, they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering, they understand energy as privilege through power at term level. They like to use power and sound to control, but they don't know electricity, light, and acoustics. They like to manage but they don't understand the underlying architecture, even for computer science, they don't have the knowledge of the basic mechanism and infrastructure, they don't understand the principle and mechanism of internet transmission, they don't have enough knowledge of hardware, and they cannot do software programing themselves, they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs, the have a lot of ads on their desktop, their knowledge structure is limited, they don't have strong scientific basis, even they go to famous universities such as ivy league, they mind the names of education institution, they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time, their time is spent on money, beauty, car, web, video, dress, watches, they cannot appreciate music, drama and performance art, they don't have interest in literature and philosophy, they don't have the talent of literature and art, they believe superstition and cult, they don't have conception of science and culture, they don't learn hard at high school, they don't learn abroad, they don't know what the real outside world is. They have wishful thinking, they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships, they don't understand what normal human think, they don't have psychology of normal human, they lack humor sense. They are curious about human brain structure, but don't understand how the structure works. They are interested in human bodies, but they are not good at sports, they have health and psychiatric problems, they occupy best rest home, but they don't know medicine and afraid of hospital. They like houses, they are not able to build themselves. They cannot do scientific research, they cannot be actors, singers, lecturers and doctors, they can only be web bugs, crossing through internet of things and search themselves on engines, they cannot be politician, they should not be that fun.
-
-
-心理与心术
-善不容易战胜恶 美不容易战胜俗 音乐不一定能战胜声音(such as, 蛊惑，审问，指点) 因为后者作为一种厚黑的干扰成本比较低而且攻击力度切实有效 因为前者注重的是真理和心理而后者侧重是心术 前者注重客观事实和策略 后者是侧重的是阴谋诡计, 你对它们必须要有通透的理解 并做好持久战的准备 它们在攻击你的心理弱点，such as, 红与黑忧与惧爱与恨情与仇 它像一种魔力 乍一看不起眼不值一提 但是因为它的厚颜无耻不服输一遍遍卷土重来软硬兼施软磨硬泡 (跟魔鬼打赌魔鬼是不会认输的 因为它们认为它们的手段有效) 它会将你的注意力不由自主地吸过去 将你的耐心一点点地耗光 它们甚至可以将善将转成恶 将高雅转成浅薄 所以前者是脆弱的易碎的 但它的确有一种真善美的力量在那里 只不过没有后者强大雄厚霸道 你只有努力将你的意志朝着你所在意的方向凝聚 才能从中获得真正的来自内心的强大力量 大道至简 大道无形 归根到底 所有的文都是字 所有的声都是音 所有的彩都是色 所有的图都是像 所有的形都是状 所有的物都是质 所有的能都是量
-
-
-行为与动机
-同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色"Five"的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
-什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质都是状 所有的物都是质 所有的能都是量
-
-
-意识的传输
-Snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building, the receptor who the senders don't have to know pronounces all what it gets to record into audio, it pronounce all because it has to catch up with the steps and also the snake's greedy property decides that it doesn't want to miss any word, so all the snake voices sensed will be included in the audio, afterwards, they do dubbing and voice translation like a "nokia google assistant" with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable "draft" big book to the ones who they want to share though they might already had the original ones with the snake's voice, the snakes' skin can sense the airflow and heat, sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly, some of them are not able to speak, they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge, devices on construction sites to make voice, they even enter into human mouth to utilize their teeth to make voice, that is to say, they simply commit their mind to things without any techniques such as changing ways of touching, changing the wave of sounds, which is not easy to be captured by machine but alive bodies with special functions, the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers, cellphone, ipad and home devices like fridge, geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness, they don't know when they are monitoring others' machines and committing evils through their internet of things, their own machines and networks are in the control and monitors of others.
-The snakes can send your consciousness directly to the brains of the individuals who they do evil with to let them know what you are thinking and planning, that's the reason why they can react immediately to block or trick you, this way requires intensive energy, so usually they only send your key consciousness to notify them to put into action, and this must happen within short distance, so they are nearby.
-They can also send their own bad and dirty words about you to the people surrounding you to let them have negative consciousness about you, that's why they always say people dislike you, and that's why nobody shows you good face wherever you are, and this can be expanded to the people around them, and that's why you later don't require good face from anyone, because indeed the snakes can sow discord with lies, and human on the earth are used to receive consciousness committed by them.
-DEVIL SNAKES将意识念出来，声音直接通过个人电脑或就近的物联网传输，such as, 家中电器设备或外面随处安插扩音设备，SNAKE HOOKS没有感知能力，他们能听到了，人也能听得到，它们会在不同扩音设备之间切换，扩音前后机器音频的改变，可以通过仪器检测，也探测它们的存在
-
-配音与翻译
-As the all the words are spoken through the "mouth" of snakes, it's not easy for the people who do dubbing to distinguish whose mind are they from, snakes used a lot of dirty, evil words to abuse and threaten individuals, countries, like "they are going to send you to hague court", "you are going to be cut head", "in this way, we are going to shoot your spirit", they automatically attach a long string of dirty words to single mind and add some mark in the end like "(...raised by bitch)...(this sentence) I don't dare to say" or "...this sentence we won't say" as well as some other phrases they are used to repetitively use like "what's the meaning of …?", "don't say unmeaningful words", "this sentence human is uncomfortable (dislike) to listen", "what's the reason why people don't like you?", "you are really like this", "you don't have a cunning gene", "that's where you are cunning", "could you feed me a good word to eat?" to hint that those are from them which should not to be dubbed so they are free to keep using them to bother, stain and terrify the human, but the absurd words gone through the human consciousness will be dubbed and translated, as the text size is big every day, it's difficult track, they also mark some key places that maybe of interest with keywords like "you always have a solution", "she doesn't believe the stuff she doesn't believe", "through this they are testing your cognition" so it's easy for them to search what kind of solution was applied and what kind of stuff was not believed, by this way, they use hiding devils to steal human mind and exhibit them in other places.
-
-
-思维剽窃 (Mind stealing)
-
-They(G2) can read mind outside the brain within short distance from general people, this way is not able to last long to make sure that the mind of interest is read due to security and stability issue, and what's more, they are not able to push human to always think, though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
-
-A more stable way is to use the means of technology to drill one or holes on the brain, one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart, and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠, quantum entanglement), thus the consciousness stream is drawn steadily, and they enjoy the pleasant feeling of stealing the mind of powerful thinking, which cause horrible mental issues for the persons who are suffering from the mind drawing.
-
-For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
-
-脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
-看不见的东西也会害人 细菌 病毒 肉眼也看不见 你不能说它们不存在
-
-密码(Password) 国家机密 ENIGAMA
-When human input password on computer, devil snakes steal it through human mind and pass to snake hooks, it also applies to 国家机密, 他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
-二战期间英国用破译专家破译密码 图灵 有毒的苹果
-他们(G3)直接派DEVIL SNAKES(G2)去盗取，如果不能从编码方盗取，就从译码方盗
-
-香港情报
-他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识, 操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
-
-符号推送
-资料库 图片库 声音库 隐私库 人名搜索 语音识别 人脸识别 模糊匹配(相似度)
-
-环境问题 (Environmental issue)
-acid rain, wastewater, artificial rain
-
-影视产业
-电视网络化 线上收费 横店影视(徐)是美國在中国开设的影视娱乐圈钱场所 他们在中国南方圈了大面积的地 盖房子劳民伤财 从房地产影视娱乐业捞钱 建筑风格以zoom-out的形式依葫芦画瓢粗俗不堪 演员结构参差不齐，多以普通群众为主 的杂牌军，缺乏基本的专业素养，产品粗制滥造， 捞钱的同时还要去腐蚀人心，通过展示各式各样的家庭矛盾，社会矛盾，国家矛盾，潜移默化中用肤浅粗俗充满暴力的语言将人的思维向负面的单一化的方向引导，让你每天关注的就是生老病死，柴米油盐，工作住房，子女教育，福利保险，根本想不到去仰望苍穹，改善地球环境，追问存在与虚无的意义，探寻宇宙的奥秘，他们通过经济手段不断地打压中国人的生存空间，有专业素养的真正的演员歌手明星过得不如意，他们的生活中魔影重重，有一些从演艺业转向娱乐业，有一些从电视台转向了经商性质的自媒体，有一些还得街头卖唱，万达(王)家也一度由国民老公变成了负债累累
-从演艺业到娱乐业，从广播学院到传媒大学，从警察到公安，一些行业的名称在不知不觉中发生了演变
-厦门红楼 汕头火灾 广州 东莞 金华 义乌 凡是被他(它)们非法侵占的地方好像都好不起来
-
-
-空间维度 光速 时间 文字 数理 感知 阐释 体悟  
-如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
-在四维或更高维空间存活必须具备该空间的形态
-三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
-二维空间是图文空间[Word and Image Space]
-一维空间是数理空间(Math and Logic Space]
-数和文是模式(Pattern)
-零维空间是精神空间[Spirit Space]
-多维空间是艺术空间[Music and Art Space]
-Music and art widely exist in different dimensional space depending on complexity out of specific shape
-龙游通感天下 high power, endless flexible extension, at least 3 circles (赤道, 南北回归线) around the earth to approach 1D
-二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
-光的速度随着维度的增加而降低，所以在高维空间时间流淌的速度要比低维慢，低维的生物体活在高维的空间里是透明的，可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越，没有维度就没有时间的概念，二维的物体在三维空间没有厚度，没有厚度就等于透明或者虚无，虚无可以在三维空间内自由穿越，达到光速，让时间静止，所以低维的物体活在高维会让生命延长，但是要到达更高维的空间，首先要达到零维，也即完全意义上的虚无，二维空间包含一维空间，三维空间包含二维空间，高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀
-精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 图像化烟 图像穿越 多阶魔方 多阶导数
-
-
-真实与幻象
-云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
-太阳 我眼里的颜色跟刚看的时候不一样 是我自己对于光的一种反应 他们看到的和我看到的不一定一样
-大烟囱的冒出来的滚滚浓烟(smoke)是动态的，我的眼睛是可以化，天上的云烟，我也可以化，大烟囱往外冒烟，是真实的，不是我想让它冒，它就冒，我不想，它就不冒，大烟囱的烟不是一直在冒，它在冒的时候，它就在冒，它不冒的时候，就不冒，它是一种真实的物理存在，假如天上的云烟(cloud smoke)是幻象，我不能化得了大烟囱冒出来的浓烟，我既能化得了浓烟，就说明我能化的不是我脑子里的幻象，天上的云烟(cloud smoke)被我化了，说明它不是幻象，而是一种真实的存在
-天上的云烟，是魔鬼布的景，里面包含着很强的人工辐射，它会对人脑起反应，让人处于一种迷幻状态，这样魔鬼容易去御他们做它们想让他们做的事，辐射无处不在，天空有，地上也有，GTIIT校园花园的地面设施会发出蛇一样吱吱的声音，外面的路上有许多车辆发出来的机器模拟出来的声音(超声波)，路上，到处都是车和灯，好像用不完的能源，在特隆赫姆，这些也都有，包括邻居的强辐射外灯，这些都是辐射，它们不光是针对我，对于普通人都是一样的，坏人和魔鬼就是通过这些途径去暗算他人
-
-
-魔道三部曲: 常态生活 心里映射 强制思维
-
-中国人为什么喜欢武侠
-武当 峨嵋 崆峒 嵩山 华山
-
-
-文化与心理
-月亮当你不看它的时候它是否还在(男性的自慰心理)
-生活的摧残对于不同的人有不同的影响，人情与世俗，社会的世俗化对人的外在影响很大，中外的对比很鲜明，同样是被摧残，在一个懂美的社会，美不容易陨灭，杰奎琳 伍尔夫 勃兰特三姐妹，这一串串的响亮的名字 精神面貌很重要
-张爱玲 萧红 陈平 她们的容貌并不突出 反而有所成就
-东西文化的对于女性的审美差异 东方 美丽大方 善解人意 西方 个性张扬 精神气质
-魔鬼喜欢评价你长得好看不好看(你长得难看啊 你看看你那个形象) 东方人也特别看重外表美 他们是从魔鬼的角度看问题 魔鬼喜欢看人屈服
-她们年轻的时候容颜美丽大方 善解人意，但是越往后越落于平庸
-他们年轻的时候也许血性方刚，后来也慢慢没了棱角
-西方文化对于个性的包容 即使活得不好 也不太容易失去体面
-人到中年方显铮铮铁骨的其实不多
-中国人不容易天真，他们容易早熟，因为魔鬼在中国，外国人主要是人在害，魔鬼不容易害他们的主要的原因是语言不通，所以他们反而能够保持天真的状态
-关于自杀
-魔鬼会将它们的意识灌输给人 让他们觉得那是他们自己的意识 当一个人认为是自己的意识要自己去死 他们很大的可能会选择去自杀 陈琳，张国荣就是这样的例子，当你活得不好要想一想活得不好的根源是什么 经常问问自己你的意识是否代表代表你真正的意愿，故不要轻易选择自杀，除魔才是首要的，只有把魔鬼除掉才能从根本上解决问题 
-传奇: 人物与历史
-01) 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
-03) 威尔士王妃戴安娜(Diana Frances Spencer, 1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
-04) 查尔斯·罗伯特·达尔文(Charles Robert Darwin, 1809.02.12 - 1882.04.19) 自然学家、自然選擇與演化論的創立者《物種起源》作者
-24) 女王伊丽莎白二世(Elizabeth II, 1926.04.21 - ) 英国女王，1952年2月6日继承其父乔治六世成为英国君主
-25) 斯蒂芬·霍金(1942－2018)：理论物理学家
-41) 查尔斯·约翰·赫芬姆·狄更斯(Charles John Huffam Dickens，1812.02.07 - 1870.06.09), 英国19世紀中期(维多利亚時代)作家 《雾都孤儿》(Oliver Twist)
-51) 亚瑟王(King Arthur) 传说中的凯尔特人的国王
-
-
-圣女贞德（Jeanne d'Arc，1412.01.06 - 1431.05.30）"奥尔良的少女" (法文：La Pucelle d'Orléans, 英文：The Maid of Orléans)，法国民族英雄，天主教圣人，英法百年战争中的重要人物
-达芙妮·杜·穆里埃(Daphne du Maurier, 1907.05.13 - 1989.04.19), 1938 蝴蝶梦 (1997)
-莎拉·布莱曼 (Sarah Brightman, 1960.08.14 -)音乐家, 告别的时刻 歌剧魅影 猫 You and me 今夜无人入睡 爱丽丝漫游仙境
-阿嘉莎·克里斯蒂 (Agatha Christie) 1890.09.15 - 1976.01.12) 英国女偵探小説家, 劇作家, 推理文学宗師 波洛 东方快车谋杀案, 尼罗河上的惨案
-乔安娜.罗琳 (Joanne Rowling, 1965.07.31-) 哈利·波特(Harry Potter) 于1997～2007年所著的魔幻文学系列小说。其中前六部以霍格沃茨魔法学校 (Hogwarts School of Witchcraft and Wizardry) 为主要舞台
-拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte, 1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
-维克多·雨果(Victor Hugo, 1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
-马塞尔普·鲁斯特(Marcel Proust, 1871.07.10 - 1922.11.18) 意识流作家, 1913-1927, 追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
-让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT, 1964年诺贝尔文学奖,  1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
-阿尔伯特·加缪(Albert Camus, 1913.11.07 - 1960.01.04) 作家, 哲学家, 存在主义文学, 1957年诺贝尔文学奖, 1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落, 1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
-勒内·笛卡尔 (René Descartes, 1596.03.31 - 1650.02.11) 哲学家, 数学家, 解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
-
-
-伯特兰·亚瑟·威廉·罗素 (Bertrand Arthur William Russell, 3rd Earl Russell, 1872.05.18－1970.02.02) 哲学家，数学家，逻辑学家, 1901 罗素悖论(数理逻辑), 1913 数学原理, 1945 西方哲学史, 1950年诺贝尔文学奖, 在数学哲学上採取戈特洛布·弗雷格(Friedrich Ludwig Gottlob Frege, 1848.11.08 - 1925.07.26, 数理逻辑, 分析哲学, 语言分析, 1897 概念文字)的逻辑主义立場，认为数学是逻辑的延伸，逻辑是数学的原型，哲学可以像逻辑一樣形式系統化，主张逻辑原子论 路德维希·维特根斯坦 (Ludwig Josef Johann Wittgenstein, 1889.04.26－1951.04.29) 1921 逻辑哲学论
-1948年10月2日，搭小飞机坠毁，机上19人伤亡，罗素竟完好无伤
-1954年氢弹爆破成功，罗素进一步意识到核武器将可能给人类带来的灾难
-1954年4月，罗素发表了著名的《罗素—爱因斯坦宣言》，"号召世界各政府体会并公开宣布它们的目的不能发展成世界大战，而我们号召它们，因此在解决它们之间的任何争执应该用和平手段"。除了爱因斯坦在临终前数天签了字外，汤川秀树和萊納斯·鮑林(Linus Carl Pauling；1901.02.28－1994.08.19, 1954年诺贝尔化学奖(化学键), 电负度、共振论、价键理论、混成軌域、蛋白质二級结构), 1962年诺贝尔和平奖, 等多位科学家也都在宣言上签字
-在肯尼迪遇刺事件发生后，罗素是最早几个对官方的事件版本提出异议的人之一，并罗列出了案件的16个疑点。他反对越南战争，和让-保罗·萨特一起于1967年5月成立了一个民间法庭(后來称为"罗素法庭")，揭露美国的战争罪行
-西方哲学史通常分为三大时期: 古代(柏拉图 苏格拉底 亚里斯多德)、中世纪、和近代。古代时期到罗马陷落为止，包括希腊哲学家比如柏拉图。中世纪大致到十五世纪晚期和文艺复兴为止。近代大约指从十六世纪晚期至十九世纪早期。当代哲学包括自十九世纪后半叶、二十世纪以来的哲学。
-德谟克利特(希腊语：Δημόκριτος ，前460年 - 前370年或前356年，英語：Democritus)來自古希腊爱琴海北部海岸的自然派哲学家, "原子论"的创始者，由原子论入手，建立了认识论
-爱因斯坦于1922年曾兩次途经上海，停留不足3天。1920年代，他应日本「改造社」邀請，赴日本講学。他乘日本船「北野丸」号出发的途中曾於1922年11月13日上午10時抵达上海。那日，瑞典驻上海总领事正式通知爱因斯坦，他獲得了1921年诺贝尔物理学奖
-
-
-乔治·奥威尔 [卯](George Orwell, 1903.06.25－1950.01.21, 埃里克·亚瑟·布莱尔 Eric Arthur Blair)，英国左翼作家，新闻记者和社会评论家。他的作品以清晰的散文、尖锐的社会批评、反对极权主义和直言不讳地支持民主社会主义为特点
-《动物庄园》和《一九八四》為奥威尔的传世作品，他在书中以辛辣的笔触讽刺泯灭人性的极权主义社会和追逐权力者；而小说中对极权主义政权的预言在之后的五十年中也不断地与历史相印证，所以两部作品堪称世界文坛政治讽喻小说的经典之作，其影响绝不仅仅局限于文学界。
-1948年，奥威尔写成了他的传世名著《一九八四》。在这部作品中，奥威尔描绘了一个极权主义达到顶峰的可怕的社会，在这个社会中思想自由是一种死罪，独立自主的个人被消灭干净，每一个人的思想都受到严密的控制，掌握权力的人们以追逐权力为终极目标并对权力顶礼膜拜。《一九八四》出版之后奥威尔在给朋友的信中曾经提到过他撰写这本书的初衷："我并不相信我在书中所描述的社会必定会到来，但是，我相信某些与其相似的事情可能会发生。还相信，极权主义思想已经在每一个地方的知识分子心中扎下了根，我试图从这些极权主义思想出发，通过逻辑推理，引出其发展下去的必然结果。"《一九八四》耗尽了奥威尔的全部精力，在1949年该书出版后不久，1950年一月，奥威尔去世于伦敦大学医院。 1949 麦卡锡主义
-1984(子 mari)， 云南 西双版纳 文山 (Apple 恩恩合影 沱茶 果茶) 
-1984年，首台麦金塔电脑推出，苹果公司打出电视广告《1984》，广告模仿乔治·奥威尔的著作《一九八四》(Nineteen Eighty-Four, George Orwellian 乔治·奥威尔) 史蒂夫·乔布斯(史蒂夫·保罗·賈伯斯 Steven Paul Jobs, 1955.02.24 - 2011.10.05)
-1984年, 微软和IBM開始合作開發一款不同以往的作业系統OS/2。1985年11月20日，微软推出了首款Microsoft Windows的零售版 (冲出你的窗口 朴树) 盖茨 西雅图 湖滨中学 波特兰的信息科学公司 俄勒冈州(旧译柯利近州 欢乐数学 井字棋(Tic–Tac-Toe) 碳中和
-Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
-2020年2月新型冠狀病毒疫情防控期间，盖茨基金会决定捐助500万美金紧急款项支持中国政府防疫作战与医护人员，並后续投资一亿美金支援長期药物研发，同時比尔·盖茨亲笔信給中国领导人表达对其行动的支持。2月22日习近平親自回信感谢盖茨夫妇
-
-
-列维·艾希科尔 (Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬,  列维·什科尔尼克, 1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
-伊扎克·拉宾 (Yitzhak Rabin, 希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理(1974 -1977, 1992-1995)
-奧斯陆协议(Oslo I Accord，Oslo-avtalen，阿拉伯语：اتفاقية أوسلو‎)，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奧斯陆秘密会面后达成的和平协议
-沙特阿拉伯政府于2018年6月起允许女性驾车，并希望借此决策改善国家形象，同时促进经济发展
-古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典, 被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为"苏拉"，节句则被称为"阿亞"
-
-青蒿素的故事 画
-那一天，天气很阴，堆满了乌云，下着蒙蒙雨，孩子跟着我去coop mega超市，我给他买了brain cooler冰镇汽水，我们坐在外面的休息区，休息区里有一些不正常的地方，我常常能看到显示屏突然打开发一些奇奇怪怪的宣传语，那里的灯光有时也很强，那里的人也有一些异常，虽然你表面不能看出来什么，他们在看报纸，聊天，也有一些老人进进出出，也有一些摊位(画，毛线织品)，后面是一些衣服店和理发店，对面是kiosk和药店appotek，那时候，外面的情况已经开始渐渐严重，我每次去购物的时候呢，不能到哪里，都有许多的车围过来，上面的文字表达，让你感觉到恶意，就是那些机动车(比如大型的集装车，冷冻车)能够四处转悠，也是一种奇景，它们的数目很庞大，但是那时，我并没有感到多么紧张，望着外面的雨时下时停，他们在lade海边和nidelva河边干了坏事，我就去jonsvannet湖边看一看，那是他们的饮用水源，总不会在那里作怪吧，(在停车场，有一次，我把东西放进车厢，其中有苹果汁和草莓汁，要把推车放回去，孩子说要坐在车里，我不放心，说那我把门锁上，你不要动，我一会儿就回来，后来，我在回来的时候，快到车门没几步，车就开始报警，好像就差那几步，还有一次，在家的carpark, 我打开后座位的门，在里面坐了一会儿，门居然自动锁了，我只能去前座位开门，这时候，丈夫出现了，他打开了门，还说了我几句)，然后，我开车带着还往那个方向开，天上云露出了一个缝，太阳的光透过车窗照了进来（那段时期的太阳很奇怪，周围有许多乱七八糟的云，我吃某些东西，比如瓜子，它会露出来了，一会儿又不见了，有一次，我盯着它看，周围的黑云开始动，又有一次，"太阳"居然开始发抖，抖了几下就不见了)，我往dragvoll方向开，然后右拐去了E6，因为路线不熟悉，发现开过了，这时我已经上了E6，幸好前面有个roundabout，我及时倒了回来，然后又在一个公交站牌前，倒了好长时间车，这才从原来返回，然后我路过了那个去往湖边的roundabout看到了通往那个湖的jostein路的牌子，Lars和johanna曾经用车载我去参加山上的圣诞晚餐，不过我还是沿着原路折回，因为那条路看上去有些复杂，这个时候，太阳早已不见，天空依然是乌云密布，我在返回的路上，去了citysyd方向，我们在bamboo(越南店)买了一些食品，碰到了杨佳，我想起前一天晚上我想起了"杜克"(大学 昆山 当然还有许多其它的克: 朋克 捷克)也即"木土克"，我想到她的名字也包含"木"和"土"，她买了两包白绿包装的riceball，我们聊了几句，她说回去不容易，她说她的父亲带着刚出生的第二个孩子回国了，william没有回，她的母亲(丁阿姨)在这里帮助带，她还问彤彤，要不要帮他把东西放到结账的柜台上去 后来她自己开车走了 孩子说要去citysud玩，天上乌云密布，在停车场，孩子说起天气，我还对他说我喜欢这种天气，有一种风暴将至的感觉，然后我带他去hamburger king，我们吃完了汉堡，他在儿童游乐梯玩的时间有些久，后来我们去coop obs，里面有一些各式鬼面具骷髅头之类的，我曾经在Lade给孩子买了一个红色的飞机lego), 后来我们回家了，晚上，我在家想起了金庸的射雕三部曲，我想他们不喜欢射雕英雄传(黄蓉 欧阳克 欧阳奋强(大田) 红楼梦)，倒是这三部都是发生在宋朝的故事，这时候头顶上空出现了飞机的声音，喝了苹果汁(那是一个绿色的纸盒包装，它没有封，之前我也有一次，打开以后我发现它没有封，喝了一口肚子有些痛，我问丈夫封的事，他说新鲜的大概不需要吧)的时候，有一种预感的不适，当然，我也喝了红色塑料瓶的草莓汁，我喝了一些热水但是不管用，后来越来越痛，这种痛跟以前的痛类似，我有过两次这样的经历，第二次是阿莫西林(svesk)治好的，我于是跟丈夫说，帮我在群里问问，看看有没有中国人有阿莫西林的，他也没有说什么，第二天，越来越严重，我转了一会儿树枝，想了想日本人的细菌战，后来我想有什么可以杀菌的，我想到了蒜，我记得在过程所的时候夏师兄在食堂吃面条的时候爱吃蒜，邵磊也爱在吃饺子的时候吃蒜，他想吃，我嫌弃那个味儿，还叫他不要吃，我一连吃了3个生蒜，感觉好了一些，但是没有完全好，我又想起了西安杨森的广告，我还把它对应到参，接着对应到姜，因为它们看上去很像，所以，又吃了两片姜，然后我坐在沙发上休息看看有没有效果，丈夫从楼下领着孩子上来洗漱睡觉，之后，他走到我的面前，打开了电视柜的抽屉，取出了一幅绿色植物的画，这株植物的叶子是碎状的，原来是和另外一株牛舌状绿色植物的画一起挂在房间里, 我在对面红色房子的院子见过模样很像的植物，我在国内的时候也见过类似的植物，它们开出白色的花，我有时躺着床上的时候，会对着右边这幅碎叶的画看，它的形状有些像芭蕉，但不完全一样，它属于草本类，我忽然觉得它跟我们家的那盆朋友送的植物很像，这些画是他们回国前卖了房子后，我跟他们要的，后来有一天，我把它取了下来，放在电视柜里，之前还收了一些动物的画如大象之类，孩子的四五快读，连同床底下的羊毛，还有桌上孩子的照片和过道尽头的照片框，那幅牛舌状的留下来，因为它看上去比较完整，丈夫双手捧着画，郑重其事地走了回去，我以为他会将画重新挂回卧室，但是之后我见它被挂在过道尽头，当时我倒是又想起了那个盆景，于是我认为它是青蒿素，屠呦呦(涂 -> 屠)因此得了诺贝尔奖(后来我在百度上查，它居然是茼蒿的模样)，我想起了李时珍写本草纲目神龙架尝百毒，金庸的武侠小说里也写过凡是毒Snake出没处七步之类必有解药，于是我用剪刀剪了一片叶子，将它切成碎末状，我还特意把它的茎也放了一些，用开水泡了，折腾了很长时间，喝下去感觉好些了，就是叶子的碎末有些多，第二天，我感觉还是有些隐隐的痛，我在想我是不是还中了其它的毒，因为我也喝了草莓汁，既然七步之内必有解药，我开始根据颜色找解药，我在厨柜抽屉里找到沱茶(西双版纳)，这时电视机后面的墙壁不停地发出声音(also sudo)，我有些火，没有用沱茶，下午，丈夫把冰箱里那天我从bamboo里买的桂圆拿出来吃，一个劲地说龙眼好吃，还叫我尝，我问他龙眼你敢吃吗，他说了不敢吃，晚餐他做了芹菜豆腐，后来，我想起桂圆的"桂"也包含"木"和"土"，我还发现桂圆的果壳和内核的颜色(黄红)跟沱茶包装盒的颜色很配套，沱茶也是一颗一颗的(粒)，我吃了桂圆并，丈夫坐在沙发前翻看他的绿色膜分离的书(edition for outside of usa)，他看我在哪里一直吃，就冒出了一句:你别吃多了流鼻血，然后气冲冲地下了楼梯，到让我想起了高中的同学，晚上我在床上躺着的时候，不见好转，反而出了汗，我想了想，如果青蒿素解不了这个毒，其它的也不可能，于是我又重新试了试蒜(2)，然后又剪了一片叶子重新制药，这一次，我又在研磨上花了好长时间，倒是在橱柜里找到了一个带滤网的Tieto的杯子(2 cards, 2 passport bag , fi->se->fi)，这样我比较容易地将叶子过滤出去，望着那碧绿的茶，我心里甚是欣悦, I drank two cups and felt better, and felt no pain the next day.
-
-怪现象
-
-1)从GTIIT南校区学院路直走然后右拐到大学路，汕头大学和广东以色列理工学院的牌子赫然在目，右边的一幢破旧的建筑千疮百孔仿佛在释放一种无言的伤痛，它与周围正在轰轰烈烈建筑的工地形成了一种鲜明的对比，路上一如既往有许多大型机动车，油罐车在开，它们也许有该去的地方，但是问题是这么多的车是否必须要从这条道上走，它们为何不能分流，而且在教育机构周围大张旗鼓地开这么的多的车子，发出巨大的噪音，到底是什么意思？每天这这些车辆的来龙去脉必须要有明确的监控与记录，大学路的上方有一排灯，不断地轮流往外冒白光，仿佛是漏电，因为光已经溢出了灯罩，它们并不像测交通车辆通过的灯，尽管表面上看上去有车子通过的时候它们有的会闪，然而车道空着的时候它们也会闪，还有时候一个左车道上的车开过来，右车道上的灯在闪，再往前去，也有类似形状的灯，它们并没有这样
-
-2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞仗着美國的亲戚给他们撑腰还很拽的样子(America is big, can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，美國在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
-
-3)30.03.2022 汕大对面十字路口，从西往东，一辆小型货车，从左边红灯的情况下冲了过来，我幸好等了一会儿, 31.03.2022 有交警在汕大十字路口维持秩序
-
-4)20.04.2022 两边的红绿灯不同步，"刹车"出现在从西往东的后窗，大学路上两边各有四条车道，车子的密度非常大，车速快得惊人，可以出现三辆车同时并排开的情况，有的根本不在道上看，而是从中间的分隔线上开过去，有的直接拐到其它的车子前面去，其疯狂程度令人惊讶，两边车道的车流量严重不对称，一边有长时间的空挡，另一边异常猛烈，不应该出现在一个很短的时间段出现很多的车子集聚往前开的情况，车子很多的情况下，红绿灯过去后，后面应该有很多的车子补上来，从种种迹象上看，车子是通过调度自动开，而不是坐在里面的'人'在开，而且是沿着一条环路，尤其在非常拥挤的情况下，居然有车子从旁边很快地超过去(从东往西，一般从外道往内道)，绝对不是正常人所为，刁冞在一边说:你不相信你不相信的东西，我问它，我应该相信什么，是故意安排的，还是正常的，它一连说了好几遍，是故意安排的，是来把你害死的
-
-5)25.04.2022 从GTIIT北校区往南校区走，沿着大学路，还是许许多多的车，有女交通员在现场维护秩序
-
-6)27.04.2022, 广以路GTIIT南校区往右的一段路，两头明明是障碍物封着，人是可以过，但是车是不允许过，我从那里经过的时候，居然有两辆车在那段路上来回开，29/04/2022，学知路右转往东，从东边来的一辆大型机动车(粤D13051)，在华兴机械前的空地空转了一圈，还要往你身上撞，后来又原方向开了回去
-
-证明是针对你的
-1)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门关着，但是锁被打开了，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
+        19  20
