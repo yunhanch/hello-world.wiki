@@ -1,6 +1,6 @@
 九月天堂 [SEPTEMBER PARADISE]
 
-2022.03.21 [436Lines 11pages 1420words 7130letters]
+2022.03.21 [443Lines 11pages 1420words 7130letters]
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -197,9 +197,9 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 03] 东华 情深深 雨蒙蒙 山无棱 天地合
 
-04] 武林外传 护花铃 楚留香
+04] 武林外传 梅吟雪 楚留香
 
-05] 雪山飞狐 霍青桐  程维秋
+05] 雪山飞狐 苗若兰 周小薇
 
 06] 子小维世 陈圆圆 柳如是
 
@@ -295,7 +295,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 52] 倚天屠龙记 白马啸西风 紫霞风火轮 轩辕乾坤弓
 
-53] 书剑恩仇录 射雕英雄传 紫金红焰枪 九龙金钟罩
+53] 书剑恩仇录 射雕英雄传 红英火尖枪 九龙金钟罩
 
 54] 太平天国 蜘蛛侠 连环马 艮田象 坎天箭 虎跑寒山 龙啸灵隐
 
