@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (752Lines 24pages 5020words 28930letters)
+2022.04.11 (754Lines 24pages 5020words 28930letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -8,15 +8,11 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
-[PASSPORT NO. EG1767261, China]
+[PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com]
 
-[MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com]
+[ADDRESS 1] Yunhan Chu, D501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
 
-[ADDRESS]
-
-1]Yunhan Chu, D501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
-
-2]Prof. Xuezhong He[何雪忠](Yunhan Chu), Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
+[ADDRESS 2] Prof. Xuezhong He[何雪忠](Yunhan Chu), Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
@@ -237,15 +233,15 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 白 white, garlic
 
-绿 artemisinin[cn se], green code
+绿 [青] artemisinin[cn se], green code
 
-蓝 blue fruits tea
+蓝 [兰] blue fruits tea
 
-红 forest fruit tea, google, all bright with hibiscus[uk]
+红 [朱] forest fruit tea, google, all bright with hibiscus[uk]
 
-橙 violin[il no cn], table tennis, mind[cn nl]
+橙 [桔] ]violin[il no cn], table tennis, mind[cn nl]
 
-黄 omega-3, lemon tea
+黄 [金] omega-3, lemon tea
 
 银 apple, spotify[de], quicktime, zither[cn de]
 
