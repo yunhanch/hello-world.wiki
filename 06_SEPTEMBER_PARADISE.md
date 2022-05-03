@@ -199,7 +199,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 04] 武林外传 护花铃 楚留香
 
-05] 雪山飞狐 铁心兰 霍青桐
+05] 雪山飞狐 霍青桐  程维秋
 
 06] 子小维世 陈圆圆 柳如是
 
@@ -364,7 +364,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 06] 中年听雨客舟中 寒烟翠 江阔云低 天接海浪 星参北斗
 
-07]  群山之巅  珠穆拉玛 天籁所在的地方 面纱 破剑式 且听风吟
+07] 群山之巅 珠穆拉玛 天籁所在的地方 面纱 破剑式 且听风吟
 
 08] 妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
 
