@@ -212,7 +212,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus]
 
-22] MOBILE [apple iphone, se sony ericsson, fi nokia, de MobileVOIP, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
+22] MOBILE [apple iphone ipad iwatch, sony ericsson, fi nokia, mobilevoip, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
 
 23] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
 
