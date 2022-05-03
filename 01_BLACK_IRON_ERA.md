@@ -231,23 +231,23 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 白[#FFFFFF] 绿[#006400] 蓝[#3A5FCD] 红[#FF0000] 橙[#EE7942] 黄[#EEC900] 银[#666666] 紫[#9F79EE] 铅[#2B2B2B]
 
-白 white, garlic
+白 [W] 蒜
 
-绿 [青] artemisinin[cn se], green code
+绿 [G][青 碧] artemisinin[cn se], green code
 
-蓝 [兰] blue fruits tea
+蓝 [L][兰] blue fruits tea
 
-红 [朱] forest fruit tea, google, all bright with hibiscus[uk]
+红 [H][朱] forest fruit tea, google, all bright with hibiscus[uk]
 
-橙 [桔] ]violin[il no cn], table tennis, mind[cn nl]
+橙 [O][桔] ]violin[il no cn], table tennis, mind[cn nl]
 
-黄 [金] omega-3, lemon tea
+黄 [Y][金] omega-3, lemon tea
 
-银 apple, spotify[de], quicktime, zither[cn de]
+银 [S] apple, spotify[de], quicktime, zither[cn de]
 
-紫 triple age renewal with purple orchid[uk], mood[cn uk]
+紫 [Z] triple age renewal with purple orchid[uk], mood[cn uk]
 
-铅 blackcurrant tea[nl be se fi dk no]
+铅 [C] blackcurrant tea[nl be se fi dk no]
 
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
