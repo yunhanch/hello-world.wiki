@@ -9,7 +9,7 @@ google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
 
 证悟空性 洞察本质: 明空 悟空 证空 破空
-copyright (R): b c m p r s t u v x y z da la na mo men car to 0 1 2 3 4 5 6 7 8 9
+copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
 _________________________________________________________________________________
 Think about that the whole of your life is according to whose arrangement, and who arranged your life.
 
