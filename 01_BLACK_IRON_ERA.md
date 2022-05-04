@@ -59,9 +59,9 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 05] 千里之外 不告而别 菊花台 一剪梅 细说往事
 
-06] 夜太黑 追梦人 回声 橄榄树 越过山丘
+06] 夜太黑 追梦人 回声 橄榄树 白色 越过山丘
 
-07] 一九八四 动物庄园 白色 看不见的客人
+07] 一九八四 动物庄园 看不见的客人
 
 08] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
 
@@ -247,7 +247,7 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 紫 [Z] triple age renewal with purple orchid[uk], mood[cn uk]
 
-铅 [C] blackcurrant tea[nl be se fi dk no]
+铅 [C] blackcurrant tea[nl be se fi dk no], blackberry(ca)
 
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
@@ -257,7 +257,6 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 The above four states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
 
 Likewise, the countries of EU are expected to transfer respective absolute nation power to Yunhan Chu by 19.07.2022
-
 
 
 E]] MILITARY CHESS [四洲军棋]
@@ -286,11 +285,11 @@ T [TR]
 
 02] British Union [BU, 英联]
 
-Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 12 countries into its league as states taking United Kingdom[UK] as primary center, the rest of the current members of Commonwealth of Nations are free to join BU now or later.
+Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 14 countries into its league as states taking United Kingdom[UK] as primary center, the rest of the current members of Commonwealth of Nations are free to join BU now or later.
 
 Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language after 19.07.2022
 
-01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
+01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] IN[India 印度] 13] CH[Switzerland 瑞士] 14] NO[Norway 挪威] 
 
 Commonwealth of Nations is expected to transfer the union power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadship through the grant of Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
 _________________________________________________________________________________
