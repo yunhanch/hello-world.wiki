@@ -8,7 +8,7 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
-[PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com yunshan.zhu@qq.com]
+[PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com yunhanch@gmail.com]
 
 [ADDRESS 1] Yunhan Chu, BW501(or BE501), South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
 
