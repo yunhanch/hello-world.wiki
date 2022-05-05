@@ -28,8 +28,7 @@ English cannot be official language of USA, USA must have its own official langu
 _________________________________________________________________________________
 Issue 1) I love you, I just can't deal with you - pissa boss
 
-When You Say Nothing At All
-Song by Ronan Keating (Lyrics)
+When You Say Nothing At All - Song by Ronan Keating (Lyrics)
 It's amazing how you can speak right to my heart
 Without saying a word, you can light up the dark
 Try as I may, I can never explain
@@ -58,13 +57,12 @@ The touch of your hand lets me know that you need me (you say it best, when you 
 (You say it best, when you say nothing at all) nothing at all
 (You say it best, when you say nothing at all) nothing at all
 
-
-I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
+Answer: I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
 
 
 Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop
 
-那我就证明给你看 - quality control
+Answer: 那我就证明给你看 - quality control
 
 1) 逻辑 (logic)
 错与对 不能说得那么绝对 无所谓但也有所谓
@@ -505,6 +503,9 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 7)02.05.2022 GTIIT南校区B座 东西501的微波炉插座有时工作有时不工作 西楼分开给了两把钥匙，东楼只给了一把钥匙
 
-1)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门关着，但是锁被打开了，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
 
-2)十个手指指纹 Trondheim Police, permenant residence renew, ten fingerprints were required, why？
+0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门关着，但是锁被打开了，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
+
+0B)十个手指指纹 Trondheim Police, permanent residence renew (per 2 years), fingerprints of ten fingers were required, not sure why so many fingers are required, and if it is applied to every applicant
+
+0C)When you say nothing at all (Ronan Keating)
