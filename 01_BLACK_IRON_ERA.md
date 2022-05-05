@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (755Lines 24pages 5020words 28930letters)
+2022.04.11 (771Lines 24pages 5020words 28930letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -17,7 +17,7 @@ ________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
-证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史
+证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在SNAKE DEVIL, DEVIL SNAKES and SNAKE HOOKS的算计里
 
 夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
@@ -50,6 +50,22 @@ SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在
 
 0B] 五十度灰(Fifty Shades)
 西方世界，SNAKES的无能，他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
+
+0C] Making love out of nothing at all(Air Supply), When you say nothing at all(Ronan Keating)
+Trap and induce from SNAKE HOOKS who basically don't move at all (should not be moved, should not be that fun), but deliver message (I know your every mind and behavior, good that you come to me, sex and give birth, youtube) through others (baoshidi branding Inc. Hangzhou, P. R. China)
+(You know my mind - smile, touch, fall, nothing, I know your mind, you know I know your mind, I know you know I know your mind ...)
+
+It's amazing how you can speak right to my heart
+Without saying a word, you can light up the dark
+Try as I may I could never explain
+What I feel when you don't say a thing
+The smile on your face lets me know that you need me
+There's a truth in your eyes saying you'll never leave me
+The touch of your hand says you'll catch me wherever I fall
+You say it best, when you say nothing at all
+when you hold me near, you drown out the crowd
+Old Mr Webster could never define
+What's being said between your heart and mine
 
 02] only you, ZARA - uncover 阿姐鼓[2]
 
@@ -252,9 +268,9 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
+01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
 
-The above four states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
+The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
 
 Likewise, the countries of EU are expected to transfer respective absolute nation power to Yunhan Chu by 19.07.2022
 
