@@ -255,8 +255,6 @@ university universe
 
 表演 大西洋路(no) kristiansund eide 脸谱, 3 girls, oil station "屌丝"(35-40), coast "凶神恶煞"
 
-送孩子上学，停车时，后面有车顶了过来，回来的路上, 车门被人打开，HUNT送的"鹿"的羊毛垫子被扔在地上
-
 电磁辐射 物联网噪音 魔蛇攻击
 
 
@@ -363,15 +361,15 @@ As the all the words are spoken through the "mouth" of snakes, it's not easy for
 
 
 思维剽窃 (Mind stealing)
-
 They(G2) can read mind outside the brain within short distance from general people, this way is not able to last long to make sure that the mind of interest is read due to security and stability issue, and what's more, they are not able to push human to always think, though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
-
 A more stable way is to use the means of technology to drill one or holes on the brain, one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart, and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠, quantum entanglement), thus the consciousness stream is drawn steadily, and they enjoy the pleasant feeling of stealing the mind of powerful thinking, which cause horrible mental issues for the persons who are suffering from the mind drawing.
-
 For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
 
 脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
 看不见的东西也会害人 细菌 病毒 肉眼也看不见 你不能说它们不存在
+
+Devil snakes say that it is the voice from your own brain(磁性蛇说这是你脑子自己的声音）
+Answer: If you are voices from my own brain, you should be able to speak english and norsk, instead of only chinese dilect. Since you bite my thoughts, in order to prove, I can think by chinese, and you must speak in english or norsk, instead of repeating my thoughts.
 
 密码(Password) 国家机密 ENIGAMA
 When human input password on computer, devil snakes steal it through human mind and pass to snake hooks, it also applies to 国家机密, 他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
@@ -504,7 +502,7 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 7)02.05.2022 GTIIT南校区B座 东西501的微波炉插座有时工作有时不工作 西楼分开给了两把钥匙，东楼只给了一把钥匙
 
 
-0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门关着，但是锁被打开了，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
+0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门被打开(CORRECTED after touch by snake hooks' dirty paws)，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
 
 0B)十个手指指纹 Trondheim Police, permanent residence renew (per 2 years), fingerprints of ten fingers were required, not sure why so many fingers are required, and if it is applied to every applicant
 
