@@ -1,6 +1,6 @@
 九月天堂 [SEPTEMBER PARADISE]
 
-2022.03.21 [447Lines 11pages 1420words 7130letters]
+2022.03.21 [449Lines 11pages 1420words 7130letters]
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -100,7 +100,7 @@ But she does adore vita — every part from heel to hair — the flowers have co
 
 She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
  
-东部是一首辽远苍茫的诗 [171rows]
+东部是一首辽远苍茫的诗 [172rows]
 
 01] 东南形胜 江吴都会 大海 生我养我的故乡
 
@@ -142,7 +142,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 20] 爱琴海浪 美的沉思 流年似水经过 阿芙罗蒂从浪花里浮现
 
-21] 神秘园 临花照影 在曼珠沙华的梦里 一切都可以重新开始
+21] 神秘园林 临花照影 在曼珠沙华的梦里 一切都可以重新开始
 
 22] 绿杨烟外 风中的拥抱 花雨飞过秋千 春衫薄
 
@@ -183,6 +183,8 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 40] 白露 绿草苍苍 七八个星天外 潇湘夜雨婉青
 
 41] 秋分 庭院深深 月朦胧鸟朦胧 留得竹荷听雨声
+
+42] 重阳 终南山下 浅浅黄花 怅望西风 明月千里寄相思
 
 42] 寒露 秋风秋雨 落红归处 风流总被雨打风吹去
 
