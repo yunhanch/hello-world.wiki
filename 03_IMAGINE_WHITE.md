@@ -1,13 +1,13 @@
 证悟空性 (IMAGINE WHITE)
 
-2022.03.21 (511Lines 18pages 5450words 32780letters)
+2022.03.21 (517Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/03_IMAGINE_WHITE]
 _________________________________________________________________________________
 
-SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
+SNAKE HOOKS are listening, watching, changing and deleting text, so it's not guaranteed that things are correctly listed
 
 google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
@@ -25,6 +25,8 @@ Look at the pictures taken by your camera, how many of them are clean, you think
 
 
 English cannot be official language of USA, USA must have its own official language, Chinese cannot serve for USA
+
+If you prefer blue, don't hide the blue sky
 _________________________________________________________________________________
 Issue 1) I love you, I just can't deal with you - pissa boss
 
@@ -319,7 +321,7 @@ They (美國) deliver virus generated from lab to other countries over the world
 
 
 语言, 话语权与说话权
-语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如"國" 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 繁体字属于中国 认为繁体字属于自己的国家首先要证明自己有繁体字的历史并且会文言文
+语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如"國" 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 繁体字属于中国 认为繁体字属于自己的国家首先要证明自己有繁体字的历史并且会用文言文写作
 
 
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
@@ -507,3 +509,8 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 0B)十个手指指纹 Trondheim Police, permanent residence renew (per 2 years), fingerprints of ten fingers were required, not sure why so many fingers are required, and if it is applied to every applicant
 
 0C)When you say nothing at all (Ronan Keating)
+
+
+哲学与常识
+圣徒与狮子的祈祷 人的主观能动性 神无法一直去救一个人 因为DEVILS会一直害
+
