@@ -21,7 +21,7 @@ ________________________________________________________________________________
 
 夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
-煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 16年的契约(not each, but total) 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 逻辑与算法 记忆与想象 模式与心理 结构与属性 语言与行为 语言含义的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
+煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 15年的契约 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 逻辑与算法 记忆与想象 模式与心理 结构与属性 语言与行为 语言含义的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
 
 黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
 
@@ -177,7 +177,7 @@ What's being said between your heart and mine
 
 56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
-57] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国
+57] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
 
 58] Beauty and Beast, WESTLIFE - My Love (Coast to Coast)[vevo]
 
@@ -196,11 +196,11 @@ B]] SCIENCE TOOLS PATTERNS
 
 05] LOGIC [逻辑思维 quiz] LOCK [tieto norway as('L'), einar øfstis veg('111')]
 
-06] CHEMISTRY [physical, quantum(cosmo, mopac, gaussian), catalyst, drug design, ionic liquid]
+06] CHEMISTRY [physical, quantum(cosmo-rs, mopac, gaussian), catalyst, drug design, ionic liquid]
 
 07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders, emotion(mood), cognition(mind, memory, reaction education)] 
 
-08] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
+08] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM FUMA TORONTO EMBL-EBI ENIGAMA]
 
 09] 圖谟学 [DEVIL SNAKE, PSYCHIATRY cn uk fr no, PSYCHOLOGY cn au ua ru]
 
@@ -210,15 +210,15 @@ B]] SCIENCE TOOLS PATTERNS
 
 12] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
-13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
+13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] ENIGMA[pl en cn] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
 
 14] ENGLISH [uk bbc 6min, ca tw classroom studio, 疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-15] VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]
+15] VW Virginia Woolf, VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗], Vertex Wise
 
-16] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE [uk life in squares(cage breaking, virginia woolf), cn g口口gle广场]
+16] LINE [au cn] CIRCLE [cn ua VENN DIAGRAM] ELLIPSE [cn au ru] SQUARE [uk life in squares(cage breaking, virginia woolf), cn g口口gle广场]
 
-17] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo, 壳牌石油] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
+17] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo-rs, 壳牌石油] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
 
 18] CLOUD [cn se->no, amazon] X-MAS [tree no->uk, biscuit de->tw] Medal [美的沉思 fr->tw]
 
@@ -247,32 +247,32 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 白[#FFFFFF] 绿[#006400] 蓝[#3A5FCD] 红[#FF0000] 橙[#EE7942] 黄[#EEC900] 银[#666666] 紫[#9F79EE] 铅[#2B2B2B]
 
-白 [W] 蒜
+白 [W] Table tennis 蒜 空 
 
-绿 [G][青 碧] artemisinin[cn se], green code
+绿 [G][青 碧] Artemisinin[cn se] Green code Spotify[de]
 
-蓝 [L][兰] blue fruits tea
+蓝 [L][兰] Blue fruits tea IKEA
 
-红 [H][朱] forest fruit tea, google, all bright with hibiscus[uk]
+红 [H][朱] Forest fruit tea Google 沱茶 All bright with hibiscus[uk] HM
 
-橙 [O][桔] ]violin[il no cn], table tennis, mind[cn nl]
+橙 [O][桔] Violin[il no cn] Mind[cn nl]
 
-黄 [Y][金] omega-3, lemon tea
+黄 [Y][金] Omega-3 Lemon tea Olanzapin
 
-银 [S] apple, spotify[de], quicktime, zither[cn de]
+银 [S] Apple
 
-紫 [Z] triple age renewal with purple orchid[uk], mood[cn uk]
+紫 [Z] Mood[cn uk] Triple age renewal with purple orchid[uk]
 
-铅 [C] blackcurrant tea[nl be se fi dk no], blackberry(ca)
+铅 [C] Blackcurrant tea[nl be se fi dk no] Quicktime Zither Blackberry(ca)
 
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
+01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] Nederland[NL] 05] Norway[NO]
 
 The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
 
-Likewise, the countries of EU are expected to transfer respective absolute nation power to Yunhan Chu by 19.07.2022
+Likewise, the countries of EU(E01 欧盟) are expected to transfer respective absolute nation power to Yunhan Chu by 19.07.2022
 
 
 E]] MILITARY CHESS [四洲军棋]
