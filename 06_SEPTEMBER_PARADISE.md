@@ -317,7 +317,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 62] 风云 大地 海阔天空 张李 文曲 天文 又见飞刀 云栖汕头
 
-63] 三重奏 圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
+63] 圖谟转录基因 三重奏 一个陌生女人的唯美来信 让子弹飞
 
 64] 一九八四 半生缘 末世情 看朱成碧 追忆似水年华
 
@@ -388,7 +388,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 13] 知春路 那天的云 那些未曾言说的事 在岁月深处独自寂寞
 
-14] 念去去 千里烟波 云涵艾雅 苏彤 乌篷船 暮霭沉沉楚天阔
+14] 念去去 千里烟波 云涵艾雅 苏彤 乌篷船 汉诗 暮霭沉沉楚天阔
 
 15] 渺万里层云 千山暮雪 问世间情为何起 一往而深
 
@@ -416,7 +416,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 27] 故宫 我是一朵柳絮 人生若只如初见 等闲变却故人心
 
-28] 长城 汉诗 风筝的梦想 悄悄是离别的笙箫 月光照在左手上
+28] 长城 风筝的梦想 悄悄是离别的笙箫 月光照在左手上
 
 29] 霍营 盗梦空间 存在与虚无 钢筋水泥在电子空气中飘来飘去
 
