@@ -10,9 +10,9 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com yunhanch@gmail.com]
 
-[ADDRESS 1] Yunhan Chu, BW501(or BE501), South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
+[ADDRESS 1] Yunhan Chu, BW501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
 
-[ADDRESS 2] Prof. Xuezhong He[何雪忠](Yunhan Chu), Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
+[ADDRESS 2] Prof. Xuezhong He[何雪忠](Yunhan Chu), Research building 808, Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
@@ -46,13 +46,14 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 01] coffee cat, childhood memory
 
 0A] 清明上河图密码(Food) 金瓶梅(Color)
-SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们在探头探脑交头接耳窃窃私语骚动不安，它们就是魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS无处不在，他们的图像里充满了色欲的暧昧，声音里带着诡异的笑
+SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们缩头缩脑探头探脑交头接耳窃窃私语骚动不安，它们就是各式各样的特征魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在众联网的世界，HOOKS密密麻麻，无处不在，他(它)们的图像里充满了暧昧的色欲，声音里带着诡异的奸笑和吧嗒吧嗒的声响，闪烁的灯光里有欢喜扑跳的肢体语言
 
 0B] 五十度灰(Fifty Shades)
-西方世界，SNAKES的无能，他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
+西方世界，SNAKE HOOKS的无能，用一种拐弯抹角的怪诞方式在他们布满灯光效果的屋子里展示他们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱强撑起来的空的身体，他们的道具是HOOKS and CHAINS，做不到像'我鄙视你的坟墓'里的真刀真枪，参观方最后一无所获，听他们诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
+中國的喜事是红，丧事是白，西方的喜事是白，丧事是黑，他们的皮肤是安全警戒色的黑黄，他们有典型的躁郁症，强迫症，妄想症，分裂症
 
 0C] Making love out of nothing at all(Air Supply), When you say nothing at all(Ronan Keating)
-Trap and induce from SNAKE HOOKS who basically don't move at all (should not be moved, should not be that fun), but deliver message (I know your every mind and behavior, good that you come to me, sex and give birth, youtube) through others (baoshidi branding Inc. Hangzhou, P. R. China)
+Trap and induce from SNAKE HOOKS who basically don't move at all (should not be moved, should not be that fun), but deliver message (I know your every mind and behavior, good that you come to me, sex and birth, pipeline and youtube) through others (baoshidi branding Inc. Hangzhou, P. R. China)
 (You know my mind - smile, touch, fall, nothing, I know your mind, you know I know your mind, I know you know I know your mind ...)
 
 It's amazing how you can speak right to my heart
@@ -119,7 +120,7 @@ What's being said between your heart and mine
 
 27] 神的传说 铁血丹心 东邪西毒 华山论剑
 
-28] 一代女皇 李清照(1981)
+28] 黄金时代 一代女皇 李清照(1981)
 
 29] 乱世香港 东方之珠 我可以抱你吗 大海
 
