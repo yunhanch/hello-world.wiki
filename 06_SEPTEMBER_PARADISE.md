@@ -293,7 +293,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 50] 精密仪器 结构力学 云算力 光催元 金属框架 量子通信 碳纳米管
 
-51] 离子液体 绿色化学 生物质 纤维素 氢键 足球 石墨 碳膜分离
+51] 离子液体 温室气体 生物质 纤维素 氢键 足球 石墨 碳膜分离
 
 52] 解析几何 特征向量 概率论 微积分 矩阵 心理 影评 分类预测
 
@@ -309,7 +309,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 58] 太平天国 蜘蛛侠 连环马 麦田象 坎天箭 虎跑寒山 龙啸灵隐
 
-59] 士兵突击 宇宙学 相对论 时间简史 金刚钻石 镭射 从导数大爆炸到奇点
+59] 士兵突击 宇宙学 相对论 时间简史 金刚钻石 清华紫光 镭射 从导数大爆炸到奇点
 
 60] 紫外遥感 化烟图 镜像烟 模仿游戏 记忆想象模式 隧道 图像穿越森林
 
