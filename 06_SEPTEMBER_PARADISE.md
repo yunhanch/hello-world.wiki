@@ -277,7 +277,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 42] 黑客帝国 统计分析 语言解析 启示录 模式识别
 
-43] 分子轨道 量子引力 维度彩虹 永动机 空间缩放
+43] 分子轨道 量子引力 维度彩虹 传感器 空间缩放
 
 44] 西部狂野 风吹麦浪 大河之舞 梦工厂 一份守望
 
@@ -416,7 +416,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 27] 故宫 我是一朵柳絮 人生若只如初见 等闲变却故人心
 
-28] 长城 风筝的梦想 悄悄是离别的笙箫 月光照在左手上
+28] 长城 汉诗 风筝的梦想 悄悄是离别的笙箫 月光照在左手上
 
 29] 霍营 盗梦空间 存在与虚无 钢筋水泥在电子空气中飘来飘去
 
