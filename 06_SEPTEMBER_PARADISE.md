@@ -283,7 +283,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 45] 大光明境 天龙喷火 红光漫天 风火轮 漫天光华
 
-46] 数理逻辑 分析哲学 原子论 纵贯线 自由基 载体固定 语义分析
+46] 数理逻辑 分析哲学 原子论 纵贯线 自由基 固定载体 语义分析
 
 47] 人工智能 机器学习 方法论 区块链 数据库 排列组合 精准医学
 
@@ -317,7 +317,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 62] 风云 大地 海阔天空 张李 文曲 天文 又见飞刀 云栖汕头
 
-63] 圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
+63] 三重奏 圖谟转录基因 一个陌生女人的唯美来信 让子弹飞
 
 64] 一九八四 半生缘 末世情 看朱成碧 追忆似水年华
 
