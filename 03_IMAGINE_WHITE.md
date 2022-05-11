@@ -217,7 +217,7 @@ apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
 du er ikke do, du er you, do er toilet
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
 xyon only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
-
+NO Bunnpris ottis BBB (yellow and black)
 Flashplayer(闪玩) download
 
 green gray F 夫
@@ -227,18 +227,17 @@ modelling modeling
 木 -> 禾 -> 朱
 土 -> 士 -> 壬
 田 -> 苗 -> 猫
-问 闻
+门 问 闻 闸 阀
+口 田 回
+需 儒 糯
 國 或
 国 玉
 团 才
 圆 员
 园 元
-田 口
-回 口
-回 田
-糯 需
-儒 需
-佛 弗
+弗 佛
+贝 费
+子 李
 法 弗
 崔 霍
 雷 田
@@ -247,6 +246,7 @@ modelling modeling
 万 方
 ho he
 university universe
+梦 meng mong
 
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
