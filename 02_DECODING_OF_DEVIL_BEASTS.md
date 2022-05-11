@@ -1,5 +1,5 @@
 魔兽解析 (SYSTEMATIC DECODING OF DEVIL BEASTS)
-2022.02.29 (86Lines 1pages 347words 1910letters)
+2022.02.29 (74Lines 1pages 347words 1910letters)
 Copyright (R) yunhan chu, 2022 - 2042, funding, patent, publication
 _________________________________________________________________________________
 [https://zh.wikipedia.org/wiki/User:Chuyunhan]
@@ -7,25 +7,13 @@ google - don't do evil
 qq - don’t do evil, weixin - don’t do evil, baidu - don’t do evil, wiki - don’t do evil, github - don’t do evil
 
 
-小时候，家的周围到处蛇，床底下，厨房烧火处，还有头上长着一只角的蛇从门前的河里游过，妈妈和友昆看到过
-父亲在门前的自留地也看到好几条，上小学的路上，两边长满油菜籽花的泥路上横了许多，它们阻在你面前一动不动，你只能从上面跳过去，邻居高平家的橱柜下发现了菜花黄，父亲去帮着挑了出来，电视里的蛇，我看了都没有感觉，家乡的蛇看了要多恶心有多恶心
-我曾经可以预见蛇的存在 当水蛇在水沟里出现之前，我的意识里就认为那里有蛇，那一天，我手里正拿着一本破旧的射雕英雄传看到郭靖和黄蓉骑着雕带着小时候的郭芙
-那一天在去往王娟家的路上，路过一个干的石灰塘，里面有废弃的电灯泡，我听到了灯泡破碎的声音，然后见到了一条白蛇
-奶奶坟，干涸的水渠，一条小鱼在水洼里跳来跳去，一条水蛇扭动着头盯着看，它不着急
-土地庙后面长着一棵柏树，听人说以前白天可以经常看到附近盘踞着两条巨蟒，年华姨娘说，她有一次晚上住在那里的一户人家，可以看到它们在床帐上游动，她一动不敢动
-鳝鱼形状很像蛇，但是更滑腻透明，右边门口的路上还见过这样很大的一条，它们喜欢钻渠沟坟地等含有泥污的地方，父亲经常会把篓子埋在那里，有一次，他的篓子里居然混进来蛇
-有一个晚上，路过塞满芦苇的泥路码头，我看到有一条很粗的黑黝黝的东西横着那里，我认为是蟒蛇，但又看不清，我不敢踩，只能从上面跨过去，再回过头来看时，它真的开始动
-后来，有人过来捕捉，蛇就越来越少了
-后来，我喜欢上看蛇，一段时间不看，还会去网上找图片，我去动物园里，最想看的除了狮子老虎就是蛇，但是它们一般关在晦暗的屋子中亮着灯的玻璃窗里, such as, Beijing and Bergen，因为灯光比较暗，它们的皮肤不是很鲜亮，躲在障碍物的后面我看不清，我越看不清就越想看
+乌合之众 1(2D伏地魔) + 12(two-side 磁性蛇) 芯片
 
-我喜欢看蛇，并不是我觉得它们长得好看，而是在于我想看看它们有什么表现形式，蛇不作声，只是静止或者缓缓游动，你以为它们没有思维，但或许它们能听得懂你大脑里的意念呢。你有没有听过蛇对你讲过话，你知道蛇用的是什么语言？你知不知道蛇认为它可以通过说话将你害死，只要它不停地给你发送意念叫你去死？
-你不知道蛇对人的蛊惑性有多大，尤其是魔蛇，它们超越了地球上的所有物种，如果没有外力作用，它们可以跟你说的每一句都是谎话，但是人说不定还觉得它们的话很中听，它们会贴近你的心意与用词习惯往你所想的方向去说，描述你的心理，解释你的行为，当你觉得它们的话很中听的时候，就是蛊惑的开始，这是一个有关免疫力的问题
+They like black things especially black bag, they like to stay on floor under bed making dust, that's why look sometimes like '长毛怪'
 
-乌合之众 1(伏地魔) + 12(two-side 磁性蛇)
+磁性蛇感知与功力的传输 通过分子动力学改变空气振动近距离传递能量(光谱 色谱 波谱) WIFI
 
-磁性蛇感知与功力的传输 分子力学通过改变空气流动近距离传递能量(光谱 色谱 波谱) WIFI
-
-厚黑 没有羞耻感
+失忆 厚黑 没有羞耻感
 
 磁性蛇磁性消解，无法繁殖下一代，它们会一天天变老
 
@@ -73,7 +61,7 @@ Both of them(G2 and G3) are fond of picking individual word errors, men de er re
 They both believe the powerfulness of their language attack by endless evil question and harassment which they would like to attribute to 'giving in' or 'bowing to' genes for many human died from it, while in fact it is not the truth, the so-called attacking ability is due to the strong magnetism of the magnetic bodies that give rise to strong absorbing force which is not easy for human to resist to think, that is to say, they can do evil is because of their special body structure. Once their magnetism caused by the magnet is destroyed, their abilities to do evil become weak, in contrast, their own nature tends to be conservative and timid, they can only hide in darkness to do evil things without being able to exhibit in sunlight.
 
 
-acetate fiber 醋酸纤维
+acetate fiber 醋酸纤维 (嫉妒)
 
 magnet 磁石
 
