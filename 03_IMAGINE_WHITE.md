@@ -1,6 +1,6 @@
 证悟空性 (IMAGINE WHITE)
 
-2022.03.21 (517Lines 18pages 5450words 32780letters)
+2022.03.21 (521Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -83,7 +83,7 @@ child or mentor god or ghost
 毛 or 笔
 王(W, K) or 丰(F, H)
 儒 or 糯
-丁 or 钉
+债 or 费
 灰烬 or 尘埃
 
 
@@ -140,7 +140,7 @@ Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
 b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
 [https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
 霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose, 1931.08.08-, 2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
-黑洞悖論：由於黑洞发射霍金輻射的頻譜如同理想热輻射，當黑洞因霍金輻射而最终消失之時，所有信息也会不可逆地遗失
+黑洞悖論：由于黑洞发射霍金辐射的频谱如同理想热辐射，当黑洞因霍金辐射而最终消失之時，所有信息也会不可逆地遗失
 《上帝创造整数》2006年出版的选集 收录了数学史上最重要数学论文之中的31篇论文
 父亲是法兰克·霍金(1905-1986), 母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300周年
 霍金与洁恩维持了几乎25年的婚姻  最伟大的100名英国人中第25名
@@ -207,18 +207,20 @@ gwas (covariate, phenotype|phsyical property): sex or gender, scientific spirit 
 huang -> purple -> zi -> odd (3: nardo, kiwi, gtiit) -> singularity
 
 
-radio: mo mo mo …
-kommune: olavhallen, violin, position, mari(3), ila, chorus
+radio mo mo mo …
+kommune olavhallen, violin, position, mari(3), ila, chorus
 sirkus beheaven torg lade citysyd
-Mcdonald's: supergirl, close
-lenovo: bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
+Mcdonald's supergirl close
+lenovo bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
 piolet(2), posten(ingen kjenner norge bedre), allocation(2), chancellor(2), letter: å,ø,æ,Q
 apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
 du er ikke do, du er you, do er toilet
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
 xyon only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
-NO Bunnpris ottis BBB (yellow and black)
-Flashplayer(闪玩) download
+大丰 丰产 Harvest
+Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue, mega green) Bunnpris(yellow and black, Bunnpris ottis BBB)
+Bank(NO) DNB(200000Kr disappeared) BnBank
+
 
 green gray F 夫
 se ze
@@ -370,8 +372,10 @@ For both ways, the set of beasts(G2) can be scheduled at different sites along t
 脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
 看不见的东西也会害人 细菌 病毒 肉眼也看不见 你不能说它们不存在
 
-Devil snakes say that it is the voice from your own brain(磁性蛇说这是你脑子自己的声音）
-Answer: If you are voices from my own brain, you should be able to speak english and norsk, instead of only chinese dilect. Since you bite my thoughts, in order to prove, I can think by chinese, and you must speak in english or norsk, instead of repeating my thoughts.
+Devil snakes insist on that it is the sounds/voices from your own brain(磁性蛇主动说这是你(脑子里)自己的声音，在没有被问的前提下）
+Answer: 1) If you are sounds/sounds from my own brain, you should be able to speak english and norsk, instead of only chinese dilect. Since you bite my thoughts, in order to prove, I can think by chinese, and you must speak in english or norsk, instead of repeating my thoughts.
+        2) Sounds given by machines can be heard by my brain too, do you think the sounds of machines are also from my brain?
+        3) 意识!=声音, how can you prove the sounds are from my brain?
 
 密码(Password) 国家机密 ENIGAMA
 When human input password on computer, devil snakes steal it through human mind and pass to snake hooks, it also applies to 国家机密, 他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
@@ -399,13 +403,13 @@ acid rain, wastewater, artificial rain
 三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
 二维空间是图文空间[Word and Image Space]
 一维空间是数理空间(Math and Logic Space]
-数和文是模式(Pattern)
+数和文是模式(Pattern) Colors exist in different spaces
 零维空间是精神空间[Spirit Space]
 多维空间是艺术空间[Music and Art Space]
 Music and art widely exist in different dimensional space depending on complexity out of specific shape
 龙游通感天下 high power, endless flexible extension, at least 3 circles (赤道, 南北回归线) around the earth to approach 1D
 二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
-光的速度随着维度的增加而降低，所以在高维空间时间流淌的速度要比低维慢，低维的生物体活在高维的空间里是透明的，可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越，没有维度就没有时间的概念，二维的物体在三维空间没有厚度，没有厚度就等于透明或者虚无，虚无可以在三维空间内自由穿越，达到光速，让时间静止，所以低维的物体活在高维会让生命延长，但是要到达更高维的空间，首先要达到零维，也即完全意义上的虚无，二维空间包含一维空间，三维空间包含二维空间，高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀
+速度与大小 光粒子小所以速度快 光粒子的大小随着维度的增加而增大 光速随着维度的增加而降低 时间流淌不均匀 高维空间时间流淌的速度要比低维慢 低维的生物体活在高维的空间里是透明的(二维的物体在三维空间没有厚度 没有厚度就等于透明或者虚无) 可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越 没有维度就没有时间的概念 虚无可以在三维空间内自由穿越 达到光速 让时间静止 所以低维的物体活在高维会让生命延长 要到达更高维的空间 首先要达到零维 也即完全意义上的虚无 二维空间包含一维空间 三维空间包含二维空间 高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀 黑洞发生在零维 真正能实现穿越的只有光 
 精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 图像化烟 图像穿越 多阶魔方 多阶导数
 
 
