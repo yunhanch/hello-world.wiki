@@ -18,9 +18,9 @@ ________________________________________________________________________________
 
 周[青] 曲洋|曲 智慧树 音律 云南 西双版纳 上海 东方明珠 青龙山 童年时代的一颗星 九曲十八弯 大提琴 古筝 小提琴|李清照[诗] 柳如是[艺] 杰奎琳[曲 elgar davidoff] 周云涵[音 春雪瓶 双截棍]|(9)(12/2021 厦门)
 
-朱[紫] 云珊|诗经小雅 以梦为马 凤凰传奇 风生水起 水调歌头 镜像化烟 青冥剑 风火轮 破剑式 大捭手 化骨绵掌 乾坤挪移 杠杆|(7995)(03/2022 汕州)
+朱[紫] 云珊|诗经小雅 以梦为马 凤凰传奇 风生水起 水调歌头 镜像化烟 风火轮 烙金针 九连环 金箍棒 破剑式 空中监狱 黑洞辐射 大捭手 化骨绵掌 乾坤挪移 杠杆 青冥剑|(7995)(03/2022 汕州)
 
-NEZHA[黄] 哪吒|天狼双子 数理几何 GENEGEAR MOLEGEAR 维度彩虹 红花紫金圈 紫霞风火轮 轩辕乾坤弓 坎天箭 金刚钻 烙金针 无影刀 九连环 金箍棒 计算机 声纳网 半导体 传感器 永动机 紫金火焰枪 九龙金钟罩 北京城 伦敦双子塔|(10)(10/2021 Trondheim)
+NEZHA[黄] 哪吒|天狼双子 数理几何 GENEGEAR MOLEGEAR 维度彩虹 红花紫金圈 紫霞风火轮 轩辕乾坤弓 坎天箭 金刚钻 无影刀 计算机 声纳网 半导体 传感器 永动机 紫金火焰枪 九龙金钟罩 北京城 伦敦双子塔|(10)(10/2021 Trondheim)
 
 
 陆叶陈华殷周唐陈武赵甄章(章)孙巩张陈(殷)(周)周[曲]
@@ -56,14 +56,14 @@ NEZHA[黄] 哪吒|天狼双子 数理几何 GENEGEAR MOLEGEAR 维度彩虹 红�
 
 李清照[子](1084.03.13 - 1155.05.12)
 一剪梅 云中谁寄锦书来 雁字回时 月满西楼
-渔家傲.梦回帝所
+渔家傲·梦回帝所
 天接云涛连晓雾 星河流转千帆舞 仿佛梦魂归帝所 闻天语 殷勤问我归何处
 生当作人杰 死亦为鬼雄 至今思项羽 不肯过江东
 
 
 柳如是[午](1618 - 1664)
 我见青山多妩媚 料青山见我应如是
-陈寅恪[独立之思想 自由之精神]: 柳如是别传
+陈寅恪[独立之思想 自由之精神] 柳如是别传
 
 
 杰奎琳·杜普雷[酉](Jacqueline Mary du Pré, 1945.01.26 - 1987.10.19)
@@ -71,14 +71,14 @@ NEZHA[黄] 哪吒|天狼双子 数理几何 GENEGEAR MOLEGEAR 维度彩虹 红�
 
 
 西蒙娜·德·波伏娃[申](Simone de Beauvoir, 1908.01.09 - 1986.04.14): 存在主义作家, 女权运动倡导者
-我对于乡村的爱拥有着神秘的色彩。当我踏上梅西尼亚克(Meyrignac)土地那一刻起，我的心墙不复存在，我的视野开阔膨胀。我跌入无限的世界之中，这个世界只有我自己。我感受着太阳温暖着我的眼，它的灿烂照亮一切，而此时此刻，只有我享受着它的轻抚。风绕着杨树盘旋：它从别处而来，搅乱这天地，于是我翩翩旋转，不停转，直到世界尽头。当月亮爬上天空，我便与远处的城邦、沙漠、海洋、村落相通，此刻我们一同沉浸在这月光中。我的知觉不再空空如也，我的眼神不再涣散停滞，我嗅到荞麦的强烈气味，石楠清幽的芬芳，正午时分的温热亦或是暮色悄至的微凉；我感受到生命的沉甸甸的重量，却同时蒸发散入天空，我不再受限于自己身体的局限。
+我对于乡村的爱拥有着神秘的色彩，当我踏上梅西尼亚克(Meyrignac)土地那一刻起，我的心墙不复存在，我的视野开阔膨胀。我跌入无限的世界之中，这个世界只有我自己。我感受着太阳温暖着我的眼，它的灿烂照亮一切，而此时此刻，只有我享受着它的轻抚。风绕着杨树盘旋：它从别处而来，搅乱这天地，于是我翩翩旋转，不停转，直到世界尽头。当月亮爬上天空，我便与远处的城邦、沙漠、海洋、村落相通，此刻我们一同沉浸在这月光中。我的知觉不再空空如也，我的眼神不再涣散停滞，我嗅到荞麦的强烈气味，石楠清幽的芬芳，正午时分的温热亦或是暮色悄至的微凉；我感受到生命的沉甸甸的重量，却同时蒸发散入天空，我不再受限于自己身体的局限。
 
 
 林徽因[辰](1904.06.10 - 1955.03.21(04.01)) (mo til 顾)
 你是天真 庄严 你是一树一树的花开 你是爱 是暖 是希望 你是人间四月天 (回娇龙(01/04 fools day, 21/03 05/02, 05/01)) (霍金的生日是伽利略的去世日)
 一身诗意千寻瀑 万古人间四月天
-林觉民  陈意映 与妻书 黄花岗72烈士 映照居
-  
+林觉民 陈意映 与妻书 黄花岗72烈士 映照居
+ 
 遇到她们之前，她觉得自己不俗，书读万卷气自华，像个读书人的样子，遇到她们之后，她发现原来文字还可以这样书写，情感和思绪还可以这样表达，她从她们身上看到了女性的知性和美，她们带给她的温暖她永远都不会忘记，她知道她们受到了许许多多的委屈，她们的苦她感同生死，她要她们好好活下去，耐心地等待，直到她出现的那一天。
 
 张[珠] 艾米莉·勃朗特[寅](Emily Jane Brontë, 1818.07.30 - 1848.12.19, 呼啸山庄), 弗吉尼亚·伍尔夫[午](Virginia Adeline Woolf, 1882.01.25-1941.03.28, 读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 倾听音符灿烂绽放 沉淀岁月温暖守望)
@@ -100,7 +100,7 @@ NEZHA[黄] 哪吒|天狼双子 数理几何 GENEGEAR MOLEGEAR 维度彩虹 红�
 
 she wrote the pieces of books and threw to the earth from sky, human on the ground received inspiration from her and started to write the books, 江南三部曲 - 人面桃花，茶人三部曲 - 南方有嘉木
 she painted virginia's portrait from different angles which can be used for either the fourth or the eighth star, she may spend too much time on it since it's the most proud face by her creation, later the eighth star took the 2-circle face, the fourth star took virginia's face and created woolf's appearance on the earth, the main difference was woolf had an upward mouth like her mother which makes her look always like a maid
-  
+ 
 
 九连环 七巧板 魔方 chess sudo puzzle violin 古筝曲
 伯牙与子期 高山流水 苏武牧云 森林联想曲
@@ -127,8 +127,8 @@ The last emperor 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空�
 音乐的高度是一种精神的高度 也是魔鬼难以企及的高度 绝对的美是通过音乐来呈现的 魔鬼不讲逻辑规则和道理 要克敌制胜 须得领略美 坚持真 相信智 在通往精神巅峰的道路上 字也适用 画也适用 琴也适用 棋也适用
 
 
-The last emperor  群星荟萃 从低往高 逐层递进
-笑傲江湖琴箫合奏  2rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
+The last emperor 群星荟萃 从低往高 逐层递进
+笑傲江湖琴箫合奏 2rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
 
 
 Cross the mental world freely along the up and down stream of consciousness naturally, faster or slower, without leaving anything behind. In many cases, due to lack of carriers of keywords and sentences to rely on, my thoughts most of the time were vague, but sometimes they merged into some blurred but interesting forms, swallowing each other greedily, then live with each other in a compatible and harmonious manner as a spectacular tune chapter of an ensemble, and immediately I forgot them.
