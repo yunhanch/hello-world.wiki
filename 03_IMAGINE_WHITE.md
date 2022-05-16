@@ -1,6 +1,6 @@
 证悟空性 (IMAGINE WHITE)
 
-2022.03.21 (521Lines 18pages 5450words 32780letters)
+2022.03.21 (522Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -59,25 +59,26 @@ The touch of your hand lets me know that you need me (you say it best, when you 
 (You say it best, when you say nothing at all) nothing at all
 (You say it best, when you say nothing at all) nothing at all
 
-Answer: I can deal with you, I just can't love you, you can hate me, you don't have to deal with me - queen control
+Answer: I can deal with you, I just can't love you, you can hate me, you don't have to deal with me, I don't worry u do, I only worry u dare not to do - queen control
 
 
 Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop
 
-Answer: 那我就证明给你看 - quality control
+Answer: 那我就证明给你看 - logic issue of god
 
 1) 逻辑 (logic)
 错与对 不能说得那么绝对 无所谓但也有所谓
 既然你认同我说你是错的 我可以证明你是错的 你要证明你是对的
 我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
-logic issue of god
-(I don't worry u do, I only worry u dare not to do)
 
+I don't understand the following logic of your behaviors:
+a) My life is more important than my children (the three you want), and external people's lives are more important than mine, in other words, external people's lives are more important than my children then
+b) Birth giving == business and job, what kind of job can you offer, you didn't provide any option that deserves to think about, can you do business and job while giving birth
+c) How about issue of B operation(question through devil snakes) - you are so welcome to ask me, you can directly go to do it without need to let me know when it's done
 
 2) 选择 (choice)
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
-
 
 米 or 十
 毛 or 笔
@@ -410,7 +411,7 @@ Music and art widely exist in different dimensional space depending on complexit
 龙游通感天下 high power, endless flexible extension, at least 3 circles (赤道, 南北回归线) around the earth to approach 1D
 二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
 速度与大小 光粒子小所以速度快 光粒子的大小随着维度的增加而增大 光速随着维度的增加而降低 时间流淌不均匀 高维空间时间流淌的速度要比低维慢 低维的生物体活在高维的空间里是透明的(二维的物体在三维空间没有厚度 没有厚度就等于透明或者虚无) 可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越 没有维度就没有时间的概念 虚无可以在三维空间内自由穿越 达到光速 让时间静止 所以低维的物体活在高维会让生命延长 要到达更高维的空间 首先要达到零维 也即完全意义上的虚无 二维空间包含一维空间 三维空间包含二维空间 高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀 黑洞发生在零维 真正能实现穿越的只有光 
-精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 图像化烟 图像穿越 多阶魔方 多阶导数
+精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 视频化烟 图像穿越 多阶魔方 多阶导数
 
 
 真实与幻象
