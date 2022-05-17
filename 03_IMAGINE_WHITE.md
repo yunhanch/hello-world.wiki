@@ -252,7 +252,7 @@ university universe
 梦 meng mong
 
 Snake Hook Hierarchichy
-他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
+他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
 他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔), 92-95年在楼基初中(崔, 钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
 
 top level
@@ -260,9 +260,9 @@ SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed 
 
 second level(3word name, with snake ancestry at certain generations due to mixed genes, which can be very evil to do bad, especially male, snakes won't protect their lives because of their evil contributions, they abuse them, they say 你死无葬身之地 in female voice)
 
-surname 张 王 李 。。。
+surname 张 王 李 马 毛 。。。
 
-middle  雪 宏 志
+middle  雪 宏 思 景 泽
 
 
 third level(3word name, with snake ancestry at certain generations, do evil according to commands)
@@ -539,7 +539,7 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门被打开(CORRECTED after touch by snake hooks' dirty paws)，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
 
-0B)十个手指指纹 Trondheim Police, permanent residence renew (per 2 years), fingerprints of ten fingers were required, not sure why so many fingers are required, and if it is applied to every applicant
+0B)十个手指指纹 Trondheim Police, permanent residence renew (per 2 years), fingerprints of ten fingers were required, not sure why so many fingers are required, and if it is applied to each applicant
 
 0C)When you say nothing at all (Ronan Keating)
 
