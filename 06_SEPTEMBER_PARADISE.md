@@ -178,7 +178,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 38] 立夏 小楼一夜 黄昏 最美年少时的梦 更著风和雨
 
-39] 芒种 一川烟草 满城风絮 陆林方正 凌波不过横塘
+39] 芒种 一川烟草 满城风絮 陆林芳芳 凌波不过横塘
 
 40] 夏至 明月清风 稻花香里说丰年 听取蛙声一片
 
@@ -289,7 +289,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 46] 全球定位 巨蛋结界 搜索引擎 破剑式 乾坤挪移
 
-47] 紫外遥感 水调歌头 镜像化烟 金刚钻 洞察本质
+47] 紫外遥感 水调歌头 镜像化烟 金刚钻 洞穿本质
 
 48] 绿色化学 生物技术 碳纳米管 半导体 光伏电子
 
