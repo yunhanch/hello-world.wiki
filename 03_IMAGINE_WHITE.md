@@ -12,7 +12,7 @@ SNAKE HOOKS are listening, watching, changing and deleting text, so it's not gua
 google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
 
-证悟空性 洞察本质: 明空 悟空 证空 破空
+证悟空性 洞穿本质: 明空 悟空 证空 破空
 copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
 _________________________________________________________________________________
 Think about that the whole of your life is according to whose arrangement, and who arranged your life.
@@ -256,19 +256,19 @@ Snake Hook Hierarchichy
 他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔), 92-95年在楼基初中(崔, 钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
 
 top level
-SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations, they are able to hear voices of devil snakes which read human conciousness for them, they listen to conciousness as radio all the time, and do evil through internet of things via remote desktop of computer to monitor and terrify people of their interest by sending evil pictures and sounds and changing their works, documents, systems and softwares. They are widely world spread, mainly china, usa, hongkong, taiwan.
+SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations, they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them, they call defects as rights, they listen to conciousness as radio all the time, and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works, documents, systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars, household electric devices, They are widely spread, mainly in usa, china(hongkong, macau, guangdong, shanghai, taiwan).
 
-second level(3word name, with snake ancestry, which can be very evil to do bad, especially male, snakes won't protect their lives because they do contributions for them)
+second level(3word name, with snake ancestry at certain generations due to mixed genes, which can be very evil to do bad, especially male, snakes won't protect their lives because they do contributions for them, they abuse them, they say 你死无葬身之地 in female voice)
 Surname 张 王 李 。。。
 middle  雪 泽
         X X
 
-third level(3word name, with snake ancestry)
+third level(3word name, with snake ancestry at certain generations, do evil according to commands)
 Surname 崔 仲 。。。
 middle  晓 扬
         X
 
-fourth level(4word name, with snake ancestry)
+fourth level(4word name, with snake ancestry at certain generations, do evil according to commands)
 Surname 黄 任 。。。
 middle  晓
         X X
