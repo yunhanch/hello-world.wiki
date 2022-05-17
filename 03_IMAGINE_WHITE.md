@@ -258,7 +258,7 @@ Snake Hook Hierarchichy
 top level
 SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations, they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them, they call defects as rights, they listen to conciousness as radio all the time, and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works, documents, systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars, household electric devices, They are widely spread, mainly in usa, china(hongkong, macau, guangdong, shanghai, taiwan).
 
-second level(3word name, with snake ancestry at certain generations due to mixed genes, which can be very evil to do bad, especially male, snakes won't protect their lives because they do contributions for them, they abuse them, they say 你死无葬身之地 in female voice)
+second level(3word name, with snake ancestry at certain generations due to mixed genes, which can be very evil to do bad, especially male, snakes won't protect their lives because of their evil contributions, they abuse them, they say 你死无葬身之地 in female voice)
 
 surname 张 王 李 。。。
 
@@ -269,7 +269,7 @@ third level(3word name, with snake ancestry at certain generations, do evil acco
 
 surname 崔 。。。
 
-middle  晓 扬
+middle  扬
 
 
 fourth level(3word name, with snake ancestry at certain generations, do evil according to commands)
