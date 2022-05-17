@@ -1,6 +1,6 @@
 证悟空性 (IMAGINE WHITE)
 
-2022.03.21 (536Lines 18pages 5450words 32780letters)
+2022.03.21 (539Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -252,10 +252,13 @@ university universe
 梦 meng mong
 
 Snake Hook Hierarchichy
-top level
-SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations
+他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
+他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔), 92-95年在楼基初中(崔, 钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
 
-second level(3word name, with snake ancestry)
+top level
+SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations, they are able to hear voices of devil snakes which read human conciousness for them, they listen to conciousness as radio all the time, and do evil through internet of things via remote desktop of computer to monitor and terrify people of their interest by sending evil pictures and sounds and changing their works, documents, systems and softwares. They are widely world spread, mainly china, usa, hongkong, taiwan.
+
+second level(3word name, with snake ancestry, which can be very evil to do bad, especially male, snakes won't protect their lives because they do contributions for them)
 Surname 张 王 李 。。。
 middle  雪 泽
         X X
