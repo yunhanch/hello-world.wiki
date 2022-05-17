@@ -1,6 +1,6 @@
 证悟空性 (IMAGINE WHITE)
 
-2022.03.21 (544Lines 18pages 5450words 32780letters)
+2022.03.21 (551Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -259,19 +259,28 @@ top level
 SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations, they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them, they call defects as rights, they listen to conciousness as radio all the time, and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works, documents, systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars, household electric devices, They are widely spread, mainly in usa, china(hongkong, macau, guangdong, shanghai, taiwan).
 
 second level(3word name, with snake ancestry at certain generations due to mixed genes, which can be very evil to do bad, especially male, snakes won't protect their lives because they do contributions for them, they abuse them, they say 你死无葬身之地 in female voice)
-Surname 张 王 李 。。。
+
+surname 张 王 李 。。。
+
 middle  雪 泽
-        X X
+
+        X
 
 third level(3word name, with snake ancestry at certain generations, do evil according to commands)
-Surname 崔 仲 。。。
+
+surname 崔 仲 。。。
+
 middle  晓 扬
+
         X
 
 fourth level(4word name, with snake ancestry at certain generations, do evil according to commands)
+
 Surname 黄 任 。。。
+
 middle  晓
-        X X
+
+        X
 
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
@@ -540,4 +549,3 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 哲学与常识
 圣徒与狮子的祈祷 人的主观能动性 神无法一直去救一个人 因为DEVILS会一直害
-
