@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (778Lines 24pages 5020words 28930letters)
+2022.04.11 (780Lines 24pages 5020words 28930letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -67,7 +67,7 @@ when you hold me near, you drown out the crowd
 Old Mr Webster could never define
 What's being said between your heart and mine
 
-04] 人脸识别 脸书 DROPBOX FLASHPLAYER NOKIA手机 华为手机 京东购物 微信小程序
+04] 人脸识别 脸书 DROPBOX FACETIME FLASHPLAYER NOKIA手机 华为手机 京东购物 微信小程序 FACETIME 乐源果汁-黄桃红心,口感细滑
 
 
 A]] HISTORY CULTURE NATIONALITY CHARACTER
@@ -82,9 +82,9 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 05] 千里之外 不告而别 菊花台 一剪梅 细说往事
 
-06] 夜太黑 追梦人 回声 橄榄树 白色 越过山丘
+06] 夜太黑 追梦人 回声 橄榄树 越过山丘
 
-07] 一九八四 动物庄园 看不见的客人 乌合之众
+07] 一九八四 白色 动物庄园 看不见的客人 乌合之众
 
 08] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
 
@@ -166,15 +166,15 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 47] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-48] ONLY HM Audi[奥迪] Solberg - see you[Volvo radio]
+48] 奥迪[audi] 迪奥[dior] 奥林匹克[olympics greece beijing london] 奥利奥[oreo] ONLY HM IKEA
 
-49] IKEA Dior[迪奥] Women's Fall-Winter 2022[Louis Vuitton]
+49] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
 
-50] SPOTIFY de cn[u takes shopify, I take spotify] 森林联想曲 古刹晚钟 YOUTUBE 古月照今尘 天籁所在的地方
+50] SPOTIFY [de cn(u takes shopify, I take spotify) 森林联想曲 古刹晚钟] YOUTUBE [古月照今尘 天籁所在的地方]
 
 51] Megatropolis, heavy metal never dies
 
-52] big hero 6 - immortals(i am mo, r ta list)[youtube], 女神[文艺 农业 战斗 战争 自由], take five
+52] big hero 6 - immortals(i am mo, r ta list)[youtube], 女神[文艺 农业 战斗 战争 记忆 爱情 苏美 智慧 自由], take five
 
 53] Caledonia-MTYYW, Iona, 6979-20-Years-The-Civil-Wars-MTYYW
 
@@ -223,7 +223,7 @@ B]] SCIENCE TOOLS PATTERNS
 
 15] VW Virginia Woolf, VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗], Vertex Wise
 
-16] LINE [au cn] CIRCLE [cn ua statoil VENN DIAGRAM] ELLIPSE [cn au ru] SQUARE [cn cage breaking(life in squares), cn g口口gle广场]
+16] LINE [qc au cn] CIRCLE [cn ua statoil VENN DIAGRAM] ELLIPSE [cn au ru] SQUARE [cn cage breaking(life in squares), cn g口口gle广场] RECTANGLE [chocolate melkesjokolade - freia, et litestykke norge]
 
 17] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo-rs, 壳牌石油] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
 
@@ -235,19 +235,21 @@ B]] SCIENCE TOOLS PATTERNS
 
 21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus] UNIX [RedHat Ubuntu Debian AIX]
 
-22] MOBILE [apple iphone ipad iwatch, sony ericsson, fi nokia, mobilevoip, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
+22] MOBILE [apple iphone ipad iwatch, sony ericsson, nokia, mobilevoip, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
 
 23] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
 
 24] KINDLE [古龙文集, 无声告白, gr 沉默的病人 遣词造句, jp 消失的13级台阶, 机器人大师, 解忧杂货店, 字母表谜案] 
 
-25] APPLE cn[u took pop king, I take apple mac ios] [两棵苹果树]
+25] APPLE [cn(u took pop king, I take apple mac ios) 两棵苹果树]
 
-26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back]
+26] GOOGLE [il cn(u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back)]
 
-27] GOOGLE il cn[u are hook, I take google] GITHUB cn[u have gitlab, I take github]
+27] GOOGLE [il cn(u are hook, I take google)] GITHUB [cn(u have gitlab, I take github)]
 
-28] LAND [u took nato, I take WESTLAND - European Union(EU) and British Union(BU) 九月天堂 西部狂野]
+28] 广而告之 [弗吉尼亚 比尔盖茨 蒙娜丽莎 伊丽莎白 哥伦比亚 华谊兄弟 华伦天奴 斯伦贝谢 美的空调 洽洽瓜子 纯甄香雅 盐津铺子 gjensidige telenor 中美史克 记忆集美]
+
+28] LAND [WESTLAND(u took nato, I take westland - European Union and British Union) 九月天堂 西部狂野]
 
 
 C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
