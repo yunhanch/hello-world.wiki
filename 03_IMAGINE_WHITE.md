@@ -1,6 +1,6 @@
 证悟空性 (IMAGINE WHITE)
 
-2022.03.21 (533Lines 18pages 5450words 32780letters)
+2022.03.21 (536Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -251,15 +251,18 @@ ho he
 university universe
 梦 meng mong
 
-Hook hierarchichy (基因混交)
-top level (male)
-Surname 张 王 李
-middle   雪 泽
+Snake Hook Hierarchichy
+top level
+SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations
+
+second level(3word name, with snake ancestry)
+Surname 张 王 李 。。。
+middle  雪 泽
         X X
 
-second level
-Surname 崔 冯 黄
-middle    晓 卫
+third level(3word name, with snake ancestry)
+Surname 崔 黄 冯 。。。
+middle  晓 卫
         X X
 
 6) 方法 (method)
