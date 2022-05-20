@@ -1,6 +1,6 @@
 证悟空性 (IMAGINE WHITE)
 
-2022.03.21 (548Lines 18pages 5450words 32780letters)
+2022.03.21 (552Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -208,8 +208,8 @@ gwas (covariate, phenotype|phsyical property): sex or gender, scientific spirit 
 huang -> purple -> zi -> odd (3: nardo, kiwi, gtiit) -> singularity
 
 
-radio mo mo mo …
-kommune olavhallen, violin, position, mari(3), ila, chorus
+radio mo mo mo ...
+kommune olavhallen, violin, position, mari(3), ila, chorus, auto
 sirkus beheaven torg lade citysyd
 Mcdonald's supergirl close
 lenovo bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
@@ -250,6 +250,10 @@ modelling modeling
 ho he
 university universe
 梦 meng mong
+
+双鱼玉佩
+彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
+他们(SNAKE HOOKS)在罗布泊养殖了大量的SNAKES，通过克隆技术用SNAKES生产孩子，用来替换并杀害那段时期刚刚出生的新生儿，主要为姓张和李的男孩,  被杀害的孩子被喂给了SNAKES，现在活着的79年左右出生的张李男性里面有许多是SNAKES产出来的，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示他们不要干坏事，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
 
 Snake Hook Hierarchichy
 他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
