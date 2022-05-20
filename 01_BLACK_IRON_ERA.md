@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (782Lines 24pages 5020words 28930letters)
+2022.04.11 (785Lines 24pages 5020words 28930letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -168,15 +168,15 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 47] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-48] 奥迪[audi] 迪奥[dior] 奥林匹克[olympics greece beijing london] 奥利奥[oreo] ONLY HM IKEA
+48] Lipton black tea, PEFC certified, NL BE SE FI DK NO
 
-49] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
+49] NIVEA SUN (Protect & refresh, Cooling Sun Mist, 50 HIGH)
 
-50] SPOTIFY [de cn(u takes shopify, I take spotify) 森林联想曲 古刹晚钟] YOUTUBE [古月照今尘 天籁所在的地方]
+50] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
 
-51] Megatropolis, heavy metal never dies
+51] SPOTIFY [de cn(u takes shopify, I take spotify) 森林联想曲 古刹晚钟] YOUTUBE [古月照今尘 天籁所在的地方]
 
-52] big hero 6 - immortals(i am mo, r ta list)[youtube], 女神[文艺 农业 战斗 战争 记忆 爱情 苏美 智慧 自由], take five
+52] Megatropolis, heavy metal never dies, big hero 6 - immortals(i am mo, r ta list)[youtube], take five
 
 53] Caledonia-MTYYW, Iona, 6979-20-Years-The-Civil-Wars-MTYYW
 
@@ -192,8 +192,10 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 59] One woman's cross manifest 黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记
 
+60] 女神[文艺 农业 战斗 战争 记忆 爱情 苏美 智慧 自由]
 
-B]] SCIENCE TOOLS PATTERNS
+
+B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 01] R [de ru cn au rigid, elegant, quality control(qc)] QQ [cn(腾讯 634522290), cn au(genetic analysis, QQ plot)] MATLAB [cn no se(interview) membrane modeling, mollocator(orthogonal collocation), regression]
 
@@ -249,9 +251,11 @@ B]] SCIENCE TOOLS PATTERNS
 
 27] GOOGLE [il cn(u are hook, I take google)] GITHUB [cn(u have gitlab, I take github)]
 
-28] 广而告之 [弗吉尼亚 比尔盖茨 蒙娜丽莎 伊丽莎白 哥伦比亚 华谊兄弟 华伦天奴 斯伦贝谢 美的空调 洽洽瓜子 纯甄香雅 盐津铺子 gjensidige telenor 中美史克 记忆集美]
+28] 奥迪[audi] 迪奥[dior] 奥林匹克[olympics greece beijing london] 奥利奥[oreo] ONLY HM IKEA
 
-28] LAND [WESTLAND(u took nato, I take westland - European Union and British Union) 九月天堂 西部狂野] 约[u took 大约, I took 北约 back]
+29] 广而告之 [弗吉尼亚 比尔盖茨 蒙娜丽莎 伊丽莎白 哥伦比亚 华谊兄弟 华伦天奴 斯伦贝谢 美的空调 洽洽瓜子 纯甄香雅 盐津铺子 gjensidige telenor 中美史克 记忆集美]
+
+30] LAND [WESTLAND(u took nato, I take westland - European Union and British Union) 九月天堂 西部狂野] 约[u took 大约, I take 北约 back]
 
 
 C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
@@ -701,7 +705,6 @@ ZR                扎伊尔                                Zaire                
 ZW                津巴布韦                        Zimbabwe                                263
 _________________________________________________________________________________
   
-
 
 FILM:       INTO THE WILD
 
