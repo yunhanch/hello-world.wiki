@@ -9,6 +9,7 @@ ________________________________________________________________________________
 
 SNAKE HOOKS are listening, watching, changing and deleting text, so it's not guaranteed that things are correctly listed
 SNAKE HOOKS are busy with editing white spaces on notepad sitting by remote desktop, they are like some thin insects keeping shaking with their special black thin legs
+
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
 
@@ -551,4 +552,8 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 哲学与常识
 圣徒与狮子的祈祷 人的主观能动性 神无法一直去救一个人 因为DEVILS会一直害
+
+
+
+
 
