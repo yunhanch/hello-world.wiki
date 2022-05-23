@@ -1,66 +1,65 @@
-IMAGINE WHITE [洞察本质 证悟空性]
+IMAGINE WHITE[证悟空性   洞察本质]
 
-2022.03.21 (554Lines 18pages 5450words 32780letters)
+2022.03.21 (553Lines 18pages 5450words 32780letters)
 
-
-Copyright (R) yunhan chu，2022 - 2042
+Copyright (R) yunhan chu, 2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/03_IMAGINE_WHITE]
 _________________________________________________________________________________
 
-SNAKE HOOKS are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
-SNAKE HOOKS are busy with editing on white spaces on notepad, they are like some thin insects keeping shaking with own thin black legs
+SNAKE HOOKS are listening, watching, changing and deleting text, so it's not guaranteed that things are correctly listed
+SNAKE HOOKS are busy with editing white spaces on notepad, they are like some thin insects keeping shaking with their black legs
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
 
 证悟空性 洞穿本质: 明空 悟空 证空 破空
 copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
 _________________________________________________________________________________
-Think about that the whole of your life is according to whose arrangement，and who arranged your life.
+Think about that the whole of your life is according to whose arrangement, and who arranged your life.
 
 
-Always be alert about your consciousness，think about whether they represent your own mind，as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have，such as，abuse，anger，bordom，pessimism，suicide，which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils，it's not a good sign.
+Always be alert about your consciousness, think about whether they represent your own mind, as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have, such as, abuse, anger, bordom, pessimism, suicide, which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils, it's not a good sign.
 
 
-Look at the pictures taken by your camera，how many of them are clean，you think the cloud in the sky is cloud，but they are not，they are devils，they are smoke absorbed by snake from air pollution resulted from factory exhaust，motor vehicle emission，they are ugly，dirty and toxic，they are polluting the earth and influencing the brain of human every day.
+Look at the pictures taken by your camera, how many of them are clean, you think the cloud in the sky is cloud, but they are not, they are devils, they are smoke absorbed by snake from air pollution resulted from factory exhaust, motor vehicle emission, they are ugly, dirty and toxic, they are polluting the earth and influencing the brain of human every day.
 
 
-English cannot be official language of USA，USA must have its own official language，Chinese cannot serve for USA
+English cannot be official language of USA, USA must have its own official language, Chinese cannot serve for USA
 
-If you prefer blue，don't hide the blue sky
+If you prefer blue, don't hide the blue sky
 _________________________________________________________________________________
-Issue 1) I love you，I just can't deal with you - pissa boss
+Issue 1) I love you, I just can't deal with you - pissa boss
 
 When You Say Nothing At All - Song by Ronan Keating (Lyrics)
 It's amazing how you can speak right to my heart
-Without saying a word，you can light up the dark
-Try as I may，I can never explain
+Without saying a word, you can light up the dark
+Try as I may, I can never explain
 What I hear when you don't say a thing
 The smile on your face lets me know that you need me
 There's a truth in your eyes saying you'll never leave me
 The touch of your hand says you'll catch me wherever I fall
-You say it best，when you say nothing at all
-All day long，I can hear people talking out loud (ooh)
+You say it best, when you say nothing at all
+All day long, I can hear people talking out loud (ooh)
 But when you hold me near (you hold me near) you drown out the crowd (out the crowd)
-Try as they may，they can never define
+Try as they may, they can never define
 What's being said between your heart and mine
 The smile on your face lets me know that you need me
 There's a truth in your eyes saying you'll never leave me
 The touch of your hand says you'll catch me wherever I fall
 You say it best (you say it best) when you say nothing at all
-Oh，the smile on your face lets me know that you need me
+Oh, the smile on your face lets me know that you need me
 There's a truth in your eyes saying you'll never leave me
 The touch of your hand says you'll catch me wherever I fall
 You say it best (you say it best) when you say nothing at all
 That smile on your face (you say it best)
 (When you say nothing at all) the truth in your eyes
-The touch of your hand lets me know that you need me (you say it best，when you say nothing at all)
-(You say it best，when you say nothing at all) nothing at all
-(You say it best，when you say nothing at all) nothing at all
-(You say it best，when you say nothing at all) nothing at all
-(You say it best，when you say nothing at all) nothing at all
+The touch of your hand lets me know that you need me (you say it best, when you say nothing at all)
+(You say it best, when you say nothing at all) nothing at all
+(You say it best, when you say nothing at all) nothing at all
+(You say it best, when you say nothing at all) nothing at all
+(You say it best, when you say nothing at all) nothing at all
 
-Answer: I can deal with you，I just can't love you，you can hate me，you don't have to deal with me，I don't worry u do，I only worry u dare not to do - queen control
+Answer: I can deal with you, I just can't love you, you can hate me, you don't have to deal with me, I don't worry u do, I only worry u dare not to do - queen control
 
 
 Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop
@@ -73,9 +72,9 @@ Answer: 那我就证明给你看 - logic issue of god
 我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
 
 I don't understand the following logic of your behaviors:
-a) My life is more important than my children (the three you want)，and external people's lives are more important than mine，in other words，external people's lives are more important than my children then
-b) Birth giving == business and job，what kind of job can you offer，you didn't provide any option that deserves to think about，can you do business and job while giving birth
-c) How about issue of B operation(question through devil snakes) - you are so welcome to ask me，you can directly go to do it without need to let me know when it's done
+a) My life is more important than my children (the three you want), and external people's lives are more important than mine, in other words, external people's lives are more important than my children then
+b) Birth giving == business and job, what kind of job can you offer, you didn't provide any option that deserves to think about, can you do business and job while giving birth
+c) How about issue of B operation(question through devil snakes) - you are so welcome to ask me, you can directly go to do it without need to let me know when it's done
 
 2) 选择 (choice)
 child or mentor god or ghost
@@ -83,26 +82,26 @@ child or mentor god or ghost
 
 米 or 十
 毛 or 笔
-王(W，K) or 丰(F，H)
+王(W, K) or 丰(F, H)
 儒 or 糯
 债 or 费
 灰烬 or 尘埃
 
 
-3) 命运 (destiny，books，stories)
+3) 命运 (destiny, books, stories)
 M: male F: female
-a) 红楼梦(stonebook，steinbok，羊|yang)
+a) 红楼梦(stonebook, steinbok, 羊|yang)
 G (hunt): 陈荷 (3 mothers: H C C)
-叶(F) <- holmen(M): jostein(M,1st)，turid(F)(姑，2nd)
-陈(F) & holmen:jostein(M): oddgeir(M，G，1st)，sister(F，2nd)
+叶(F) <- holmen(M): jostein(M,1st), turid(F)(姑, 2nd)
+陈(F) & holmen:jostein(M): oddgeir(M, G, 1st), sister(F, 2nd)
 C(su)：朱周
 林(F) -> (储)朱(M)(兽医): (顾)朱(M)
-(顾)朱(M) & 周(F): (储)朱(F，C)
+(顾)朱(M) & 周(F): (储)朱(F, C)
 
 
 Far til (储)朱(M) (brother) -> C
 Mo til 叶(F) (sister) -> G
-近亲结婚的智商问题(C父的父母是表亲，C and G has similar problem)
+近亲结婚的智商问题(C父的父母是表亲, C and G has similar problem)
 结论: C G*** (container - 3 daughters) != stonebook (舅舅或姨母家的故事)
 
 
@@ -114,12 +113,12 @@ chemistry: 化学
 卧虎藏龙(李(M) -> 龙(F))(F !-> M)
 李(li): mentor(师)
 龙: student(学)
-结论: child or mentor，can child be mentor? mentor != professor
-总结: the history is not destiny，the artificial reality is not coincidence，and emphatically not truth
+结论: child or mentor, can child be mentor? mentor != professor
+总结: the history is not destiny, the artificial reality is not coincidence, and emphatically not truth
 
 
 c) 国籍 (nationality)
-norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1979) must have single citizenship(国籍) as norwegian，as his family is important for norway，his father won knight award for his significant contribution to the country in genetic field referring to establishment of biobank，which is of high national security level，this means he is norwegian，he cannot be a king of england，his role and his family background decide that he cannot change nationality(国籍)
+norway immigration (udi) allowed dual citizenship(国籍) from 2020, G (25/02/1979) must have single citizenship(国籍) as norwegian, as his family is important for norway, his father won knight award for his significant contribution to the country in genetic field referring to establishment of biobank, which is of high national security level, this means he is norwegian, he cannot be a king of england, his role and his family background decide that he cannot change nationality(国籍)
 
 
 4) 线索 (threads)
@@ -130,44 +129,44 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 
 
 中国这么大一个国家为什么出不了天才(genius)? – 钱学森
-intelligence manufacture，made in china
+intelligence manufacture, made in china
 
 
-a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
+a) 伍尔夫·弗吉尼亚(Virginia Woolf, 1882.01.25－1941.03.28)[意识流, stream of consciousness] [u have a history 2]
 斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
 Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
 [https://www.youtube.com/watch?v=jYySvYKGong&list=PLrScLNvDqA-an3mEvadEDCE4WIQd96rVn&index=1]
 
 
-b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14) [宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
+b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
 [https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
-霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose，1931.08.08-，2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
+霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose, 1931.08.08-, 2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
 黑洞悖論：由于黑洞发射霍金辐射的频谱如同理想热辐射，当黑洞因霍金辐射而最终消失之時，所有信息也会不可逆地遗失
 《上帝创造整数》2006年出版的选集 收录了数学史上最重要数学论文之中的31篇论文
-父亲是法兰克·霍金(1905-1986)，母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300周年
+父亲是法兰克·霍金(1905-1986), 母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300周年
 霍金与洁恩维持了几乎25年的婚姻  最伟大的100名英国人中第25名
 肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis) 渐冻症
-尼古拉·哥白尼(拉丁語: Nicolaus Copernicus，波兰語: Mikołaj Kopernik，1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
+尼古拉·哥白尼(拉丁語: Nicolaus Copernicus, 波兰語: Mikołaj Kopernik, 1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
 伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
-艾萨克·牛顿 (Isaac Newton，1643.01.04 - 1727.03.31)[牛顿三大定律] [公式之美]
+艾萨克·牛顿 (Isaac Newton, 1643.01.04 - 1727.03.31)[牛顿三大定律] [公式之美]
 阿尔伯特·爱因斯坦(Albert Einstein; 1879.03.14 - 1955.04.18) [相对论] [质能方程] [Imagination is more important than knowledge] [不相信上帝是个左撇子]1921年诺贝尔物理学奖(Nobelpriset i fysik)
-马克斯·普朗克 (Max Karl Ernst Ludwig Planck，1858.04.23 - 1947.10.04) 量子力学，普朗克常数，1918年诺贝尔物理学奖)
-玛丽·居里 (Maria Skłodowska-Curie，1867.11.07 - 1934.07.04) 1903年诺贝尔物理学奖[镭],1911年诺贝尔化学奖，Radioactivity (1935) [Solvay_conference_1927 电子和光子] 
+马克斯·普朗克 (Max Karl Ernst Ludwig Planck, 1858.04.23 - 1947.10.04) 量子力学, 普朗克常数，1918年诺贝尔物理学奖)
+玛丽·居里 (Maria Skłodowska-Curie, 1867.11.07 - 1934.07.04) 1903年诺贝尔物理学奖[镭],1911年诺贝尔化学奖, Radioactivity (1935) [Solvay_conference_1927 电子和光子] 
 
 
-c) 杜普雷·杰奎琳(Jacqueline Mary du Pré，1945.01.26 - 1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
-「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏，恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
-42岁去世，失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century，she didn't change surname 
+c) 杜普雷·杰奎琳(Jacqueline Mary du Pré, 1945.01.26 - 1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
+「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏, 恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
+42岁去世, 失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century, she didn't change surname 
 
 
-d) 爱德华·蒙克(Edvard Munch，1863.12.12 - 1944.01.23) [呐喊]
-文森特·威廉·梵高(Vincent Willem van Gogh，1853.03.30 - 1890.07.29) [鸦群飞过麦田]
+d) 爱德华·蒙克(Edvard Munch, 1863.12.12 - 1944.01.23) [呐喊]
+文森特·威廉·梵高(Vincent Willem van Gogh, 1853.03.30 - 1890.07.29) [鸦群飞过麦田]
 纳什·福布斯·约翰(John Forbes Nash，1928.06.13 - 2015.05.23) [博弈论 美丽心灵]
 [https://zh.wikipedia.org/wiki/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98]
-纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel，Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana，Princess of Wales，1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
-天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好，比如，梵高 蒙克，梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
+纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel, Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana, Princess of Wales, 1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
+天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
 
-e) 艾伦·图灵(Alan Mathison Turing，1912.06.23 - 1954.06.07 数学 逻辑学 计算机科学 普林斯顿 剑桥) [ENIGAMA 以序数为基础的逻辑系统 论数字计算在决断难题中的应用 机器能思考吗 苹果 图灵机 人工智能 模仿游戏]
+e) 艾伦·图灵(Alan Mathison Turing, 1912.06.23 - 1954.06.07 数学 逻辑学 计算机科学 普林斯顿 剑桥) [ENIGAMA 以序数为基础的逻辑系统 论数字计算在决断难题中的应用 机器能思考吗 苹果 图灵机 人工智能 模仿游戏]
 
 5) 解码 (Decode)
 Decode of gwascatalogue
@@ -176,7 +175,7 @@ One womon's cross manifest
 
 Probability 相对论
 a. 2 outstanding british historical figures after same surname: Stephen(斯蒂芬)
-b. 2 persons (1M，1F) ever sitting besides you having same name: 李涛
+b. 2 persons (1M, 1F) ever sitting besides you having same name: 李涛
 c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
 d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
 
@@ -205,22 +204,22 @@ d. patterns with association showing up more than one time within 2 miles : eina
 
 Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
 echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
-gwas (covariate，phenotype|phsyical property): sex or gender，scientific spirit or surface polite
-huang -> purple -> zi -> odd (3: nardo，kiwi，gtiit) -> singularity
+gwas (covariate, phenotype|phsyical property): sex or gender, scientific spirit or surface polite
+huang -> purple -> zi -> odd (3: nardo, kiwi, gtiit) -> singularity
 
 
 radio mo mo mo ...
-kommune olavhallen，violin，position，mari(3)，ila，chorus，auto
+kommune olavhallen, violin, position, mari(3), ila, chorus, auto
 sirkus beheaven torg lade citysyd
 Mcdonald's supergirl close
-lenovo bowling，sushi，de novo，shell (csh ksh bash)，ida(4)，auto，polite and hastle，dive，lovre(buss)，knock out，avfall，avatar
-piolet(2)，posten(ingen kjenner norge bedre)，allocation(2)，chancellor(2)，letter: å,ø,æ,Q
+lenovo bowling, sushi, de novo, shell (csh ksh bash), ida(4), auto, polite and hastle, dive, lovre(buss), knock out, avfall, avatar
+piolet(2), posten(ingen kjenner norge bedre), allocation(2), chancellor(2), letter: å,ø,æ,Q
 apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
-du er ikke do，du er you，do er toilet
+du er ikke do, du er you, do er toilet
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
-xyon only JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades ipad screen
+xyon only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad screen
 大丰 丰产 Harvest
-Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue，mega green) Bunnpris(yellow and black，Bunnpris ottis BBB)
+Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue, mega green) Bunnpris(yellow and black, Bunnpris ottis BBB)
 Bank(NO) DNB(200000Kr disappeared) BnBank
 
 
@@ -254,31 +253,31 @@ university universe
 
 双鱼玉佩
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
-他们(SNAKE HOOKS)在罗布泊养殖了大量的SNAKES，通过克隆技术用SNAKES生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩)， 现在活着的79年左右出生的张李男性里面有许多是SNAKES产出来的，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示，那是一个特别艰难的时刻，湘云独自一身，无力挽救，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
+他们(SNAKE HOOKS)在罗布泊养殖了大量的SNAKES，通过克隆技术用SNAKES生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩),  现在活着的79年左右出生的张李男性里面有许多是SNAKES产出来的，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示，那是一个特别艰难的时刻，湘云独自一身，无力挽救，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
 从我的经历来看，我有两个丈夫，其中的一个是那段时期SNAKE生的，而我的孩子疑似有三个，一个是我生的，另外的两个是试管婴儿，分别来自这两个丈夫，DEVIL SNAKES的出现导致宇宙在膨胀(see later 魔兽解析)，并逐渐稀释融入黑洞，如果不及时除魔，后果不堪设想，于我来说，开弓没有回头箭，我要拿到天下，拯救宇宙
 
 Snake Hook Hierarchichy
 他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
-他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔)，92-95年在楼基初中(崔，钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
+他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔), 92-95年在楼基初中(崔, 钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
 
 top level
-SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them，they call defects as rights，they listen to conciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
+SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations, they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them, they call defects as rights, they listen to conciousness as radio all the time, and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works, documents, systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars, household electric devices, They are widely spread, mainly in usa, china(hongkong, macau, guangdong, shanghai, taiwan).
 
-second level(3word name，with snake ancestry at certain generations due to mixed genes，which can be very evil to do bad，especially male，snakes won't protect their lives because of their evil contributions，they abuse them，they say 你死无葬身之地 in female voice)
+second level(3word name, with snake ancestry at certain generations due to mixed genes, which can be very evil to do bad, especially male, snakes won't protect their lives because of their evil contributions, they abuse them, they say 你死无葬身之地 in female voice)
 
 surname 张 王 李 马 毛 。。。
 
 middle  雪 宏 思 景 泽
 
 
-third level(3word name，with snake ancestry at certain generations，do evil according to commands)
+third level(3word name, with snake ancestry at certain generations, do evil according to commands)
 
 surname 崔 。。。
 
 middle  扬
 
 
-fourth level(3word name，with snake ancestry at certain generations，do evil according to commands)
+fourth level(3word name, with snake ancestry at certain generations, do evil according to commands)
 
 surname 黄 任 袁 。。。
 
@@ -288,40 +287,40 @@ middle  晓
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
 一些单词的含义出现了错位的现象，比如，"得罪"与"冒犯"， 魔鬼喜欢用"得罪"
-一些单词出现了多重没有关联的含义，比如letter(字母，信)，character(字母，性格)，piolet(飞行员，中试)，它们的含义因此会在一些不恰当的场合被作为恶意的置换利用(e.g.，车上印着的'piolet'到底是什么含义，e.g. 印着'posten - ingen kjenner norge bedre'的邮车在住宅区频繁地出现，e.g.，hoeggen教堂被贴着'HENT'标语的钢管栏杆圈起来)比如SAS，既然是一个航空公司的简称，就不应该把它用作一个袭卷全球的病毒的简称，比如Turkey明明是一个国家名称，美国感恩节居然把火鸡也命名为turkey，这不是霸权是什么
-既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了(e.g.，'k o pp' or 'pop')，而且每一个字母(letter)必须要有明确的含义，for instance，what does 'king' mean，for instance，'i da' 和 'i dia'应该是两个不同的含义，不能混淆
+一些单词出现了多重没有关联的含义，比如letter(字母，信), character(字母，性格), piolet(飞行员, 中试)，它们的含义因此会在一些不恰当的场合被作为恶意的置换利用(e.g., 车上印着的'piolet'到底是什么含义，e.g. 印着'posten - ingen kjenner norge bedre'的邮车在住宅区频繁地出现，e.g., hoeggen教堂被贴着'HENT'标语的钢管栏杆圈起来)比如SAS，既然是一个航空公司的简称，就不应该把它用作一个袭卷全球的病毒的简称，比如Turkey明明是一个国家名称，美国感恩节居然把火鸡也命名为turkey，这不是霸权是什么
+既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了(e.g., 'k o pp' or 'pop'), 而且每一个字母(letter)必须要有明确的含义, for instance, what does 'king' mean, for instance, 'i da' 和 'i dia'应该是两个不同的含义，不能混淆
 
 
-表演 大西洋路(no) kristiansund eide 脸谱，3 girls，oil station "屌丝"(35-40)，coast "凶神恶煞"
+表演 大西洋路(no) kristiansund eide 脸谱, 3 girls, oil station "屌丝"(35-40), coast "凶神恶煞"
 
 电磁辐射 物联网噪音 魔蛇攻击
 
 
-2个: 长江|香港(john/johan/yunhan 翰林院)，moon
+2个: 长江|香港(john/johan/yunhan 翰林院), moon
 天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
-梦中幻景: 巩章赵，MH&周，Hunting 龙华站，八月初四 八月初五，魔童降世，两只凤凰就这样没了，根龙水珍 大明连芳，小鸡奄奄一息，oc(oslo)，arne，地下室的灯(关与不关 都有辐射) landlord's cat: 我知道你们要杀我 但是杀我不是那么容易的
+梦中幻景: 巩章赵, MH&周, Hunting 龙华站, 八月初四 八月初五, 魔童降世, 两只凤凰就这样没了, 根龙水珍 大明连芳, 小鸡奄奄一息, oc(oslo), arne, 地下室的灯(关与不关 都有辐射) landlord's cat: 我知道你们要杀我 但是杀我不是那么容易的
 金刚经 军鼓(民防) 窗外大风 地下室 游泳馆(wave tide venus cupid) 到灯塔去(2)
 声学 高速公路 roundabout fly
-Tail in the sky，ring from church，st. olav: hearts on the tree，church: sculpture of the building，names on the tombstone，chorus on the square
+Tail in the sky, ring from church, st. olav: hearts on the tree, church: sculpture of the building, names on the tombstone, chorus on the square
 
 
 品 来自丈夫用火柴棒摆的一个测试题 于是想起了在IPE的课堂上的一个关于发散思维的测试 延长一条线 于是又想起了小时候看过的一个智力测试 一个人带着一只羊，一只鸡和一只狼过河 于是我又想起了在coop超市的那一幕 我拎着一堆东西放到车的后备箱 然后又把一些认为重要的拧了回去 又买了一些东西 倒是我认为不重要的可乐有2罐放在冰箱里 其中有1罐夜里在冰箱里爆炸了 我一想到将它取出来 它就在冰箱里爆炸 于是我将整盒~20易拉罐可乐(该产品来源比较可疑 看上去级别很高)全都洒在雪地里 可乐不再可乐 神女应无恙 (水调歌头) 
 
 
 历史事件
-英法战争 丹麦与瑞典 NO[1813 瑞典入侵丹麦-挪威，1814 DK -> SE，1905君主國，cat and mouse]
+英法战争 丹麦与瑞典 NO[1813 瑞典入侵丹麦-挪威, 1814 DK -> SE, 1905君主國, cat and mouse]
 
 抽签 挪威成立国家后，欧洲抽签，决定哪一个做类"特隆赫姆"事件，结果挪威抽到了，其实无论如何，挪威都会抽那只签，这一切早在瑞典与丹麦发生战争时就决定了，这也是挪威容易独立的原因，用看不见的磁性SNAKE去干扰人的意识，就能想让谁抽中就让谁抽中，同样，巩俐抽到那只生孩子的签也是预先规划好的，他们想让谁生就让谁生
 
 二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
-They (美國) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan，they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou，nanjing to the middle of jiangsu mainly haian，because snake devils speak dialect，it's not easy to pollute large area，also it's easier for them to do evil secretly in small remote places，similarly taiwan，gran canaria，norway，new zealand，singapore，they used first chinese civil war (1927-1937) to make unrest of china，and second chinese civil war (1945-1950) to politically separate taiwan from mainland，they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish，they used revolution to bend the backbone of chinese intellectuals ans scholars
-They used nature communication and other journals to bribe academic groups ruled under communist government，they used fame and fortune to lure，corrupt and stain people's soul
+They (美國) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan, they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou, nanjing to the middle of jiangsu mainly haian, because snake devils speak dialect, it's not easy to pollute large area, also it's easier for them to do evil secretly in small remote places, similarly taiwan, gran canaria, norway, new zealand, singapore, they used first chinese civil war (1927-1937) to make unrest of china, and second chinese civil war (1945-1950) to politically separate taiwan from mainland, they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish, they used revolution to bend the backbone of chinese intellectuals ans scholars
+They used nature communication and other journals to bribe academic groups ruled under communist government, they used fame and fortune to lure, corrupt and stain people's soul
 They used fake currency underpinned with strong military power to open the economic door of china through cities along southeast coast to corrupt the soul of human
-They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth，they let children of chinese high officials to study abroad to further control the power of china
-They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan，economic threats and personal safety were applied to some important people，they hired a batches of media people and scholars to prettify their face，they hired a bathes of web worms to make fake news and abuse people they hate on internet
+They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth, they let children of chinese high officials to study abroad to further control the power of china
+They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan, economic threats and personal safety were applied to some important people, they hired a batches of media people and scholars to prettify their face, they hired a bathes of web worms to make fake news and abuse people they hate on internet
 
 
-辽宁陨石 唐山地震 汶川地震  十字军东征 (arn，1096-1291)
+辽宁陨石 唐山地震 汶川地震  十字军东征 (arn, 1096-1291)
 纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
 厦门特大走私案(红楼) 汕头火灾
 Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978.08.23-2020.01.26）
@@ -336,7 +335,7 @@ Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978
 2011.07.22 奥斯陆爆炸和于特岛枪击事件(枪手不赞成外来移民 放过了一个3岁的孩子)
 2011.07.23 温州动车追尾事件(D301 -> D3115)
 2014.03.01 301昆明火车站暴力恐怖袭击事件
-2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)(About 2012，Papy家的聚餐 跟中东地区的人聊过关于女人工作与否的话题)
+2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)(About 2012, Papy家的聚餐 跟中东地区的人聊过关于女人工作与否的话题)
 2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
 
 
@@ -344,8 +343,8 @@ Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978
 核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突，导致操作方面的失误
 
 
-SARS，Coronavirus，Influ
-They (美國) deliver virus generated from lab to other countries over the world through secret way，e.g. conference，and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus，if they have control of some key parts of those countries such as local institutes of virology，they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human，SARS and coronavirus are both such case.
+SARS, Coronavirus, Influ
+They (美國) deliver virus generated from lab to other countries over the world through secret way, e.g. conference, and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus, if they have control of some key parts of those countries such as local institutes of virology, they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human, SARS and coronavirus are both such case.
 
 雾霾与沙尘暴
 他们(美國)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
@@ -357,31 +356,31 @@ They (美國) deliver virus generated from lab to other countries over the world
 21世纪的第二个十年，可以说是以色列文学遭受重创的十年。期间，十余位不同时代希伯来语犹太作家的领军人物离开人世
 
 
-语言，话语权与说话权
+语言, 话语权与说话权
 语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如"國" 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 繁体字属于中国 认为繁体字属于自己的国家首先要证明自己有繁体字的历史并且会用文言文写作
 
 
-1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v)，繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
-2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes，'z' is imported from simplified chinese(2D words) ，zoom，zara，thus z was invented as a mark letter with only a few words seen in dictionary
-26 uppercase letters invented on the earth (can be by jewish)，they were preferred to be more sharp (e.g.，A，M，N，W can be inspired from 'v'，'z') - they like 'triangle' (3 corners) better than 'circle'，chinese used 口 (4 corners)，they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england'，'united states'，'america')， however，symmetric shapes were invented in uppercase as much as possible (e.g. A， H， I， M， O，T，U，V， W， X，Y)， and they preferred asymmetric letters ('B'，'C'，'D'，'E'，'F'，'G'，'J'，'K'，'L'，'N'，'P'，'Q'，'R'，'S')，they switched 'Q' to 'O'，and shifted from queen to king
-Devils (snake hook) are not good at speaking of language，they used to using symbols to indicate their meanings，they make human fall for their poison(蛊) and drive them to act，their behaviors often look like mime(哑剧)，a typical scene on the road from Lade to Nardo，the traffic policemen standing besides the yellow-and-black security warning sign，show how to drive through
-G e C c: G and e was to seal C and c,'e' devil injected evil into it looking like its mouth and even used crocodile as symbol，which is not suitable to be placed at every place，in some words，it's possible to see the shade of devil，such as，'grey'，while 'gray' is better
-'I' represents 'I'，while 'i' is not seen with the meaning 'I'，'i' represents 'in' in norsk，thus 'in' means 'inn' eller 'inne'，'m' was shaped in a symbol of two doors of house，while they preferred one door represented by 'n'，with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left，'s' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of  'pl.' - it's fine to use abbreviation，but it's important to add a '.'，they took the latter，snake and satan also have 's'，c(C)，o(O)，s(S)，v(V)，z(Z) were kept in same shapes in uppercase，it's not easy to find more suitable symbol for each of them
-they imposed additional marks (Åå，Øø，Ää，Öö) on the letters they had used to pollute other languages，especially chinese，norsk，svensk，nevertheless，the chinese pinyin is in lowercase，so it's good to pronounce 26 english letters with uppercase in regular english way，thus 'Rr' is 'R'， 'Bb' is 'B'，'Jj' is 'J'，'Pp' is 'P'
-norsk bokmål is a combination of dansk and english，english could initially use en/ei/et/den/det as articles but switch to a/an/the latter，which become more flexible but lose certain accuracy and add more redundancy，such as 'posten' sounds more accurate and looks more compact than 'post office' as 'post' self is not able to express the meaning of 'posten'，english also introduced some words from norsk，such as 'ski'，shanghai/hurt is also a word of interest
-3) 字(word) and 词(term): the expression of single word of chinese looks compact telling stories in details，however， the language sentences of chinese are built upon units of terms as the inaccurate combinations of unassociated words that introduce in confused expressions of things and conceptions，such as，魔鬼，魔幻 vs. 魔术，魔方，leading to conflicts of understanding，on the contrary，the character languages，such as english is build upon single words more independent and abstract that help to reduce redundancy and vagueness
-4) language highly determines the degree of the complexity of human thoughts and influence the culture of a country a lot，the more complicated the language，the more detailed the human thoughts，while devils are good at capturing mind，they prefer chinese better because chinese is easier for sensing feeling and describing psychology as it is complicated and detailed，it's easier for them to detect their psychology and absorb their feeling，because they are cold-blood and greedy，they don't have their own sense，they want to be parasitic on human to obtain their feeling through consciousness and take them as their own experience，that is also the reason that chinese are more susceptible，it has be polluted to contain a lot of dirty words，devils are thirsty for sex，but it's not easy for them acquire sex sense，they rely on dirty words to gain the sex experience -  you can take them as patients and refer their symptom to disease，however the degree of their evil and harm cannot be underestimated and ignored，they use dirty words to attack human，human behavior is dominated by language，that's also part of the reason the environment of east is worse than west，english is a good language to create distance and boundaries between human and ghost，devils are bad at character-wise languages，they draw consciousness much faster in chinsese than in english，suppose they migrate to europe，they can force people there to learn chinese，as they used to use language to read，drive and attack mind besides physical drive
-susceptibility doesn't distinguish between races，but scientific language does make sense，suppose chinese started to speak english long time it may avoid many tragedies，though a powerful mind is more important to defeat devils，devils is not good at science，they are not used to rational，abstract，regular and logic thinking，they love leisure and hate labour，english is an accurate and concise language useful for scientific expression to beat devils，as they are not good at grammar，they prefer language with loose structure，they prefer obscure expression，they hate to be graceful and elegant，chinese poems especially traditional poems have more rigid structure with restrict rhythms，music and poem are useful tools to beat the hearts of devils，on the other side，to encode your thinking to make it more abstract is very important
-devils are snobbish and deceitful，they use use colorful glass to watch people through the gap of door，they have no exact idea of science，their mind are full of illusion，but they know that science can be borrowed to beat their enemies especially people who master it well，that's why they worship people who have leadership to manage and control doing their best to please their needs，they are easy to pass pessimistic mood to human to influence their emotion
-scientific and logic language helps to purify mind and limit human to do evil，simple and concise languages fasten the conceptions of democracy，freedom，human right come true，as the consequence，the politic systems are facilitated to allocate the power in rational ways，however，some character-wise languages (e.g.，english，pinyin) have been polluted by the entering of dirty definitions of words of some other languages，they polluted chinese first by defining and attaching dirty meanings to available chinese words，then they corresponded the dirty meanings of the dirty words to characters with approximate pronunciations，such as b，p，r，caucasian american are sons of bitches，they occupy best resources and tools，but they trade with devils and did worst things
-many languages are in need of cleaning and purification，dirty meanings must be removed from being attached to words with original clean meaning，words cannot be defined with completely different meanings，such as，piolet(pilot)，additional words should not to be added to dictionary - especially according to informal stories - for available meanings which have been explained by available words unless they are more suitable to replace，for instance，wc or toilet. It's not recommended to learn chinese unless devils are completely eliminated
+1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
+2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D words) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
+26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'),  however, symmetric shapes were invented in uppercase as much as possible (e.g. A,  H,  I,  M,  O, T, U, V,  W,  X, Y),  and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
+Devils (snake hook) are not good at speaking of language, they used to using symbols to indicate their meanings, they make human fall for their poison(蛊) and drive them to act, their behaviors often look like mime(哑剧), a typical scene on the road from Lade to Nardo, the traffic policemen standing besides the yellow-and-black security warning sign, show how to drive through
+G e C c: G and e was to seal C and c,'e' devil injected evil into it looking like its mouth and even used crocodile as symbol, which is not suitable to be placed at every place, in some words, it's possible to see the shade of devil, such as, 'grey', while 'gray' is better
+'I' represents 'I', while 'i' is not seen with the meaning 'I', 'i' represents 'in' in norsk, thus 'in' means 'inn' eller 'inne', 'm' was shaped in a symbol of two doors of house, while they preferred one door represented by 'n', with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left, 's' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of  'pl.' - it's fine to use abbreviation, but it's important to add a '.', they took the latter, snake and satan also have 's', c(C), o(O), s(S), v(V), z(Z) were kept in same shapes in uppercase, it's not easy to find more suitable symbol for each of them
+they imposed additional marks (Åå, Øø, Ää, Öö) on the letters they had used to pollute other languages, especially chinese, norsk, svensk, nevertheless, the chinese pinyin is in lowercase, so it's good to pronounce 26 english letters with uppercase in regular english way, thus 'Rr' is 'R',  'Bb' is 'B', 'Jj' is 'J', 'Pp' is 'P'
+norsk bokmål is a combination of dansk and english, english could initially use en/ei/et/den/det as articles but switch to a/an/the latter, which become more flexible but lose certain accuracy and add more redundancy, such as 'posten' sounds more accurate and looks more compact than 'post office' as 'post' self is not able to express the meaning of 'posten', english also introduced some words from norsk, such as 'ski', shanghai/hurt is also a word of interest
+3) 字(word) and 词(term): the expression of single word of chinese looks compact telling stories in details, however,  the language sentences of chinese are built upon units of terms as the inaccurate combinations of unassociated words that introduce in confused expressions of things and conceptions, such as, 魔鬼, 魔幻 vs. 魔术, 魔方, leading to conflicts of understanding, on the contrary, the character languages, such as english is build upon single words more independent and abstract that help to reduce redundancy and vagueness
+4) language highly determines the degree of the complexity of human thoughts and influence the culture of a country a lot, the more complicated the language, the more detailed the human thoughts, while devils are good at capturing mind, they prefer chinese better because chinese is easier for sensing feeling and describing psychology as it is complicated and detailed, it's easier for them to detect their psychology and absorb their feeling, because they are cold-blood and greedy, they don't have their own sense, they want to be parasitic on human to obtain their feeling through consciousness and take them as their own experience, that is also the reason that chinese are more susceptible, it has be polluted to contain a lot of dirty words, devils are thirsty for sex, but it's not easy for them acquire sex sense, they rely on dirty words to gain the sex experience -  you can take them as patients and refer their symptom to disease, however the degree of their evil and harm cannot be underestimated and ignored, they use dirty words to attack human, human behavior is dominated by language, that's also part of the reason the environment of east is worse than west, english is a good language to create distance and boundaries between human and ghost, devils are bad at character-wise languages, they draw consciousness much faster in chinsese than in english, suppose they migrate to europe, they can force people there to learn chinese, as they used to use language to read, drive and attack mind besides physical drive
+susceptibility doesn't distinguish between races, but scientific language does make sense, suppose chinese started to speak english long time it may avoid many tragedies, though a powerful mind is more important to defeat devils, devils is not good at science, they are not used to rational, abstract, regular and logic thinking, they love leisure and hate labour, english is an accurate and concise language useful for scientific expression to beat devils, as they are not good at grammar, they prefer language with loose structure, they prefer obscure expression, they hate to be graceful and elegant, chinese poems especially traditional poems have more rigid structure with restrict rhythms, music and poem are useful tools to beat the hearts of devils, on the other side, to encode your thinking to make it more abstract is very important
+devils are snobbish and deceitful, they use use colorful glass to watch people through the gap of door, they have no exact idea of science, their mind are full of illusion, but they know that science can be borrowed to beat their enemies especially people who master it well, that's why they worship people who have leadership to manage and control doing their best to please their needs, they are easy to pass pessimistic mood to human to influence their emotion
+scientific and logic language helps to purify mind and limit human to do evil, simple and concise languages fasten the conceptions of democracy, freedom, human right come true, as the consequence, the politic systems are facilitated to allocate the power in rational ways, however, some character-wise languages (e.g., english, pinyin) have been polluted by the entering of dirty definitions of words of some other languages, they polluted chinese first by defining and attaching dirty meanings to available chinese words, then they corresponded the dirty meanings of the dirty words to characters with approximate pronunciations, such as b, p, r, caucasian american are sons of bitches, they occupy best resources and tools, but they trade with devils and did worst things
+many languages are in need of cleaning and purification, dirty meanings must be removed from being attached to words with original clean meaning, words cannot be defined with completely different meanings, such as, piolet(pilot), additional words should not to be added to dictionary - especially according to informal stories - for available meanings which have been explained by available words unless they are more suitable to replace, for instance, wc or toilet. It's not recommended to learn chinese unless devils are completely eliminated
 
 教育与学科
-They also need education，they choose application disciplines，such as computer，they won't choose to learn chemicals，materials，mechanicals，mathematics，physics，they didn't choose basic disciplines，they may choose biology，but it requires high mathematical and statistical mind，their intelligence is not high enough to understand the principle，so for astronomy and aerospace，they prefer management and trade，but look down administration work and human resource，they don't have the mind of business rules，they don't know how human society run and have no idea of real politics，they like economy and earning money，but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth，they dislike cleaning processes，they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering，they understand energy as privilege through power at term level. They like to use power and sound to control，but they don't know electricity，light，and acoustics. They like to manage but they don't understand the underlying architecture，even for computer science，they don't have the knowledge of the basic mechanism and infrastructure，they don't understand the principle and mechanism of internet transmission，they don't have enough knowledge of hardware，and they cannot do software programing themselves，they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs，the have a lot of ads on their desktop，their knowledge structure is limited，they don't have strong scientific basis，even they go to famous universities such as ivy league，they mind the names of education institution，they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time，their time is spent on money，beauty，car，web，video，dress，watches，they cannot appreciate music，drama and performance art，they don't have interest in literature and philosophy，they don't have the talent of literature and art，they believe superstition and cult，they don't have conception of science and culture，they don't learn hard at high school，they don't learn abroad，they don't know what the real outside world is. They have wishful thinking，they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships，they don't understand what normal human think，they don't have psychology of normal human，they lack humor sense. They are curious about human brain structure，but don't understand how the structure works. They are interested in human bodies，but they are not good at sports，they have health and psychiatric problems，they occupy best rest home，but they don't know medicine and afraid of hospital. They like houses，they are not able to build themselves. They cannot do scientific research，they cannot be actors，singers，lecturers and doctors，they can only be web bugs，crossing through internet of things and search themselves on engines，they cannot be politician，they should not be that fun.
+They also need education, they choose application disciplines, such as computer, they won't choose to learn chemicals, materials, mechanicals, mathematics, physics, they didn't choose basic disciplines, they may choose biology, but it requires high mathematical and statistical mind, their intelligence is not high enough to understand the principle, so for astronomy and aerospace, they prefer management and trade, but look down administration work and human resource, they don't have the mind of business rules, they don't know how human society run and have no idea of real politics, they like economy and earning money, but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth, they dislike cleaning processes, they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering, they understand energy as privilege through power at term level. They like to use power and sound to control, but they don't know electricity, light, and acoustics. They like to manage but they don't understand the underlying architecture, even for computer science, they don't have the knowledge of the basic mechanism and infrastructure, they don't understand the principle and mechanism of internet transmission, they don't have enough knowledge of hardware, and they cannot do software programing themselves, they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs, the have a lot of ads on their desktop, their knowledge structure is limited, they don't have strong scientific basis, even they go to famous universities such as ivy league, they mind the names of education institution, they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time, their time is spent on money, beauty, car, web, video, dress, watches, they cannot appreciate music, drama and performance art, they don't have interest in literature and philosophy, they don't have the talent of literature and art, they believe superstition and cult, they don't have conception of science and culture, they don't learn hard at high school, they don't learn abroad, they don't know what the real outside world is. They have wishful thinking, they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships, they don't understand what normal human think, they don't have psychology of normal human, they lack humor sense. They are curious about human brain structure, but don't understand how the structure works. They are interested in human bodies, but they are not good at sports, they have health and psychiatric problems, they occupy best rest home, but they don't know medicine and afraid of hospital. They like houses, they are not able to build themselves. They cannot do scientific research, they cannot be actors, singers, lecturers and doctors, they can only be web bugs, crossing through internet of things and search themselves on engines, they cannot be politician, they should not be that fun.
 
 
 心理与心术
-善不容易战胜恶 美不容易战胜俗 音乐不一定能战胜声音(such as，蛊惑，审问，指点) 因为后者作为一种厚黑的干扰成本比较低而且攻击力度切实有效 因为前者注重的是真理和心理而后者侧重是心术 前者注重客观事实和策略 后者是侧重的是阴谋诡计，你对它们必须要有通透的理解 并做好持久战的准备 它们在攻击你的心理弱点，such as，红与黑忧与惧爱与恨情与仇 它像一种魔力 乍一看不起眼不值一提 但是因为它的厚颜无耻不服输一遍遍卷土重来软硬兼施软磨硬泡 (跟魔鬼打赌魔鬼是不会认输的 因为它们认为它们的手段有效) 它会将你的注意力不由自主地吸过去 将你的耐心一点点地耗光 它们甚至可以将善将转成恶 将高雅转成浅薄 所以前者是脆弱的易碎的 但它的确有一种真善美的力量在那里 只不过没有后者强大雄厚霸道 你只有努力将你的意志朝着你所在意的方向凝聚 才能从中获得真正的来自内心的强大力量 大道至简 大道无形 归根到底 所有的文都是字 所有的声都是音 所有的彩都是色 所有的图都是像 所有的形都是状 所有的物都是质 所有的能都是量
+善不容易战胜恶 美不容易战胜俗 音乐不一定能战胜声音(such as, 蛊惑，审问，指点) 因为后者作为一种厚黑的干扰成本比较低而且攻击力度切实有效 因为前者注重的是真理和心理而后者侧重是心术 前者注重客观事实和策略 后者是侧重的是阴谋诡计, 你对它们必须要有通透的理解 并做好持久战的准备 它们在攻击你的心理弱点，such as, 红与黑忧与惧爱与恨情与仇 它像一种魔力 乍一看不起眼不值一提 但是因为它的厚颜无耻不服输一遍遍卷土重来软硬兼施软磨硬泡 (跟魔鬼打赌魔鬼是不会认输的 因为它们认为它们的手段有效) 它会将你的注意力不由自主地吸过去 将你的耐心一点点地耗光 它们甚至可以将善将转成恶 将高雅转成浅薄 所以前者是脆弱的易碎的 但它的确有一种真善美的力量在那里 只不过没有后者强大雄厚霸道 你只有努力将你的意志朝着你所在意的方向凝聚 才能从中获得真正的来自内心的强大力量 大道至简 大道无形 归根到底 所有的文都是字 所有的声都是音 所有的彩都是色 所有的图都是像 所有的形都是状 所有的物都是质 所有的能都是量
 
 
 行为与动机
@@ -390,41 +389,41 @@ They also need education，they choose application disciplines，such as compute
 
 
 意识的传输
-Snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes，which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building，the receptor who the senders don't have to know pronounces all what it gets to record into audio，it pronounce all because it has to catch up with the steps and also the snake's greedy property decides that it doesn't want to miss any word，so all the snake voices sensed will be included in the audio，afterwards，they do dubbing and voice translation like a "nokia google assistant" with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable "draft" big book to the ones who they want to share though they might already had the original ones with the snake's voice，the snakes' skin can sense the airflow and heat，sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly，some of them are not able to speak，they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge，devices on construction sites to make voice，they even enter into human mouth to utilize their teeth to make voice，that is to say，they simply commit their mind to things without any techniques such as changing ways of touching，changing the wave of sounds，which is not easy to be captured by machine but alive bodies with special functions，the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers，cellphone，ipad and home devices like fridge，geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness，they don't know when they are monitoring others' machines and committing evils through their internet of things，their own machines and networks are in the control and monitors of others.
-The snakes can send your consciousness directly to the brains of the individuals who they do evil with to let them know what you are thinking and planning，that's the reason why they can react immediately to block or trick you，this way requires intensive energy，so usually they only send your key consciousness to notify them to put into action，and this must happen within short distance，so they are nearby.
-They can also send their own bad and dirty words about you to the people surrounding you to let them have negative consciousness about you，that's why they always say people dislike you，and that's why nobody shows you good face wherever you are，and this can be expanded to the people around them，and that's why you later don't require good face from anyone，because indeed the snakes can sow discord with lies，and human on the earth are used to receive consciousness committed by them.
-DEVIL SNAKES将意识念出来，声音直接通过个人电脑或就近的物联网传输，such as，家中电器设备或外面随处安插扩音设备，SNAKE HOOKS没有感知能力，他们能听到了，人也能听得到，它们会在不同扩音设备之间切换，扩音前后机器音频的改变，可以通过仪器检测，也探测它们的存在
+Snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building, the receptor who the senders don't have to know pronounces all what it gets to record into audio, it pronounce all because it has to catch up with the steps and also the snake's greedy property decides that it doesn't want to miss any word, so all the snake voices sensed will be included in the audio, afterwards, they do dubbing and voice translation like a "nokia google assistant" with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable "draft" big book to the ones who they want to share though they might already had the original ones with the snake's voice, the snakes' skin can sense the airflow and heat, sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly, some of them are not able to speak, they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge, devices on construction sites to make voice, they even enter into human mouth to utilize their teeth to make voice, that is to say, they simply commit their mind to things without any techniques such as changing ways of touching, changing the wave of sounds, which is not easy to be captured by machine but alive bodies with special functions, the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers, cellphone, ipad and home devices like fridge, geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness, they don't know when they are monitoring others' machines and committing evils through their internet of things, their own machines and networks are in the control and monitors of others.
+The snakes can send your consciousness directly to the brains of the individuals who they do evil with to let them know what you are thinking and planning, that's the reason why they can react immediately to block or trick you, this way requires intensive energy, so usually they only send your key consciousness to notify them to put into action, and this must happen within short distance, so they are nearby.
+They can also send their own bad and dirty words about you to the people surrounding you to let them have negative consciousness about you, that's why they always say people dislike you, and that's why nobody shows you good face wherever you are, and this can be expanded to the people around them, and that's why you later don't require good face from anyone, because indeed the snakes can sow discord with lies, and human on the earth are used to receive consciousness committed by them.
+DEVIL SNAKES将意识念出来，声音直接通过个人电脑或就近的物联网传输，such as, 家中电器设备或外面随处安插扩音设备，SNAKE HOOKS没有感知能力，他们能听到了，人也能听得到，它们会在不同扩音设备之间切换，扩音前后机器音频的改变，可以通过仪器检测，也探测它们的存在
 
 配音与翻译
-As the all the words are spoken through the "mouth" of snakes，it's not easy for the people who do dubbing to distinguish whose mind are they from，snakes used a lot of dirty，evil words to abuse and threaten individuals，countries，like "they are going to send you to hague court"，"you are going to be cut head"，"in this way，we are going to shoot your spirit"，they automatically attach a long string of dirty words to single mind and add some mark in the end like "(...raised by bitch)...(this sentence) I don't dare to say" or "...this sentence we won't say" as well as some other phrases they are used to repetitively use like "what's the meaning of …?"，"don't say unmeaningful words"，"this sentence human is uncomfortable (dislike) to listen"，"what's the reason why people don't like you?"，"you are really like this"，"you don't have a cunning gene"，"that's where you are cunning"，"could you feed me a good word to eat?" to hint that those are from them which should not to be dubbed so they are free to keep using them to bother，stain and terrify the human，but the absurd words gone through the human consciousness will be dubbed and translated，as the text size is big every day，it's difficult track，they also mark some key places that maybe of interest with keywords like "you always have a solution"，"she doesn't believe the stuff she doesn't believe"，"through this they are testing your cognition" so it's easy for them to search what kind of solution was applied and what kind of stuff was not believed，by this way，they use hiding devils to steal human mind and exhibit them in other places.
+As the all the words are spoken through the "mouth" of snakes, it's not easy for the people who do dubbing to distinguish whose mind are they from, snakes used a lot of dirty, evil words to abuse and threaten individuals, countries, like "they are going to send you to hague court", "you are going to be cut head", "in this way, we are going to shoot your spirit", they automatically attach a long string of dirty words to single mind and add some mark in the end like "(...raised by bitch)...(this sentence) I don't dare to say" or "...this sentence we won't say" as well as some other phrases they are used to repetitively use like "what's the meaning of …?", "don't say unmeaningful words", "this sentence human is uncomfortable (dislike) to listen", "what's the reason why people don't like you?", "you are really like this", "you don't have a cunning gene", "that's where you are cunning", "could you feed me a good word to eat?" to hint that those are from them which should not to be dubbed so they are free to keep using them to bother, stain and terrify the human, but the absurd words gone through the human consciousness will be dubbed and translated, as the text size is big every day, it's difficult track, they also mark some key places that maybe of interest with keywords like "you always have a solution", "she doesn't believe the stuff she doesn't believe", "through this they are testing your cognition" so it's easy for them to search what kind of solution was applied and what kind of stuff was not believed, by this way, they use hiding devils to steal human mind and exhibit them in other places.
 
 
 思维剽窃 (Mind stealing)
-They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
-A more stable way is to use the means of technology to drill one or holes on the brain，one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart，and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠，quantum entanglement)，thus the consciousness stream is drawn steadily，and they enjoy the pleasant feeling of stealing the mind of powerful thinking，which cause horrible mental issues for the persons who are suffering from the mind drawing.
-For both ways，the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record，the second way is in particularly applied to super talent human with high intelligence，and they(G3) can use it to scare them，and that's the reason why they(G3) can do management and control the world.
+They(G2) can read mind outside the brain within short distance from general people, this way is not able to last long to make sure that the mind of interest is read due to security and stability issue, and what's more, they are not able to push human to always think, though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
+A more stable way is to use the means of technology to drill one or holes on the brain, one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart, and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠, quantum entanglement), thus the consciousness stream is drawn steadily, and they enjoy the pleasant feeling of stealing the mind of powerful thinking, which cause horrible mental issues for the persons who are suffering from the mind drawing.
+For both ways, the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record, the second way is in particularly applied to super talent human with high intelligence, and they(G3) can use it to scare them, and that's the reason why they(G3) can do management and control the world.
 
-脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china，冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance，driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
+脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china, 冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance, driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
 看不见的东西也会害人 细菌 病毒 肉眼也看不见 你不能说它们不存在
 
 Devil snakes insist on that it is the sounds/voices from your own brain(磁性蛇主动说这是你(脑子里)自己的声音，在没有被问的前提下）
-Answer: 1) If you are sounds/sounds from my own brain，you should be able to speak english and norsk，instead of only chinese dilect. Since you bite my thoughts，in order to prove，I can think by chinese，and you must speak in english or norsk，instead of repeating my thoughts.
-        2) Sounds given by machines can be heard by my brain too，do you think the sounds of machines are also from my brain?
-        3) 意识!=声音，how can you prove the sounds are from my brain?
+Answer: 1) If you are sounds/sounds from my own brain, you should be able to speak english and norsk, instead of only chinese dilect. Since you bite my thoughts, in order to prove, I can think by chinese, and you must speak in english or norsk, instead of repeating my thoughts.
+        2) Sounds given by machines can be heard by my brain too, do you think the sounds of machines are also from my brain?
+        3) 意识!=声音, how can you prove the sounds are from my brain?
 
 密码(Password) 国家机密 ENIGAMA
-When human input password on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to 国家机密，他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
+When human input password on computer, devil snakes steal it through human mind and pass to snake hooks, it also applies to 国家机密, 他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
 二战期间英国用破译专家破译密码 图灵 有毒的苹果
 他们(G3)直接派DEVIL SNAKES(G2)去盗取，如果不能从编码方盗取，就从译码方盗
 
 香港情报
-他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识，操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
+他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识, 操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
 
 符号推送
 资料库 图片库 声音库 隐私库 人名搜索 语音识别 人脸识别 模糊匹配(相似度)
 
 环境问题 (Environmental issue)
-acid rain，wastewater，artificial rain
+acid rain, wastewater, artificial rain
 
 影视产业
 电视网络化 线上收费 横店影视(徐)是美國在中国开设的影视娱乐圈钱场所 他们在中国南方圈了大面积的地 盖房子劳民伤财 从房地产影视娱乐业捞钱 建筑风格以zoom-out的形式依葫芦画瓢粗俗不堪 演员结构参差不齐，多以普通群众为主 的杂牌军，缺乏基本的专业素养，产品粗制滥造， 捞钱的同时还要去腐蚀人心，通过展示各式各样的家庭矛盾，社会矛盾，国家矛盾，潜移默化中用肤浅粗俗充满暴力的语言将人的思维向负面的单一化的方向引导，让你每天关注的就是生老病死，柴米油盐，工作住房，子女教育，福利保险，根本想不到去仰望苍穹，改善地球环境，追问存在与虚无的意义，探寻宇宙的奥秘，他们通过经济手段不断地打压中国人的生存空间，有专业素养的真正的演员歌手明星过得不如意，他们的生活中魔影重重，有一些从演艺业转向娱乐业，有一些从电视台转向了经商性质的自媒体，有一些还得街头卖唱，万达(王)家也一度由国民老公变成了负债累累
@@ -442,7 +441,7 @@ acid rain，wastewater，artificial rain
 零维空间是精神空间[Spirit Space]
 多维空间是艺术空间[Music and Art Space]
 Music and art widely exist in different dimensional space depending on complexity out of specific shape
-龙游通感天下 high power，endless flexible extension，at least 3 circles (赤道，南北回归线) around the earth to approach 1D
+龙游通感天下 high power, endless flexible extension, at least 3 circles (赤道, 南北回归线) around the earth to approach 1D
 二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
 速度与大小 光粒子小所以速度快 光粒子的大小随着维度的增加而增大 光速随着维度的增加而降低 时间流淌不均匀 高维空间时间流淌的速度要比低维慢 低维的生物体活在高维的空间里是透明的(二维的物体在三维空间没有厚度 没有厚度就等于透明或者虚无) 可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越 没有维度就没有时间的概念 虚无可以在三维空间内自由穿越 达到光速 让时间静止 所以低维的物体活在高维会让生命延长 要到达更高维的空间 首先要达到零维 也即完全意义上的虚无 二维空间包含一维空间 三维空间包含二维空间 高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀 黑洞发生在零维 真正能实现穿越的只有光 
 精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 视频化烟 图像穿越 多阶魔方 多阶导数
@@ -476,76 +475,76 @@ Music and art widely exist in different dimensional space depending on complexit
 魔鬼会将它们的意识灌输给人 让他们觉得那是他们自己的意识 当一个人认为是自己的意识要自己去死 他们很大的可能会选择去自杀 陈琳，张国荣就是这样的例子，当你活得不好要想一想活得不好的根源是什么 经常问问自己你的意识是否代表代表你真正的意愿，故不要轻易选择自杀，除魔才是首要的，只有把魔鬼除掉才能从根本上解决问题 
 传奇: 人物与历史
 01) 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
-03) 威尔士王妃戴安娜(Diana Frances Spencer，1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
-04) 查尔斯·罗伯特·达尔文(Charles Robert Darwin，1809.02.12 - 1882.04.19) 自然学家、自然選擇與演化論的創立者《物種起源》作者
-24) 女王伊丽莎白二世(Elizabeth II，1926.04.21 - ) 英国女王，1952年2月6日继承其父乔治六世成为英国君主
+03) 威尔士王妃戴安娜(Diana Frances Spencer, 1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
+04) 查尔斯·罗伯特·达尔文(Charles Robert Darwin, 1809.02.12 - 1882.04.19) 自然学家、自然選擇與演化論的創立者《物種起源》作者
+24) 女王伊丽莎白二世(Elizabeth II, 1926.04.21 - ) 英国女王，1952年2月6日继承其父乔治六世成为英国君主
 25) 斯蒂芬·霍金(1942－2018)：理论物理学家
-41) 查尔斯·约翰·赫芬姆·狄更斯(Charles John Huffam Dickens，1812.02.07 - 1870.06.09)，英国19世紀中期(维多利亚時代)作家 《雾都孤儿》(Oliver Twist)
+41) 查尔斯·约翰·赫芬姆·狄更斯(Charles John Huffam Dickens，1812.02.07 - 1870.06.09), 英国19世紀中期(维多利亚時代)作家 《雾都孤儿》(Oliver Twist)
 51) 亚瑟王(King Arthur) 传说中的凯尔特人的国王
 
 
-圣女贞德（Jeanne d'Arc，1412.01.06 - 1431.05.30）"奥尔良的少女" (法文：La Pucelle d'Orléans，英文：The Maid of Orléans)，法国民族英雄，天主教圣人，英法百年战争中的重要人物
-达芙妮·杜·穆里埃(Daphne du Maurier，1907.05.13 - 1989.04.19)，1938 蝴蝶梦 (1997)
-莎拉·布莱曼 (Sarah Brightman，1960.08.14 -)音乐家，告别的时刻 歌剧魅影 猫 You and me 今夜无人入睡 爱丽丝漫游仙境
-阿嘉莎·克里斯蒂 (Agatha Christie) 1890.09.15 - 1976.01.12) 英国女偵探小説家，劇作家，推理文学宗師 波洛 东方快车谋杀案，尼罗河上的惨案
-乔安娜.罗琳 (Joanne Rowling，1965.07.31-) 哈利·波特(Harry Potter) 于1997～2007年所著的魔幻文学系列小说。其中前六部以霍格沃茨魔法学校 (Hogwarts School of Witchcraft and Wizardry) 为主要舞台
-拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte，1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
-维克多·雨果(Victor Hugo，1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
-马塞尔普·鲁斯特(Marcel Proust，1871.07.10 - 1922.11.18) 意识流作家，1913-1927，追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
-让-保罗·萨特(Jean-Paul Sartre，1905.06.21 - 1980.04.15) 哲学家，哲学与戏剧，存在主义哲学，1943 存在与虚无，1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT，1964年诺贝尔文学奖， 1951 魔鬼与上帝，1953 基恩，1955.09 萨特和波伏娃应邀到中国访问 
-阿尔伯特·加缪(Albert Camus，1913.11.07 - 1960.01.04) 作家，哲学家，存在主义文学，1957年诺贝尔文学奖，1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落，1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
-勒内·笛卡尔 (René Descartes，1596.03.31 - 1650.02.11) 哲学家，数学家，解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
+圣女贞德（Jeanne d'Arc，1412.01.06 - 1431.05.30）"奥尔良的少女" (法文：La Pucelle d'Orléans, 英文：The Maid of Orléans)，法国民族英雄，天主教圣人，英法百年战争中的重要人物
+达芙妮·杜·穆里埃(Daphne du Maurier, 1907.05.13 - 1989.04.19), 1938 蝴蝶梦 (1997)
+莎拉·布莱曼 (Sarah Brightman, 1960.08.14 -)音乐家, 告别的时刻 歌剧魅影 猫 You and me 今夜无人入睡 爱丽丝漫游仙境
+阿嘉莎·克里斯蒂 (Agatha Christie) 1890.09.15 - 1976.01.12) 英国女偵探小説家, 劇作家, 推理文学宗師 波洛 东方快车谋杀案, 尼罗河上的惨案
+乔安娜.罗琳 (Joanne Rowling, 1965.07.31-) 哈利·波特(Harry Potter) 于1997～2007年所著的魔幻文学系列小说。其中前六部以霍格沃茨魔法学校 (Hogwarts School of Witchcraft and Wizardry) 为主要舞台
+拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte, 1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
+维克多·雨果(Victor Hugo, 1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
+马塞尔普·鲁斯特(Marcel Proust, 1871.07.10 - 1922.11.18) 意识流作家, 1913-1927, 追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
+让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT, 1964年诺贝尔文学奖,  1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
+阿尔伯特·加缪(Albert Camus, 1913.11.07 - 1960.01.04) 作家, 哲学家, 存在主义文学, 1957年诺贝尔文学奖, 1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落, 1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
+勒内·笛卡尔 (René Descartes, 1596.03.31 - 1650.02.11) 哲学家, 数学家, 解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
 
 
-伯特兰·亚瑟·威廉·罗素 (Bertrand Arthur William Russell，3rd Earl Russell，1872.05.18－1970.02.02) 哲学家，数学家，逻辑学家，1901 罗素悖论(数理逻辑)，1913 数学原理，1945 西方哲学史，1950年诺贝尔文学奖，在数学哲学上採取戈特洛布·弗雷格(Friedrich Ludwig Gottlob Frege，1848.11.08 - 1925.07.26，数理逻辑，分析哲学，语言分析，1897 概念文字)的逻辑主义立場，认为数学是逻辑的延伸，逻辑是数学的原型，哲学可以像逻辑一樣形式系統化，主张逻辑原子论 路德维希·维特根斯坦 (Ludwig Josef Johann Wittgenstein，1889.04.26－1951.04.29) 1921 逻辑哲学论
+伯特兰·亚瑟·威廉·罗素 (Bertrand Arthur William Russell, 3rd Earl Russell, 1872.05.18－1970.02.02) 哲学家，数学家，逻辑学家, 1901 罗素悖论(数理逻辑), 1913 数学原理, 1945 西方哲学史, 1950年诺贝尔文学奖, 在数学哲学上採取戈特洛布·弗雷格(Friedrich Ludwig Gottlob Frege, 1848.11.08 - 1925.07.26, 数理逻辑, 分析哲学, 语言分析, 1897 概念文字)的逻辑主义立場，认为数学是逻辑的延伸，逻辑是数学的原型，哲学可以像逻辑一樣形式系統化，主张逻辑原子论 路德维希·维特根斯坦 (Ludwig Josef Johann Wittgenstein, 1889.04.26－1951.04.29) 1921 逻辑哲学论
 1948年10月2日，搭小飞机坠毁，机上19人伤亡，罗素竟完好无伤
 1954年氢弹爆破成功，罗素进一步意识到核武器将可能给人类带来的灾难
-1954年4月，罗素发表了著名的《罗素—爱因斯坦宣言》，"号召世界各政府体会并公开宣布它们的目的不能发展成世界大战，而我们号召它们，因此在解决它们之间的任何争执应该用和平手段"。除了爱因斯坦在临终前数天签了字外，汤川秀树和萊納斯·鮑林(Linus Carl Pauling；1901.02.28－1994.08.19，1954年诺贝尔化学奖(化学键)，电负度、共振论、价键理论、混成軌域、蛋白质二級结构)，1962年诺贝尔和平奖，等多位科学家也都在宣言上签字
+1954年4月，罗素发表了著名的《罗素—爱因斯坦宣言》，"号召世界各政府体会并公开宣布它们的目的不能发展成世界大战，而我们号召它们，因此在解决它们之间的任何争执应该用和平手段"。除了爱因斯坦在临终前数天签了字外，汤川秀树和萊納斯·鮑林(Linus Carl Pauling；1901.02.28－1994.08.19, 1954年诺贝尔化学奖(化学键), 电负度、共振论、价键理论、混成軌域、蛋白质二級结构), 1962年诺贝尔和平奖, 等多位科学家也都在宣言上签字
 在肯尼迪遇刺事件发生后，罗素是最早几个对官方的事件版本提出异议的人之一，并罗列出了案件的16个疑点。他反对越南战争，和让-保罗·萨特一起于1967年5月成立了一个民间法庭(后來称为"罗素法庭")，揭露美国的战争罪行
 西方哲学史通常分为三大时期: 古代(柏拉图 苏格拉底 亚里斯多德)、中世纪、和近代。古代时期到罗马陷落为止，包括希腊哲学家比如柏拉图。中世纪大致到十五世纪晚期和文艺复兴为止。近代大约指从十六世纪晚期至十九世纪早期。当代哲学包括自十九世纪后半叶、二十世纪以来的哲学。
-德谟克利特(希腊语：Δημόκριτος ，前460年 - 前370年或前356年，英語：Democritus)來自古希腊爱琴海北部海岸的自然派哲学家，"原子论"的创始者，由原子论入手，建立了认识论
+德谟克利特(希腊语：Δημόκριτος ，前460年 - 前370年或前356年，英語：Democritus)來自古希腊爱琴海北部海岸的自然派哲学家, "原子论"的创始者，由原子论入手，建立了认识论
 爱因斯坦于1922年曾兩次途经上海，停留不足3天。1920年代，他应日本「改造社」邀請，赴日本講学。他乘日本船「北野丸」号出发的途中曾於1922年11月13日上午10時抵达上海。那日，瑞典驻上海总领事正式通知爱因斯坦，他獲得了1921年诺贝尔物理学奖
 
 
-乔治·奥威尔 [卯](George Orwell，1903.06.25－1950.01.21，埃里克·亚瑟·布莱尔 Eric Arthur Blair)，英国左翼作家，新闻记者和社会评论家。他的作品以清晰的散文、尖锐的社会批评、反对极权主义和直言不讳地支持民主社会主义为特点
+乔治·奥威尔 [卯](George Orwell, 1903.06.25－1950.01.21, 埃里克·亚瑟·布莱尔 Eric Arthur Blair)，英国左翼作家，新闻记者和社会评论家。他的作品以清晰的散文、尖锐的社会批评、反对极权主义和直言不讳地支持民主社会主义为特点
 《动物庄园》和《一九八四》為奥威尔的传世作品，他在书中以辛辣的笔触讽刺泯灭人性的极权主义社会和追逐权力者；而小说中对极权主义政权的预言在之后的五十年中也不断地与历史相印证，所以两部作品堪称世界文坛政治讽喻小说的经典之作，其影响绝不仅仅局限于文学界。
 1948年，奥威尔写成了他的传世名著《一九八四》。在这部作品中，奥威尔描绘了一个极权主义达到顶峰的可怕的社会，在这个社会中思想自由是一种死罪，独立自主的个人被消灭干净，每一个人的思想都受到严密的控制，掌握权力的人们以追逐权力为终极目标并对权力顶礼膜拜。《一九八四》出版之后奥威尔在给朋友的信中曾经提到过他撰写这本书的初衷："我并不相信我在书中所描述的社会必定会到来，但是，我相信某些与其相似的事情可能会发生。还相信，极权主义思想已经在每一个地方的知识分子心中扎下了根，我试图从这些极权主义思想出发，通过逻辑推理，引出其发展下去的必然结果。"《一九八四》耗尽了奥威尔的全部精力，在1949年该书出版后不久，1950年一月，奥威尔去世于伦敦大学医院。 1949 麦卡锡主义
 1984(子 mari)， 云南 西双版纳 文山 (Apple 恩恩合影 沱茶 果茶) 
-1984年，首台麦金塔电脑推出，苹果公司打出电视广告《1984》，广告模仿乔治·奥威尔的著作《一九八四》(Nineteen Eighty-Four，George Orwellian 乔治·奥威尔) 史蒂夫·乔布斯(史蒂夫·保罗·賈伯斯 Steven Paul Jobs，1955.02.24 - 2011.10.05)
-1984年，微软和IBM開始合作開發一款不同以往的作业系統OS/2。1985年11月20日，微软推出了首款Microsoft Windows的零售版 (冲出你的窗口 朴树) 盖茨 西雅图 湖滨中学 波特兰的信息科学公司 俄勒冈州(旧译柯利近州 欢乐数学 井字棋(Tic–Tac-Toe) 碳中和
+1984年，首台麦金塔电脑推出，苹果公司打出电视广告《1984》，广告模仿乔治·奥威尔的著作《一九八四》(Nineteen Eighty-Four, George Orwellian 乔治·奥威尔) 史蒂夫·乔布斯(史蒂夫·保罗·賈伯斯 Steven Paul Jobs, 1955.02.24 - 2011.10.05)
+1984年, 微软和IBM開始合作開發一款不同以往的作业系統OS/2。1985年11月20日，微软推出了首款Microsoft Windows的零售版 (冲出你的窗口 朴树) 盖茨 西雅图 湖滨中学 波特兰的信息科学公司 俄勒冈州(旧译柯利近州 欢乐数学 井字棋(Tic–Tac-Toe) 碳中和
 Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 2020年2月新型冠狀病毒疫情防控期间，盖茨基金会决定捐助500万美金紧急款项支持中国政府防疫作战与医护人员，並后续投资一亿美金支援長期药物研发，同時比尔·盖茨亲笔信給中国领导人表达对其行动的支持。2月22日习近平親自回信感谢盖茨夫妇
 
 
-列维·艾希科尔 (Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬， 列维·什科尔尼克，1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
-伊扎克·拉宾 (Yitzhak Rabin，希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理(1974 -1977，1992-1995)
+列维·艾希科尔 (Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬,  列维·什科尔尼克, 1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
+伊扎克·拉宾 (Yitzhak Rabin, 希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理(1974 -1977, 1992-1995)
 奧斯陆协议(Oslo I Accord，Oslo-avtalen，阿拉伯语：اتفاقية أوسلو‎)，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奧斯陆秘密会面后达成的和平协议
 沙特阿拉伯政府于2018年6月起允许女性驾车，并希望借此决策改善国家形象，同时促进经济发展
-古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典，被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为"苏拉"，节句则被称为"阿亞"
+古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典, 被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为"苏拉"，节句则被称为"阿亞"
 
 青蒿素的故事 画
-那一天，天气很阴，堆满了乌云，下着蒙蒙雨，孩子跟着我去coop mega超市，我给他买了brain cooler冰镇汽水，我们坐在外面的休息区，休息区里有一些不正常的地方，我常常能看到显示屏突然打开发一些奇奇怪怪的宣传语，那里的灯光有时也很强，那里的人也有一些异常，虽然你表面不能看出来什么，他们在看报纸，聊天，也有一些老人进进出出，也有一些摊位(画，毛线织品)，后面是一些衣服店和理发店，对面是kiosk和药店appotek，那时候，外面的情况已经开始渐渐严重，我每次去购物的时候呢，不能到哪里，都有许多的车围过来，上面的文字表达，让你感觉到恶意，就是那些机动车(比如大型的集装车，冷冻车)能够四处转悠，也是一种奇景，它们的数目很庞大，但是那时，我并没有感到多么紧张，望着外面的雨时下时停，他们在lade海边和nidelva河边干了坏事，我就去jonsvannet湖边看一看，那是他们的饮用水源，总不会在那里作怪吧，(在停车场，有一次，我把东西放进车厢，其中有苹果汁和草莓汁，要把推车放回去，孩子说要坐在车里，我不放心，说那我把门锁上，你不要动，我一会儿就回来，后来，我在回来的时候，快到车门没几步，车就开始报警，好像就差那几步，还有一次，在家的carpark，我打开后座位的门，在里面坐了一会儿，门居然自动锁了，我只能去前座位开门，这时候，丈夫出现了，他打开了门，还说了我几句)，然后，我开车带着还往那个方向开，天上云露出了一个缝，太阳的光透过车窗照了进来（那段时期的太阳很奇怪，周围有许多乱七八糟的云，我吃某些东西，比如瓜子，它会露出来了，一会儿又不见了，有一次，我盯着它看，周围的黑云开始动，又有一次，"太阳"居然开始发抖，抖了几下就不见了)，我往dragvoll方向开，然后右拐去了E6，因为路线不熟悉，发现开过了，这时我已经上了E6，幸好前面有个roundabout，我及时倒了回来，然后又在一个公交站牌前，倒了好长时间车，这才从原来返回，然后我路过了那个去往湖边的roundabout看到了通往那个湖的jostein路的牌子，Lars和johanna曾经用车载我去参加山上的圣诞晚餐，不过我还是沿着原路折回，因为那条路看上去有些复杂，这个时候，太阳早已不见，天空依然是乌云密布，我在返回的路上，去了citysyd方向，我们在bamboo(越南店)买了一些食品，碰到了杨佳，我想起前一天晚上我想起了"杜克"(大学 昆山 当然还有许多其它的克: 朋克 捷克)也即"木土克"，我想到她的名字也包含"木"和"土"，她买了两包白绿包装的riceball，我们聊了几句，她说回去不容易，她说她的父亲带着刚出生的第二个孩子回国了，william没有回，她的母亲(丁阿姨)在这里帮助带，她还问彤彤，要不要帮他把东西放到结账的柜台上去 后来她自己开车走了 孩子说要去citysud玩，天上乌云密布，在停车场，孩子说起天气，我还对他说我喜欢这种天气，有一种风暴将至的感觉，然后我带他去hamburger king，我们吃完了汉堡，他在儿童游乐梯玩的时间有些久，后来我们去coop obs，里面有一些各式鬼面具骷髅头之类的，我曾经在Lade给孩子买了一个红色的飞机lego)，后来我们回家了，晚上，我在家想起了金庸的射雕三部曲，我想他们不喜欢射雕英雄传(黄蓉 欧阳克 欧阳奋强(大田) 红楼梦)，倒是这三部都是发生在宋朝的故事，这时候头顶上空出现了飞机的声音，喝了苹果汁(那是一个绿色的纸盒包装，它没有封，之前我也有一次，打开以后我发现它没有封，喝了一口肚子有些痛，我问丈夫封的事，他说新鲜的大概不需要吧)的时候，有一种预感的不适，当然，我也喝了红色塑料瓶的草莓汁，我喝了一些热水但是不管用，后来越来越痛，这种痛跟以前的痛类似，我有过两次这样的经历，第二次是阿莫西林(svesk)治好的，我于是跟丈夫说，帮我在群里问问，看看有没有中国人有阿莫西林的，他也没有说什么，第二天，越来越严重，我转了一会儿树枝，想了想日本人的细菌战，后来我想有什么可以杀菌的，我想到了蒜，我记得在过程所的时候夏师兄在食堂吃面条的时候爱吃蒜，邵磊也爱在吃饺子的时候吃蒜，他想吃，我嫌弃那个味儿，还叫他不要吃，我一连吃了3个生蒜，感觉好了一些，但是没有完全好，我又想起了西安杨森的广告，我还把它对应到参，接着对应到姜，因为它们看上去很像，所以，又吃了两片姜，然后我坐在沙发上休息看看有没有效果，丈夫从楼下领着孩子上来洗漱睡觉，之后，他走到我的面前，打开了电视柜的抽屉，取出了一幅绿色植物的画，这株植物的叶子是碎状的，原来是和另外一株牛舌状绿色植物的画一起挂在房间里，我在对面红色房子的院子见过模样很像的植物，我在国内的时候也见过类似的植物，它们开出白色的花，我有时躺着床上的时候，会对着右边这幅碎叶的画看，它的形状有些像芭蕉，但不完全一样，它属于草本类，我忽然觉得它跟我们家的那盆朋友送的植物很像，这些画是他们回国前卖了房子后，我跟他们要的，后来有一天，我把它取了下来，放在电视柜里，之前还收了一些动物的画如大象之类，孩子的四五快读，连同床底下的羊毛，还有桌上孩子的照片和过道尽头的照片框，那幅牛舌状的留下来，因为它看上去比较完整，丈夫双手捧着画，郑重其事地走了回去，我以为他会将画重新挂回卧室，但是之后我见它被挂在过道尽头，当时我倒是又想起了那个盆景，于是我认为它是青蒿素，屠呦呦(涂 -> 屠)因此得了诺贝尔奖(后来我在百度上查，它居然是茼蒿的模样)，我想起了李时珍写本草纲目神龙架尝百毒，金庸的武侠小说里也写过凡是毒Snake出没处七步之类必有解药，于是我用剪刀剪了一片叶子，将它切成碎末状，我还特意把它的茎也放了一些，用开水泡了，折腾了很长时间，喝下去感觉好些了，就是叶子的碎末有些多，第二天，我感觉还是有些隐隐的痛，我在想我是不是还中了其它的毒，因为我也喝了草莓汁，既然七步之内必有解药，我开始根据颜色找解药，我在厨柜抽屉里找到沱茶(西双版纳)，这时电视机后面的墙壁不停地发出声音(also sudo)，我有些火，没有用沱茶，下午，丈夫把冰箱里那天我从bamboo里买的桂圆拿出来吃，一个劲地说龙眼好吃，还叫我尝，我问他龙眼你敢吃吗，他说了不敢吃，晚餐他做了芹菜豆腐，后来，我想起桂圆的"桂"也包含"木"和"土"，我还发现桂圆的果壳和内核的颜色(黄红)跟沱茶包装盒的颜色很配套，沱茶也是一颗一颗的(粒)，我吃了桂圆并，丈夫坐在沙发前翻看他的绿色膜分离的书(edition for outside of usa)，他看我在哪里一直吃，就冒出了一句:你别吃多了流鼻血，然后气冲冲地下了楼梯，到让我想起了高中的同学，晚上我在床上躺着的时候，不见好转，反而出了汗，我想了想，如果青蒿素解不了这个毒，其它的也不可能，于是我又重新试了试蒜(2)，然后又剪了一片叶子重新制药，这一次，我又在研磨上花了好长时间，倒是在橱柜里找到了一个带滤网的Tieto的杯子(2 cards，2 passport bag ，fi->se->fi)，这样我比较容易地将叶子过滤出去，望着那碧绿的茶，我心里甚是欣悦，I drank two cups and felt better，and felt no pain the next day.
+那一天，天气很阴，堆满了乌云，下着蒙蒙雨，孩子跟着我去coop mega超市，我给他买了brain cooler冰镇汽水，我们坐在外面的休息区，休息区里有一些不正常的地方，我常常能看到显示屏突然打开发一些奇奇怪怪的宣传语，那里的灯光有时也很强，那里的人也有一些异常，虽然你表面不能看出来什么，他们在看报纸，聊天，也有一些老人进进出出，也有一些摊位(画，毛线织品)，后面是一些衣服店和理发店，对面是kiosk和药店appotek，那时候，外面的情况已经开始渐渐严重，我每次去购物的时候呢，不能到哪里，都有许多的车围过来，上面的文字表达，让你感觉到恶意，就是那些机动车(比如大型的集装车，冷冻车)能够四处转悠，也是一种奇景，它们的数目很庞大，但是那时，我并没有感到多么紧张，望着外面的雨时下时停，他们在lade海边和nidelva河边干了坏事，我就去jonsvannet湖边看一看，那是他们的饮用水源，总不会在那里作怪吧，(在停车场，有一次，我把东西放进车厢，其中有苹果汁和草莓汁，要把推车放回去，孩子说要坐在车里，我不放心，说那我把门锁上，你不要动，我一会儿就回来，后来，我在回来的时候，快到车门没几步，车就开始报警，好像就差那几步，还有一次，在家的carpark, 我打开后座位的门，在里面坐了一会儿，门居然自动锁了，我只能去前座位开门，这时候，丈夫出现了，他打开了门，还说了我几句)，然后，我开车带着还往那个方向开，天上云露出了一个缝，太阳的光透过车窗照了进来（那段时期的太阳很奇怪，周围有许多乱七八糟的云，我吃某些东西，比如瓜子，它会露出来了，一会儿又不见了，有一次，我盯着它看，周围的黑云开始动，又有一次，"太阳"居然开始发抖，抖了几下就不见了)，我往dragvoll方向开，然后右拐去了E6，因为路线不熟悉，发现开过了，这时我已经上了E6，幸好前面有个roundabout，我及时倒了回来，然后又在一个公交站牌前，倒了好长时间车，这才从原来返回，然后我路过了那个去往湖边的roundabout看到了通往那个湖的jostein路的牌子，Lars和johanna曾经用车载我去参加山上的圣诞晚餐，不过我还是沿着原路折回，因为那条路看上去有些复杂，这个时候，太阳早已不见，天空依然是乌云密布，我在返回的路上，去了citysyd方向，我们在bamboo(越南店)买了一些食品，碰到了杨佳，我想起前一天晚上我想起了"杜克"(大学 昆山 当然还有许多其它的克: 朋克 捷克)也即"木土克"，我想到她的名字也包含"木"和"土"，她买了两包白绿包装的riceball，我们聊了几句，她说回去不容易，她说她的父亲带着刚出生的第二个孩子回国了，william没有回，她的母亲(丁阿姨)在这里帮助带，她还问彤彤，要不要帮他把东西放到结账的柜台上去 后来她自己开车走了 孩子说要去citysud玩，天上乌云密布，在停车场，孩子说起天气，我还对他说我喜欢这种天气，有一种风暴将至的感觉，然后我带他去hamburger king，我们吃完了汉堡，他在儿童游乐梯玩的时间有些久，后来我们去coop obs，里面有一些各式鬼面具骷髅头之类的，我曾经在Lade给孩子买了一个红色的飞机lego), 后来我们回家了，晚上，我在家想起了金庸的射雕三部曲，我想他们不喜欢射雕英雄传(黄蓉 欧阳克 欧阳奋强(大田) 红楼梦)，倒是这三部都是发生在宋朝的故事，这时候头顶上空出现了飞机的声音，喝了苹果汁(那是一个绿色的纸盒包装，它没有封，之前我也有一次，打开以后我发现它没有封，喝了一口肚子有些痛，我问丈夫封的事，他说新鲜的大概不需要吧)的时候，有一种预感的不适，当然，我也喝了红色塑料瓶的草莓汁，我喝了一些热水但是不管用，后来越来越痛，这种痛跟以前的痛类似，我有过两次这样的经历，第二次是阿莫西林(svesk)治好的，我于是跟丈夫说，帮我在群里问问，看看有没有中国人有阿莫西林的，他也没有说什么，第二天，越来越严重，我转了一会儿树枝，想了想日本人的细菌战，后来我想有什么可以杀菌的，我想到了蒜，我记得在过程所的时候夏师兄在食堂吃面条的时候爱吃蒜，邵磊也爱在吃饺子的时候吃蒜，他想吃，我嫌弃那个味儿，还叫他不要吃，我一连吃了3个生蒜，感觉好了一些，但是没有完全好，我又想起了西安杨森的广告，我还把它对应到参，接着对应到姜，因为它们看上去很像，所以，又吃了两片姜，然后我坐在沙发上休息看看有没有效果，丈夫从楼下领着孩子上来洗漱睡觉，之后，他走到我的面前，打开了电视柜的抽屉，取出了一幅绿色植物的画，这株植物的叶子是碎状的，原来是和另外一株牛舌状绿色植物的画一起挂在房间里, 我在对面红色房子的院子见过模样很像的植物，我在国内的时候也见过类似的植物，它们开出白色的花，我有时躺着床上的时候，会对着右边这幅碎叶的画看，它的形状有些像芭蕉，但不完全一样，它属于草本类，我忽然觉得它跟我们家的那盆朋友送的植物很像，这些画是他们回国前卖了房子后，我跟他们要的，后来有一天，我把它取了下来，放在电视柜里，之前还收了一些动物的画如大象之类，孩子的四五快读，连同床底下的羊毛，还有桌上孩子的照片和过道尽头的照片框，那幅牛舌状的留下来，因为它看上去比较完整，丈夫双手捧着画，郑重其事地走了回去，我以为他会将画重新挂回卧室，但是之后我见它被挂在过道尽头，当时我倒是又想起了那个盆景，于是我认为它是青蒿素，屠呦呦(涂 -> 屠)因此得了诺贝尔奖(后来我在百度上查，它居然是茼蒿的模样)，我想起了李时珍写本草纲目神龙架尝百毒，金庸的武侠小说里也写过凡是毒Snake出没处七步之类必有解药，于是我用剪刀剪了一片叶子，将它切成碎末状，我还特意把它的茎也放了一些，用开水泡了，折腾了很长时间，喝下去感觉好些了，就是叶子的碎末有些多，第二天，我感觉还是有些隐隐的痛，我在想我是不是还中了其它的毒，因为我也喝了草莓汁，既然七步之内必有解药，我开始根据颜色找解药，我在厨柜抽屉里找到沱茶(西双版纳)，这时电视机后面的墙壁不停地发出声音(also sudo)，我有些火，没有用沱茶，下午，丈夫把冰箱里那天我从bamboo里买的桂圆拿出来吃，一个劲地说龙眼好吃，还叫我尝，我问他龙眼你敢吃吗，他说了不敢吃，晚餐他做了芹菜豆腐，后来，我想起桂圆的"桂"也包含"木"和"土"，我还发现桂圆的果壳和内核的颜色(黄红)跟沱茶包装盒的颜色很配套，沱茶也是一颗一颗的(粒)，我吃了桂圆并，丈夫坐在沙发前翻看他的绿色膜分离的书(edition for outside of usa)，他看我在哪里一直吃，就冒出了一句:你别吃多了流鼻血，然后气冲冲地下了楼梯，到让我想起了高中的同学，晚上我在床上躺着的时候，不见好转，反而出了汗，我想了想，如果青蒿素解不了这个毒，其它的也不可能，于是我又重新试了试蒜(2)，然后又剪了一片叶子重新制药，这一次，我又在研磨上花了好长时间，倒是在橱柜里找到了一个带滤网的Tieto的杯子(2 cards, 2 passport bag , fi->se->fi)，这样我比较容易地将叶子过滤出去，望着那碧绿的茶，我心里甚是欣悦, I drank two cups and felt better, and felt no pain the next day.
 
 
 四十年目睹之怪现状
 1)从GTIIT南校区学院路直走然后右拐到大学路，汕头大学和广东以色列理工学院的牌子赫然在目，右边的一幢破旧的建筑千疮百孔仿佛在释放一种无言的伤痛，它与周围正在轰轰烈烈建筑的工地形成了一种鲜明的对比，路上一如既往有许多大型机动车，油罐车在开，它们也许有该去的地方，但是问题是这么多的车是否必须要从这条道上走，它们为何不能分流，而且在教育机构周围大张旗鼓地开这么的多的车子，发出巨大的噪音，到底是什么意思？每天这这些车辆的来龙去脉必须要有明确的监控与记录，大学路的上方有一排灯，不断地轮流往外冒白光，仿佛是漏电，因为光已经溢出了灯罩，它们并不像测交通车辆通过的灯，尽管表面上看上去有车子通过的时候它们有的会闪，然而车道空着的时候它们也会闪，还有时候一个左车道上的车开过来，右车道上的灯在闪，再往前去，也有类似形状的灯，它们并没有这样
 
-2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞仗着美國的亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，美國在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
+2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞仗着美國的亲戚给他们撑腰还很拽的样子(America is big, can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，美國在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
 
-3)30.03.2022 汕大对面十字路口，从西往东，一辆小型货车，从左边红灯的情况下冲了过来，我幸好等了一会儿，31.03.2022 有交警在汕大十字路口维持秩序
+3)30.03.2022 汕大对面十字路口，从西往东，一辆小型货车，从左边红灯的情况下冲了过来，我幸好等了一会儿, 31.03.2022 有交警在汕大十字路口维持秩序
 
 4)20.04.2022 两边的红绿灯不同步，"刹车"出现在从西往东的后窗，大学路上两边各有四条车道，车子的密度非常大，车速快得惊人，可以出现三辆车同时并排开的情况，有的根本不在道上看，而是从中间的分隔线上开过去，有的直接拐到其它的车子前面去，其疯狂程度令人惊讶，两边车道的车流量严重不对称，一边有长时间的空挡，另一边异常猛烈，不应该出现在一个很短的时间段出现很多的车子集聚往前开的情况，车子很多的情况下，红绿灯过去后，后面应该有很多的车子补上来，从种种迹象上看，车子是通过调度自动开，而不是坐在里面的'人'在开，而且是沿着一条环路，尤其在非常拥挤的情况下，居然有车子从旁边很快地超过去(从东往西，一般从外道往内道)，绝对不是正常人所为，刁冞在一边说:你不相信你不相信的东西，我问它，我应该相信什么，是故意安排的，还是正常的，它一连说了好几遍，是故意安排的，是来把你害死的
 
 5)25.04.2022 从GTIIT北校区往南校区走，沿着大学路，还是许许多多的车，有女交通员在现场维护秩序
 
-6)27.04.2022，广以路GTIIT南校区往右的一段路，两头明明是障碍物封着，人是可以过，但是车是不允许过，我从那里经过的时候，居然有两辆车在那段路上来回开，29/04/2022，学知路右转往东，从东边来的一辆大型机动车(粤D13051)，在华兴机械前的空地空转了一圈，还要往你身上撞，后来又原方向开了回去
+6)27.04.2022, 广以路GTIIT南校区往右的一段路，两头明明是障碍物封着，人是可以过，但是车是不允许过，我从那里经过的时候，居然有两辆车在那段路上来回开，29/04/2022，学知路右转往东，从东边来的一辆大型机动车(粤D13051)，在华兴机械前的空地空转了一圈，还要往你身上撞，后来又原方向开了回去
 
 7)02.05.2022 GTIIT南校区B座 东西501的微波炉插座有时工作有时不工作 西楼分开给了两把钥匙，东楼只给了一把钥匙
 
 
 0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门被打开(CORRECTED after touch by snake hooks' dirty paws)，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
 
-0B)十个手指指纹 Trondheim Police，permanent residence renew (per 2 years)，fingerprints of ten fingers were required，not sure why so many fingers are required，and if it is applied to each applicant
+0B)十个手指指纹 Trondheim Police, permanent residence renew (per 2 years), fingerprints of ten fingers were required, not sure why so many fingers are required, and if it is applied to each applicant
 
 0C)When you say nothing at all (Ronan Keating)
 
