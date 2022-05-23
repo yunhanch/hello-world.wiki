@@ -1,4 +1,4 @@
-品绘格局 [PORTRAIT OF LAYOUT]
+PORTRAIT OF LAYOUT [品绘格局 拍案惊奇]
 
 2022.03.21 (432Lines 17pages 5260words 20730letters 10screens 17endrows)
 
@@ -9,7 +9,7 @@ ________________________________________________________________________________
 
 SNAKE HOOKS are listening watching changing and deleting text so it's not guaranteed that things are correctly listed
 
-google - don't do evil qq weixin baidu wiki github - don't do evil
+google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
 
 库本美格 [COOP MEGA] [再接再励 继续立功]
