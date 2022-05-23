@@ -283,7 +283,7 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] Nederland[NL] 05] Norway[NO]
+01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] Israel[IL] 05] United States[US]
 
 The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
 
