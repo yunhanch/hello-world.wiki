@@ -285,7 +285,7 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] Israel[IL] 05] United States[US]
 
-The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 17.05.2022
+The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 22.05.2022
 
 Likewise, the countries of EU(E01 欧盟) are expected to transfer respective absolute nation power to Yunhan Chu by 19.07.2022
 
