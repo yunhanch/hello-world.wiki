@@ -1,4 +1,4 @@
-IMAGINE WHITE[证悟空性   洞察本质]
+IMAGINE WHITE[证悟空性——洞察本质]
 
 2022.03.21 (555Lines 18pages 5450words 32780letters)
 
