@@ -9,7 +9,7 @@ Copyright (R) yunhan chu，2022 - 2042
 _________________________________________________________________________________
 
 SNAKE HOOKS are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
-
+SNAKE HOOKS are busy with editing on white spaces on notepad, they are like some thin insects keeping shaking with own thin black legs
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
 
