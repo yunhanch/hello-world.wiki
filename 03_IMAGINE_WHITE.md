@@ -8,7 +8,7 @@ Copyright (R) yunhan chu, 2022 - 2042
 _________________________________________________________________________________
 
 SNAKE HOOKS are listening, watching, changing and deleting text, so it's not guaranteed that things are correctly listed
-SNAKE HOOKS are busy with editing white spaces on notepad sitting by remote desktop, they are like some thin insects keeping shaking with their black legs
+SNAKE HOOKS are busy with editing white spaces on notepad sitting by remote desktop, they are like some thin insects keeping shaking with their special black thin legs
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
 
