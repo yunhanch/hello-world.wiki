@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (790Lines 24pages 5020words 28930letters)
+2022.04.11 (790Lines pages words letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -10,12 +10,12 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com yunhanch@gmail.com]
 
-[ADDRESS 1] Yunhan Chu, BW501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
+[ADDRESS] Yunhan Chu, BW501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
 _________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
-证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique, they regard themselves not humans but spirits of United States, which means they should not have permit to live in any country on the earth)的算计里
+证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|QQ 杠杆|跷板|QC 莱因|滑梯|LiftOver 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique, they regard themselves not humans but spirits of United States, which means they should not have permit to live in any country on the earth)的算计里
 
 夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
@@ -46,7 +46,7 @@ P]] SNAKE PRODUCTS(TEXTS VEDIOS TERMS TOOLS COPIES 山寨机)
 SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们缩头缩脑探头探脑交头接耳窃窃私语骚动不安，它们就是各式各样的特征魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS密密麻麻，无处不在，他(它)们的图像里充满了暧昧的色欲，声音里带着诡异的奸笑和吧嗒吧嗒的声响，闪烁的灯光里有欢喜扑跳的肢体语言
 
 02] 五十度灰(Fifty Shades)
-西方世界，SNAKE HOOKS的无能，用一种拐弯抹角的怪诞方式在他们布满灯光效果的屋子里展示他们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱强撑起来的空的身体，他们的道具是HOOKS and CHAINS，做不到像'我鄙视你的坟墓'里的真刀真枪，参观方最后一无所获，听他们诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
+西方世界，SNAKE HOOKS的无能，用一种拐弯抹角的怪诞方式在他们布满灯光效果的屋子里展示他们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱强撑起来的空的身体，他们的道具是HOOKS and CHAINS，做不到'我鄙视你的坟墓'，参观方最后一无所获，听他们诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
 中國的喜事是红，丧事是白，西方的喜事是白，丧事是黑，他们的皮肤是安全警戒色的黑黄，他们有典型的躁郁症，强迫症，妄想症，分裂症
 
 03] Making love out of nothing at all(Air Supply), When you say nothing at all(Ronan Keating)
