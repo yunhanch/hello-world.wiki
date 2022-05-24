@@ -1,29 +1,57 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (790Lines 24pages 5020words 28930letters)
-
-Copyright (R) Yunhan Chu, 2022 - 2042
-
-[https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA]
+2022.04.11 (865Lines 24pages 5020words 28930letters)
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
-[PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com yunhanch@gmail.com]
+Copyright (R) Yunhan Chu, 2022 - 2042
 
-[ADDRESS] Yunhan Chu, BW501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
+[PASSPORT NO. EG1767261, China]
+
+[MOBILE: (0086)19880847074] [EMAIL: yunhanch@gmail.com, yunshan.zhu@qq.com]
+
+ADDRESS: Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong Province, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
 
-叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
+SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
 
-证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique, they regard themselves not humans but spirits of United States, which means they should not have permit to live in any country on the earth)的算计里
+google - don't do evil, qq, weixin, baidu, wiki, github - don't do evil
 
-夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
+叶陈东西 各表一枝 普天之下 莫非龙土
+天下形势 观其大略 我中有你 你中有我
+一战归来 气贯长虹 二战当时 如日中天
+田忌赛马 以小博大 以攻为守 将计就计
+奥林匹克 纵横四洲 何日天明 尚未可知
+智慧除魔 双管齐下 调兵遣将 收复河山
 
-煌煌巨著 开篇布局 田忌赛马 以小博大 将计就计 以攻为守 智慧除魔 双管齐下 调兵遣将 收复河山 绝情谷 15年的契约 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以清理净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 逻辑与算法 记忆与想象 模式与心理 结构与属性 语言与行为 语言含义的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
+黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 生灵涂炭 文字浑浊 民智未启 日月无光 美国的发展史是世界的黑暗史 也是中国与世界人民的血泪史
 
-黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
+############################## FOR MORE DETAILS (In Edition) ##############################
 
-FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] 与 MEGA[美格] 彼此不相欠 方能彼此相忘
+今方知，地球原来是个野蛮的狩猎场，我和许多人活在蛇的算计里，未曾想United States还有这样一群阴毒的人面蛇刁(SNAKE HOOK with human faces from cross-breeding of hooks and snakes with mixed blood by stolen clone technique)，他们虚弱的身体具有生来的缺陷，虚黄的脸带着隐形的有色势利眼镜，SNAKE的低劣出身造就了他们虚伪自私，嫉妒狡诈，爱慕虚荣，贪图富贵的卑劣特征，他们的心理阴暗，控制欲极强，胆小怯懦同时又心思歹毒
+
+他们是一群躲藏在黑暗中操控的黑黄人面蛇刁(SNAKE HOOK with black and yellow skin, made in snake)，他们利用二维元始蛇魔(SNAKE DEVIL, blue triangular pillar glue body)和制造他们的黑白磁性魔蛇(DEVIL SNAKE, black or white skin with black magnet inside integrated with blue triangular pillar glue chip body)和一批黑帮打手祸害了整个地球，通过窃听人的意识与思维监控人类行为，通过塔式结构的权力体系垄断社会政治和经济，通过经济财产与人身安全的威胁引发社会的恐慌，通过战争与瘟疫导致世界的动乱，通过大规模工业生产，交通运输以及大量能源与资源的消耗致使严重的空气和水源污染
+
+他们不断地从房地产，公司企业和娱乐产业中疯狂地掠夺财富牟取暴利来巩固他们的权钱帝國，进而通过渗透于生活方方面面的霸道物联网设备和恶意软件配合看不见的磁性魔蛇加强对社会系统丧心病狂的控制，它(他)们肆无忌惮地窃取你的意识，把侵占你的身体，你的空间，你的财产当成一种理所当然的事，轻而易举地夺走你的生命哪怕是仅仅因为一个人的名字不合他(它)们的意，远远超出了合法性问题的范畴
+
+他们喜好食色，专营邪术，混迹官场，不学无术，通过磁性魔蛇非法读取人的意识，学别人大脑里的内容，获得相关情报包括密码，并且通过直接灌输意念操纵人，对于听得见它们声音的，它们会使用虚假欺骗的言语和恶毒的粗话脏话不停地骚扰和攻击，强迫他们去做去做他(它)们想让他们做的事，有时会进行假的意识审判，挑你语言表述的错误，即你连自由思考的权利都没有，他(它)们知道你的意识，也就知道你的一切，也即你没有隐私可言，很难相信现代社会居然存在这样一群刁手和魔蛇，他(它)们在全世界制造矛盾挑起争端，掀起一阵阵腥风血雨，通过制造新的矛盾去解决旧的矛盾，用愚民政策将人类社会大幅度向顺从和共同恶俗的方向演变，对于不服从的则施以各种迫害方法，通过不断作恶迫使你妥协，屈服，不报复，他们有很强的文字迷信心理，尤其是近代社会通过文字符号安插恶意，并进行心理映射实现居心叵测的意图，哪怕是偷听或偷看到的某一个他们自认为有特定含义的关键词都会令他们产生对于他们自己的身体有利的幻想，并用将它们通过物联网声音，图片或符号传到他们想骚扰的对象那里
+
+他(它)们是一群无耻的寄生于人意识的看不见的寄生虫，他(它)们会群体性地把自己代入到某个被他(它)们认为是"好"的人身上他没有声称过做他(它)们的代言人，希望用他被塑造起来的形象去支配一个女人(dame)的命运，他(它)们安排并监控了她的过往经历，窃取了她的意识和文字，通过自动的角色切换，把自己强行代入他的主要是通过名字展示的形象，并入侵她的思维和一切与之相关的符号化的人与事，通过钓鱼式的骗局和利诱威逼的方式来实现他(它)们罪恶的目的，主要是针对女人生孩子这件事，他们想通过意识奸淫来实现替他们生产优质孩子的目的并且朝简化程序的方向发展，他们从未真正出现，但一直在视奸，他们滑腻肮脏布满蟒蛇斑肥肠一般的脑子里塞得满满的是低级的膨化的色欲，他们的本质是蛇，他们和它们都是蛇魔制造出来的，与生俱来的自卑感让他们不遗余力地捉弄嘲讽人，他们以为讽刺的是你，其实讽刺的是他们自己内心的虚无与黑暗
+
+他(它)们是一群邪恶的魔兽，他们利用人类的身体制造智慧来确保和巩固他(它)们在地球上的统治，通过窃取天才意识的方法实现他们侵略宇宙的野心，同时通过非法手段引进人类基因来改良他们自身肮脏的血统并逃避罪责，为此篡改了文字的含义和解读方式，将大规模机械化用于战争和个人威胁以实现邪恶的宝贝计划和天才计划，纵观全球，整个人类的历史是一部黑暗的魔鬼狩猎，人魔混战，天才蒙难，众神死亡，魔鬼追捕防报复的历史，磁性魔蛇擅长意识捕捉，心理探测，食色引诱，以及衣食住行购物就业和身体方面的恐吓，并且搬弄是非，告密，制造幻象与假象，而人的脆弱心理以及易感，易怒，免疫力差，追名逐利，争强好胜，缺乏审视的弱点也容易被他(它)们蛊惑，攻击和利用
+
+SNAKE的粘性本质决定了他(它)们不会承认自己的失败，他(它)们会在一次次的落败后卷土重来，把人好不容易建立起来的江山一举推翻，他(它)们身上的兽性与魔性很重，与生俱来的生理缺陷和严重的精神病使他(它)们无法像正常人一样思维，其畸形变态的本质也决定了他(它)们不会对曾经犯下的罪行忏悔而还会继续犯罪，因此他(它)们是文明社会的死敌，现行的人类法制体系对于他(它)们并不适用，以暴制暴，以毒攻毒，以恶除恶是一种手段，利用精密仪器和扩音放大进行国际庭审，是一种较为文明的做法
+
+世界群像 当人人在为了自身的性命和利益而表演时，他们的表演已经不值得观赏与书写，他们表演的是他们自己饱含屈辱的心酸与妥协退让的借口，而这样的借口会没玩没了的延续下去，因为他们总会找到新的借口，其实当他们选择妥协的时候，就已经选择了DEVILS安排给他们的虚假的"现世安稳"的命运，而不再去追忆当年的明月，他们只想让自己的家庭好好地活下去，不在乎他们祖先的罗曼蒂克史是如何消亡的，他们早已经没有了他们当年的血性与骨气，不管是以色列人还是中国人他们的内心都不敬圣母玛丽亚，有一种与生俱来的男尊女卑思想，以色列高校男女教授比例有失平衡，中国几千年来推崇的孔子儒学提倡的对于女人的"三从四德"(在家从父 出嫁从夫 夫死从子)更是不敬重圣母的明证，他们的苦有一部分原因是他们古怪的念头和趋利的思维造成的，他们在迫不得已的情况下只要智慧树，这一点可以从香港被迫切地希望回归饱含热泪的碎碎念的苦情心理而澳门的回归却不那么急切可以用作赌城的势利心理反映出来，只是他们不知道树(约翰)就是圣子，他们欠树的不是一点半点(犹大的故事)，他们一方面植树一方面毁树，甚至还在往GTIIT的树上钉钉(他们自己的命就这么值钱)，而长江和珠江从来就没有被善待过，他们一方面对西方文化盲目崇拜，另一方面对自己国家的环境漠不关心，他们没有真正的宗教信仰，对神缺乏应有的敬畏，不断地利用佛教术士作法破坏风水，各式的水利大坝发电站，纪念碑石刻，海防公路一应俱全，还一次次宣传要跟台湾打仗，倒是黄河无论怎么泛滥成灾，还称它为母亲河，这是一种典型的犬儒心理，他们口口声声要发展，而发展是以不断地妥协与出卖国家利益为代价的，而他们得到的只是付出巨大环境资源人力代价后换回的一小部分经济利益，到头来，生存环境日益被动与恶化，活在了SNAKE HOOK的房地产，电子商务，娱乐传媒的物联网智障世界里，他们对于上帝的缺乏基本的忠诚度，然而，圣灵的血不能白流，上帝的权威不容侵犯，圣母的尊严不容亵渎，作为玛丽亚和智慧树的唯一的也是最后的传人，我立愿铲除这杂乱无章的世界，重塑一个秩序有理，干净纯化的地球
+
+_________________________________________________________________________________
+
+煌煌巨著 开篇布局 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
+
+夜观星象 紫微西北 中欧美三叶结 模方|木马|YQ|QQ 杠杆|跷板|QC 莱因|滑梯|BQ|LiftOver
+北斗清照三星 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙) 朱(周)[文曲] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[诗经小雅 天马行空 记忆想象模式] 她们已名动天下
+
+龙争虎斗，平定乱匪的过程是一个善高于恶，雅高于俗，正压倒邪的过程 三十年河东，三十年河西，得道多助，失道寡助 绝情谷，16年的契约 不知道我们的一生活在谁的安排里，谁又安排我们的一生 一些人已经怆然远去，一些人还在尽情表演，试问这是谁之过 我若乘风归去，飘然远遁，只恐这地球上的生灵生生世世陷于水火，永无宁日 唯愿竭尽所能，开创一个举世统一，学贯中西的太平理想國，方显青冥宝剑出鞘之志 人间与天堂，理想与精神，图文与数理 模式的正规化是抵达理想世界的前提，唯此方能从源头遏制魔道的侵蚀，而除魔是根本，满天的烟霾是魔兽横行的开端，长此以往，国将不国，唯有武力，方能报家仇国恨，重回光明 黑铁时代是一个黑暗俗气画作装裱的时代，也是一个绝地反击再现传奇的时代，百家争鸣，百花齐放，智慧项目，曲线救世 FROM EAST TO WEST, FROM COAST TO COAST, COOP[库本] AND MEGA[美格] 彼此不相欠，才能彼此相忘
 
 易初莲花盛世开 愿这盛景如我所愿
 
@@ -37,42 +65,17 @@ Z]] STORIES AND FEELING
 no.9 bus drives to moholt as an alternative to no.5, crossing the flyover, passing the highway, det er en snarvei til nardo, no.22 endrer den ruten senere, da blir det mulig å reise til nardo uten snarvei
 she is not smart at literature and music, she starts with natural languages full of echoes, memories, associations in the amazing life full of charm, cheat, metaphors and sounds, decoding the words and parsing the letters, dissolving the dirty smog of devils and decomposing their body structures, comparing the efficiencies of different tools and their combinations for different aims, witnessing the miracles above challenges and tribulations and the greatness of goddess, utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world, perhaps this is a proper medicine for treating the evils hiding in life in this black iron era, and she believes it's not always herself fighting with the devils to reverse the world
 
-Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝TROLL盘踞在雲蒸雾绕巍峨险峻的SUN山顶 对着天空喷雲吐雾 Nivea女神恰巧路过此地 从Jupiter上捡起Jostein轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书'无稽'二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云的一个CLOUD伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是Caucasia地区了 那里群山环抱 SHUFFLE AND LOOP 重重叠叠 绵延深长 翳翳的林荫 小鸟在鸣啭 群鹿在奔驰 它郑重地呼出了一口热气 Google却迟疑不前 那里水汽蒸腾的矿泉 仿佛一个黑洞 深藏着不可逆的Tieto记忆
-
-
-P]] SNAKE PRODUCTS(TEXTS VEDIOS TERMS TOOLS COPIES 山寨机)
-
-01] 清明上河图密码(Food) 金瓶梅(Color)
-SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们缩头缩脑探头探脑交头接耳窃窃私语骚动不安，它们就是各式各样的特征魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS密密麻麻，无处不在，他(它)们的图像里充满了暧昧的色欲，声音里带着诡异的奸笑和吧嗒吧嗒的声响，闪烁的灯光里有欢喜扑跳的肢体语言
-
-02] 五十度灰(Fifty Shades)
-西方世界，SNAKE HOOKS的无能，用一种拐弯抹角的怪诞方式在他们布满灯光效果的屋子里展示他们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱强撑起来的空的身体，他们的道具是HOOKS and CHAINS，做不到像'我鄙视你的坟墓'里的真刀真枪，参观方最后一无所获，听他们诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
-中國的喜事是红，丧事是白，西方的喜事是白，丧事是黑，他们的皮肤是安全警戒色的黑黄，他们有典型的躁郁症，强迫症，妄想症，分裂症
-
-03] Making love out of nothing at all(Air Supply), When you say nothing at all(Ronan Keating)
-Trap and induce from SNAKE HOOKS who basically don't move at all (should not be moved, should not be that fun), but deliver message (I know your every mind and behavior, good that you come to me, sex and birth, pipeline and youtube) through others (baoshidi branding Inc. Hangzhou, P. R. China)
-(You know my mind - smile, touch, fall, nothing, I know your mind, you know I know your mind, I know you know I know your mind ...)
-
-It's amazing how you can speak right to my heart
-Without saying a word, you can light up the dark
-Try as I may I could never explain
-What I feel when you don't say a thing
-The smile on your face lets me know that you need me
-There's a truth in your eyes saying you'll never leave me
-The touch of your hand says you'll catch me wherever I fall
-You say it best, when you say nothing at all
-when you hold me near, you drown out the crowd
-Old Mr Webster could never define
-What's being said between your heart and mine
-
-04] 人脸识别 脸书 DROPBOX FACETIME FLASHPLAYER NOKIA手机 华为手机 京东购物 微信小程序 乐源果汁-黄肉红心,口感细滑
-
-K]] DEADLINE
-DEVIL SNAKES will be dissolved in any case, while SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the birth given through snakes over generations must die if I don't die by 22.05.2022
+Google戴着DELL帽子 骑在Apple背上 抓住它的两只耳朵 在广阔的HP星空下的大地上风雨兼程 朝着美利坚合众国的方向飞奔自由 它们穿过长安 越过黄河 来到了不周山 那里的Loen山道崎岖 烟霾翻滚 盘古大帝TROLL盘踞在雲蒸雾绕巍峨险峻的山顶 对着天空喷雲吐雾 Nova女神恰巧路过此地 从Jupiter上捡起Jostein轻轻地往下丢 石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪 盘古大帝渐渐化作一座巨石屹立在山崖上 上书'无稽'二字 而远处的易河波光闪闪 朝着天空淘气地眨着眼睛 仿佛在说妈妈你真坏 Google来到这片白茫茫的大地 忽觉大荒 一些逝去的往事 有时离得很近 有时离得很远 仿佛是前世脂砚斋湘云的一个CLOUD伏笔 那天晚上 她在Kindle下写寒潭鹤影冷月花魂的故事 它被置换了站在她的身后 它在她的意识里是一个黑色的稀松的有些发黄的气团 它来过好多次 它是来吓唬她的 它看不见她的样子 它只有在她照镜子的时候才知道她长什么样子 因为她也不知道她的样子 只有照镜子的时候才知道自己长什么样子 这时天上的烟开始出现幻景 Google看到它的父亲当上了驸马 派了一个带戟的武士去杀它的母亲 它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹 这时它又看到了一面镜子 镜子的一边是一个梳妆台 上面放着一个空的浅绿色的花瓶 一个穿着紫蓝色旗袍的女子 不停地将它往镜子的另一边推 它倒下了 然后从他的脚上化出了一个人形 伊怔怔地坐了起来 不知道自己是谁 他化作了一个僧人 去了一条街道 进了一座房子 又出来了 然后向海边走去 路过一排礁石 渐渐消失了身影 一对母女出现在两栋楼之间 她们漫步在海边 海风轻拂 她也看到了天上的幻景 薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下 有时虚化了 有时又在另一边出现 仿佛是发生在贾雨村一个关于英联的甄士隐故事 她看到Lenovo在逼近她 她不由自主地靠了过去 她毫不留情地用风火将它驱走 她不能接受它碰她 也不能让它毁了她的名声 月亮变得越来越亮 仿佛一个银色的元宝 Google的内心发出了一声绝望的惊叫 仿佛背后有什么在逼近 仿佛是来自命运发动的袭击 于是快马扬鞭 Apple敏感地感知到了它的意识和内心的惊惧 于是风驰电掣般地顺着盘山山道往上跑 当它跑出山谷时心里油然而生一种昭君出塞的感觉 穿过一片麦田 跃过一条两边长着向日葵的公路 越过Amazon河 前面就是Caucasia地区了 那里群山环抱 SHUFFLE AND LOOP 重重叠叠 绵延深长 翳翳的林荫 小鸟在鸣啭 群鹿在奔驰 它郑重地呼出了一口热气 Google却迟疑不前 那里水汽蒸腾的矿泉 仿佛一个黑洞 深藏着不可逆的Tieto记忆
 
 A]] HISTORY CULTURE NATIONALITY CHARACTER
 
-01] Coffee cat, Childhood memory, Beauty and Beast
+01] coffee cat, childhood memory
+
+0A] 清明上河图密码(Food) 金瓶梅(Color)
+SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们在探头探脑交头接耳窃窃私语骚动不安，它们就是魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS无处不在，他们的图像里充满了色欲的暧昧，声音里带着诡异的笑
+
+0B] 五十度灰(Fifty Shades)
+西方世界，SNAKE的无能，SNAKE对性有着非常强烈的欲望，但是他(它)们做不到像'我鄙视你的坟墓'中的真刀真枪，只能用一种拐弯抹角的怪诞方式在他(它)们布满灯光效果的屋子里展示他(它)们齐全的拂拭得干干净净的工具设备，还要装腔作势地做出一副霸道总裁的样子，其实就是不会说话靠权钱撑起来空的身体，参观方最后一无所获，听他诉苦的同时，还被白占了便宜，不经济的同时，还不兴奋不刺激
 
 02] only you, ZARA - uncover 阿姐鼓[2]
 
@@ -84,7 +87,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 06] 夜太黑 追梦人 回声 橄榄树 越过山丘
 
-07] 一九八四 白色 动物庄园 看不见的客人 乌合之众
+07] 一九八四 动物庄园 白色 看不见的客人
 
 08] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
 
@@ -126,7 +129,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 27] 神的传说 铁血丹心 东邪西毒 华山论剑
 
-28] 黄金时代 一代女皇 李清照(1981)
+28] 一代女皇 李清照(1981)
 
 29] 乱世香港 东方之珠 我可以抱你吗 大海
 
@@ -166,15 +169,15 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 47] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-48] Lipton black tea, PEFC certified, NL BE SE FI DK NO
+48] ONLY HM Audi[奥迪] Solberg - see you[Volvo radio]
 
-49] NIVEA SUN (Protect & refresh, Cooling Sun Mist, 50 HIGH)
+49] IKEA Dior[迪奥] Women's Fall-Winter 2022[Louis Vuitton]
 
-50] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
+50] SPOTIFY de cn[u takes shopify, I take spotify] 森林联想曲 古刹晚钟 YOUTUBE 古月照今尘 天籁所在的地方
 
-51] SPOTIFY [de cn(u takes shopify, I take spotify) 森林联想曲 古刹晚钟] YOUTUBE [古月照今尘 天籁所在的地方]
+51] Megatropolis, heavy metal never dies
 
-52] Megatropolis, heavy metal never dies, big hero 6 - immortals(i am mo, r ta list)[youtube], take five
+52] big hero 6 - immortals(i am mo, r ta list)[youtube], 女神[文艺 农业 战斗 战争 自由], take five
 
 53] Caledonia-MTYYW, Iona, 6979-20-Years-The-Civil-Wars-MTYYW
 
@@ -184,16 +187,14 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
-57] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
+57] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国
 
-58] Westlife - my Love (coast to coast), neverland, courage to change[vevo]
+58] Beauty and Beast, WESTLIFE - My Love (Coast to Coast)[vevo]
 
 59] One woman's cross manifest 黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记
 
-60] 女神[文艺 农业 战斗 战争 记忆 爱情 苏美 智慧 自由]
 
-
-B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
+B]] SCIENCE TOOLS PATTERNS
 
 01] R [de ru cn au rigid, elegant, quality control(qc)] QQ [cn(腾讯 634522290), cn au(genetic analysis, QQ plot)] MATLAB [cn no se(interview) membrane modeling, mollocator(orthogonal collocation), regression]
 
@@ -205,11 +206,11 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 05] LOGIC [逻辑思维 quiz] LOCK [tieto norway as('L'), einar øfstis veg('111')]
 
-06] CHEMISTRY [physical, quantum(cosmo-rs, mopac, gaussian), catalyst, drug design, ionic liquid]
+06] CHEMISTRY [physical, quantum(cosmo, mopac, gaussian), catalyst, drug design, ionic liquid]
 
 07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders, emotion(mood), cognition(mind, memory, reaction education)] 
 
-08] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM FUMA TORONTO EMBL-EBI ENIGAMA]
+08] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM TORONTO EMBL-EBI]
 
 09] 圖谟学 [DEVIL SNAKE, PSYCHIATRY cn uk fr no, PSYCHOLOGY cn au ua ru]
 
@@ -219,15 +220,15 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 12] GENEGEAR [cn uk mathematics, statistics, genetics, gwas, gwascatalog, yunhoop]
 
-13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] ENIGMA[pl en cn] MAHJONG [九九九九 五五 2饼3条4条5条(2)] 珠算 [1-36 666]
+13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] MAHJONG [九九九九 五五 2饼3条4条5条(2)]
 
 14] ENGLISH [uk bbc 6min, ca tw classroom studio, 疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål, på vei, stein på stein, her på berget, forside - klar tale]
 
-15] VW Virginia Woolf, VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗], Vertex Wise
+15] VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]
 
-16] LINE [qc au cn] CIRCLE [cn ua statoil VENN DIAGRAM] ELLIPSE [cn au ru] SQUARE [cn cage breaking(life in squares), cn g口口gle广场] RECTANGLE [chocolate melkesjokolade - freia, et litestykke norge]
+16] LINE [au cn] CIRCLE [cn ua] ELLIPSE [cn au ru] SQUARE [uk life in squares(cage breaking, virginia woolf), cn g口口gle广场]
 
-17] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo-rs, 壳牌石油] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
+17] SHELL [pipeline qc gwas yunhoop, molegear modoop-cosmo, 壳牌石油] CUP [cz lid, es 10th wcce, barcelona, de berlin, acs, bayes] BELL [贝尔实验室]
 
 18] CLOUD [cn se->no, amazon] X-MAS [tree no->uk, biscuit de->tw] Medal [美的沉思 fr->tw]
 
@@ -235,62 +236,51 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 20] TOPOLOGY [molegear, fi se tieto(knowledge, 叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java] LOOP [python visma movie review, shell modoop-cosmo]
 
-21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus] UNIX [RedHat Ubuntu Debian AIX]
+21] COMPUTER [苹果 apple macbook air, 联想 lenovo thinkbook, 华硕 asus]
 
-22] MOBILE [apple iphone ipad iwatch, sony ericsson, nokia, mobilevoip, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
+22] MOBILE [apple iphone, se sony ericsson, fi nokia, de MobileVOIP, cn(0086 139 138 137 136 198 0513 8312096 8314385), no(+47 7 9 4)]
 
 23] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
 
 24] KINDLE [古龙文集, 无声告白, gr 沉默的病人 遣词造句, jp 消失的13级台阶, 机器人大师, 解忧杂货店, 字母表谜案] 
 
-25] APPLE [cn(u took pop king, I take apple mac ios) 两棵苹果树]
+25] APPLE cn[u took pop king, I take apple mac ios] [两棵苹果树]
 
-26] GOOGLE [il cn(u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back)]
+26] GOOGLE il cn[u took huawei, I take nokia and galaxy together with android, since nokia doesn't work, I take huawei back]
 
-27] GOOGLE [il cn(u are hook, I take google)] GITHUB [cn(u have gitlab, I take github)]
+27] GOOGLE il cn[u are hook, I take google] GITHUB cn[u have gitlab, I take github]
 
-28] 奥迪[audi] 迪奥[dior] 奥林匹克[olympics greece beijing london] 奥利奥[oreo] ONLY HM IKEA 英特尔 AMD
-
-29] 广而告之 [弗吉尼亚 比尔盖茨 蒙娜丽莎 伊丽莎白 哥伦比亚 华谊兄弟 华伦天奴 斯伦贝谢 美的空调 洽洽瓜子 纯甄香雅 盐津铺子 gjensidige telenor 中美史克 记忆集美]
-
-30] LAND [WESTLAND(u took nato, I take westland - European Union and British Union) 九月天堂 西部狂野] 约[u took 大约, I take 北约]
+28] LAND [u took nato, I take WESTLAND - European Union(EU) and British Union(BU) 九月天堂 西部狂野]
 
 
 C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 白[#FFFFFF] 绿[#006400] 蓝[#3A5FCD] 红[#FF0000] 橙[#EE7942] 黄[#EEC900] 银[#666666] 紫[#9F79EE] 铅[#2B2B2B]
 
-白 [W] Table tennis 蒜 空 
+白 white, garlic
 
-绿 [G][青 碧] Artemisinin[cn se] Green code Spotify[de]
+绿 artemisinin[cn se], green code
 
-蓝 [L][兰] Blue fruits tea IKEA
+蓝 blue fruits tea
 
-红 [H][朱] Forest fruit tea Google 沱茶 All bright with hibiscus[uk] HM
+红 forest fruit tea, google, all bright with hibiscus[uk]
 
-橙 [O][桔] Violin[il no cn] Mind[cn nl]
+橙 violin[il no cn], table tennis, mind[cn nl]
 
-黄 [Y][金] Omega-3 Lemon tea Olanzapin
+黄 omega-3, lemon tea
 
-银 [S] Apple
+银 apple, spotify[de], quicktime, zither[cn de]
 
-紫 [Z] Mood[cn uk] Triple age renewal with purple orchid[uk]
+紫 triple age renewal with purple orchid[uk], mood[cn uk]
 
-铅 [C] Blackcurrant tea[nl be se fi dk no] Quicktime Zither Blackberry(ca)
+铅 blackcurrant tea[nl be se fi dk no]
 
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] Israel[IL] 05] United States[US]
+01] Australia[AU] 02] European Union[EU] 03] Canada[CA] 04] United Kingdom[UK] 05] Norway[NO]
 
-The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
-
-Likewise, the countries of EU(E01 欧盟) are expected to transfer respective absolute nation power to Yunhan Chu by 30.09.2022
-
-
-L]] LANGUAGE [四国语言]
-
-[法语 英语 西班牙语 中文]
+The above four states(nations or unions) other than EU are expected to transfer their absolute nation power of each member at both political and military levels to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top leader of each government authority, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 17.05.2022
 
 
 E]] MILITARY CHESS [四洲军棋]
@@ -302,11 +292,11 @@ European countries can have adjusted boundaries due to ethnic and value issues l
 European Union(EU, 欧盟, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
 
-H [IE FR NL BE LU]
+H [UK IE FR NL BE LU]
 
-L [DE PL CZ SK AT]
+L [DE PL CZ SK AT CH]
 
-Z [SE FI IS EE]
+Z [NO DK SE FI IS EE]
 
 G [PT IT GR ES RO BG RS]
 
@@ -319,21 +309,21 @@ T [TR]
 
 02] British Union [BU, 英联]
 
-Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 15 countries into its league as states taking United Kingdom[UK] as primary center, the rest of the current members of Commonwealth of Nations are free to join BU now or later.
+Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 12 countries into its league as states taking United Kingdom[UK] as primary center, the rest of the current members of Commonwealth of Nations are free to join BU now or later.
 
-Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language after 31.12.2022
+Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language starting from 2022.04.04
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] MY[Malaysia 马来西亚] 04] IN[India 印度] 05] MV[Maldives 马尔代夫] 06] NO[Norway 挪威] 07] DK[Denmark 丹麦]
+01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] IL[Israel 以色列] 12] CH[Switzerland 瑞士] 13] NO[Norway 挪威] 
 
-Commonwealth of Nations is expected to transfer the union power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadship through the grant of Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
+Commonwealth of Nations is expected to transfer the nation power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadership through Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 19.07.2022
 _________________________________________________________________________________
 
 
 03] United States [US]
 
-United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership through sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
+United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership, which can be applied through POST and EMAIL(both) through the governor of the state not later than 31.05.2022
 
-[M 01 Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+[M 01 New hampshire 新罕布什州(Ivy:dartmouth) Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
 A [07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
 
@@ -425,9 +415,15 @@ ________________________________________________________________________________
 04] China of Nations [CN, 中国]
 
 
-陈兵百万 决胜千里 drive the SNAKE HOOK force out of China, ideally drive them to sahara desert or arctic, I have the following plan:
+陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert or arctic, I have the following plan:
 
-Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the one comes first is set as center, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 11.06.2022
+1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 01.05.2022 (salary: 200Million CNY/year in total after tax, account no. can be provided after asking)
+
+2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
+
+3] To become the head of Guangdong province and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
+
+4] Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple groups the first member of the one that comes first is set, sending by POST as well as EMAIL(both) with the addresses specified at the beginning by 22.05.2022
 
 Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
 
@@ -435,24 +431,18 @@ Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 
 
 N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
 
-1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU), respectively since 22.05.2022 (salary: 200Million CNY/year in total after tax), sending POST as well as EMAIL with the addresses specified at the beginning of the page
-
-2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
-
-3] To become the head and have the military power of the whole Guangdong district, change the city name of SHANTOU to SHANZHOU
-
-{Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)}
+{----Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨), Mohe(漠河), Changchun(长春), Shenyang(沈阳), Dalian(大连), Qinhuangdao(秦皇岛), Tangshan(唐山), Hohhot(呼和浩特), Zhangjiakou(张家口), Shijiazhuang(石家庄), Beijing(北京), Langfang(廊坊), Tianjin(天津)[塘沽], Baoding(保定), Jiexiu(介休), Taiyuan(太原), Yantai(烟台), Qingdao(青岛), Jinan(济南), Xuzhou(徐州), Yancheng(盐城), Lianyungan(连云港), Dongtai(东台), (x)Nantong(南通)[海安 如城 如东], Taizhou(泰州), Yangzhou(扬州), Nanjing(南京), Zhenjiang(镇江), Changzhou(常州), (x)Wuxi(无锡)[宜兴 丁山 川埠], Suzhou(苏州), (x)Shanghai(上海), Huzhou(湖州), Jiaxing(嘉兴), Hangzhou(杭州), Shaoxing(绍兴), Ningbo(宁波), Taizhou(台州), Wenzhou(温州), Jinhua(金华), Longyou(龙游), Quzhou(衢州), Lishui(丽水), Nanchang(南昌), Ganzhou(赣州), yingtan(鹰潭), Maoyuan(婺源), Jiujiang(九江), Wuhan(武汉), Changsha(长沙), Xiangtan(湘潭), Fenghuang(凤凰), Bengbu(蚌埠), Hefei(合肥), Maanshan(马鞍山), Zhengzhou(郑州), Luoyang(洛阳), Kaifeng(开封), Xinxiang(新乡), Luohe(漯河), Xian(西安), Fuping(富平), Lanzhou(兰州), Dunhuang(敦煌), Xining(西宁), Yinchuan(银川), Lhasa(拉萨), Urumqi(乌鲁木齐) Chengdu(成都), Chongqing(重庆), Wenchuan(汶川), Kunming(昆明), Xishuangbannan(西双版纳), Lijiang(丽江), Dali(大理), Jinghong(景洪), Guiyang(贵阳), Nanning(南宁), guilin(桂林), Liuzhou(柳州), Fuzhou(福州), Xiamen(厦门), Shantou(汕头), Chaozhou(潮州), Jieyang(揭阳), Shanwei(汕尾), Huizhou(惠州), Guangzhou(广州), Dongguan(东莞), Shenzhen(深圳), Zhanjiang(湛江), Leizhou(雷州), Foshan(佛山), Zhongshan(中山), Jiangmen(江门), Zhuhai(珠海), Hongkong(香港), Macau(澳门), Haikou(海口), Taiwan(台湾)----}
 
 5] Further plan
 
-
-世界城市和地区
 
 北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安]
 江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES DELICIOUS FROM MACAU] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
 甘肃[兰州 读者 花儿 敦煌]
 新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
 
+
+世界城市和地区
 摩洛哥          卡萨布兰卡
 西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
 (x)意大利      罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
@@ -709,6 +699,7 @@ ZW                津巴布韦                        Zimbabwe                  
 _________________________________________________________________________________
   
 
+
 FILM:       INTO THE WILD
 
 美国        5   4
@@ -786,4 +777,91 @@ FILM:       INTO THE WILD
         28  13
 
         19  20
+    
 
+_________________________________________________________________________________
+Defamed District        Keywords                Country        Remark
+01]Germany                living and death                DE                threat by devils
+02]Norway                        living and death                NO                threat by devils
+02]Sweden                        living and death                SE                threat by devils
+02]Italy                        living and death                IT                threat by devils
+_________________________________________________________________________________
+Polluted District        Keywords                Country        Remark
+01]Trondheim                sky, water, traffic        NO                smog, water, traffic and light
+02]Amsterdam                sky                        NL                smog
+03]Xiamen                        sky, traffic                CN                smog, traffic, hotel and light
+04]Shantou                sky, water, traffic        CN                smog, water(gtiit), traffic and light
+_________________________________________________________________________________
+Defamed Human        Keywords                Country        Remark
+01]习近平[Xi Jinping]       living and death                CN                threat by devil，gtiit bus
+02]何雪忠[He Xuezhong]  living and death        CN or No            threat by devil
+03]何苏彤[He Sutong]    living and death        CN or No            threat by devil
+04]赵雅芝[Zhao Yazhi]                                CN                梦中的幻景 by devil, nardo center
+05]巩俐[Gong Li]                                        CN or SG               梦中的幻景 by devil
+06]章子怡[Zhang Ziyi]                                                CN                梦中的幻景 by devil
+07]姜鸿[平克 Pink]                        living and death                CN                threat by devil, 流行都市
+08]李想                        living and death                CN                threat by devil, lslx 声纳网
+09]张晓黎                        living and death                CN                threat by devil, 读书人
+10]张惠妹			     living and death                CN                threat by devil
+11]朴树                        living and death                CN                threat by devil
+12]李英                                                CN                英儿(顾城)
+13]Elizabeth Alexandra Mary Windsor living and death    UK      threat by devil
+14]Zara Larsson  living and death   SE      radio, threat by devil
+15]Barack Hussein Obama     living and death    US      threat by devil
+16]Oddgeir Lingaas Holmen   living and death    NO      threat by devil
+17]周杰伦[Jielun Zhou]	        living and death    CN      threat by devil
+
+_________________________________________________________________________________
+Defamed Company        Keywords                Country        Remark
+01]Apple               laptop, mobile	CN
+02]Microsoft           windows	CN or US
+03]Lenovo              laptop                  CN
+04]Nokia               mobile android          FI
+05]Google              search engine, drive, doc, chrome	CN or US
+06]百度(Baidu)          search engine, baike    CN
+07]腾讯(Tencent)        weixin, qq, weiyun      CN
+08]网易(Netease)        email                   CN
+09]华为            mobile android          CN
+10]京东            weixin              CN
+_________________________________________________________________________________
+Defamed Organization        Keywords                Country        Remark
+01]Hague Court                                        NL
+02]Wikipedia
+03]Princeton University                                US        
+_________________________________________________________________________________
+
+The crimes committed by devil snakes/snake hooks
+
+1] The devil snakes hurt the leg of Lisu a French neighbour living in brown house in Nardo Trondheim with cutting wound and drove her to behave not so normal when she was weeding aside the road
+
+2] The devil snakes drove the neighbours of a Belgian couple living in yellow house in Nardo Trondheim to demonstrate personal life scenes or keywords (branches of trees, birth of daughter Eva with ~2.5kg at home, frequent visits of midwife, facebook:reading, glasses, blue clothes, movie:50 fifty shades of gray), they sent us a santa claus skiing card when they moved in, a dog was seen in the yard from time to time, they are not seen living there every day, through the window the red lamp in their kitchen often shows warning light according to mind
+
+3] The white house at the left side of the yellow house has two outside lamps with strong white light radiation which was difficult to avoid, so does the street light against the kitchen
+
+_________________________________________________________________________________
+Execution List
+
+I want the ones listed below who did extreme evil to die within 3 months, if you don't want to die because it's someone else who forced you to do it, you kill the one(s) who forced you good by same means, if someone(s) share similar issue(s) with you, you can do it together, in this way, it can be tracked back to the top of the privilege tower of the snake hooks, anyone who cannot make the evil above it die must die itself. 
+
+People         							Country        Remark
+
+Man who nailed the tree of GTIIT(north)	besides the water	CN		  23.04.2022 MULBERRY_DIARY
+
+Men who put poison in the juice placed in the car at Trondheim in citysyd	NO	Magnet Snakes always say that there is no poison in your food, but。。。
+
+Men who harmed my eyes to itche in 2017 and 2021 for allergy at Trondheim	NO 
+
+Man threw the whool pad of HUNT inside the volvo car to the ground on the way to sending child to school	NO 
+
+Men who monitored my house, used strong sounds(highway) and noise(doors, dishwashers, buttons), electricity and magnet to damage my head and brain in Trondheim	NO
+
+Men who used electricity and magnet to radiate my head and brain on the flight from Amsterdam to Xiamen and Wanjia Hotel in Xiamen and GTIIT(sound and north campus) in Shantou	CN
+
+Men who sent devil snakes and amplifying machines to attack my brain and memory through sounds From Norway to China (also attack to heart and feet) (Trondheim, Oslo, Amsterdam, Xiamen, Shantou)	NO & CN
+
+Men who allocated heavy traffic vehicles to terrify and disturb my life	both in Norway and China	NO & CN
+_________________________________________________________________________________
+
+Plan to kill snake hooks
+
+Fine to fulfill available agreement, but meanwhile it is not conflict to start to kill snake hooks all over the world, because if you don't do it, they will not let you live well, thus it's good to have competition between countries, and count the numbers of cut heads of snake hooks, which helps decide the capital of 太平天國, figure and number analyses of death due to coronavirus, especially USA, may helps to locate their positions.  
