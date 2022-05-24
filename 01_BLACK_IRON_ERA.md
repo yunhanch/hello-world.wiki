@@ -11,8 +11,6 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 [PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com yunhanch@gmail.com]
 
 [ADDRESS 1] Yunhan Chu, BW501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
-
-[ADDRESS 2] Prof. Xuezhong He[何雪忠](Yunhan Chu), Research building 808, Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
 _________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
@@ -285,9 +283,9 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] Israel[IL] 05] United States[US]
 
-The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 22.05.2022
+The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
 
-Likewise, the countries of EU(E01 欧盟) are expected to transfer respective absolute nation power to Yunhan Chu by 19.07.2022
+Likewise, the countries of EU(E01 欧盟) are expected to transfer respective absolute nation power to Yunhan Chu by 30.09.2022
 
 
 L]] LANGUAGE [四国语言]
@@ -323,7 +321,7 @@ T [TR]
 
 Based on the current and former members of Commonwealth of Nations, British Union created by Yunhan Chu chooses to include the following 15 countries into its league as states taking United Kingdom[UK] as primary center, the rest of the current members of Commonwealth of Nations are free to join BU now or later.
 
-Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language after 19.07.2022
+Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language after 31.12.2022
 
 01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] MY[Malaysia 马来西亚] 04] MV[Maldives 马尔代夫] 05] NL[Nederland 荷兰] 06] IN[India 印度] 07] CH[Switzerland 瑞士] 08] NO[Norway 挪威] 09] DK[Norway 丹麦]
 
@@ -427,7 +425,7 @@ ________________________________________________________________________________
 04] China of Nations [CN, 中国]
 
 
-陈兵百万 决胜千里 Expanding from Guangdong to the whole China, thoroughly drive the SNAKE HOOK force from United States out of China, ideally drive them to sahara desert or arctic, I have the following plan:
+陈兵百万 决胜千里 drive the SNAKE HOOK force out of China, ideally drive them to sahara desert or arctic, I have the following plan:
 
 Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the one comes first is set as center, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 11.06.2022
 
@@ -788,3 +786,4 @@ FILM:       INTO THE WILD
         28  13
 
         19  20
+
