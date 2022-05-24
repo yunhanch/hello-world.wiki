@@ -306,7 +306,7 @@ European Union(EU, 欧盟, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL 
 
 H [IE FR BE LU]
 
-L [DE PL CZ SK AT CH]
+L [DE PL CZ SK AT]
 
 Z [SE FI IS EE]
 
@@ -325,7 +325,7 @@ Based on the current and former members of Commonwealth of Nations, British Unio
 
 Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire, the current and former members taking English as official language are still allowed to use English as official language, any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language after 19.07.2022
 
-01] UK[United Kingdom 英国] 02] IE[Ireland 爱尔兰] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] AU[Australia 澳大利亚] 06] SG[Singapore 新加坡] 07] MY[Malaysia 马来西亚] 08] ZA[South Africa 南非] 09] TZ[Tanzania 坦桑尼亚] 10] MV[Maldives 马尔代夫] 11] NL[Nederland 荷兰] 12] IN[India 印度] 13] CH[Switzerland 瑞士] 14] NO[Norway 挪威] 15] DK[Norway 丹麦]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] MY[Malaysia 马来西亚] 04] MV[Maldives 马尔代夫] 05] NL[Nederland 荷兰] 06] IN[India 印度] 07] CH[Switzerland 瑞士] 08] NO[Norway 挪威] 09] DK[Norway 丹麦]
 
 Commonwealth of Nations is expected to transfer the union power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadship through the grant of Queen Alexandra Mary Elizabeth Windsor of British Royal Family, sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
 _________________________________________________________________________________
