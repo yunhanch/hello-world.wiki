@@ -304,11 +304,11 @@ European countries can have adjusted boundaries due to ethnic and value issues l
 European Union(EU, 欧盟, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
 
-H [UK IE FR NL BE LU]
+H [IE FR BE LU]
 
 L [DE PL CZ SK AT CH]
 
-Z [NO DK SE FI IS EE]
+Z [SE FI IS EE]
 
 G [PT IT GR ES RO BG RS]
 
