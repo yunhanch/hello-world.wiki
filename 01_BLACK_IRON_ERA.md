@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (790Lines pages words letters)
+2022.04.11 (784Lines pages words letters)
 
 Copyright (R) Yunhan Chu, 2022 - 2042
 
@@ -10,9 +10,7 @@ Copyright (R) Yunhan Chu, 2022 - 2042
 
 [PASSPORT NO. EG1767261, China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com yunhanch@gmail.com]
 
-[ADDRESS 1] Yunhan Chu, BW501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
-
-[ADDRESS 2] Yunhan Chu(何雪忠), Guangdong Technion-Israel Institute of Technology(GTIIT), 241 Daxue Road, Jinping District, Shantou, Guangdong Province, 515063, China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区), 515063, 中国]
+[ADDRESS] Yunhan Chu, BW501, South Campus, Guangdong Technion-Israel Institute of Technology(GTIIT), Jinping District, Shantou, Guangdong, 515063, China [广东省汕头市金平区广东以色列理工学院南校区D501, 515063, 中国]
 _________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
@@ -86,7 +84,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 06] 夜太黑 追梦人 回声 橄榄树 越过山丘
 
-07] 一九八四 白色 动物庄园 看不见的客人 乌合之众
+07] 一九八四 断背山 白色 动物庄园 看不见的客人 
 
 08] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
 
@@ -114,7 +112,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 20] hey brother 飘洋过海来看你 约克郡三朵花 你在他乡还好吗
 
-21] Friday forest walk 穿过大半个中国
+21] Friday forest walk 乌合之众 穿过大半个中国
 
 22] paw patrol, let her go, peppa pig, [disney]let it go
 
@@ -299,16 +297,13 @@ E]] MILITARY CHESS [四洲军棋]
 
 01] European Union [EU, 欧盟]
 
-European countries can have adjusted boundaries due to ethnic and value issues leading to shift of central regions to certain directions, which may give rise to the redefinition of the map of EU, taking Brussels still the headquarter
+European countries can have adjusted boundaries due to ethnic and value issues leading to shift of central regions to certain directions, which may give rise to the redefinition of the map of EU
 
 European Union(EU, 欧盟, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
+L [NL DE PL CZ SK AT]
 
-H [IE FR NL BE LU]
-
-L [DE PL CZ SK AT]
-
-Z [SE FI IS EE]
+I [SE FI IS EE]
 
 G [PT IT GR ES RO BG RS]
 
@@ -335,16 +330,15 @@ ________________________________________________________________________________
 
 United States(50 states) mainly including democracy[blue] and republic[red] parties, the states supporting democracy is fewer than the one of republic, but there are geographical advantages with east and west coastlines, the two parties can have divergences due to differences in political values (freedom, democracy, human right, etc.) and interests, which may lead to layout changes and adjustments, nevertheless, since United States is an independent super union of different states, each state must have its own language for official use, and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership through sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
 
-[M 01 Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) Wisconsin 威斯康星州 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
+[M 01 Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york, schrodinger, boston, mit, harvard, broad) 04 Rhode Island 罗德岛州(Ivy:brown) 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton, bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc, ucsc, berkeley, lawrence, san diego, san francisco, los angeles, hollywood, silicon valley, santa clara:intel,amd,sun microsystems,java) M 20 Washington 华盛顿州(white house, nasa, seattle, hawthorne:spacex)]
 
-A [07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
+[A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
 
-C [04 Virginia 弗吉尼亚州]
+[C 04 Virginia 弗吉尼亚州]
 
-T [15 Oregon 俄勒冈州(gates)]
+[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
 
-G [03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston, nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港, 檀香山 honolulu)]
-
+[T 15 Oregon 俄勒冈州(gates)]
 
 M | 民主
 01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
@@ -788,4 +782,3 @@ FILM:       INTO THE WILD
         28  13
 
         19  20
-
