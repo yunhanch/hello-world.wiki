@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性——洞察本质：不在于权力，在于道理]
 
-2022.03.21 (606Lines 18pages 5450words 32780letters)
+2022.03.21 (610Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -80,7 +80,7 @@ c) How about issue of B operation(question through devil snakes) - you are so we
 2) 选择 (choice)
 
 1 or 2
-瓢子 or 葫芦 子 (male)
+瓢子 (子 male) or 葫芦
 male female
 un or run or runing
 un united nations, united states
@@ -93,10 +93,10 @@ child or mentor god or ghost
 王(W, K) or 丰(F, H)
 儒 or 糯
 债 or 费
-open(开) or  close(关)
+open(开) or close(关)
 权限 or 权利
-意念(idea) or  意识(consciousness) (emphasize former, but read latter consciousness -> spectrum -> energy)
-狡猾 or  滑稽 (污蔑需要自证清白)
+意念(idea) or 意识(consciousness) (emphasize former, but read latter consciousness -> spectrum -> energy)
+狡猾 or 滑稽 (污蔑需要自证清白)
 死 or 生(A:birth B:life)
 灰烬 or 尘埃
 
@@ -138,7 +138,7 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020, G (25/02/19
 有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
 
 
-阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 上帝偏爱疯子(或者是有才华的人) 抑郁症 耶稣的妹妹  尔东陈 陶冬妹 仲培鑫 陶华碧 关尔郑 又尔邓 深红与浅绿 两个疫苗
+阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 上帝偏爱疯子(或者是有才华的人) 抑郁症 耶稣的妹妹 尔东陈 陶冬妹 仲培鑫 陶华碧 关尔郑 又尔邓 深红与浅绿 两个疫苗
 
 
 中国这么大一个国家为什么出不了天才(genius)? – 钱学森
@@ -157,7 +157,7 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking, 1942.01.08 - 2018.03.14) [
 黑洞悖論：由于黑洞发射霍金辐射的频谱如同理想热辐射，当黑洞因霍金辐射而最终消失之時，所有信息也会不可逆地遗失
 《上帝创造整数》2006年出版的选集 收录了数学史上最重要数学论文之中的31篇论文
 父亲是法兰克·霍金(1905-1986), 母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300周年
-霍金与洁恩维持了几乎25年的婚姻  最伟大的100名英国人中第25名
+霍金与洁恩维持了几乎25年的婚姻 最伟大的100名英国人中第25名
 肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis) 渐冻症
 尼古拉·哥白尼(拉丁語: Nicolaus Copernicus, 波兰語: Mikołaj Kopernik, 1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
 伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
@@ -197,12 +197,12 @@ d. patterns with association showing up more than one time within 2 miles : eina
 
 
 湘云(红楼梦) –> 陆芳芳(字) –> 林芳芳
-                     | 
-                     – – – – – > 陆小曼(画)
+           | 
+           – – – – – > 陆小曼(画)
 
 
 改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
-        2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
+    2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
 
 
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
@@ -210,13 +210,16 @@ d. patterns with association showing up more than one time within 2 miles : eina
 鲁迅(周氏三兄弟 朱安 鲁氏)
 陈平(三毛)(母1st送) 张爱玲(姑2) 张盈盈
 林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
-查良镛(金庸) 朱玫(2nd姑)  查海生(海子 巧珍)
+查良镛(金庸) 朱玫(2nd姑) 查海生(海子 巧珍)
 小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
 
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
 
+DNA碱基
+A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
+C(胞嘧啶 Cytosine) G(Guanine 鸟嘌呤)
 
 CE(电子产品) France Greece Iceland
 en French english
@@ -229,7 +232,7 @@ Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 伦 华伦天奴 斯伦贝谢 周杰伦
 切 撒切尔 切尔西[2 lions 兰帕德 杰拉德]
 
-"海的来处变成了海凌厉的牙齿" comment:2016核心关切
+"海的来处变成了海凌厉的牙齿" comment: 2016核心关切
 
 法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 
 新加坡 巩 胡卢(Hu and Lu, Hulu，西藏)
@@ -291,7 +294,7 @@ university universe
 
 双鱼玉佩
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
-他们(SNAKE HOOKS)在罗布泊养殖了大量的SNAKES，通过克隆技术用SNAKES生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩),  现在活着的79年左右出生的张李男性里面有许多是SNAKES产出来的，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示，那是一个特别艰难的时刻，湘云独自一身，无力挽救，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
+他们(SNAKE HOOKS)在罗布泊养殖了大量的SNAKES，通过克隆技术用SNAKES生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩), 现在活着的79年左右出生的张李男性里面有许多是SNAKES产出来的，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示，那是一个特别艰难的时刻，湘云独自一身，无力挽救，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
 从我的经历来看，我有两个丈夫，其中的一个是那段时期SNAKE生的，而我的孩子疑似有三个，一个是我生的，另外的两个是试管婴儿，分别来自这两个丈夫，DEVIL SNAKES的出现导致宇宙在膨胀(see later 魔兽解析)，并逐渐稀释融入黑洞，如果不及时除魔，后果不堪设想，于我来说，开弓没有回头箭，我要拿到天下，拯救宇宙
 
 Snake Hook Hierarchichy
@@ -305,21 +308,21 @@ second level(3word name, with snake ancestry at certain generations due to mixed
 
 surname 张 王 李 马 毛 。。。
 
-middle  雪 宏 思 景 泽
+middle 雪 宏 思 景 泽
 
 
 third level(3word name, with snake ancestry at certain generations, do evil according to commands)
 
 surname 崔 。。。
 
-middle  扬
+middle 扬
 
 
 fourth level(3word name, with snake ancestry at certain generations, do evil according to commands)
 
 surname 黄 任 袁 。。。
 
-middle  晓
+middle 晓
 
 
 6) 方法 (method)
@@ -358,7 +361,7 @@ They allowed corrupt officials and illegal businessmen to migrate to usa to roll
 They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan, economic threats and personal safety were applied to some important people, they hired a batches of media people and scholars to prettify their face, they hired a bathes of web worms to make fake news and abuse people they hate on internet
 
 
-辽宁陨石 唐山地震 汶川地震  十字军东征 (arn, 1096-1291)
+辽宁陨石 唐山地震 汶川地震 十字军东征 (arn, 1096-1291)
 纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
 厦门特大走私案(红楼) 汕头火灾
 Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978.08.23-2020.01.26）
@@ -401,14 +404,14 @@ They (美國) deliver virus generated from lab to other countries over the world
 
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v), 繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
 2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes, 'z' is imported from simplified chinese(2D words) , zoom, zara, thus z was invented as a mark letter with only a few words seen in dictionary
-26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'),  however, symmetric shapes were invented in uppercase as much as possible (e.g. A,  H,  I,  M,  O, T, U, V,  W,  X, Y),  and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
+26 uppercase letters invented on the earth (can be by jewish), they were preferred to be more sharp (e.g., A, M, N, W can be inspired from 'v', 'z') - they like 'triangle' (3 corners) better than 'circle', chinese used 口 (4 corners), they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england', 'united states', 'america'), however, symmetric shapes were invented in uppercase as much as possible (e.g. A, H, I, M, O, T, U, V, W, X, Y), and they preferred asymmetric letters ('B', 'C', 'D', 'E', 'F', 'G', 'J', 'K', 'L', 'N', 'P', 'Q', 'R', 'S'), they switched 'Q' to 'O', and shifted from queen to king
 Devils (snake hook) are not good at speaking of language, they used to using symbols to indicate their meanings, they make human fall for their poison(蛊) and drive them to act, their behaviors often look like mime(哑剧), a typical scene on the road from Lade to Nardo, the traffic policemen standing besides the yellow-and-black security warning sign, show how to drive through
 G e C c: G and e was to seal C and c,'e' devil injected evil into it looking like its mouth and even used crocodile as symbol, which is not suitable to be placed at every place, in some words, it's possible to see the shade of devil, such as, 'grey', while 'gray' is better
-'I' represents 'I', while 'i' is not seen with the meaning 'I', 'i' represents 'in' in norsk, thus 'in' means 'inn' eller 'inne', 'm' was shaped in a symbol of two doors of house, while they preferred one door represented by 'n', with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left, 's' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of  'pl.' - it's fine to use abbreviation, but it's important to add a '.', they took the latter, snake and satan also have 's', c(C), o(O), s(S), v(V), z(Z) were kept in same shapes in uppercase, it's not easy to find more suitable symbol for each of them
-they imposed additional marks (Åå, Øø, Ää, Öö) on the letters they had used to pollute other languages, especially chinese, norsk, svensk, nevertheless, the chinese pinyin is in lowercase, so it's good to pronounce 26 english letters with uppercase in regular english way, thus 'Rr' is 'R',  'Bb' is 'B', 'Jj' is 'J', 'Pp' is 'P'
+'I' represents 'I', while 'i' is not seen with the meaning 'I', 'i' represents 'in' in norsk, thus 'in' means 'inn' eller 'inne', 'm' was shaped in a symbol of two doors of house, while they preferred one door represented by 'n', with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left, 's' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of 'pl.' - it's fine to use abbreviation, but it's important to add a '.', they took the latter, snake and satan also have 's', c(C), o(O), s(S), v(V), z(Z) were kept in same shapes in uppercase, it's not easy to find more suitable symbol for each of them
+they imposed additional marks (Åå, Øø, Ää, Öö) on the letters they had used to pollute other languages, especially chinese, norsk, svensk, nevertheless, the chinese pinyin is in lowercase, so it's good to pronounce 26 english letters with uppercase in regular english way, thus 'Rr' is 'R', 'Bb' is 'B', 'Jj' is 'J', 'Pp' is 'P'
 norsk bokmål is a combination of dansk and english, english could initially use en/ei/et/den/det as articles but switch to a/an/the latter, which become more flexible but lose certain accuracy and add more redundancy, such as 'posten' sounds more accurate and looks more compact than 'post office' as 'post' self is not able to express the meaning of 'posten', english also introduced some words from norsk, such as 'ski', shanghai/hurt is also a word of interest
-3) 字(word) and 词(term): the expression of single word of chinese looks compact telling stories in details, however,  the language sentences of chinese are built upon units of terms as the inaccurate combinations of unassociated words that introduce in confused expressions of things and conceptions, such as, 魔鬼, 魔幻 vs. 魔术, 魔方, leading to conflicts of understanding, on the contrary, the character languages, such as english is build upon single words more independent and abstract that help to reduce redundancy and vagueness
-4) language highly determines the degree of the complexity of human thoughts and influence the culture of a country a lot, the more complicated the language, the more detailed the human thoughts, while devils are good at capturing mind, they prefer chinese better because chinese is easier for sensing feeling and describing psychology as it is complicated and detailed, it's easier for them to detect their psychology and absorb their feeling, because they are cold-blood and greedy, they don't have their own sense, they want to be parasitic on human to obtain their feeling through consciousness and take them as their own experience, that is also the reason that chinese are more susceptible, it has be polluted to contain a lot of dirty words, devils are thirsty for sex, but it's not easy for them acquire sex sense, they rely on dirty words to gain the sex experience -  you can take them as patients and refer their symptom to disease, however the degree of their evil and harm cannot be underestimated and ignored, they use dirty words to attack human, human behavior is dominated by language, that's also part of the reason the environment of east is worse than west, english is a good language to create distance and boundaries between human and ghost, devils are bad at character-wise languages, they draw consciousness much faster in chinsese than in english, suppose they migrate to europe, they can force people there to learn chinese, as they used to use language to read, drive and attack mind besides physical drive
+3) 字(word) and 词(term): the expression of single word of chinese looks compact telling stories in details, however, the language sentences of chinese are built upon units of terms as the inaccurate combinations of unassociated words that introduce in confused expressions of things and conceptions, such as, 魔鬼, 魔幻 vs. 魔术, 魔方, leading to conflicts of understanding, on the contrary, the character languages, such as english is build upon single words more independent and abstract that help to reduce redundancy and vagueness
+4) language highly determines the degree of the complexity of human thoughts and influence the culture of a country a lot, the more complicated the language, the more detailed the human thoughts, while devils are good at capturing mind, they prefer chinese better because chinese is easier for sensing feeling and describing psychology as it is complicated and detailed, it's easier for them to detect their psychology and absorb their feeling, because they are cold-blood and greedy, they don't have their own sense, they want to be parasitic on human to obtain their feeling through consciousness and take them as their own experience, that is also the reason that chinese are more susceptible, it has be polluted to contain a lot of dirty words, devils are thirsty for sex, but it's not easy for them acquire sex sense, they rely on dirty words to gain the sex experience - you can take them as patients and refer their symptom to disease, however the degree of their evil and harm cannot be underestimated and ignored, they use dirty words to attack human, human behavior is dominated by language, that's also part of the reason the environment of east is worse than west, english is a good language to create distance and boundaries between human and ghost, devils are bad at character-wise languages, they draw consciousness much faster in chinsese than in english, suppose they migrate to europe, they can force people there to learn chinese, as they used to use language to read, drive and attack mind besides physical drive
 susceptibility doesn't distinguish between races, but scientific language does make sense, suppose chinese started to speak english long time it may avoid many tragedies, though a powerful mind is more important to defeat devils, devils is not good at science, they are not used to rational, abstract, regular and logic thinking, they love leisure and hate labour, english is an accurate and concise language useful for scientific expression to beat devils, as they are not good at grammar, they prefer language with loose structure, they prefer obscure expression, they hate to be graceful and elegant, chinese poems especially traditional poems have more rigid structure with restrict rhythms, music and poem are useful tools to beat the hearts of devils, on the other side, to encode your thinking to make it more abstract is very important
 devils are snobbish and deceitful, they use use colorful glass to watch people through the gap of door, they have no exact idea of science, their mind are full of illusion, but they know that science can be borrowed to beat their enemies especially people who master it well, that's why they worship people who have leadership to manage and control doing their best to please their needs, they are easy to pass pessimistic mood to human to influence their emotion
 scientific and logic language helps to purify mind and limit human to do evil, simple and concise languages fasten the conceptions of democracy, freedom, human right come true, as the consequence, the politic systems are facilitated to allocate the power in rational ways, however, some character-wise languages (e.g., english, pinyin) have been polluted by the entering of dirty definitions of words of some other languages, they polluted chinese first by defining and attaching dirty meanings to available chinese words, then they corresponded the dirty meanings of the dirty words to characters with approximate pronunciations, such as b, p, r, caucasian american are sons of bitches, they occupy best resources and tools, but they trade with devils and did worst things
@@ -431,8 +434,8 @@ They also need education, they choose application disciplines, such as computer,
 他们(SNAKE HOOKS)通过设置将你的电脑桌面设成与他们共享，然后，你操作你的电脑的同时，他们也在看，并且可以编辑你的文档，同时发送恶意图片，就跟自己发给自己看一样
 
 蛇行天下 大规模演戏的原理
-物联网  电脑手机 软件调度 APP 通知(message notification) 隐形的"上司" "滴滴" -> "快滴" 说不出口的戏
-他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(SNAKE HOOKS)一直隐藏在幕后，主要在西欧，中国盘踞着他们培植的亚洲人蛇，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年，2022.05.22截止)
+物联网 电脑手机 软件调度 APP 通知(message notification) 隐形的"上司" "滴滴" -> "快滴" 说不出口的戏
+他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(SNAKE HOOKS)一直隐藏在幕后，主要在西欧，中国盘踞着他们培植的亚洲人蛇，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年(挪威10年，荷兰5年，2022.05.22截止，若有1年延期，一定是在荷兰名下)
 
 合同与伦理
 对世界人尤其是中国和以色列：遵守合约，服从任务的安排(特别是有恶意的)，跟"军人以服从命令为天职"有何区别
@@ -457,8 +460,8 @@ For both ways, the set of beasts(G2) can be scheduled at different sites along t
 
 Devil snakes insist on that it is the sounds/voices from your own brain(磁性蛇主动说这是你(脑子里)自己的声音，在没有被问的前提下）
 Answer: 1) If you are sounds/sounds from my own brain, you should be able to speak english and norsk, instead of only chinese dilect. Since you bite my thoughts, in order to prove, I can think by chinese, and you must speak in english or norsk, instead of repeating my thoughts.
-        2) Sounds given by machines can be heard by my brain too, do you think the sounds of machines are also from my brain?
-        3) 意识!=声音, how can you prove the sounds are from my brain?
+    2) Sounds given by machines can be heard by my brain too, do you think the sounds of machines are also from my brain?
+    3) 意识!=声音, how can you prove the sounds are from my brain?
 
 密码(Password) 国家机密 ENIGAMA
 When human input password on computer, devil snakes steal it through human mind and pass to snake hooks, it also applies to 国家机密, 他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
@@ -480,7 +483,7 @@ acid rain, wastewater, artificial rain
 厦门红楼 汕头火灾 广州 东莞 金华 义乌 凡是被他(它)们非法侵占的地方好像都好不起来
 
 
-空间维度 光速 时间 文字 数理 感知 阐释 体悟  
+空间维度 光速 时间 文字 数理 感知 阐释 体悟 
 如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
 在四维或更高维空间存活必须具备该空间的形态
 三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
@@ -540,7 +543,7 @@ Music and art widely exist in different dimensional space depending on complexit
 拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte, 1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
 维克多·雨果(Victor Hugo, 1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
 马塞尔普·鲁斯特(Marcel Proust, 1871.07.10 - 1922.11.18) 意识流作家, 1913-1927, 追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
-让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT, 1964年诺贝尔文学奖,  1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
+让-保罗·萨特(Jean-Paul Sartre, 1905.06.21 - 1980.04.15) 哲学家, 哲学与戏剧, 存在主义哲学, 1943 存在与虚无, 1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT, 1964年诺贝尔文学奖, 1951 魔鬼与上帝, 1953 基恩, 1955.09 萨特和波伏娃应邀到中国访问 
 阿尔伯特·加缪(Albert Camus, 1913.11.07 - 1960.01.04) 作家, 哲学家, 存在主义文学, 1957年诺贝尔文学奖, 1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落, 1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
 勒内·笛卡尔 (René Descartes, 1596.03.31 - 1650.02.11) 哲学家, 数学家, 解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
 
@@ -565,7 +568,7 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 2020年2月新型冠狀病毒疫情防控期间，盖茨基金会决定捐助500万美金紧急款项支持中国政府防疫作战与医护人员，並后续投资一亿美金支援長期药物研发，同時比尔·盖茨亲笔信給中国领导人表达对其行动的支持。2月22日习近平親自回信感谢盖茨夫妇
 
 
-列维·艾希科尔 (Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬,  列维·什科尔尼克, 1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
+列维·艾希科尔 (Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬, 列维·什科尔尼克, 1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
 伊扎克·拉宾 (Yitzhak Rabin, 希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理(1974 -1977, 1992-1995)
 奧斯陆协议(Oslo I Accord，Oslo-avtalen，阿拉伯语：اتفاقية أوسلو‎)，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奧斯陆秘密会面后达成的和平协议
 沙特阿拉伯政府于2018年6月起允许女性驾车，并希望借此决策改善国家形象，同时促进经济发展
@@ -603,3 +606,4 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 论人面蛇刁(SNAKE HOOKS)的危害性
 SNAKE HOOKS比DEVIL SNAKES更可恶，DEVIL SNAKES一天到晚忙得不亦乐乎去人那里给他们挤意识，而他们一年到头边吃边耍子，一边派魔蛇来骚扰你(说你有个好基因，好啊没得命的基因)，读取你的意识，偷学你脑子里的东西(such as，宇宙的秘密)，一边直接通过它们发送他们肮脏的意念来攻击你，还瞧不起你呢，说你这里不好，那里不行，说你不好的同时还像癞皮狗一样通过远程桌面改你电脑上的内容，以病毒的方式发送肮脏的图片到你桌面的右下角并且自行勾，他们维护了一套自己的恶意信息库，把全世界人特别是名人的信息录在里面，并且篡改杜撰了许多不怀好意的信息和图片，然后把你的搜索引擎(such as，google and baidu)内容替换成他们信息库里贮藏的东西，一般人看不到，只给他们要攻击的人看到，他们会从他们的自留库里用模糊匹配(包括图片)去寻找特征相似的人送到你面前做符号，他们也会用他们御用的痞子和婊子给他们拍垃圾广告专发给你看，YOUTUBE里植入了他们一些恶意的广告，他们通过魔蛇直接发送意念给电脑控制物联网(他们发送意念给魔蛇，魔蛇发很低的声音给电脑，电脑通过语音识别搜索调度恶意内容给他们要攻击的对象，速度非常快且不容易查，除非网络传输，他们对这样的一条蛇服务非常上瘾，停不下来，千百年来一直在做且升级)，他们还会制造各种各样的怪异的噪音(e.g.建筑工地声音，操场魔兽，狗叫)用来给这些魔蛇扩音攻击人的大脑，千百年来，他们跟蛇混交，导致他们的基因越来越恶，特性越来越接近蛇的本质，他们让魔蛇去吸收宇宙里的能量，并且释放有害气体腐蚀人脑污染环境，导致宇宙膨胀稀释变形，并且变得越来越黑暗，宇宙可能等不到从大爆炸到奇点就没有了，因此他们是世界坏事和战争的罪魁祸首，尽管他们躲在背后，并且性格懦弱，必须尽快除掉，甚至在魔蛇之前，不然宇宙没了，谁都不要想活命，浩浩荡荡黑黑暗暗地一齐死，更谈不上开发。
+
