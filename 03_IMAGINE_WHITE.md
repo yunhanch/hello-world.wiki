@@ -1,6 +1,6 @@
-IMAGINE WHITE[证悟空性——洞察本质]
+IMAGINE WHITE[证悟空性——洞察本质：不在于权力，在于道理]
 
-2022.03.21 (559Lines 18pages 5450words 32780letters)
+2022.03.21 (606Lines 18pages 5450words 32780letters)
 
 Copyright (R) yunhan chu, 2022 - 2042
 
@@ -78,6 +78,13 @@ b) Birth giving == business and job, what kind of job can you offer, you didn't 
 c) How about issue of B operation(question through devil snakes) - you are so welcome to ask me, you can directly go to do it without need to let me know when it's done
 
 2) 选择 (choice)
+
+1 or 2
+瓢子 or 葫芦 子 (male)
+male female
+un or run or runing
+un united nations, united states
+
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
 
@@ -86,6 +93,11 @@ child or mentor god or ghost
 王(W, K) or 丰(F, H)
 儒 or 糯
 债 or 费
+open(开) or  close(关)
+权限 or 权利
+意念(idea) or  意识(consciousness) (emphasize former, but read latter consciousness -> spectrum -> energy)
+狡猾 or  滑稽 (污蔑需要自证清白)
+死 or 生(A:birth B:life)
 灰烬 or 尘埃
 
 
@@ -126,7 +138,7 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020, G (25/02/19
 有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
 
 
-阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 上帝偏爱疯子(或者是有才华的人) 抑郁症 耶稣的妹妹  尔东陈 陶冬妹 仲培鑫 陶华碧 两个疫苗
+阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 上帝偏爱疯子(或者是有才华的人) 抑郁症 耶稣的妹妹  尔东陈 陶冬妹 仲培鑫 陶华碧 关尔郑 又尔邓 深红与浅绿 两个疫苗
 
 
 中国这么大一个国家为什么出不了天才(genius)? – 钱学森
@@ -165,7 +177,10 @@ d) 爱德华·蒙克(Edvard Munch, 1863.12.12 - 1944.01.23) [呐喊]
 纳什·福布斯·约翰(John Forbes Nash，1928.06.13 - 2015.05.23) [博弈论 美丽心灵]
 [https://zh.wikipedia.org/wiki/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98]
 纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel, Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana, Princess of Wales, 1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
-天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 从而获得现实的报酬 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
+天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好, 比如, 梵高 蒙克, 梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
+DEVILS容易从具象思维中获取能量(尤其是中文，从文字中体会意象)，并且从鲜明的色彩中获得享受，尤其是红色，红色不是高光，但是一种暖色warm color，它们身上积聚了很大的能量，但是心理上怕冷，它们认为可以从暖色中获取能量，它们没有办法利用自身的能量，天才的画家容易被它们害，一方面让他们过不好，另一方面迫使他们创造(通过苦难的方式，对于作家也是一样)，他们的画一般都是在去世之后出名，钱都被他人得去了(从他们画作的获利者可以找到跟DEVILS有关的HOOKS), 毕加索的画转向了抽象派，通过鲜明的颜色对比，和扭曲的形态(线条轮廓)展示其作品，这是一种对DEVILS的对抗方式，它们欣赏不了，它们喜欢色彩柔和的东西
+
+DEVILS喜欢作家多一些，不喜欢诗人，喜欢法国的作家多于英国的作家，尤其是女作家，法语强调舌头(togue，shetou，蛇头)的技巧，顾城是从生活中读到模式的(英儿，深红与浅绿)
 
 e) 艾伦·图灵(Alan Mathison Turing, 1912.06.23 - 1954.06.07 数学 逻辑学 计算机科学 普林斯顿 剑桥) [ENIGAMA 以序数为基础的逻辑系统 论数字计算在决断难题中的应用 机器能思考吗 苹果 图灵机 人工智能 模仿游戏]
 
@@ -203,6 +218,23 @@ d. patterns with association showing up more than one time within 2 miles : eina
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
 
 
+CE(电子产品) France Greece Iceland
+en French english
+弗兰克 法兰克
+奥林匹斯(olympus) 奥林匹克(olympic)
+Germany DE(德) or GE? 法兰克福
+冠词(article) an(english) en(norsk)
+Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
+于 佘 余(yu wo) 涂
+伦 华伦天奴 斯伦贝谢 周杰伦
+切 撒切尔 切尔西[2 lions 兰帕德 杰拉德]
+
+"海的来处变成了海凌厉的牙齿" comment:2016核心关切
+
+法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 
+新加坡 巩 胡卢(Hu and Lu, Hulu，西藏)
+
+
 Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
 echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
 gwas (covariate, phenotype|phsyical property): sex or gender, scientific spirit or surface polite
@@ -223,10 +255,14 @@ xyon only JACQUELINE de YONG, pigalle (皮加勒), 1purple2green, 50 shades ipad
 Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue, mega green) Bunnpris(yellow and black, Bunnpris ottis BBB)
 Bank(NO) DNB(200000Kr disappeared) BnBank
 
-
-green gray F 夫
-se ze
-modelling modeling
+F 夫
+land 兰德
+state 州(zhou) 周
+gray grey
+ze se
+modeling modelling
+energy power
+GE GENOME
 
 木 -> 禾 -> 朱
 土 -> 士 -> 壬
@@ -251,6 +287,7 @@ modelling modeling
 ho he
 university universe
 梦 meng mong
+
 
 双鱼玉佩
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
@@ -337,11 +374,12 @@ Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978
 2011.07.23 温州动车追尾事件(D301 -> D3115)
 2014.03.01 301昆明火车站暴力恐怖袭击事件
 2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)(About 2012, Papy家的聚餐 跟中东地区的人聊过关于女人工作与否的话题)
-2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
 
+2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
+火灾，甚至核爆炸是因为魔蛇(DEVIL SNAKES)是高能物质，可以让易燃易爆物急聚到很高的温度，导致特大事故，它们之前身上以压缩的形式汇聚了很大的能量，其严重程度不亚于核，40多年，被意识流消耗了许多(文字的力量)，它们读意识读上了瘾，它们没有嘴，通过能量念意识，每念一句话都要消耗很多的能量(在能量急聚的情况下，消耗愈多，它们喜欢读文字的原因是因为它们认为文字中含有能量，文字通过大脑意识流可以转化为能量，但是对于有力量的大脑，它们的能量入不敷出)，这也是他们每天给它们补充大量能量的原因
 
 切诺贝利和日本核泄漏
-核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突，导致操作方面的失误
+核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的魔蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突
 
 
 SARS, Coronavirus, Influ
@@ -388,6 +426,16 @@ They also need education, they choose application disciplines, such as computer,
 同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色"Five"的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
 什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质都是状 所有的物都是质 所有的能都是量
 
+
+远程桌面共享
+他们(SNAKE HOOKS)通过设置将你的电脑桌面设成与他们共享，然后，你操作你的电脑的同时，他们也在看，并且可以编辑你的文档，同时发送恶意图片，就跟自己发给自己看一样
+
+蛇行天下 大规模演戏的原理
+物联网  电脑手机 软件调度 APP 通知(message notification) 隐形的"上司" "滴滴" -> "快滴" 说不出口的戏
+他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(SNAKE HOOKS)一直隐藏在幕后，主要在西欧，中国盘踞着他们培植的亚洲人蛇。
+
+合同与伦理
+对世界人尤其是中国和以色列：遵守合约，服从任务的安排(特别是有恶意的)，跟"军人以服从命令为天职"有何区别
 
 意识的传输
 Snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes, which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building, the receptor who the senders don't have to know pronounces all what it gets to record into audio, it pronounce all because it has to catch up with the steps and also the snake's greedy property decides that it doesn't want to miss any word, so all the snake voices sensed will be included in the audio, afterwards, they do dubbing and voice translation like a "nokia google assistant" with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable "draft" big book to the ones who they want to share though they might already had the original ones with the snake's voice, the snakes' skin can sense the airflow and heat, sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly, some of them are not able to speak, they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge, devices on construction sites to make voice, they even enter into human mouth to utilize their teeth to make voice, that is to say, they simply commit their mind to things without any techniques such as changing ways of touching, changing the wave of sounds, which is not easy to be captured by machine but alive bodies with special functions, the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers, cellphone, ipad and home devices like fridge, geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness, they don't know when they are monitoring others' machines and committing evils through their internet of things, their own machines and networks are in the control and monitors of others.
