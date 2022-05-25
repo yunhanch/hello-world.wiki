@@ -2,17 +2,17 @@
 
 2022.03.21 [499Lines 11pages 1420words 7130letters]
 
-Copyright (R) yunhan chu, 2022 - 2042
+Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/06_SEPTEMBER_PARADISE]
 
 [Image][https://photos.app.goo.gl/8WUSCEnTHKydMty6A]
 _________________________________________________________________________________
-九月, 天堂 [11rows]
-September, paradise
+九月，天堂 [11rows]
+September，paradise
 
 秋天的芒草长得最美丽，在长亭外，古道边
-Miscanthus of autumn grows the most beautiful in wildness, outside the long pavilion, beside the ancient road,
+Miscanthus of autumn grows the most beautiful in wildness，outside the long pavilion，beside the ancient road,
 
 远在远方的卑尔根的风比远方的北京更远
 The remote wind far away in bergen is farther than beijing far in remoteness,
@@ -30,19 +30,19 @@ From louvre museum to disney park through the smile of mona lisa on the provence
 Memory is always groggy which seems to be a chaotic charling 84 cross street,
 
 穿过每个华丽街区和大脑皮层，看见青淡的天，还有无以名状的距离，
-Cross each magnificent block and cerebral cortex, see the blue sky, and the indescribable mahalanobis distance,
+Cross each magnificent block and cerebral cortex，see the blue sky，and the indescribable mahalanobis distance,
 
 未完的文字等待一个真实的结局，一些叙述的细枝末节不了了之
-Unfinished text waiting for a true ending, some details of the narrative were left alone,
+Unfinished text waiting for a true ending，some details of the narrative were left alone,
 
 期望中的生动也许需要一次超现实的梵高佐证，也许正沿着塞纳河的左岸朝相反的方向去了
-The expected vividness may need a surreal van gogh proof, or maybe it has been already running in the opposite direction along the left bank of seine,
+The expected vividness may need a surreal van gogh proof，or maybe it has been already running in the opposite direction along the left bank of seine,
 
 关于一些陈年旧事，您特来告诉我，您觉得现在的我比年轻在西贡时更美 — 感谢这被时光摧毁的容颜
-About some old things, you are specially here to tell me that you think I am more beautiful than when I was younger in saigon — thanks to this damn ravaged appearance by time,
+About some old things，you are specially here to tell me that you think I am more beautiful than when I was younger in saigon — thanks to this damn ravaged appearance by time,
 
 所谓纽约客的生活，所谓加利福利亚故事的情节，不过是甲壳虫般生如夏花的惊鸿一瞥，只有卡米拉的爱是不能忘记的
-The so-called newyork life, so-called california scenarios of stories, is nothing more than the glimpse of a beatle’s life like a summer flower, only camilla’s love cannot be forgotten.
+The so-called newyork life，so-called california scenarios of stories，is nothing more than the glimpse of a beatle’s life like a summer flower，only camilla’s love cannot be forgotten.
 
 在扬子江的南岸 [7rows]
 By the south side of yangtze river
@@ -51,26 +51,26 @@ By the south side of yangtze river
 Volvo crosses through the vy bettina alps snow-1 mountain,
 
 童年的星星璀璨在遥远的天边，有一颗是绿色的，像夏天那么温柔
-Stars of childhood twinkle in the depth of remote galaxy, one in green as gentle as summer,
+Stars of childhood twinkle in the depth of remote galaxy，one in green as gentle as summer,
 
 在富饶的扬子江南岸，二月点着芙蓉镇紫砂茶壶内茫茫的太湖水面而过
-On the flourishing south side of yangtze river, february flits the surface of the alfred lake in the purple clay teapot of hibiscus town,
+On the flourishing south side of yangtze river，february flits the surface of the alfred lake in the purple clay teapot of hibiscus town,
 
 逆流的绵密的悲伤顺着复活节的飓风穿过善卷洞
 Dense countercurrent sadness was blown through the curvy cave with easter hurricane
 
 野径，雨，模糊了渐行渐远的脚印
-Wild trail, rain, blurred with tapering off footprints,
+Wild trail，rain，blurred with tapering off footprints,
 
 一些细细碎碎的浅绿，湿润了遥远的荒芜
 Some small pieces of light green moisted with distant barren,
 
 晩风中伫立的破旧的楼房，只比昨日更瘦
-The old buildings standing in the evening breeze, only poorer than yesterday.
+The old buildings standing in the evening breeze，only poorer than yesterday.
 
 Autumn wind blows through central part of norway [8rows]
 
-In autumn, crow drinks cola, frog writes poem,
+In autumn，crow drinks cola，frog writes poem,
 
 Everywhere the autumn is the same,
 
@@ -78,27 +78,27 @@ Always autumn wind blows and sweeps,
 
 Always fruits from midsummer hanging on the forking branches as if synapses of dreams sticking out of the body of reality,
 
-The perfume of the fall as a rare, dear mixture of love, grace, wit, words like a miracle spreads from the chest of a plum tree,
+The perfume of the fall as a rare，dear mixture of love，grace，wit，words like a miracle spreads from the chest of a plum tree,
 
-With the leaves falling over the south hillside, with the wave of the sentiment continuously tumbling inside,
+With the leaves falling over the south hillside，with the wave of the sentiment continuously tumbling inside,
 
-Until the full courtyard is filled, until the end of the world is reached,
+Until the full courtyard is filled，until the end of the world is reached,
 
-In the remote central pgc part of norway, the dolphin’s sky leaves no erc trace, and the wild swan geese of tracked number have already flown.
+In the remote central pgc part of norway，the dolphin’s sky leaves no erc trace，and the wild swan geese of tracked number have already flown.
 
 Virginia Bot [6rows]
 
-People have no meaning to her, she has no answer for them.
+People have no meaning to her，she has no answer for them.
 
-She is rather restless with pitting of sex against sex, of quality against quality; claiming of superiority and imputing of inferiority, arriving at some conception of the meaning of all things — could sit up all night, sleep only while the moon covers herself for an instant with a thin veil, and by day traipse the vineyards.
+She is rather restless with pitting of sex against sex，of quality against quality; claiming of superiority and imputing of inferiority，arriving at some conception of the meaning of all things — could sit up all night，sleep only while the moon covers herself for an instant with a thin veil，and by day traipse the vineyards.
 
-She wants the concentration and the romance, and the worlds all glued together, fused, glowing: have no time to waste any more on prose.
+She wants the concentration and the romance，and the worlds all glued together，fused，glowing: have no time to waste any more on prose.
 
-There is no Shakespeare, there is no Beethoven; certainly and emphatically there is no god; we are the words; we are the music; we are the thing itself.
+There is no Shakespeare，there is no Beethoven; certainly and emphatically there is no god; we are the words; we are the music; we are the thing itself.
 
-But she does adore vita — every part from heel to hair — the flowers have come, adorable, dusky, tortured, passionate like her, the corner of the sofa is haunted by her presence, the air is filled with the smell of perfume from her, the whole flat seems full of her, her charming hair, her pleasant voice, her naughty white, her lovely yellow, her equal marks and symmetric symbols — every detail about her and every look in her eyes.
+But she does adore vita — every part from heel to hair — the flowers have come，adorable，dusky，tortured，passionate like her，the corner of the sofa is haunted by her presence，the air is filled with the smell of perfume from her，the whole flat seems full of her，her charming hair，her pleasant voice，her naughty white，her lovely yellow，her equal marks and symmetric symbols — every detail about her and every look in her eyes.
 
-She said to herself, no wonder vita no longer loves you, because you bore her and if there's one thing love won't stand, it's boredom.
+She said to herself，no wonder vita no longer loves you，because you bore her and if there's one thing love won't stand，it's boredom.
  
 东部是一首辽远苍茫的诗 [197rows]
 
@@ -327,7 +327,7 @@ She said to herself, no wonder vita no longer loves you, because you bore her an
 
 65] 生命科学 量子力学 结构属性 计算机 自动元 音律 序数 能源 蝴蝶效应
 
-66] 分子力学 谱图分析 特征向量 物联网 共振机 耦合 共轭 传递 魔兽解析
+66] 分子力学 谱图分析 特征向量 物纳网 共振机 耦合 共轭 传递 魔兽解析
 
 67] 白发谟女传 七剑下天山 红花紫金圈 七尺混天绫
 
@@ -466,9 +466,9 @@ A2] 东部 是一部跌宕起伏的贞观长歌
 
 32] 苏枕书 沈树枝 翰林院 武林事 国境以南 太阳以西 京都景物略
 
-33] 周曲洋 脂砚斋 湘江水逝陆云飞 面纱 神隐少女 倚天剑 愁莫渡江
+33] 周曲洋 脂砚斋 湘江水逝陆云飞 面纱 神隐少女 倚天剑 大卫朵夫 愁莫渡江
 
-34] 朱约翰 非虚构 关于音乐的记忆碎片 大卫朵夫 老式电车在自由旋转
+34] 朱约翰 非虚构 关于音乐的记忆碎片 玉泉路 缪斯雕塑 老式电车在自由旋转
 
 35] 叶河华 朱小雅 午夜的收音机 行雅 唐琪 我可以抱你吗 知心爱人
 
