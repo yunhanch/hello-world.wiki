@@ -195,10 +195,11 @@ c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
 d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
 
 
-湘云(红楼梦) –> 陆芳芳(字) –> 林芳芳
+湘云(红楼梦) –> 陆芳芳(字) –> 林芳芳 -> 梅艳芳(1963 卯)
            | 
-           – – – – – > 陆小曼(画)
+           – – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 
 
+毛(1893) 习(1953)
 
 改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
     2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
@@ -215,6 +216,7 @@ d. patterns with association showing up more than one time within 2 miles : eina
 
 
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
+
 
 DNA碱基
 A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
