@@ -354,7 +354,7 @@ Tail in the sky，ring from church，st. olav: hearts on the tree，church: scul
 抽签 挪威成立国家后，欧洲抽签，决定哪一个做类"特隆赫姆"事件，结果挪威抽到了，其实无论如何，挪威都会抽那只签，这一切早在瑞典与丹麦发生战争时就决定了，这也是挪威容易独立的原因，用看不见的磁性SNAKE去干扰人的意识，就能想让谁抽中就让谁抽中，同样，巩俐抽到那只生孩子的签也是预先规划好的，他们想让谁生就让谁生
 
 二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
-They (美國) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan，they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou，nanjing to the middle of jiangsu mainly haian，because snake devils speak dialect，it's not easy to pollute large area，also it's easier for them to do evil secretly in small remote places，similarly taiwan，gran canaria，norway，new zealand，singapore，they used first chinese civil war (1927-1937) to make unrest of china，and second chinese civil war (1945-1950) to politically separate taiwan from mainland，they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish，they used revolution to bend the backbone of chinese intellectuals ans scholars
+They (SNAKES) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan，they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou，nanjing to the middle of jiangsu mainly haian，because snake devils speak dialect，it's not easy to pollute large area，also it's easier for them to do evil secretly in small remote places，similarly taiwan，gran canaria，norway，new zealand，singapore，they used first chinese civil war (1927-1937) to make unrest of china，and second chinese civil war (1945-1950) to politically separate taiwan from mainland，they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish，they used revolution to bend the backbone of chinese intellectuals ans scholars
 They used nature communication and other journals to bribe academic groups ruled under communist government，they used fame and fortune to lure，corrupt and stain people's soul
 They used fake currency underpinned with strong military power to open the economic door of china through cities along southeast coast to corrupt the soul of human
 They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth，they let children of chinese high officials to study abroad to further control the power of china
@@ -386,11 +386,11 @@ Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978
 
 
 SARS，Coronavirus，Influ
-They (美國) deliver virus generated from lab to other countries over the world through secret way，e.g. conference，and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus，if they have control of some key parts of those countries such as local institutes of virology，they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human，SARS and coronavirus are both such case.
+They (SNAKES) deliver virus generated from lab to other countries over the world through secret way，e.g. conference，and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus，if they have control of some key parts of those countries such as local institutes of virology，they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human，SARS and coronavirus are both such case.
 
 雾霾与沙尘暴
-他们(美國)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
-他们(美國)让它们去御人砍伐树木，造成北方的水土流失和沙漠化，生产出大量的尘土和黄沙，然后它们去调度，将天空弄得昏天暗地，2000年左右，天津的沙尘暴天气很剧烈，从教室走到宿舍几百米的距离，鞋子里全是沙子
+他们(SNAKES)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
+他们(SNAKES)让它们去御人砍伐树木，造成北方的水土流失和沙漠化，生产出大量的尘土和黄沙，然后它们去调度，将天空弄得昏天暗地，2000年左右，天津的沙尘暴天气很剧烈，从教室走到宿舍几百米的距离，鞋子里全是沙子
 
 
 天才的陨落与大师的离世
@@ -478,7 +478,7 @@ When human input password on computer，devil snakes steal it through human mind
 acid rain，wastewater，artificial rain
 
 影视产业
-电视网络化 线上收费 横店影视(徐)是美國在中国开设的影视娱乐圈钱场所 他们在中国南方圈了大面积的地 盖房子劳民伤财 从房地产影视娱乐业捞钱 建筑风格以zoom-out的形式依葫芦画瓢粗俗不堪 演员结构参差不齐，多以普通群众为主 的杂牌军，缺乏基本的专业素养，产品粗制滥造， 捞钱的同时还要去腐蚀人心，通过展示各式各样的家庭矛盾，社会矛盾，国家矛盾，潜移默化中用肤浅粗俗充满暴力的语言将人的思维向负面的单一化的方向引导，让你每天关注的就是生老病死，柴米油盐，工作住房，子女教育，福利保险，根本想不到去仰望苍穹，改善地球环境，追问存在与虚无的意义，探寻宇宙的奥秘，他们通过经济手段不断地打压中国人的生存空间，有专业素养的真正的演员歌手明星过得不如意，他们的生活中魔影重重，有一些从演艺业转向娱乐业，有一些从电视台转向了经商性质的自媒体，有一些还得街头卖唱，万达(王)家也一度由国民老公变成了负债累累
+电视网络化 线上收费 横店影视(徐)是SNAKES在中国开设的影视娱乐圈钱场所 他们在中国南方圈了大面积的地 盖房子劳民伤财 从房地产影视娱乐业捞钱 建筑风格以zoom-out的形式依葫芦画瓢粗俗不堪 演员结构参差不齐，多以普通群众为主 的杂牌军，缺乏基本的专业素养，产品粗制滥造， 捞钱的同时还要去腐蚀人心，通过展示各式各样的家庭矛盾，社会矛盾，国家矛盾，潜移默化中用肤浅粗俗充满暴力的语言将人的思维向负面的单一化的方向引导，让你每天关注的就是生老病死，柴米油盐，工作住房，子女教育，福利保险，根本想不到去仰望苍穹，改善地球环境，追问存在与虚无的意义，探寻宇宙的奥秘，他们通过经济手段不断地打压中国人的生存空间，有专业素养的真正的演员歌手明星过得不如意，他们的生活中魔影重重，有一些从演艺业转向娱乐业，有一些从电视台转向了经商性质的自媒体，有一些还得街头卖唱，万达(王)家也一度由国民老公变成了负债累累
 从演艺业到娱乐业，从广播学院到传媒大学，从警察到公安，一些行业的名称在不知不觉中发生了演变
 厦门红楼 汕头火灾 广州 东莞 金华 义乌 凡是被他(它)们非法侵占的地方好像都好不起来
 
@@ -581,7 +581,7 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 四十年目睹之怪现状
 1)从GTIIT南校区学院路直走然后右拐到大学路，汕头大学和广东以色列理工学院的牌子赫然在目，右边的一幢破旧的建筑千疮百孔仿佛在释放一种无言的伤痛，它与周围正在轰轰烈烈建筑的工地形成了一种鲜明的对比，路上一如既往有许多大型机动车，油罐车在开，它们也许有该去的地方，但是问题是这么多的车是否必须要从这条道上走，它们为何不能分流，而且在教育机构周围大张旗鼓地开这么的多的车子，发出巨大的噪音，到底是什么意思？每天这这些车辆的来龙去脉必须要有明确的监控与记录，大学路的上方有一排灯，不断地轮流往外冒白光，仿佛是漏电，因为光已经溢出了灯罩，它们并不像测交通车辆通过的灯，尽管表面上看上去有车子通过的时候它们有的会闪，然而车道空着的时候它们也会闪，还有时候一个左车道上的车开过来，右车道上的灯在闪，再往前去，也有类似形状的灯，它们并没有这样
 
-2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞仗着美國的亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，美國在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
+2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞HOOKS仗着他们国外的SNAKES亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，SNAKES在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
 
 3)30.03.2022 汕大对面十字路口，从西往东，一辆小型货车，从左边红灯的情况下冲了过来，我幸好等了一会儿，31.03.2022 有交警在汕大十字路口维持秩序
 
