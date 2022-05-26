@@ -1,6 +1,6 @@
 PORTRAIT OF LAYOUT [品绘格局 拍案惊奇]
 
-2022.03.21 (432Lines 17pages 5260words 20730letters 10screens 17endrows)
+2022.03.21 (430Lines pages words letters screens endrows)
 
 Copyright [R] yunhan chu 2022 - 2042
 
@@ -24,6 +24,7 @@ google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 盐津铺子 纯甄香雅[Denmark taste]
 仰韶文化 阿莫西林 何以解忧 唯有杜康
 利群 内心旅程 让心灵去旅行
+威士忌 山口百惠
 哥伦比亚 华谊兄弟
 弗吉尼亚 比尔盖茨
 伊丽莎白 蒙娜丽莎
