@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性——洞察本质：不在于权力，声色，在于道理]
 
-2022.03.21 (610Lines 18pages 5450words 32780letters)
+2022.03.21 (610Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -195,9 +195,9 @@ c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
 d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
 
 
-湘云(红楼梦) –> 陆芳芳(字) –> 林芳芳 -> 梅艳芳(1963 卯)
-           | 
-           – – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 
+湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字) -> 梅艳芳(1963 卯)
+                | 
+                – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 
 
 毛(1893) 习(1953)
 
@@ -236,7 +236,7 @@ Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 
 "海的来处变成了海凌厉的牙齿" comment: 2016核心关切
 
-法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 
+法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春)
 新加坡 巩 胡卢(Hu and Lu，Hulu，西藏)
 
 
