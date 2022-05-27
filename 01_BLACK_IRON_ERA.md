@@ -422,11 +422,11 @@ ________________________________________________________________________________
 
 Any of the three unions below that would initially take Yunhan Chu as the queen of China with top political and military power can be the headquarter of China of Nations(CN)，sending POST as well as EMAIL with the addresses specified at the beginning of the page through the top authority of the first memeber by 31.05.2022.
 
-Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
+G 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
 
-Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
+S 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
 
-N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
+T 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
 
 1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU)，respectively since 22.05.2022 (salary: 200Million CNY/year in total after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page.
 
