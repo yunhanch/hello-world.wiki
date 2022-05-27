@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (784Lines pages words letters)
+2022.04.11 (780Lines pages words letters)
 
 Copyright (R) Yunhan Chu，2022 - 2042
 
@@ -66,8 +66,6 @@ You say it best，when you say nothing at all
 when you hold me near，you drown out the crowd
 Old Mr Webster could never define
 What's being said between your heart and mine
-
-04] 人脸识别 脸书 DROPBOX FACETIME FLASHPLAYER NOKIA手机 华为手机 京东购物 微信小程序 乐源果汁-黄肉红心,口感细滑
 
 K]] DEADLINE
 DEVIL SNAKES will be dissolved in any case，while SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the birth given through snakes over generations must die if I don't die by 22.05.2022
@@ -283,63 +281,61 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU] 02] Spain[ES] 03] Canada[CA] 04] Israel[IL] 05] United States[US]
+01] Australia[AU 澳大利亚] 02] Spain[ES 西班牙] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] Switzerland[CH 瑞士]
 
-The above five states(nations or unions) other than EU are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
-
-Likewise，the countries of EU(E01 欧盟) are expected to transfer respective absolute nation power to Yunhan Chu by 30.09.2022
+The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
 
-L]] LANGUAGE [四国语言]
+L]] LANGUAGES [三国语言]
 
-[法语 英语 西班牙语 中文]
+[英语(English) 西班牙语(Spanish) 中文(Chinese)]
 
 
 E]] MILITARY CHESS [四洲军棋]
 
-01] European Union [EU，欧盟]
+01] European League [EL 欧联]
 
-European countries can have adjusted boundaries due to ethnic and value issues leading to shift of central regions to certain directions，which may give rise to the redefinition of the map of EU
+European countries can have respective adjustments due to ethnic and value issues leading to new layouts with shifted centers and boundaries within the European map.
 
 European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
-L [NL DE PL CZ SK AT]
+The below 11 countries are selected based on members of European Union(EU) into European League created by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Brussels as headquarter.
 
-I [SE FI IS EE]
+The 11 members of European League are expected to transfer their absolute nation power with top political and military leadership  together to Yunhan Chu through Brussels，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
-G [PT IT GR ES RO BG RS]
+01] DE[Germany 德国] 02] NL[The Kingdom of the Netherlands 荷兰] 03] BE[Belgium 比利时] 04] DK[Denmark 丹麦] 05] IE[Ireland 爱尔兰] 06] GR[Greece 希腊] 07] SE[Sweden 瑞典] 08] FI[Finland 芬兰] 09] PL[Poland 波兰] 10] CZ[The Czech Republic 捷克] 11] RO[Romania 罗马尼亚]
 
-O [RU LV LT BY UA]
-
-T [TR]
-
-欧洲 H 红 L 蓝 Z 紫 G 绿 O 橙 T 银
+Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
 
-02] British Union [BU，英联]
+02] British Union [BU 英联]
 
-Based on the current and former members of Commonwealth of Nations，British Union created by Yunhan Chu chooses to include the following 15 countries into its league as states taking United Kingdom[UK] as primary center，the rest of the current members of Commonwealth of Nations are free to join BU now or later.
+British Union(BU) created by Yunhan Chu chooses to include the following seven countries into its union involving six current/former members of Commonwealth of Nations under the leadership  of Queen Alexandra Mary Elizabeth Windsor of British Royal Family together with Norway, taking Oslo as primary center.
 
-Since Commonwealth of Nations is the union of countries holding the same political values and aims initiated by British Empire，the current and former members taking English as official language are still allowed to use English as official language，any country or state other than the members of BU and Commonwealth of Nations is not allowed to use English as official language after 31.12.2022
+The seven members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] MY[Malaysia 马来西亚] 04] IN[India 印度] 05] MV[Maldives 马尔代夫] 06] NO[Norway 挪威] 07] DK[Denmark 丹麦]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] NO[Norway 挪威]
 
-Commonwealth of Nations is expected to transfer the union power to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] with top political and military leadship through the grant of Queen Alexandra Mary Elizabeth Windsor of British Royal Family，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
+Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
+
+Any country or state out of United States other than the members of British Union and Commonwealth of Nations initiated by British Empire is not allowed to use English as official language after 31.12.2022
+
 _________________________________________________________________________________
 
 
-03] United States [US]
+03] American Union [AU 美联]
 
-United States(50 states) mainly including democracy[blue] and republic[red] parties，the states supporting democracy is fewer than the one of republic，but there are geographical advantages with east and west coastlines，the two parties can have divergences due to differences in political values (freedom，democracy，human right，etc.) and interests，which may lead to layout changes and adjustments，nevertheless，since United States is an independent super union of different states，each state must have its own language for official use，and is not allowed to use English as official language unless it's a part of British Union[BU] taking Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership through sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022
+United States(US, 50 states) mainly including democracy(blue) and republic(red) parties，the two parties may have divergences with respect to political values and interests (freedom，democracy，human right，etc.)，there can be adjustments among states due to ethnic and value issues leading to new layout of each state with shifted center and boundary within the American map.
+
+As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 30.09.2022，unless it's a part of American Union[AU] created by Yunhan Chu as the queen of independent thought and free spirit.
+
+Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+
 
 [M 01 Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york，schrodinger，boston，mit，harvard，broad) 04 Rhode Island 罗德岛州(Ivy:brown) 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton，bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc，ucsc，berkeley，lawrence，san diego，san francisco，los angeles，hollywood，silicon valley，santa clara:intel,amd,sun microsystems,java) M 20 Washington 华盛顿州(white house，nasa，seattle，hawthorne:spacex)]
-
 [A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
-
 [C 04 Virginia 弗吉尼亚州]
-
 [G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston，nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港，檀香山 honolulu)]
-
 [T 15 Oregon 俄勒冈州(gates)]
 
 M | 民主
@@ -421,7 +417,6 @@ ________________________________________________________________________________
 
 
 04] China of Nations [CN，中国]
-
 
 陈兵百万 决胜千里 drive the SNAKE HOOK force out of China，ideally drive them to sahara desert or arctic，I have the following plan:
 
@@ -552,10 +547,9 @@ CM                喀麦隆                                Cameroon             
 CN                中国                                China                                        86
 CO                哥伦比亚                        Colombia                                57
 CR                哥斯达黎加                        Costa Rica                                506
-CS                捷克                                Czech                                        420
 CU                古巴                                Cuba                                        53
 CY                塞浦路斯                        Cyprus                                        357
-CZ                捷克                                Czech Republic                                420
+CZ                捷克                                The Czech Republic                                420
 DE                德国                                Germany                                49
 DJ                吉布提                                Djibouti                                        253
 DK                丹麦                                Denmark                                45
@@ -584,6 +578,7 @@ GU                关岛                                Guam                    
 GY                圭亚那                                Guyana                                        592
 HK                中国香港特别行政区                Hongkong                                852
 HN                洪都拉斯                        Honduras                                504
+HR                克罗地亚                            Croatia              385
 HT                海地                                Haiti                                        509
 HU                匈牙利                                Hungary                                36
 ID                印度尼西亚                        Indonesia                                62
@@ -639,7 +634,7 @@ NA                纳米比亚                        Namibia                   
 NE                尼日尔                                Niger                                        977
 NG                尼日利亚                        Nigeria                                        234
 NI                尼加拉瓜                        Nicaragua                                505
-NL                荷兰                                Nederland                                31
+NL                荷兰                                The Kingdom of the Netherlands                31
 NO                挪威                                Norway                                        47
 NP                尼泊尔                                Nepal                                        977
 NAN                荷属安的列斯                        Netherlands Antilles                        599
@@ -784,6 +779,3 @@ FILM:       INTO THE WILD
         28  13
 
         19  20
-
-
-
