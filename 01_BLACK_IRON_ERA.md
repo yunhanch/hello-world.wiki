@@ -318,7 +318,7 @@ The seven members of British Union are expected to transfer their absolute polit
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
-Any country or state out of United States other than the members of British Union and Commonwealth of Nations initiated by British Empire is not allowed to use English as official language after 31.12.2022
+Any country or state out of United States other than the members of British Union and Commonwealth of Nations initiated by British Empire is not allowed to use English as official language after 31.12.2022.
 
 _________________________________________________________________________________
 
@@ -327,7 +327,7 @@ ________________________________________________________________________________
 
 United States(US, 50 states) mainly including democracy(blue) and republic(red) parties，the two parties may have divergences with respect to political values and interests (freedom，democracy，human right，etc.)，there can be adjustments among states due to ethnic and value issues leading to new layout of each state with shifted center and boundary within the American map.
 
-As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 30.09.2022，unless it's a part of American Union[AU] created by Yunhan Chu as the queen of independent thought and free spirit.
+As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 30.09.2022，unless it's a part of American Union(AU) created by Yunhan Chu as the queen of independent thought and free spirit.
 
 Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
@@ -416,11 +416,11 @@ G | 共和
 _________________________________________________________________________________
 
 
-04] China of Nations [CN，中国]
+04] China of Nations [CN 中联]
 
-陈兵百万 决胜千里 drive the SNAKE HOOK force out of China，ideally drive them to sahara desert or arctic，I have the following plan:
+陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，ideally drive them to sahara desert or arctic，I have the following plan:
 
-Any of the three unions below that would take Yunhan Chu as the queen of independent thought and free spirit with top political and military leadership can be a part of British Union[BU] with the first member set for secondary center while for multiple unions the one comes first is set as center，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 11.06.2022
+Any of the three unions below that would initially take Yunhan Chu as the queen of China with top political and military power can be the headquarter of China of Nations(CN)，sending POST as well as EMAIL with the addresses specified at the beginning of the page through the top authority of the first memeber by 31.05.2022.
 
 Y 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan] 重庆[Chongqing]
 
@@ -428,15 +428,17 @@ Z 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 
 
 N 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
 
-1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU)，respectively since 22.05.2022 (salary: 200Million CNY/year in total after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page
+1] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU)，respectively since 22.05.2022 (salary: 200Million CNY/year in total after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page.
 
 2] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
 
-3] To become the head and have the military power of the whole Guangdong district，change the city name of SHANTOU to SHANZHOU
 
-{Older version: Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨)，Mohe(漠河)，Changchun(长春)，Shenyang(沈阳)，Dalian(大连)，Qinhuangdao(秦皇岛)，Tangshan(唐山)，Hohhot(呼和浩特)，Zhangjiakou(张家口)，Shijiazhuang(石家庄)，Beijing(北京)，Langfang(廊坊)，Tianjin(天津)[塘沽]，Baoding(保定)，Jiexiu(介休)，Taiyuan(太原)，Yantai(烟台)，Qingdao(青岛)，Jinan(济南)，Xuzhou(徐州)，Yancheng(盐城)，Lianyungan(连云港)，Dongtai(东台)，(x)Nantong(南通)[海安 如城 如东]，Taizhou(泰州)，Yangzhou(扬州)，Nanjing(南京)，Zhenjiang(镇江)，Changzhou(常州)，(x)Wuxi(无锡)[宜兴 丁山 川埠]，Suzhou(苏州)，(x)Shanghai(上海)，Huzhou(湖州)，Jiaxing(嘉兴)，Hangzhou(杭州)，Shaoxing(绍兴)，Ningbo(宁波)，Taizhou(台州)，Wenzhou(温州)，Jinhua(金华)，Longyou(龙游)，Quzhou(衢州)，Lishui(丽水)，Nanchang(南昌)，Ganzhou(赣州)，yingtan(鹰潭)，Maoyuan(婺源)，Jiujiang(九江)，Wuhan(武汉)，Changsha(长沙)，Xiangtan(湘潭)，Fenghuang(凤凰)，Bengbu(蚌埠)，Hefei(合肥)，Maanshan(马鞍山)，Zhengzhou(郑州)，Luoyang(洛阳)，Kaifeng(开封)，Xinxiang(新乡)，Luohe(漯河)，Xian(西安)，Fuping(富平)，Lanzhou(兰州)，Dunhuang(敦煌)，Xining(西宁)，Yinchuan(银川)，Lhasa(拉萨)，Urumqi(乌鲁木齐) Chengdu(成都)，Chongqing(重庆)，Wenchuan(汶川)，Kunming(昆明)，Xishuangbannan(西双版纳)，Lijiang(丽江)，Dali(大理)，Jinghong(景洪)，Guiyang(贵阳)，Nanning(南宁)，guilin(桂林)，Liuzhou(柳州)，Fuzhou(福州)，Xiamen(厦门)，Shantou(汕头)，Chaozhou(潮州)，Jieyang(揭阳)，Shanwei(汕尾)，Huizhou(惠州)，Guangzhou(广州)，Dongguan(东莞)，Shenzhen(深圳)，Zhanjiang(湛江)，Leizhou(雷州)，Foshan(佛山)，Zhongshan(中山)，Jiangmen(江门)，Zhuhai(珠海)，Hongkong(香港)，Macau(澳门)，Haikou(海口)，Taiwan(台湾)}
+{Older version: 
+To become the head and have the military power of the whole Guangdong district，change the city name of SHANTOU to SHANZHOU
 
-5] Further plan
+Lockdown the following districts for security reason which can also be a template for EU and BU: Haerbin(哈尔滨)，Mohe(漠河)，Changchun(长春)，Shenyang(沈阳)，Dalian(大连)，Qinhuangdao(秦皇岛)，Tangshan(唐山)，Hohhot(呼和浩特)，Zhangjiakou(张家口)，Shijiazhuang(石家庄)，Beijing(北京)，Langfang(廊坊)，Tianjin(天津)[塘沽]，Baoding(保定)，Jiexiu(介休)，Taiyuan(太原)，Yantai(烟台)，Qingdao(青岛)，Jinan(济南)，Xuzhou(徐州)，Yancheng(盐城)，Lianyungan(连云港)，Dongtai(东台)，(x)Nantong(南通)[海安 如城 如东]，Taizhou(泰州)，Yangzhou(扬州)，Nanjing(南京)，Zhenjiang(镇江)，Changzhou(常州)，(x)Wuxi(无锡)[宜兴 丁山 川埠]，Suzhou(苏州)，(x)Shanghai(上海)，Huzhou(湖州)，Jiaxing(嘉兴)，Hangzhou(杭州)，Shaoxing(绍兴)，Ningbo(宁波)，Taizhou(台州)，Wenzhou(温州)，Jinhua(金华)，Longyou(龙游)，Quzhou(衢州)，Lishui(丽水)，Nanchang(南昌)，Ganzhou(赣州)，yingtan(鹰潭)，Maoyuan(婺源)，Jiujiang(九江)，Wuhan(武汉)，Changsha(长沙)，Xiangtan(湘潭)，Fenghuang(凤凰)，Bengbu(蚌埠)，Hefei(合肥)，Maanshan(马鞍山)，Zhengzhou(郑州)，Luoyang(洛阳)，Kaifeng(开封)，Xinxiang(新乡)，Luohe(漯河)，Xian(西安)，Fuping(富平)，Lanzhou(兰州)，Dunhuang(敦煌)，Xining(西宁)，Yinchuan(银川)，Lhasa(拉萨)，Urumqi(乌鲁木齐) Chengdu(成都)，Chongqing(重庆)，Wenchuan(汶川)，Kunming(昆明)，Xishuangbannan(西双版纳)，Lijiang(丽江)，Dali(大理)，Jinghong(景洪)，Guiyang(贵阳)，Nanning(南宁)，guilin(桂林)，Liuzhou(柳州)，Fuzhou(福州)，Xiamen(厦门)，Shantou(汕头)，Chaozhou(潮州)，Jieyang(揭阳)，Shanwei(汕尾)，Huizhou(惠州)，Guangzhou(广州)，Dongguan(东莞)，Shenzhen(深圳)，Zhanjiang(湛江)，Leizhou(雷州)，Foshan(佛山)，Zhongshan(中山)，Jiangmen(江门)，Zhuhai(珠海)，Hongkong(香港)，Macau(澳门)，Haikou(海口)，Taiwan(台湾)}
+
+3] Further plan
 
 
 世界城市和地区
