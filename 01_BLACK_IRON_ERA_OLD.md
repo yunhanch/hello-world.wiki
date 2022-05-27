@@ -289,7 +289,7 @@ E]] MILITARY CHESS [四洲军棋]
 
 01] European Union [EU, 欧盟]
 
-European countries can have adjusted boundaries due to ethnic and value issues leading to shift of central regions to certain directions, which may give rise to the redefinition of the map of EU, taking Brussels still the headquarter
+European countries can have adjusted boundaries due to ethnic and value issues leading to shift of central regions to certain directions, which may give rise to the redefinition of the map of EU, taking Brussels as the headquarter
 
 European Union(EU, 欧盟, 1993-, 27 countries, 24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
@@ -546,7 +546,6 @@ CM                喀麦隆                                Cameroon             
 CN                中国                                China                                        86
 CO                哥伦比亚                        Colombia                                57
 CR                哥斯达黎加                        Costa Rica                                506
-CS                捷克                                Czech                                        420
 CU                古巴                                Cuba                                        53
 CY                塞浦路斯                        Cyprus                                        357
 CZ                捷克                                Czech Republic                                420
@@ -578,6 +577,7 @@ GU                关岛                                Guam                    
 GY                圭亚那                                Guyana                                        592
 HK                中国香港特别行政区                Hongkong                                852
 HN                洪都拉斯                        Honduras                                504
+HR                克罗地亚                            Croatia              385
 HT                海地                                Haiti                                        509
 HU                匈牙利                                Hungary                                36
 ID                印度尼西亚                        Indonesia                                62
