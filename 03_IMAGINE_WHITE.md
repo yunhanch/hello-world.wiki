@@ -228,9 +228,11 @@ GTIIT 5th floor
 小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
+SK339  Trondheim TRD->OSL 17DEC OSLO        2021
+KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
+MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
 
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
-
 
 DNA碱基
 A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
