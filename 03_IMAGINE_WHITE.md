@@ -230,7 +230,6 @@ GTIIT 5th floor
 
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
 
-
 SK339  Trondheim TRD->OSL 17DEC OSLO        2021
 KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
 MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
@@ -254,7 +253,7 @@ Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 "海的来处变成了海凌厉的牙齿" comment: 2016核心关切
 
 skype: the sky hasn't crashed yet
-zoom: sever in china
+zoom: server in china
 
 法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春) 方法 vs. 办法 做法 vs. 作法
 新加坡 巩 胡卢(Hu and Lu，Hulu，西藏)
@@ -406,9 +405,11 @@ Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978
 切诺贝利和日本核泄漏
 核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的魔蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突
 
-
 SARS，Coronavirus，Influ
 They (SNAKES) deliver virus generated from lab to other countries over the world through secret way，e.g. conference，and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus，if they have control of some key parts of those countries such as local institutes of virology，they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human，SARS and coronavirus are both such case.
+
+2014 挪威石油油价下降，中国在油价低谷购进了大批石油，魔蛇喜欢从油的燃烧中获取能量，路上出现了许多机动车辆，一是用于恐吓，二是用来给魔蛇充能，它们在空中用烟制造幻景污染环境，需要补充大量的能量，他们(SNAKES)通过打压全球石油油价让中国在低价时期购进了大批石油，主要是为了给它们供能，它们对能量的需求越来越多，主要是通过机动车辆的燃烧吸热，路上的车子表现行为有些奇怪，因为它们会附在上面，它们的意识(能量芯片)很强，可以将能量聚拢，但是三维能量杂质比较多，柴油，汽油和煤烟，会出现消化不良的现象，白天不够，晚上会出去吸收大量的能量，他们会给它们供，把天上弄得乌烟瘴气，对人的大脑影响很大
+
 
 雾霾与沙尘暴
 他们(SNAKES)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
