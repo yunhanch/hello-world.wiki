@@ -8,7 +8,7 @@ Copyright (R) Yunhan Chu，2022 - 2042
 
 [https://drive.google.com/file/d/1_ZB5DOntulpiBNJJJB5Q-RUtF32g0WIT/view?usp=sharing]
 
-[PASSPORT NO. EG1767261，China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com yunhanch@gmail.com]
+[PASSPORT NO. EG1767261，China] [MOBILE: (0086)19880847074] [EMAIL: yunshan.zhu@qq.com]
 
 [ADDRESS 1] Prof. HE Xuezhong (FWD: Chu Yunhan)，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
 
