@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性——洞察本质：不在于权力，声色，在于道理]
 
-2022.03.21 (620Lines pages words letters)
+2022.03.21 (630Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -104,7 +104,7 @@ open(开) or close(关)
 3) 命运 (destiny，books，stories)
 M: male F: female
 a) 红楼梦(stonebook，steinbok，羊|yang)
-G (hunt): 陈荷 (3 mothers: H C C)
+G (hunt): 陈荷 (3 mothers: H C C) [you choose to do things you are interested in, you choose to trust youself]
 叶(F) <- holmen(M): jostein(M,1st)，turid(F)(姑，2nd)
 陈(F) & holmen:jostein(M): oddgeir(M，G，1st)，sister(F，2nd)
 C(su)：朱周
@@ -228,11 +228,12 @@ GTIIT 5th floor
 小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
+中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
+
+
 SK339  Trondheim TRD->OSL 17DEC OSLO        2021
 KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
 MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
-
-中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
 
 DNA碱基
 A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
@@ -252,9 +253,11 @@ Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 
 "海的来处变成了海凌厉的牙齿" comment: 2016核心关切
 
-法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春)
-新加坡 巩 胡卢(Hu and Lu，Hulu，西藏)
+skype: the sky hasn't crashed yet
+zoom: sever in china
 
+法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春) 方法 vs. 办法 做法 vs. 作法
+新加坡 巩 胡卢(Hu and Lu，Hulu，西藏)
 
 Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
 echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
@@ -305,6 +308,7 @@ GE GENOME
 雲 云
 空 红
 万 方
+力 办
 ho he
 university universe
 梦 meng mong
