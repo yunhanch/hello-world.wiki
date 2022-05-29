@@ -258,6 +258,7 @@ Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 
 skype: the sky hasn't crashed yet
 zoom: server in china
+choose: illumina(email) permutation(R)
 
 法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春) 方法 vs. 办法 做法 vs. 作法
 新加坡 巩 胡卢(Hu and Lu，Hulu，西藏)
@@ -318,6 +319,8 @@ university universe
 
 黑洞悖论
 What DEVIL want is 林, but what human want is 叶
+
+集体犯罪
 
 双鱼玉佩
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
