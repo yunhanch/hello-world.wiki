@@ -205,18 +205,28 @@ d. patterns with association showing up more than one time within 2 miles : eina
 改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
     2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
 
-EN NO 10 US(1619 弗吉尼亚议会 荷兰商船 1620 五月花号) (1756-1763 英法北美战争 巴黎和会) CN(house 2012)
+EDUROAM [NTNU，GTIIT]
+
+黑洞悖论
+What DEVIL want is 林, but what human want is 叶
+zi and mo，25 Feb
+圣经：圣父 圣子 圣灵 三位一体
+
+合约期
+EN NO 10年
+US(1619 弗吉尼亚议会 荷兰商船 1620 五月花号) (1756-1763 英法北美战争 巴黎和会) CN(house 2012)
 十 ten add(+) cross(x) 
 十年生死两茫茫 不思量 自难忘
 人生十年一瞬间 有多少朋友在你眼前浮现 又有多少朋友被你遗忘
 
-FR HL 5 CA
+FR HL +5年
 英法百年战争(1328 瓦卢瓦王朝 腓力六世，1337 爱德华三世，1428 奥尔良 圣女贞德 兰斯 查理七世 1431 cross burning，勃艮第公爵菲利普Philippe of Burgundy法王和解，巴黎(1436) 諾曼底(1450)及波尔多(1453.10)
 法荷战争(1672-1678 路易十四 西班牙 遗产战争 比利时 荷兰 1668 荷兰 英国 瑞典 三国同盟 1670 查理二世 多佛密约 1672 威廉三世 1674 瑞典 德国 丹麦 柯尔贝关税 1676 地中海 西西里岛 努伊特 迪凯纳 1677 威廉 玛丽 1678 根特 伊珀尔 奈梅亨条约)
-
 十五的月亮
-十五的月亮十六圆 (+1)
+十五的月亮十六圆 (+1)(?)
+
 GTIIT 5th floor
+
 
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
 西岐[jew 周] 东华[east 王]
@@ -316,11 +326,6 @@ GE GENOME
 ho he
 university universe
 梦 meng mong
-
-黑洞悖论
-What DEVIL want is 林, but what human want is 叶
-zi and mo，25 Feb
-圣经：圣父 圣子 圣灵 三位一体
 
 集体犯罪
 
