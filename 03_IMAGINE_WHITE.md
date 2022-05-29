@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性——洞察本质：不在于权力，声色，在于道理]
 
-2022.03.21 (630Lines pages words letters)
+2022.03.21 (640Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -319,6 +319,8 @@ university universe
 
 黑洞悖论
 What DEVIL want is 林, but what human want is 叶
+zi and mo，25 Feb
+圣经：圣父 圣子 圣灵 三位一体
 
 集体犯罪
 
