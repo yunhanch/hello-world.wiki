@@ -218,7 +218,6 @@ FR HL 5 CA
 十五的月亮十六圆 (+1)
 GTIIT 5th floor
 
-
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
 西岐[jew 周] 东华[east 王]
 鲁迅(周氏三兄弟 朱安 鲁氏)
@@ -246,9 +245,14 @@ un united nations，united states
 Germany DE(德) or GE? 法兰克福
 冠词(article) an(english) en(norsk)
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
+
 于 佘 余(yu wo) 涂
 伦 华伦天奴 斯伦贝谢 周杰伦
 切 撒切尔 切尔西[2 lions 兰帕德 杰拉德]
+特  凯尔特 萨特 沙特 克利奥帕特
+隆  隆镇 乾隆 袁隆平 吴奇隆 卡梅隆
+赫  赫本 赫胥黎 赫鲁晓夫 赫尔墨斯 赫瑞瓦特
+姆 毛姆 詹姆斯
 
 "海的来处变成了海凌厉的牙齿" comment: 2016核心关切
 
@@ -265,7 +269,7 @@ huang -> purple -> zi -> odd (3: nardo，kiwi，gtiit) -> singularity
 
 
 radio mo mo mo ...
-kommune olavhallen，violin，position，mari(3)，auto，ila，chorus，use cell
+kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell
 sirkus beheaven torg lade citysyd
 Mcdonald's supergirl close
 lenovo bowling，sushi，de novo，shell (csh ksh bash)，ida(4)，auto，polite and hastle，dive，lovre(buss)，knock out，avfall，avatar
@@ -312,6 +316,8 @@ ho he
 university universe
 梦 meng mong
 
+黑洞悖论
+What DEVIL want is 林, but what human want is 叶
 
 双鱼玉佩
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
