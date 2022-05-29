@@ -470,6 +470,7 @@ They also need education，they choose application disciplines，such as compute
 蛇行天下 大规模演戏的原理
 物联网 电脑手机 软件调度 APP 通知(message notification) 隐形的"上司" "滴滴" -> "快滴" 说不出口的戏
 他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(SNAKE HOOKS)一直隐藏在幕后，主要在西欧，中国盘踞着他们培植的亚洲人蛇，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年(挪威10年，荷兰5年，2022.05.22截止，若有1年延期，一定是在荷兰名下，从某种程度上来说，把4.5年放到挪威，把1.5年放在中国，尤其是在中国不太合理，从另一个方面来看，荷兰的背后有一股力量把这件事往外推，法国很可疑，mark:魔蛇半夜来跟我说是16年而且它们也承认是荷兰，26.05.2022)
+他们也会用看不见的微波(Microwave)去模拟魔蛇去跟人讲话或者御人的意识去做他们想让他们干的事，这就是说，世界上到处潜伏着"微波蛇"，它们跟魔蛇比就是它们不能读取人的意识，只是发送消息(29.05.2022)
 
 合同与伦理
 对世界人尤其是中国和以色列：遵守合约，服从任务的安排(特别是有恶意的)，跟"军人以服从命令为天职"有何区别
@@ -496,6 +497,7 @@ Devil snakes insist on that it is the sounds/voices from your own brain(磁性�
 Answer: 1) If you are sounds/sounds from my own brain，you should be able to speak english and norsk，instead of only chinese dilect. Since you bite my thoughts，in order to prove，I can think by chinese，and you must speak in english or norsk，instead of repeating my thoughts.
     2) Sounds given by machines can be heard by my brain too，do you think the sounds of machines are also from my brain?
     3) 意识!=声音，how can you prove the sounds are from my brain?
+近期它们又说它们是魔鬼，而不说是我脑子里的声音，今天是第二次说(29.05.2022)
 
 密码(Password) 国家机密 ENIGAMA
 When human input password on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to 国家机密，他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
