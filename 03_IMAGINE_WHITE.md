@@ -327,20 +327,20 @@ ho he
 university universe
 梦 meng mong
 
-SNAKES HOOKS 不该存在于宇宙空间
+HUMAN SNAKES，SNAKE HOOKS 不该存在于宇宙空间
 HUMAN 集体犯罪
 
 双鱼玉佩
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
-他们(SNAKE HOOKS)在罗布泊养殖了大量的SNAKES，通过克隆技术用SNAKES生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩)，现在活着的79年左右出生的张李男性里面有许多是SNAKES产出来的，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示，那是一个特别艰难的时刻，湘云独自一身，无力挽救，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
-从我的经历来看，我有两个丈夫，其中的一个是那段时期SNAKE生的，而我的孩子疑似有三个，一个是我生的，另外的两个是试管婴儿，分别来自这两个丈夫，DEVIL SNAKES的出现导致宇宙在膨胀(see later 魔兽解析)，并逐渐稀释融入黑洞，如果不及时除魔，后果不堪设想，于我来说，开弓没有回头箭，我要拿到天下，拯救宇宙
+他们(法国HUMAN SNAKES)在罗布泊养殖了大量的SNAKES，通过克隆技术用地面上的蛇(GROUND SNAKES)生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩)，现在活着的79年左右出生的张李男性里面有许多是GROUND SNAKES产出来的SNAKE HOOKS，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示，那是一个特别艰难的时刻，湘云独自一身，无力挽救，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
+从我的经历来看，我有两个丈夫，其中的一个是那段时期GOUND SNAKES生的，而我的孩子疑似有三个，一个是我生的，另外的两个是试管婴儿，分别来自这两个丈夫，DEVIL SNAKES的出现导致宇宙在膨胀(see later 魔兽解析)，并逐渐稀释融入黑洞，如果不及时除魔，后果不堪设想，于我来说，开弓没有回头箭，我要拿到天下，拯救宇宙
 
 Snake Hook Hierarchichy
 他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
 他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔)，92-95年在楼基初中(崔，钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
 
 top level
-SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them，they call defects as rights，they listen to conciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
+SNAKE HOOKS with human faces from cross-breeding of snake hooks and ground snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them，they call defects as rights，they listen to conciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
 
 second level(3word name，with snake ancestry at certain generations due to mixed genes，which can be very evil to do bad，especially male，snakes won't protect their lives because of their evil contributions，they abuse them，they say 你死无葬身之地 in female voice)
 
@@ -445,7 +445,7 @@ They (SNAKES) deliver virus generated from lab to other countries over the world
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v)，繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
 2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes，'z' is imported from simplified chinese(2D words) ，zoom，zara，thus z was invented as a mark letter with only a few words seen in dictionary
 26 uppercase letters invented on the earth (can be by jewish)，they were preferred to be more sharp (e.g.，A，M，N，W can be inspired from 'v'，'z') - they like 'triangle' (3 corners) better than 'circle'，chinese used 口 (4 corners)，they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england'，'united states'，'america')，however，symmetric shapes were invented in uppercase as much as possible (e.g. A，H，I，M，O，T，U，V，W，X，Y)，and they preferred asymmetric letters ('B'，'C'，'D'，'E'，'F'，'G'，'J'，'K'，'L'，'N'，'P'，'Q'，'R'，'S')，they switched 'Q' to 'O'，and shifted from queen to king
-Devils (snake hook) are not good at speaking of language，they used to using symbols to indicate their meanings，they make human fall for their poison(蛊) and drive them to act，their behaviors often look like mime(哑剧)，a typical scene on the road from Lade to Nardo，the traffic policemen standing besides the yellow-and-black security warning sign，show how to drive through
+Devils (snake hooks) are not good at speaking of language，they used to using symbols to indicate their meanings，they make human fall for their poison(蛊) and drive them to act，their behaviors often look like mime(哑剧)，a typical scene on the road from Lade to Nardo，the traffic policemen standing besides the yellow-and-black security warning sign，show how to drive through
 G e C c: G and e was to seal C and c,'e' devil injected evil into it looking like its mouth and even used crocodile as symbol，which is not suitable to be placed at every place，in some words，it's possible to see the shade of devil，such as，'grey'，while 'gray' is better
 'I' represents 'I'，while 'i' is not seen with the meaning 'I'，'i' represents 'in' in norsk，thus 'in' means 'inn' eller 'inne'，'m' was shaped in a symbol of two doors of house，while they preferred one door represented by 'n'，with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left，'s' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of 'pl.' - it's fine to use abbreviation，but it's important to add a '.'，they took the latter，snake and satan also have 's'，c(C)，o(O)，s(S)，v(V)，z(Z) were kept in same shapes in uppercase，it's not easy to find more suitable symbol for each of them
 they imposed additional marks (Åå，Øø，Ää，Öö) on the letters they had used to pollute other languages，especially chinese，norsk，svensk，nevertheless，the chinese pinyin is in lowercase，so it's good to pronounce 26 english letters with uppercase in regular english way，thus 'Rr' is 'R'，'Bb' is 'B'，'Jj' is 'J'，'Pp' is 'P'
@@ -475,7 +475,7 @@ They also need education，they choose application disciplines，such as compute
 
 蛇行天下 大规模演戏的原理
 物联网 电脑手机 软件调度 APP 通知(message notification) 隐形的"上司" "滴滴" -> "快滴" 说不出口的戏
-他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(SNAKE HOOKS)一直隐藏在幕后，主要在西欧，中国盘踞着他们培植的亚洲人蛇，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年(挪威10年，荷兰5年，2022.05.22截止，若有1年延期，一定是在荷兰名下，从某种程度上来说，把4.5年放到挪威，把1.5年放在中国，尤其是在中国不太合理，从另一个方面来看，荷兰的背后有一股力量把这件事往外推，法国很可疑，mark:魔蛇半夜来跟我说是16年而且它们也承认是荷兰，26.05.2022)
+他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(HUMAN SNAKES)一直隐藏在幕后，主要在欧洲，法国，中国盘踞着他们培植的亚洲蛇刁(SNAKE HOOKS)，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年(挪威10年，荷兰5年，2022.05.22截止，若有1年延期，一定是在荷兰名下，从某种程度上来说，把4.5年放到挪威，把1.5年放在中国，尤其是在中国不太合理，从另一个方面来看，荷兰的背后有一股力量把这件事往外推，法国很可疑，mark:魔蛇半夜来跟我说是16年而且它们也承认是荷兰，26.05.2022)
 他们也会用看不见的微波(Microwave)去模拟魔蛇去跟人讲话或者御人的意识去做他们想让他们干的事，这就是说，世界上到处潜伏着"微波蛇"，它们跟魔蛇比就是它们不能读取人的意识，只是发送消息，他们会跟人的概念学干坏事(29.05.2022)
 
 合同与伦理
@@ -623,7 +623,7 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 四十年目睹之怪现状
 1)从GTIIT南校区学院路直走然后右拐到大学路，汕头大学和广东以色列理工学院的牌子赫然在目，右边的一幢破旧的建筑千疮百孔仿佛在释放一种无言的伤痛，它与周围正在轰轰烈烈建筑的工地形成了一种鲜明的对比，路上一如既往有许多大型机动车，油罐车在开，它们也许有该去的地方，但是问题是这么多的车是否必须要从这条道上走，它们为何不能分流，而且在教育机构周围大张旗鼓地开这么的多的车子，发出巨大的噪音，到底是什么意思？每天这这些车辆的来龙去脉必须要有明确的监控与记录，大学路的上方有一排灯，不断地轮流往外冒白光，仿佛是漏电，因为光已经溢出了灯罩，它们并不像测交通车辆通过的灯，尽管表面上看上去有车子通过的时候它们有的会闪，然而车道空着的时候它们也会闪，还有时候一个左车道上的车开过来，右车道上的灯在闪，再往前去，也有类似形状的灯，它们并没有这样
 
-2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞HOOKS仗着他们国外的SNAKES亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，SNAKES在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
+2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞SNAKE HOOKS仗着他们国外的HUMAN SNAKES亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，SNAKES在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
 
 3)30.03.2022 汕大对面十字路口，从西往东，一辆小型货车，从左边红灯的情况下冲了过来，我幸好等了一会儿，31.03.2022 有交警在汕大十字路口维持秩序
 
@@ -645,6 +645,3 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 哲学与常识
 圣徒与狮子的祈祷 人的主观能动性 神无法一直去救一个人 因为DEVILS会一直害
-
-论蛇和刁(SNAKES and HOOKS)的危害性
-SNAKES and HOOKS比DEVIL SNAKES更可恶，魔蛇一天到晚忙得不亦乐乎去人那里给他们挤意识，而他们(SNAKES)在欧洲幕后操纵，他们(HOOKS)在亚洲一年到头边吃边耍子，一边派魔蛇来骚扰你(说你有个好基因，好啊没得命的基因)，读取你的意识，偷学你脑子里的东西(such as，宇宙的秘密)，一边直接通过它们发送他们肮脏的意念来攻击你，并且还瞧不起你呢，说你这里不好，那里不行，说你不好的同时通过远程桌面改你电脑上的内容，以病毒的方式发送肮脏的图片到你桌面的右下角并且自行勾，他们维护了一套自己的恶意信息库，把全世界人特别是名人的信息录在里面，并且篡改和杜撰了许多不怀好意的信息和图片，然后把你的搜索引擎(such as，google and baidu)的搜索内容替换成他们信息库里贮藏的东西，一般人看不到，只给他们要攻击的人看到，他们会从他们的自留库里用模糊匹配(包括图片)去寻找特征相似的人送到你面前做符号，他们也会用他们御用的渣子给他们拍垃圾广告专发给你看，YOUTUBE里植入了他们一些恶意的广告，他们通过魔蛇直接发送意念给用于操纵物联网的电脑(他们发送意念给魔蛇，魔蛇发很低的声音给电脑，电脑通过语音识别搜索调度恶意内容给他们要攻击的对象，这些是已经实现的自动化，速度非常快且不容易查，他们对这样的途径非常上瘾，停不下来，千百年来一直在做且升级)，他们还会制造各种各样的怪异的噪音(e.g.建筑工地声音，操场魔兽，狗叫)用来恐吓或者给魔蛇扩音攻击人的大脑，千百年来，他们(mainly HOOKS)跟蛇混交，导致他们的特性越来越恶，越来越接近蛇的本质，他们让魔蛇去吸收宇宙里的能量，并且释放有害气体腐蚀人脑污染环境，致使宇宙气化膨胀变形，并且变得越来越黑暗，宇宙可能等不到从大爆炸到奇点就没有了，因此他们是世界祸端和战争的制造者尽管他们躲在背后且性格胆怯，必须尽快除掉，甚至在魔蛇之前，不然宇宙没了，谁都不要想活命，不得不浩浩荡荡昏昏暗暗地一齐死，更谈不上开发新的世界。
