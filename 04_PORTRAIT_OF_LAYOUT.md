@@ -1,650 +1,431 @@
-IMAGINE WHITE[证悟空性——洞察本质：不在于权力，声色，在于道理]
+PORTRAIT OF LAYOUT [品绘格局 拍案惊奇]
 
-2022.03.21 (650Lines pages words letters)
+2022.03.21 (430Lines pages words letters screens endrows)
 
-Copyright (R) yunhan chu，2022 - 2042
+Copyright [R] yunhan chu 2022 - 2042
 
-[https://github.com/yunhanch/hello-world/wiki/03_IMAGINE_WHITE]
+[https://github.com/yunhanch/hello-world/wiki/04_PORTRAIT_OF_LAYOUT]
 _________________________________________________________________________________
 
-SNAKE HOOKS are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
-SNAKE HOOKS are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs
+SNAKE HOOKS are listening watching changing and deleting text，so it's not guaranteed that things are correctly listed
 
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
 
-证悟空性 洞穿本质: 明空 悟空 证空 破空
-copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
+库本美格 [COOP MEGA] [再接再励 继续立功]
+
+中科院 高能所(航天大院) 盐湖所 数学所 物理所 化学所 声学所 电子所 过程所
+
+名门之秀五粮春 易初莲花屈臣氏
+沃尔玛 家乐福[Nothing is comparable to you] 物美
+普利策[pulitzer] 奥斯卡[oscar] 格莱美[grammy] 菲尔兹[fields] 阿贝尔[abel] 诺贝尔[nobel] 麦克阿瑟[macarthur]
+洽洽瓜子[金陵十二钗 禄 人散去 一弯新月天如水]
+美的空调[原来生活可以更美的]
+盐津铺子 纯甄香雅[Denmark taste]
+仰韶文化 阿莫西林 何以解忧 唯有杜康
+利群 内心旅程 让心灵去旅行
+威士忌 山口百惠 以好奇引领对话
+哥伦比亚 华谊兄弟
+弗吉尼亚 比尔盖茨
+伊丽莎白 蒙娜丽莎
+钻石恒久远 一颗永流传
+邦迪 云南白药 景田 农夫山泉 汇源妙趣友
+NIVEA SUN (Protect & refresh Cooling Sun Mist 50 HIGH)
+蝴蝶梦 达芙妮 小虎队
+中美史克 记忆集美 华伦天奴 斯伦贝谢
+空中英语教室 史蒂夫 安吉拉 米歇尔 彭蒙惠
+明居正 马西屏 曲洋 凝观 凤凰传奇
+年代向钱看 档案 解密 JUPYTER NASA SPACEX TESLA SCHRODINGER 无码看中国
+你还没有来 思念就已经发亮 我有一个蒲公英的梦 在时光的背后隐藏 泰勒 费勒 席勒 米勒 富勒
+广而告之 [gjensidige telenor]
 _________________________________________________________________________________
-Think about that the whole of your life is according to whose arrangement，and who arranged your life.
+模式之美
+[模方 双鱼玉佩 口诀] 左小鱼 [上右下右上右右下] 右小鱼 [上左下左上左左下]
+[模方 一字拐角 口诀] 一[上左下右下 顺上逆] 右下角[顺上右下右上左下逆] 中菱归左[右上左下] 中菱归右[左上右下]
+[五行 相生相克] 金 火 土 木 水
+[太极八卦 两仪生四相 四相生八卦] 乾[qian] 坎[kan] 艮[gen] 震[zhen] 巽[xun] 离[li] 坤[kun] 兑[dui]
 
-
-Always be alert about your consciousness，think about whether they represent your own mind，as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have，such as，abuse，anger，bordom，pessimism，suicide，which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils，it's not a good sign.
-
-
-Look at the pictures taken by your camera，how many of them are clean，you think the cloud in the sky is cloud，but they are not，they are devils，they are smoke absorbed by snake from air pollution resulted from factory exhaust，motor vehicle emission，they are ugly，dirty and toxic，they are polluting the earth and influencing the brain of human every day.
-
-
-English cannot be official language of USA，USA must have its own official language，Chinese cannot serve for USA
-
-If you prefer blue，don't hide the blue sky
+读文解字
+[涛 7: 李 薛 张 李[F] 文 刘 高] [磊 7: 李[F] 黄 丁 杜 邵 涂 徐] [娟 5: 王 杜 谭 吴 李] [琳: 陈 蒋 谢] [薇 4: 赵 丁 周 杜] [毅 5: 陈  陆 王 饶 聂] [莉 4: 池 张 何 李] [王小波 2] [储海燕 2 晓燕 4: 唐 崔 索 张] [谢烨 2] [盈盈 2: 任 张] [岩松 2: 白 赵] [若曦 2]
+毛 阿敏[三国演义 历史的天空 渴望 绿叶对根的情意] 红梅[祥来] 宁[涛声依旧] 不易[香蜜沉沉尽如霜] 川[逃跑计划] 润之[1893.12.26-1976.09.09 毛笔体 图书管理员 论持久战 埋骨何须桑梓地]
+代 忠德[云南 清华化工 天津 沙特 挪威 科罗拉多 汉阳 画 青蒿素 奶粉 暖房子 菲比的模法 华人优秀留学生奖学金 鑫 会] 谢[barnehage sykhus politi rica hotel chemical engineering meeting anne cup buss prinsessegata jakob's mom norge buss fiolveien alexander's mom polen]
+贝 贝尔实验室[bell] 斯伦贝谢 诺贝尔 贝叶斯
+谢 灵运 晋[清凉寺钟声] 琳[3][重庆 lion library cosplay 父亲 noodle cool il 两个鼻孔 蹦极 防辐 HSE hair purple R] 霆锋[华星 龙虎门] 烨[2:演员 妻][雷米 顾城别恋] 谢尔盖·艾伏隆[茨维塔]
+巴 金[家春秋 雾雨电]
+切 切尔西[2 lions 兰帕德 杰拉德] 切·格瓦拉[Emesto Guevara 1928.06.14-1967.10.09 argentina cuba spain ireland 1956 七二六运动 1961 吉隆湾[猪湾]入侵 游击战 NORTON 革命前夕的摩托日记 安第斯山脉 阿根廷 智利 秘鲁 哥伦比亚 委内瑞拉 刚果 玻利维亚 中情局 时代 英勇的游击队员 纽约客 革命的一生]
+撒 撒切尔[台阶 烟圈] 撒贝宁
+萨 顶顶[左手指月] 萨日娜·包[sarina 北科 41 步非烟 人生八苦] 尼古拉·萨科齐[1955.01.28] 胡安·安东尼奥·萨马兰奇(1920.07.17-2010.04.21 西班牙 巴塞罗那 奥林匹克 天津静海纪念馆)
+诺 诺基亚[nokia] 诺贝尔奖[nobel prize 文学literature 物理physics 化学chemistry 医学medicine 和平peace] 阿贝尔数学奖[abel prize]
+微 软[茨] 信[letter]
+信 中信 信天游
+卡 卡文迪许实验室 菲德尔·卡斯特罗[Fidel Alejandro Castro Ruz 1926.08.13-2016.11.25 古巴 卡斯特罗主义 1953 七二六起义 1955 七二六运动 墨西哥] 劳尔·卡斯特罗[Raul Modesto Castro Ruz 1931.06.03 古巴革命 七二六起义 七二六运动]
+茨 比尔·盖茨[microsoft 微软 碳中和] 斯蒂芬·茨威格[1881.11.28-1942.02.22 桎梏 三大师:巴尔扎克,狄更斯,陀斯耶夫斯基 一个陌生女人的来信 象棋的故事] 玛琳娜·茨维塔耶娃[1892-1941 我想和你一起生活 在某个小镇]
+羡 菲[australia c aspen ocean][津][dub 厦]
+菲 比 菲兹杰拉德 菲尔兹
+翟 志刚[家有九凤] 秋红[津·宝坻][dub 厦]
+孔 子[论语] 凿壁偷光 墙上的光斑 融[让梨] 丽娜[新疆 克拉玛依 天津 青岛 北京][dub 幻 NO_TRD][19/04/22 孔->东山顶上->则] 笙[欢乐颂] 祥熙 祥疆[新疆 玉泉路 beer] 庆东[飞雪连天 笑书神侠] 
+孟 子[孟母三迁 天降大任于斯人也] 非[非诚勿扰] 飞[神雕侠侣] 小冬 晚舟
+乐 嘉[色彩学]
+郭 靖 襄[峨嵋] 子仪 彩凤 淑珍 金锁 立槿[青海 天津 四川][幻 NO_TRD] 力[中科大] 畅 妍[sinosoft] 宏[GAME]
+刘 涛[6][天龙八部 欢乐颂 花红花火 陪你一起长大 模方] 欢[好汉歌 弯弯的月亮 you and me] 海燕[西中上铺] 红芸[电话里同学的同学] 伯承[十大元帅] 谦[春晚 模术] 勤[量子通信 nc] 备 墉 瑜[columbia 民主的细节] 烨[拿什么拯救你 我的爱人] 凡[bgi rotterdam 法医 eye color] 昌明 昌月 昌琴 剑书[艾雅] 水珍 晓庆[芙蓉镇] 晓波[1955.12.28-2017.07.13 2010 nobel peace prize] 晓敏[青千 青岛] 会洲[IPE 发散思维 延长线 莫斯科郊外的晚上] 宝杰[关键时刻] 嘉玲[苏州 2046] 以达[达明一派 石头记] 洪明 洪娟 天宇[sinosoft 通赔] 雅兰 畅[78 雷 巧侠 龙凤 sinosoft 杯子与渣子] 洋[sinosoft 车保] 庄[北工 sinosoft 车保 匹萨] 艳梅[sinosoft] 刚[宜宾 北大与清华 地球物理 循环经济 铝 nc 大大 希希 欢欢 蝴蝶兰 君子兰 横跨三界 好 嘻嘻] 振辉[北大] 雪华[庭院深深 海鸥飞处彩云飞] 少奇 松仁[京华春梦] 德华[王丽娟 墨攻 谢谢你的爱 忘情水 来生缘] 若英[春天的心里深藏着秋天 那天的云都已料到 所以脚步才轻巧 后来 秋天为了花来找过春天 春天为了林去找夏天 夏天为了雪去找冬天 后来 秋天终于明白 在她心里隐藏的不是一个为了林的春天 而是一个为了叶的冬天 后来 天下无贼] 诗诗[步步惊心 若曦] 亦菲[神雕侠侣 花木兰 四大名捕 无情] 艳荣[Luleå 海安] 一骝[ntnu elsevier il] 为民[现代中国文学 美丽小巩俐 八宝山 央视 道士塔 民俗] 强东 未鹏[mind hacks] 勰[文心雕龙] 明湘[漂洋过海来看你] 心武[茅盾文学奖 百家讲坛 揭秘红楼梦 班主任 钟鼓楼 飘窗]
+洪 林[上海 ntnu 海洋 KFK 里斯本] 启[红雪莲] 晃[iLook世界都市] 海云[西中转笔]
+海 萍[德] 藻 青
+闻 一多[死水 叫卖歌 门中有耳 诗歌押韵]
+门 门捷列夫[元素周期表]
+里 埃米尔·里尔克[1875 菩登湖 大路缓缓地延伸进黑 有些东西不死 人就过不好 魔鬼懒着不死 魔鬼不顾人命 魔鬼没有眼睛 不读书 魔鬼没有手 不盖房 不写长长的信 魔鬼 不在林荫路上徘徊 无落叶翻飞 魔鬼在窗户的外面 不哭也不笑 魔鬼总在可见光里 安静地想着什么时候死的事]
+夫 尤里·邦达列夫[1924.03.15-2020.03.29 童年时代的一颗星] 列夫·尼古拉耶维奇·托尔斯泰[Leo Tolstoy 1828.09.09-1910.11.20 战争与和平 安娜·卡列尼娜]
+燕 十三 池[人海 将进酒 从前慢] 难飞[乱世风云]
+魏 久安 娜娜[政法大学 北大 上海 法律 油漆] 源[师夷长技以制夷] 荣宝[TIT 有机化学]
+范 仲淹[先天下忧而忧 后天下乐而乐] 冰冰[还珠格格 墨攻] 丞丞 本银 群忠[西南交大 virgin 8312096 500M CNY 峨嵋 青城 都江堰] 伟 玲[楼基语文]
+达 达芙妮 达特茅斯学院[常春藤]
+茅 盾[子夜] 以升[苏·镇江 桥梁工程] 台
+詹 天佑[京张铁路纪要]
+习 仲勋[深圳 合影父子三] 近平[1953.06.15 60明泽 清华化工 澳大利亚 英国 希腊 不忘初心 牢记使命 2015阅兵 一路一带 亚投行 循环经济 高风亮节 法广(RFI) 国宴 四菜一汤 庆丰包子 王室家宴 武汉万家宴 追梦人 KING蒙 港珠澳 终身制 从政 不忘初心 牢记使命 老虎苍蝇蛇头岛] 远平[经商美国]
+仲 梅芳 亚芳 培鑫 兆红 言龙[自行车 背世界名著 学费 管别人家的闲事] 仲勋[改革开放 广东] 素平[隆镇] 伟松[楼基几何] 伯业[西中语文] 伯鲁 洪亮[南通师专] 廉刚[江阴] 丽琴 从华[徐矿 怀柔 慕田峪 红螺寺] 小琴 小燕[丹凤桥] 济华 济米 梦桐[风中的无脚鸟 扶桑 爱你如长风][dub 厦] 俊 海军 小燕 小妹 亚历山大·大仲马[Alexandre Dumas 1802.07.24-1870.12.05 三个火枪手 基督山伯爵 基恩] 亚历山大·小仲马[Alexandre Dumas fils 1824.07.27-1895.11.27 茶花女]
+管 仲 伟[北京 挪威 巴厘岛 GE] 虎[八佰]
+严 梅芳 凤英[黄梅戏] 宪 歌苓[芳华 金陵十三钗] 家炎[现代中国文学] 家祺[武进 1942.12.25 权力与真理 全球财富论]
+葛 衣情[霜叶红于二月花] 优[活着 不见不散 赵氏孤儿]
+罗 成[隋唐演义] 贯中[三国演义] 荣恒[十大元帅] 瑞卿[大将] 振宇[逻辑思维 武汉演讲 南通 读库 66 22 无数次凝望深渊 也无数次被深渊凝望 风暴眼 风向标 火龙果 比目鱼] 文[小李飞刀 铁血丹心] 大佑[纵贯线 恋曲1990 东方之珠 鹿港小镇] 罗曼·罗兰[约翰·克里斯朵夫] 中旭[失眠的夜 星光灿烂] 罗宾汉[英 诺丁汉雪伍德森林]
+裘 柏林 庄[风声] 千尺[绝情谷] 罗靖文[dub NO_TRD 厦] 罗素文[dub NO_TRD 厦] 海正[爱我的人和我爱的人]
+北 北陵[五一 集市 马戏团]
+曹 操 高潮[官共] 雪芹[香山 红楼梦 层林尽染] 保平[李米的猜想] 宝琴[隆镇] 宝红[隆镇][幻 NO_TRD] 操[子建 短歌行 何以解忧 唯有杜康 但为君故 沉吟至今] 禺[雷雨] 凤武 祥山 劲松 一平 爱平
+晁 盖[水浒 托塔] 兆红[名字幻景]
+石 雷 达开 兆兵 家俊 小峰[大] 中玉
+乌 乌兰托娅[红雪莲]
+邬 君梅[末代皇帝 宋美龄]
+乃 学英[青海盐湖]
+章 子怡[我的父亲母亲 卧虎藏龙 罗曼蒂克消亡史 一代宗师 太平轮 名人面对面:国际背后的付出][幻 问了一个问题 她和巩俐是不是很像 dragvoll moholt roundabout NO_TRD] 浩然 丹丹 美娟[五一北陵抽奖TV] 峰[小] 艳 祥来 泽天[珍珠奶茶 海安路 cambridge 京东] 含之[往事并不如烟]
+毕 飞宇[玉米]
+余 沧海[笑傲江湖] 华[活着 在细雨中呼喊 许三观卖血记] 文乐[华星 龙虎门] 秀华[钟祥横店村 月光照在左手上 访谈节目 李银河等] 杰[北大] 秋雨[山居笔记 文化苦旅 霜冷长河] 纯顺[天空不留痕迹 鸟儿已经飞过]
+佘 太君
+涂 鸦 磊[6][爱情保卫战 非你莫属]
+屠 呦呦[呦呦鹿鸣 食野之苹 青蒿素 2005.10.05 nobel medicine prize] 洪刚 伊凡·谢尔盖耶维奇·屠格涅夫[1818.11.09-1883.09.03 父与子]
+池 莉[1][生活秀 伤痕文学]
+濮 月异 存昕[雷雨 地铁 一轮明月]
+迟 子建[短歌行 群山之巅 月明星稀 乌鹊南飞 伤怀之美 绕树三匝 何枝可依 挪威 在额尔古纳河南岸]
+储 安平 松山[江苏 海安 如城 上海 大丰农场 宜兴 芙蓉茶场 玫皇 青梅酒 麻将 康佳 铜钱 川埠] 芳[鱼 盐 观音] 春霞(2)[北陵 标枪三等奖] 秋虹 昆仑山 翠青 海燕[2] 美红[路边古屋] 祥如[江苏 如城 海安][dub 厦] 国锋[幻 NO_TRD]
+于 连[红与黑] 强[大连 鱼] 丹[论语] 秋湖[西中 语文]
+廖 仲恺[同盟会] 承志
+于 丹[论语] 强[OMPA 鱼 mahjong bus card 大连 两口子] 连[红与黑] 秋湖[语文]
+何 其芳[树荫下的默想] 健英[ntnu 结构力学 华人优秀留学生奖学金] 仙姑[八仙] 小卫[西中三班] 雪忠[从基础研究到工业应用 追求卓越 挑战极限 在绝望中寻找希望 人生终将辉煌][浙·衢州 横路 东港 豫·郑州][北京 香山 植物园 紫竹院 中关村 知春路 上地][深圳 廊坊 化学工程 中科膜 清华思路 IBM 中石油 陕甘宁 西安 埙 ][NO FSC membrane cellulose ionic liquid spinning hollow fiber carbon nanotube carbon membrane STATOIL Petrobras NAGAMA EU NANOGloWa OMPA NFR PETROMAKS2 CO2Hing NORCEM-AIR Product ERC HYMOBIL Brussels EU 13.5][IL cellulose 老雅法 死海土 硬币 特拉维夫 海法][AU 墨尔本 US 夏威夷 华盛顿 旧金山][UK London tower bridge][JP 山口 东京 京都][ES 大加那利岛 瓦伦西亚][FR 巴黎 铁塔 DE 铁路 SE 画 果茶 龚·芬][幻 NO:两只凤凰][dub NL:AMS-Xiamen 一千零一夜 飞机上的告别 云涵姐姐] 苏彤[凯文 othilienborg marihøna][blomsterby william-einar-alexander-jakob][steindal elisabeth-trinne-øyvind ottis][Lucia中文学校 四五快读][画啦啦][幻 NO:小鸡奄奄一息] 根龙[隆 dub 厦] 小红[店 电器] 润东[西门吹雪 绝代双骄] 勇[魔岩 黑豹 梦回唐朝] 莉[3][系统工程 禾 mahjng] 艳梅[津][dub 厦] 香凝 泽慧[1914-2011 三强 玄同 中国居里] 何以笙箫默
+柯 云路 镇恶[射雕英雄传] 敢攀[马云 statoil] 知行
+费 正清[美·宾夕法尼亚] 慰梅[美·宾夕法尼亚] 玉清[一剪梅 梦驼铃] 翔[故乡的云] 费雯丽[Vivien Leigh 1913.11.05-1967.07.08 1939 乱世佳人[oscar 12] 1940 魂断蓝桥 1941 汉密尔顿夫人 1948 安娜·卡列尼娜 1951 欲望号街车 1955 蔚蓝深海 1961 罗马之春] 费奥多尔·米哈伊洛维奇·陀斯妥耶夫斯基[1821.11.11-1881.02.09 穷人 双重人格 白夜 罪与罚]
+邵 磊[5][华人优秀留学生奖学金 沙特 哈佛harvard 耶鲁yale 莱顿leiden] 炎临[哈工] 逸夫[1907.11.19-2014.01.07 影视 大学楼] 志余[西中地理]
+丁 磊[3][163网易] 玲 家玲 薇[2][冬天来了] 邦平 红军[青岛 老太] 丁[南方芝麻糊 运动] 力[中科大 小薇] 浩洋 浩涵 肇中[michigan 1976 nobel physics prize]
+杜 磊[4] 康[何以解忧] 薇[4][心经] 甫 娟[2] 月笙 聿明 德伟 成义[那一天 天黑 坚持到底] 杰奎琳·杜普雷[elgar davidoff] 玛格丽特·杜拉斯[情人]
+卫 森[sinosoft][dub 厦] 夫
+夏 卫娟[常州 青龙山] 树林 昭杰[浙江大学 search engine perl]
+米 米雪 米歇尔[3][michelle classroom studio schrodinger white house]
+梁 山伯 启超[中国少年说] 实秋[雅舍小品] 思成[古建筑 北京城的城墙] 从诫[营造法式 李] 再冰 咏琪[遇见] 静茹[不想睡] 家辉[dub NO_TRD,NL:AMS] 朝伟[2046 花样年华 春光乍泄] 文道 雁翎[情长路更长] 娜[sinosoft] 春燕[华北电力 search engine "斗地主"] 逸曾[中南大学 学者风范 bergen chemometrics 2010 leon 2016.10.14] 天[小城故事] 晓声[北大荒 雪城] 羽生[萍踪侠影 白发谟女传 七剑下天山] 宏达[二月二 老梁看世界 老梁故事会 大唐雷音寺] 冠华[神探狄仁杰]
+祝 英台[化蝶] 融[火神 共工] 枝山 鸿彬[语文]
+程 灵素[飞狐外传] 英[神雕侠侣] 砚秋 维秋[BRAIN CORTICAL ENIGAMA FUMA JAMA VENN DIAGRAM 土耳其 猫 小机灵鬼 瓜娃子沧海 røros live in oslo 后来 秋天为了花来找过春天 极光胜意] 怀秀[戏说乾隆] 壁[恋恋风尘 我想和你虚度时光] 咬金[三斧头]
+康 有为 宜兵[1000->颜]
+阮 玲玉[人言可畏] 钰杰[望京]
+如 如城 如东[长寿] 如懿 如花美眷 似水流年 中年以后 方显大气
+谭 嗣同[戊戌六君子] 呈宏[西中历史] 盾[英雄 夜宴] 晶[东山顶上 远情 高粱熟 去远方] 娟[3][西南交大 上海交大 phoebe(菲比) virgin bergen 十年文青 从科学到宗教 包子 腐蚀学] 湘纯[太极] 小波[水利]
+段 桂璋[大唐游侠传] 奕宏[西风烈] 誉[大理段氏]
+文 章[少帅][dub NO_TRD '子'] 欣[药理学] 在寅[korea] 咏珊[风声 李宁玉 ENIGAMA] 涛[5][文涛拍案] 天祥[道海安如城] 怀沙[名人面对面]
+明 居正[年代向钱看 无码看中国] 十三陵[水库]
+马 寅初[人口论] 頔[南山南] 东[奇葩说] 景涛[梅花三弄 倚天屠龙记 努尔哈赤] 友友[大卫朵夫] 加爵 晓东[逃跑计划 天空中最亮的星 哪里是你的拥抱] 建国[苇岸 1960.01-1999.05.19 大地上的事情 二十四节气 谷雨 落日故人情] 金娟[sinosoft] 云[挪威 三文鱼 阿根廷 淘宝 太极 阿里巴巴与四十大盗(天方夜谭)] 西屏[8371 95 风樯动 龟蛇静 起宏图 胜不离川 败不离湾 一桥飞架南北 天堑变通途] 化腾[腾讯] 伊俐[且行且珍惜 I am gong too] 晓光[ntnu 化工 两口子 absorb] 又上[风声] 马克·扎克伯格[facebook 卡麦隆 泰勒 迪亚夫 天安门跑步]
+玛 玛格丽特[茶花女] 玛丽莲·梦露[marilyn monroe 1926.06.01-1962.08.05 los angeles 1948 Ladies of the chorus 1954 there's no business like show business 1955 The seven year itch 1956 bus stop]
+田 汉 琦 亮[diving] 震[干杯朋友] 馥甄[hebe S.H.E super star 黑色柳丁 追梦人 暗黑霸气]
+穆 桂英[白水寺 两个鸡蛋] 根来
+薛 涛[2][浣花小笺] 仁贵[不认前妻-王] 丁山 定谔[方程 猫 schrodinger computational chemistry drug discovery]
+元 稹[曾经沧海 除却巫山]
+巫 启贤[爱那么重] 行云[天山童姥]
+原 明涛 义涛[鲁]
+盖 叫天
+易 峰[鄂 CS 盘锦 中山 电子科技大学 面试 多收了三五斗 生之何难 死之何易] 易烊千玺[长安十二时辰] 易初莲花 易卜生[dolls] 中天[百家讲坛]
+李 宁[1 奥运会 火炬 李宁鞋][2 sinosoft 车险通赔 猫 鸭 幻 NO_TRD 大爷追杀] 迎[TIT 分析化学] 英[1][IPE 清华] 英[2][魂断激流島 1995香港明报] 春[隋 大业605 赵州桥] 克勤[红太阳] 慕白[宝剑金钗 卧虎藏龙] 沧海[天山童姥] 秋水[天山童姥] 国飞[新乔布斯 禅与投资之精华版 证悟空性 洞察本质] 晶 凡 嫣 碧华[胭脂扣 霸王别姬] 翊君[雨蝶 萍聚] 光耀[SG] 显龙[SG] 登辉[台] 连肇[tw kr medal] 秀成 建成[尹] 幼斌[亮剑] 渊 世民 元吉 元霸 隆基 格非 双江[小白杨 1974 闪闪的红星照我去战斗 小城春秋 生命诚可贵] 春波[小芳] 清照[生当作人杰 死亦为鬼雄 至今思项羽 不肯过江东] 阳[疯狂英语 日瓦格医生] 连杰[少年方世玉 南北少林 精武英雄 中南海保镖] 宇春[超级女生 拾月圍城] 小冉[像雾像雨又像风] 玉刚[新贵妃醉酒] 莉[4][silk 髻 swim 配 国强 Audi A6] 露[豫 NO 数学] 鹏 克强[北大经济 地摊经济] 涛[1][广州天河 东莞惠州 公园 漯河 李湾村 越秀清远 li] 晨 少红[红楼梦] 冰[北大] 冰冰 嵩 涛[4][现代中国文学] 玟[月光爱人] 敬 琦 仪 靖(2)[托塔 红拂 游龙金凤 暹罗 虬髯客] 可[office][津] 想[津 生活新概念 流行都市 电影笔记 蓝色理想 小提琴 回娇龙 西藏 黄河 兰州花儿 内蒙古 翻译][dub 厦 镜] 娜[青藏高原] 磊[1] 咏[非常6+1] 翊君[雨蝶] 锐[沁园春雪] 寻欢 鸿章[洋务辛丑] 福山[西中数学] 若山[复旦 经济 吴 福] 自洁[上海 NKIF Statoil 帝王蟹 向死而生] 军迎[大地 你的样子 潮湿的心] 煜 煜林 政道[chicago[illinois] 1957 nobel physics prize] 谷一[难忘今宵 浏阳河] 宗盛[纵贯线 越过山丘 漂洋过海来看你] 银河[大侠 爱你就像爱生命 余秀华访谈] 魁服 静海 晓霞[清华] 易峰[盗墓笔记] 开复[硅谷图形公司 创新工场] 华[平安人保] 彦华[sinosoft] 彦宏[baidu 百度] 亚鹏[笑傲江湖] 嘉诚[长江实业 汕头大学 GTIIT 人在做 天在看 年轻人会有生路] 泽钜 泽锴 远哲[california berkeley 1986 nobel chemistry prize harvard toronto] 文亮[一个健康的社会不应该只有一种声音 ] 静芬[membrane with or without framework] 淑芬[membrane] 丽芬[爱江山更爱美人] 小龙 宝利 娟[5][阿勒泰] 飞飞[stanford google cloud] 志[关于郑州] 白[碎叶城] 安[卧虎藏龙 断背山] 敖[北京法源寺] 玲玉[美人吟] 宗吾[厚黑学]
+王 羲之[行书] 毓敏[同学的母亲] 娟[1] 秀娟[小娟 共饮一江水] 朔[顽主 我们家徐 看上去很美] 赓[1895-1942 无锡 清华 密西根 哥伦比亚 普林斯顿 西点军校 北京陆战部 1918 巴黎和会 1942 开罗] 云[北京 PICC 德胜 宣武 上海出差] 之凤[幻 不要忘了姐姐 NO_TRD] 之东[电工 老房子] 志文[北京人在纽约 天國的女儿] 毅[3][外交 捷克] 大庆[西中校长] 小霞[sinosoft 综合] 岐山[later tiger fly] 蒙[红学 这边风景 何惊恶浪同舟渡 朝云唱罢晚钟鸣] 刚[广播 约翰·克里斯朵夫] 杰[一场游戏一场梦] 强[秋天不回来 天凉要爱惜自己] 建强 亮[sintef biomass] 颖[office][津] 凯[大江大河 欢乐颂] 欣[宁夏] 洋[沧月 彼岸花开] 燕[天津理工辅导[1] 以色列理工助理[2]] 艳芬[茭白 拉芳] 宝强[天下无贼 士兵突击] 心怡[房东的猫 茶山 岁月忽已暮 爱你就像爱生命] 丽娟[中科大 天大 ntnu 化工 absorb] 沪宁[上海] 宁惠[TIT 化工原理] 阳明[风动 幡动 心动] 庆根[奥林匹克数学奖 stanford] 雅楠[ntnu steam methane reforming] 晓峰[南方周末 三联周刊] 贰浪[往后余生] 瑞[相思的债] 石[柳州 万科 藏] 小兰 海文 小敏[海北] 映霞 国维[人生三境界] 维国[西中物理 苏州大学 飞机模型] 扶林[87红楼梦] 立平[红楼音乐] 力宏[十二生肖 纯净水 爱你等于爱自己] 丽坤[东风雨 美人心计] 其圣[苏·镇江 铁路 学费] 其兰 志刚 宏伟[usa] 海荣[沿口] 克来 洛宾[西部歌王 一江水共饮] 家卫[2046 一代宗师] 家新 云鹏 小波[2] 小伟 健林[万达 债] 思聪[国民老公 债] 宝钏 菲[靖雯 传奇 矜持 流年 内蒙古 尘埃 愿 棋子 执迷不悔 我和我的祖国] 语嫣[天龙八部 神仙姐姐] 林 长民[华为 驾照 Åre] 光美 旭烽[茅盾文学奖 南方有嘉木 不夜之侯 筑草为城] 安忆[长恨歌] 振铎[2][地动仪] 子文[欢乐颂] 则云 则星 则芳[2] 则兰[dub 厦] 跃发[神农竹梳]
+廉 景燕[TIT 松下 纺织 专业英语 化工] 颇[老矣 饭] 林[赣 玩 房 王 马]
+粟 裕[大将 苏中七战七捷]
+栗 战书[常委之一 一锤定音 定于一尊]
+溧 阳
+郁 达夫[故都的秋] 可唯[angel]
+包 拯
+狄 云[连城诀] 仁杰 查尔斯·狄更斯[双城记]
+白 玉 露 素贞[白龙] 宗芳[去北京打官司] 居易[琵琶行 忆江南] 小年[风声] 岩松[1][焦点访谈 看见 痛与快乐]
+黄 蓉 兴[同盟会] 加良[1987 香港地恩仇记 阿群 阿香] 霑[倩女幽魂 沧海一声笑] 磊[人间四月天 桔子红了 等等 爸爸去哪里][2][幻 NO_TRD] 金荣 品源[小薇] 家驹[光辉岁月 大地 海阔天空] 丽珍[ntnu 厦门] 耀明[达明一派 石头记]飞鸿 东[西中英语 yesterday once more 人生如戏 恩怨有主 夕阳无限好 总是梦开始的地方][幻 厦] 菊 永强[川 sinosoft] 秋生[面纱] 舒骏[马不停蹄的忧伤] 晓明[神雕侠侣 花花公子 风声 snake] 家驹[大地 光辉岁月 海阔天空] 礼孩[徐闻 从瑞典到挪威 从一朵云到另一朵云 没有边界 没有忧伤] 智勇[moholt citysyd] 积涛[人类基因组计划] 孝文[清华 人机交互] 海波[决战刹马镇] 克诚[大将] 文章[古月照今尘]
+黑 燕秋[京华春梦]
+蓝 采和 凤凰 翔(驾校)
+敬 一丹[新闻联播 焦点访谈]
+卞 文迪[天津理工辅导员] 婉青[天龙八部]
+邰 正宵[一千零一夜 千纸鹤]
+蒋 中正[上海黄埔军校 南京 重庆 台湾 胜不离川 败不离湾] 志耀[芙蓉 象棋 王家小院[如] 围墙上的植物] 百里[陆军上将 国防论] 英[中日 声乐 欧洲古典 学森 百里 金庸] 勤勤[乔家大院] 琳[2][南京 针灸 推拿 台 护] 欣[欢乐颂 江州 南通] 雯丽[牵手 立春]
+许 巍[故乡 曾经的你 执着 蓝莲花] 晴[东边日出西边雨 笑傲江湖] 晔[lisa ntnu nederland 罗马主教 钢笔字 呼吸机 药锅] 绍洋[记忆是阵阵花香 紫色的梦选择等待] 连芳 如芸[独角戏] 美静[城里的月光 你抽的烟] 如芸[独角戏] 戈辉[凤凰卫视 梦工厂 马悦 子怡 名人面对面] 世友[南京军区] 志宏 知远 鞍华[黄金时代] 波明 志安[将冰山劈开]
+唐 琪[台湾电台] 婉[钗头凤] 晓燕[1] 慧敏[西中政治] 国强[三国演义 贞观长歌] 玄奘[陈 大唐西域记][04.05.2022 摇篮 墙画] 大唐 唐朝乐队
+华 筝 春莹[TWITTER 寒冷的冬天终将过去 春天将不可避免地到来] 晨宇[快乐男声] 华伦天奴 华为 國锋 绍仪[1862-1938 粤·珠海 外交 上海]
+苏 青 宁 童[妻妾成群 会飞的蛇] 亮[西安 tsinghua CS] 醒[小弥] 彤[妈妈 你跟他们不一样] 枕书 三 乞 素玉[胡润2020 87位 7.5billion 联美汕头] 有朋[小虎队 还珠格格]
+沈 园 珍珠[珍珠传奇] 璧君[2][萧十一郎] 月辉[电影院 史] 月华 小红[西中三班] 书枝[南方籍友邻收集器] 佳宜[1 那些年追过的女孩] 殿霞[一树桃花 富贵逼人]
+籍 玉海[马鞍山 班尼路]
+潘 安 文[古筝曲] 美辰[昨夜星辰] 越云[天天天蓝] 迎紫[游龙金凤 红拂 虬髯客 神雕侠侣 一代女皇武则天] 巧玲[hk kristiansand] 长江 凤娇 石屹[soho table] 建伟[量子通信 中科大 千人计划 协同作用]
+史 湘云 可法 兰芽 玉柱[脑白金 民生银行] 史蒂夫[steve classroom studio]
+甄 敏 妮[铁血丹心] 子丹[叶问] 银鹏[颖朋 廊坊 常州 郁金香 ntnu 有色玻璃 窗外火车 我不是谁的谁]
+铁 凝[永远有多远 党共生] 心兰[绝代双骄]
+林 芳芳 诗音[小李飞刀] 则徐[虎门销烟] 徽因 长民 觉民[与妻书 黄花岗72烈士] 海音[城南旧事] 更新[步步惊心] 俊杰[女儿情 江南style] 子祥[男儿当自强] 夕[词] 霞[海岸电台 sunday] 玲[ntnu economics] 志弦[你的样子 单身情歌 野百合也有春天] 志玲 志颖[绝代双骄 十七岁的雨季] 立君[黑白画映 心如 学友 搜狐] 爱华[数学 矩阵 matlab library] 忆莲[夜太黑 伤痕 铿锵玫瑰 至少还有你] 心如[紫薇 大明湖 美人心计] 碧心[津 你记得也好] 伏龙 青霞[东方不败 天山童姥 亦舒 不知道自己长得美 张] 凤娇 彪[十大元帅] 平之 明桦[南方二重唱 相知相守 不告而别 细说往事] 青衿[青青河边草 绵绵思远道 远道不可思 宿者梦见之 ca au 棕树 青青子衿 悠悠我心]
+叶 问 群 曼青[护花铃] 童[新白娘子传奇 许仙] 蓓[B小调之后] 菁 一郎[快刀浪子] 兆言[五月的黄昏 艳歌] 圣陶[多收了三五斗] 良俊[一生爱你千百回] 檀[经济] 开 丹琴[温州 no.8] 乃全 三余 利钦 倩文[潇洒走一回] 倾城[南通风味] 挺[江南一叶] 剑英[十大元帅 白马] 叶芝[多少人爱过你的优雅和美貌 以虚伪或真情 唯独一人爱你那朝圣者的心]
+枼 世荣
+辜 鸿铭[葡 文言文]
+阎 锡山 宗玉[南方二重唱 相知相守 不告而别 细说往事] 红[津 人生若只如初见]
+回 回因 回顾 回娇龙
+岳 飞 不群 灵珊
+向 问天 向山健司[北大中文]
+单 田芳 雄兴[隋唐演义] 立飞
+宁 静[阳光灿烂的日子] 中则
+尹 俊刚[长沙 支付宝]
+伊 利[蒙] 犁[疆] 能静[冬季到台北来看雨] 伊丽莎白[Elizabeth Corfield AU queensland toronto fhi moba qc - norment rotterdam harvest imagine white highlight yellow] 伊丽莎白 II[UK Queen II Alexandra Mary Elizabeth Windsor 1926.04.21 Commonwealth of Nations BBC highlight yellow imagine white] 伊丽莎白·泰勒[Elizabeth Rosemond Taylor 1932.02.27-2011.03.23 埃及艳后 古埃及托勒密王朝 克利奥帕特拉七世 前70年12月-前30年8月 凯撒 雷克斯·哈里森 安东尼 理查德·伯顿]
+蒙 牛 曼[百家讲坛 大唐荣耀] 太奇 蒙克·爱德华 蒙娜丽莎·后胡马·丹妮尔[Mona Lisa Danielle Posthuma 17.01.1972 geneticist unique fingerprint VU Amsterdam here is my gene]
+照 李清 林秋[苏州]
+柳 传志[联想] 如是 云龙[东风雨 听风 看风 暗算] 咏[雨霖铃]
+梅 吟雪[孔雀妃子 护花铃] 兰芳[穆桂英挂帅] 艳芳[夕阳之歌 女人花 似是故人来 一生爱你千百回 亲密爱人 用心良苦 芳华绝代 胭脂扣 - 乾坤是个好东西 你把它给我] 良 婷[不要跟陌生人说话]
+杨 林[隋唐演义] 戬[天目] 绛[我们三] 澜[奥运会] 紫[欢乐颂] 颖[angela] 幂[三生三世 十里桃花] 宗纬[凉凉] 佳[ntnu 无锡 太湖 william lillehammer bamboo] 雪[麦穗 lillehammer] 军[西中化学] 春宏[西中 政治 篮球 高考 睡眠] 坤[那一天 2] 小曼[我爱你胜过你爱我] 虎城[西安事变] 尚昆 靖宇 若(li)曦[2][citysyd 云南文县 十里桃花 杨氏红药水 tiller] 振宁[chicago[illinois] princeton[new jersey] 1957 nobel physics prize] 培东[苏州 化学 材料科学 california 上海科技大学 美国文理学院 美国科学院 macarthur] 恒均[澳大利亚 羊群 大山无言] 德昌[牯岭街杀人事件] 玉环[贵妃醉酒 华精夏魂珠] 钰莹[心雨 太阳] 紫琼[卧虎藏龙 青冥宝剑] 过 不悔  宏兵 茵彤[Lucia中文学校] 志荣[ntnu computer science]
+温 家宝[仰望星空 脚踏实地] 云松 碧霞[火玫瑰] 雪梅[history 以史为鉴] 帆[translation] 凯特·伊丽莎白·温斯雷[Kate Elizabeth Winslet,1975.10.05 titanic 铁坦尼克 感性与理性] 温斯顿[戒指]
+董 小婉[南通 董鄂妃 顺治] 文华[春天的故事] 天亮[sinosoft 50w] 洁[金粉世家] 明珠[胡润2020 94位 7billion 格力珠海]
+木 心[从前慢 深渊万丈 前程无量] 馨[津 音乐心语]
+朴 树[那些花儿 生如夏花 平凡之路 冲出你的窗口 Windows] 槿惠[青瓦台]
+普 普洱 普利策 唐纳·川普 弗拉基米尔·普京 亚历山大·普希金[1799.06.06 丰川 致诗友 自由颂 1919 乡村 1924 茨冈 1925 十月十九日 冬天的晚上 假如生活欺骗了你 不要悲伤 也不要哭泣 相信美好的一天正等待着你 1827 致西伯利亚的囚徒 1828 波尔塔瓦 1829 夜幕笼罩着格鲁吉亚山冈 给一位卡尔梅克女郎 顿河 高加索 1930 莫扎特和沙莱里 石雕客人 鼠疫流行时的宴会 1933 黑桃皇后 1935 埃及之夜]
+拜 乔·拜登[Joe Biden 1942.11.20] 乔治·戈登·拜伦[George Gordon Byron 1788.01.22-1824.04.19]
+格 非[相遇 人面桃花[布老虎] 山河入梦 江南春尽] 格莱美
+宋 玉 佳[黄金时代] 媛[physics] 美龄["she is beautiful" 二姐糊涂] 庆龄 霭龄 子文[1] 丹丹 祖英[辣妹子 十送红军] 慧乔[蓝色生死恋] 承宪[蓝色生死恋] 仲基 教仁[同盟会] 楚瑜 冬野[斑马斑马]
+乔 峰 欣[欢乐颂] 冠华[外交官 盐城]
+祖 峰[鲁镇的传说 潜伏]
+靳 东[琅琊榜 欢乐颂]
+江 泽民[扬州 上海交大 图样图森破 WTO 98阅兵 三个代表 西部大开发] 绵恒[上海科技大学] 一郎[不肯随滔滔江水 在冷风中消逝]
+黎 蓉[神学[典] 花[文言] 树[ipad] 小的 美 三国杀] 明[甜蜜蜜 大城小事 梅兰芳 广告 地球 今夜你会不会再来 半生缘] 美娴[书剑恩仇录 倚天屠龙记 大地飞鹰]
+韩 寒[平凡之路 后会无期 独唱团 赛车 三重门] 菡[silk 北语 孔学 bergen molde 美] 红[风雨中的美丽 九儿 远方] 金玉[天大 精馏] 武[王宝钏][幻 伊甸园-撒旦的来历 父母之死 电 NO_TRD] 非子 正[常委之一]
+郝 彤 蕾[春潮 浮城谜事] 博儒 海东 思嘉[乱世佳人]
+赫 赫胥黎 奥黛丽·赫本[Audrey Hepburn 1929.05.04-1993.01.20 比利时布鲁塞尔 1953 窈窕淑女 罗马假日[oscar 26] 午后红茶] 赫鲁晓夫[bridge nanjing] 赫尔墨斯
+陈 玉成 玉莲[神雕侠侣] 壁君[2] 少华[九月九的酒] 港生[成龙 新警察故事 神话 大兵小将 十二生肖] 羽凡[雨·泉 开往春天的最美的地铁 不要问我风从哪里来] 美琪[青龙] 意映 映群[Anny tw] 霞[西中五班 南莫] 数[铁梨花 看风] 思诚[北京爱情故事] 建斌[乔家大院] 祥树[南昌 江西师范 上饶 衢州] 嘉桦[ella S.H.E super star] 红叶 佳明[一生爱你千百回] 林 琳[1][爱就爱了 你的柔情我永远都懂] 红[水云间] 坤[金粉世家 像雾像雨又像风 钱学森] 德[ntnu chemical engineering catalyst] 真 青云[鬼堡] 家洛[书剑恩仇录 郁郁佳城 中有碧血 一缕香魂 化为蝴蝶] [懋]平[雨季不再来 撒哈拉的故事 滚滚红尘 橄榄树 梦里花落知多少 千山万水走过 明日又隔天涯] 水扁[台] 升[北京一夜 把悲伤留给自己] 志鹏[小虎队] 晓东[水瓶座] 晓春 海娥 慧[TIT 物理化学] 雪梅[重庆 深圳 heimdal] 凝观[年代向钱看 明居正] 寅恪[独立之思想 自由之精神] 叶[蓝色毛衣 禅与投资 收集整理] 云[2] 毅[1][十大元帅] 赓[大将] 昌和[气功] 小正 小梅 瑜[土木工程 出虎口] 赟 健康 淑桦[梦醒时分] 冠希[flight] 凯歌[少年凯歌 无极 大宅门 梅兰芳 霸王别姬 妖猫传] 秋香 海娥 佳宜[2 FR NO 双子座] 妍希[神雕侠侣 最萌小龙女 你我 粉色的猪 tooth stick] 晓[神雕侠侣] 晓旭[87红楼梦 我是一朵柳絮] 步旋[宝坻] 布雷 柏林[平凡之路 后会无期] 伟霆[老九门] 百强[偏偏喜欢你 今宵多珍重] 志鹏 晓卿[舌尖上中国] 慧娴[飘雪 千千阙歌] 玫瑰[青衣 锦瑟空弦] 丹青 青云[武侠] 冠蒲[太多 无论你想要什么 都让你带走]
+简 爱 书
+左 中堂
+佐 罗
+应 采儿[赵氏孤儿] 应是绿肥红瘦
+常 海[sinosoft] 联系[QQ嫦娥] 贺英[天大 精馏 介绍]
+老 山[前线 越战] 狼[同桌的你] 婧妍[sinosoft]
+韦 唯[爱的奉献] 庄[秦妇吟]
+齐 豫[橄榄树 回声] 秦[大约在冬季 狼 guitar] 白石 如山
+鲁 豫[凤凰卫视 有约] 圣洁 秘鲁
+默 鲁伯特·默克多[Rupert Murdoch 1931 澳·墨尔本 新闻] 安格拉·默克尔[Angela Merkel 1954 德 政治家 莱比锡 物理 量子化学家 BBC]
+汉 汉尼拔[沉默的羔羊 红龙 人魔崛起]
+季 羡林 国民
+纪 晓岚 贵远
+宗 在琴[一千零一夜 爱我的人和我爱的人]
+钟 毓秀 汉良[十月围城 一触即发] 子宜[湖南 singapore catalyst] 南山[武汉 2月底位] 欣桐[twin 古剑奇谭 巽芳] 圣同[Tieto stavanger]
+施 存蛰 一公[west lake 经济体量] 耐庵[水浒]
+麦 家[风声 暗算] 琪[尘埃落定 土司] 熙贤 笑梅[vitamin D beijing sweden canada norway tooth card concert] 麦当娜·路易丝·西科尼(Madonna Louise Ciccone 1958.08.16 密西根 音乐圣堂 光芒万丈) 麦田守望者[格子间桌上摆设 画 波斯少年 安迪·沃霍尔] 麦兜的故事[纸鸡包 马尔代夫]
+张 行雅[台湾电台] 晓风[美丽的梦可遇不可求] 浅潜[另一种情感] 悦然[誓鸟 收获 计算机] 执浩[汉诗 宽阔 短诗 蘑菇与木耳 莲藕与苦瓜] 碧晨[凉凉] 曼玉[花样年华] 靓颖[超女 雨蝶] 幼仪[independence] 学友[情网 吻别 情书 无邪与狂野 黑白画映] 广天[一路走 一路唱 三十里铺] 译[士兵突击 我的团长我的团] 宇[雨一直下 月亮惹的祸] 洪亮[广岛之恋 你知道我在等你吗] 海迪[生命小船 理想风帆] 铁林[纪晓岚 还珠] 国立[顽主 建国大业] 丰毅[霸王别姬] 雨绮[白鹿原] 韶涵[隐形的翅膀 当你感到绝望的时候 总有一种力量陪伴着你] 琼琼 志刚[自行车 浪花一朵朵] 晓燕[4][广元] 延强[青千 军工 IPE] 学良[西安事变] 志良[苏·无锡 ntnu 结构力学] 自忠[淞沪战役] 士诚 衡[地动仪] 和 莉[2][87红楼梦] 英[米] 辛[蜗居 英国 弯道超车] 炜[我在高原] 也[天下第一情 全家福] 楚[魔岩 黑豹 西出阳关 梦回唐朝] 涛[3][office][幻 厦] 蔷薇[安妮宝贝 计算机 因风吹过蔷薇 花犯 青衣冰河 细雨湿流光 青海湖 婺源 杭州 南京 非诚] 旭(2)[草书 南化][南化] 雷[温哥华] 玲[北工 华清嘉园 红楼音乐] 信哲[爱如潮水 别怕我伤心] 恨水[1895.05.18-1967.02.15 鸳鸯蝴蝶派 金粉世家] 爱玲[沉香屑 第一炉香 红玫瑰与白玫瑰 无涯的荒野 小团圆 滚滚红尘 临花照影] 黎[NKIF] 晓黎[津 流行都市 读书人 毛毛 大连海事][dub 厦 包 方珍] 英芳[楼基物理] 子健[神探狄仁杰 元芳 悠悠在我心里梦里] 爱萍[苏 蒙] 香平[郑州 海安 锁江-IPE] 晓龙[寺庙 微信] 国强[我的团长我的团][dub NO_TRD,NL:AMS '政'] 国荣[1956.09.12-2003.04.01 异度空间 浣花洗剑录] 雨生[1966.06.07-1997.11.12 大海 口是心非 我的未来不是梦 1997.10.20] 惠妹 [1972.08.09 哭砂 我可以抱你吗] 钧甯[如懿传] 雪华[日本 医院 清华化学系教授 九连环 癌症 千言万语 送你上路 送你上路 又是一次送你上路] 柏芝[无极 心语星愿] 韶涵[隐形的翅膀] 智霖[陆小凤] 珊珊[深夜食堂 红楼梦 奇葩说 小白兔 水木汀 绿妖 那些"离经叛道"的女作家] 雯 雅雯 艺兴[老九门] 克运[sinsoft 上海 PICC] 天亮[sinosoft] 书华 新松 怀生 小兰 朝阳[sohu] 立宪[读库 南通] 生家[magenetic protein] 桂琴[tianjin hongkong] 淑娟[芷若] 芷汀 首晟[1963.02.15-2018.12.01 清华 stanford 上海 深圳 拓扑绝缘体 量子自旋霍尔效应 自旋电子学 高温超导 丹华] 文宏[这悲喜交集的人生] 亚东[只爱陌生人] 志新[只因] 忠谋[台积电 semiconductor TSMC] 艺谋["谋女郎" 我的父母 红高粱 大红灯笼高高挂 摇啊摇 摇到外婆桥 秋菊打官司 英雄 千里走单骑 满城尽带黄金甲 奥运会 好一朵茉莉花 山楂树之恋 金陵十三钗 长城] 盈盈[2] 洁[挖荠菜 爱是不能忘记的] 震[鬼故事 午夜笛声] 枣[想起一生中后悔的事 梅花就落满南山] 祥富[东方正一脉]
+堂 娜[黄玫瑰 永远的微笑 不如忘记不如归 别恋][幻 NO_TRD] 堂吉诃德
+奥 奥迪[audi] 奥林匹克[olympic] 奥斯陆[oslo] 奥斯卡[oscar] 奥地利[austria] 巴拉克·侯赛因·奥巴马[Barack Hussein Obama 1961.08.04 honolulu illinois chicago washington (we are one a new birth of freedom) new york columbia harvard kenya jakarta california los angeles 2009-2017 president 2009.10.09 nobel peace prize 父亲的梦想 美国工厂][bama]
+克 比尔·克林顿[Bill Clinton 左手字 民主飞机 北大演讲] 希拉里·克林顿[民主]
+威 欧内斯特·米勒·海明威[Ernest Miller Hemingway 1899.07.21-1961.07.02]
+柴 进 静[看见 穹顶之下] 门文[东京爱情故事 1988 big comic spirits 少女疑云 灌篮高手 一休]
+聂 耳[义勇军进行曲] 毅[5][baoshidi] 荣臻[十大元帅]
+庞 龙[两只蝴蝶] 起来
+饶 毅[4] [北大 生命科学]
+庄 子[庄生晓梦迷蝴蝶 沧海月明珠有泪] 小威[生物物理学家 江苏 如城 苏州中学 california stanford harvard 美国科学院 美国文理科学院 macarthur] 月明
+方 方[汪芳 风景 时代的一粒灰落在个人头上就是一座山 diary 浮城往事 潮水斑驳 浮草丛生] 珍[悄悄是离别的笙箫 悄悄是离别的笙箫] 骥[北京联合] 文骥[映山红] 舟子[三重门] 华 志敏[只要主义真 还有后来人]
+翁 塞翁失马 卖油翁 卖炭翁 美玲[射雕英雄传] 昂山苏姬[1945.06.19 1990 萨哈罗夫奖 1991 nobel peace prize 以爱之名]
+肖 经纬[电话里同学的同学] 艳文[数学·图论 java chemical portal] 米哈伊尔·肖洛霍夫[1905-1984 静静的顿河]
+尚 文[剑 随声听 八宝山] 武[小白楼 收音机 马场道 张自忠路 长征 塘沽 别恋 snake-shaped trickster] 小云
+尔 东陈 东升
+陶 红[小白菜] 华碧[old dry mo] 铸 喆 童海[马鞍山 自行车 济南] 冬妹 卫琴 瑞莲 晶莹 渊明[采菊东篱下 悠然见南山] 陶然亭
+姜 鸿[平克 津 流行都市 十年朋友 新京报 seven colors 声色犬马 追忆 圣母颂 我们自己的母亲] 育恒[再回首 驿动的心] 文[芙蓉镇 让子弹飞 太阳明天照常升起] 同梅[西中英语]
+鹿 晗[2015 迪士尼影业 STAR WARS：原力觉醒]
+陆 [六] 无双[神雕侠侣 sadan] 游[钗头凤 错错错 莫莫莫 卜算子·咏梅] 定一 宗林[立头小学 语文] 芳芳[Lucia中文学校 粉笔字 李 糯] 小曼[1903.11.07 - 1965.04.03 画] 毅[2][永不瞑目 人民的名义 少年包青天 像雾像雨又像风 爸爸去哪里] 蓓容[武林事] 平[苏州] 德平[西中生物] 昌俊[张江高科 可可西里 street dance] 陆犯焉识 川[可可西里 南京 南京 - 2009.10.18挪威奥斯陆电影节最佳影片]
+朱 德[十大元帅 总司令] 德才 大可[比较幸福学] 标[建文帝] 捷[sinosoft] 蒙[nav] 雀[晓苗] 茵 英 安 玫[明报] 美红 小青 自清[背影 荷塘月色] 影竹[同学的猜想] 哲琴[阿姐鼓 央金玛 黄孩子] 元璋[明太祖] 镕基[清华经管学院 WTO 讲话实录 答记者问 基辛格] 棣文[missouri california berkeley lawrence laboratory [berkeley] 1997 nobel physics prize] 亚文 开山 传武[闯关东] [dub 厦] 失魂落魄的亲戚[dub airport TRD 厦:伊甸园-两个苹果] 朱塞佩·加里波第[意大利]
+周 瑜[三国 东吴 赤壁] 碧莹[1990 乱世香港] 恩来[总理 南开大学 黄埔军校 南昌起义 长征 十里长街] 国平 音序 福泰[制香] 福生 福奇[楼基英语] 大福[金银铜器] 大生 生生 元祥[motorcycle to haian] 元兰[我不敢说 我说了不得过生][dub 厦] 小琴 小娟[徐] 美凤[西中英语 红河谷 紫色茶壶 北京外国语学院] 月华 年华[dub 厦] 如华 尔华 南华 羽华 志刚 志燕 志昂 传雄[黄昏] 瑜 璇[夜上海] 薇[3] 杰[还珠格格] 深[大鱼] 杰伦[双截棍 爱在西元前 千里之外 菊花台 发如雪][幻 NO_TRD MYBRIT] 杰轩 晓枫[孔雀蓝 落日故人情 你的身体是个仙境] 迅[衢杭 苏州河 李米的猜想 风声 飘摇 雪人 黄蓉 九儿 如懿传 像雾像雨又像风] 华健[刀剑如梦 花心 风雨无阻 纵贯线 忘忧草 让我欢喜让我忧] 健[新加坡] 海媚[吻别 MTV 芷若] 慧敏[天神剑女] 邵颖[德国] 碧霞[武进] 云蓬[沉默如谜的呼吸] 润发[上海滩 卧虎藏龙] 青竹[生物微球] 冬雨[山楂树之恋 七月与安生] 星驰[功夫 美人鱼 大话西游 降魔伏妖] 日华[铁血丹心 东邪西毒 华山论剑] 汝昌[红楼梦考证]
+殷 英兰 小东[集美航海]
+邱 成桐[数学] 建华 小燕
+查 良镛[明报 金庸作品集] 海生[64 历史的伤口 勿忘我] 可欣[春风]
+钱 谦益 钟书[围城] 雁秋[神探狄仁杰] 秀兰 伟长[1912.10.09-2010.07.30 无锡 力学 应用数学] 学森[1911.12.11-2009.10.31 空气动力 系统科学 1949 麦卡锡主义] 学军[西中化学] 三强[1913.10.16-1992.06.28 核物理] 玄同[语言文字学家] 理群[1939.01.31 中国现代文学30年 知我者谓我心忧] 永健[1952-2016 cambridge 2008 绿色荧光蛋白 nobel chemistry prize]
+戴 望舒[雨巷] 笠 书平 钱娅·波顿[Vita and Virginia]
+贺 龙[十大元帅] 自珍 知章[回乡偶书]
+谷 建芬[历史的天空 今天是你的生日] 开来
+薄 一波 熙来 瓜瓜
+颜 宁[princeton] 达予[月伴青山飞 锦鸡隔岭啼 清流声自远 万里故人归 东山 虎 分子模拟 量子化学 童年时代 面朝大海 鸟巢 走廊的画 619bus 物美] 静[阿拿巴马] 雷
+蔡 英文 琴[庭院深深 最后一夜 情人的眼泪] 澜[明报 南京的基督] 锷 国权[不装饰你的梦] 国庆[笑脸] 幸娟[问情] 康永[奇葩说] 依林[永远的朋友] 卓妍[twin 温哥华] 智恒[轻舞飞扬] 元培[北京大学 思想自由 兼容并包]
+川 川端康成 芥川龙之介[南京的基督]
+龙 啸云 小云 小龙女 小龙人 龙的传人 彼得的龙
+曼 联 英格丽·褒曼[Ingrid Bergman 1915.08.29-1982.08.29 1942 北非谍影 As time goes by 1943 战地钟声 For whom the bell trolls 1944 煤气灯下[oscar] 1945 玛丽亚的钟声 [王国的钥匙] 1948 圣女贞德 1974 东方快车] 纳尔逊·曼德拉[Nelson Rolihlahla Mandela 1918.07.18-2013.12.05 约翰内斯堡索韦托 南非总统 自由宪章 1993 nobel peace prize]
+侯 孝贤[童年往事 ] 宝林 宝瑞[相声] 德榜[联合制碱法]
+万 芳[不了情] 钧[清华 library 霜叶红于二月花]
+容 祖儿[红磡 未知]
+舒 婷[朦胧 玉渊潭 致橡树] 琪[聂隐娘 非诚勿扰] 庆春[老舍 骆驼祥子 月牙儿]
+冯 小刚[天下无贼 甲方乙方 不见不散] 绍峰[平凡之路 后会无期] 卫东[楼基 中心 数学 生理学] 友兰[中国哲学史] 唐[春风十里] 冯·诺依曼[计算机] 约翰·沃尔夫冈·冯·歌德[Johann Wolfgang von Goethe 1749.08.28-1832.03.22 少年维特之烦恼 浮士德]
+席 慕容[一颗开花的树] 席琳·狄翁[my heart will go on titanic]
+艾 青[大堰河 我的母亲] 君[树欲静而风不止] 菁[IPE 清华] 敬[我的1997 猫] 未未[BBC] 纯洁
+徐 庶[凤雏] 向前[十大元帅] 光启[利玛窦[italy] 欧几里得[greece]几何原本] 静蕾[一个陌生女人的来信] 克[沧海一声笑 七剑] 志摩[再别康桥] 鸿兵[西中三班 飞行员] 美银[楼基英语 李堡 杨庄][dub 厦] 志培[letter] 小凤[似是欢笑 似是苦困 明亮背后有黑暗 风雨同路见真心] 磊[7][南派三叔 盗墓笔记] 宥[4Gspace 中英文的比较] 曼 海东[大将] 怀钰[踏浪 雨纷飞] 红帅[津·静海][dub 厦]
+汤 春红 唯[色戒 北京遇上西雅图]
+莱 雪莱[冬天来了 春天还会远吗] 莱因瓶 莱昂纳多·迪卡普里奥[Leonardo Wilhelm Dicaprio] [泰坦尼克(titanic) 荒野猎人(the revenant) 革命之路 长城] 米哈伊尔·尤里耶维奇·莱蒙托夫[1814.10.15-1841.07.27 1825 高加索矿泉 1830 高加索 1832 圣彼得堡 蓝色的高加索山 1830 致苏什科娃]
+泰 山 国 友[il salt battery]
+阿 阿莱因[阿联酋阿布扎比酋长国 沙漠中的绿洲] 阿勒泰[新疆]
+霍 青桐[书剑恩仇录] 小玉[聊斋] 元甲 思燕 建华[花千骨] 晶晶[diving]
+骆 冰[书剑恩仇录] 家辉[1950.1.21 政治家 律师 1997-2005华盛顿州州长 2011-2014驻华大使]
+倪 萍[春晚] 妮[金陵十三钗 汐宸恋] 匡[精武门 金庸武侠] 亦舒[我的前半生 流金岁月 子清喜宝]
+赵 紫阳 雅芝[千年等一回 洪启 水漫金山][dub 幻 nardo NO_TRD] 云[子龙] 薇[1][挪威 还珠格格 京华烟云 赤壁 致青春] 志琴[水上公园 武昌鱼] 丽华[已经铺了厚厚的一层 并且一直在铺 电线杆 两只燕子] 岩松[2][ntnu 胶体表面化学] 雷[成都 南方姑娘] 忠祥[联欢晚会 动物世界 毛笔字] 振开[朦胧 北岛 高尚是高尚者的通信证] 川[津 爱情保卫战] 丽颖[花千骨 洪荒之力] 本山 丽蓉 齐飞 毅衡 传[我是一只小小鸟 粉墨登场] 又廷[三生三世 十里桃花] 立坚[可能是美而不是日] 明诚
+胡 耀邦 锦涛[(徽)绩溪 苏·泰州 藏 和谐社会] 海全[(浙)丽水] 蝶 适[(徽)绩溪 中国哲学史大纲 白话文学史] 旭平[寄给同学的照片] 军[朱元璋 天龙八部] 歌[琅琊榜 仙剑奇侠传 归来仍是少年] 畔 宇[新加坡 硅] 汉三 山鹰[清华] 婉玲 兰成[今生今世] 海泉[雨·泉] 胡润富豪榜
+卢 俊义 艳梅[河南 Tibet singapore][dub 幻 NO_TRD] 玲如[上海]
+裴 元庆 全胜[烟草 树脂] 洋[manchester nokia] 裴多菲[匈][我愿意是急流 生命诚可贵] 龙[豫 SE 珠海]
+孙 文[中山 1866.11.12-1925.03.12 同盟会 三民主义 驱除鞑虏 恢复中华] 宁[green chemistry biomass][alabama california berkeley] 杰[西雅图] 健[青千 北京理工 biomass life science IPE] 传芳 一倩[ntnu 生物技术] 宽[广告] 俪[玉观音 甄嬛传 芈月传] 浩[中华民谣] 燕姿[天黑黑] 红雷[长亭古道] 海英[激情燃烧的岁月] 维世[smile] 立人[远征军 38师 India] 殿英[东陵大盗]
+吴 杰[南京 打仗 weixin sintef] 倩莲[半生缘] 佩岭[房东的猫 茶山 云烟成雨] 金黛[森林联想曲 天籁所在的地方] 翠萍 翠英[上海 福] 亦凡[爵迹 老炮 有一个地方只有我们知道] 启迪[同济大学] 彦祖[新警察故事] 宇森[太平轮 赤壁 纵横四海] 秀珍[西中英语 盲人摸象] 忠俊[厦门 Tsinghua Aspen] 小峰[sinosoft 车保 华星] 奇隆[小虎队 萧十一郎 ] 娟[4][中南 油菜 独善与兼济] 京[西风烈 我和我的祖国 战狼2] 虹飞 健雄[(苏)太仓 浏河 宇称不守恒] 承恩[西游记]
+萧 红[呼兰河传 黄金时代] 军 亚轩[最熟悉的陌生人] 敬腾[如果时间剩下一秒] 慧文[十一郎 雨一直下 用心良苦]
+虹 虹影[饥饿的女儿 K 英国情人] 海虹[都市立交桥 夕阳无限好 总是梦开始的地方]
+海龙[岳麓书院 chemometrics 2010 leon obama]
+童 安格[ca 明天是否依然爱我]
+姚 牧云 晨[武林外传 潜伏] 笛 建华 安娜
+臧 亚梅[立头小学] 小锐[靖江] 天朔[朋友]
+阿 鹏[津 音乐心语 那些花儿 矿] 蒙[津 迷蒙雨季]
+安 安[等待 直到青山被白雪覆盖 直到岁月将青丝染白] 海安 安徽 西安 安娜·卡列尼娜[情史] 安吉拉[angela] 安妮宝贝 安妮·勃朗特[Anne Bronte 1820.01.17-1849.05.28 艾格妮丝·格雷] 安妮·弗兰克[Anne Frank 1929.06.12-1945 德·法兰克福 1999 时代 最具影响100人 5535 小行星 2004 最伟大的荷兰人 1941 安妮日记 NO.8 奥斯威辛 贝尔根-贝尔森]
+关 羽 之琳[黄飞鸿] 安东·巴甫洛维奇·契诃夫[1860.01.29-1904.07.15 变色龙 装在套子里人]
+郑 振铎[1] 少秋[戏说乾隆 满天星] 伊健[风云] 中基 默 凡[长沙 奶粉] 正刚[合肥 颐和园 桂琴] 钧[船歌 回到拉萨 私奔 三分之一理想 苍天在上] 和[西洋] 成功[收复台湾]
+项 羽 少龙[寻秦记]
+古 龙[多情剑客无情剑(小李飞刀) 陆小凤 楚留香] 天乐[湄公河行动 寻秦记] 巨基[离别的车站]
+墓 古墓丽影[Tomb Raider core design [UK] 1996 Eidos Toby Gard 黑暗天使 劳拉的冒险 预言 奥西里斯神庙 诅咒之剑 历代记 最后的启示 地下世界 暗影崛起 不死传奇 重返禁地] 盗墓笔记[西王母国 七星鲁王宫 西沙海墓 云顶天宫 秦岭神树]
+宫 宫崎骏[动画 天空之城 千与千寻 神隐少女 模法公主]
+吉 小军[西中数学 南师大] 传情[西中语文 故都的秋] 吉尼斯
+几 米[向左转 向右转]
+成 龙[新警察故事] 成吉思汗
+龚 自珍[回乡偶书] 新高[gtiit most cas aps]
+傅 雷[家书] 聪 天虹[中国诗刊] 师晓[上海交大 船舶 ukraine 镇江] 作义[北京城] 善祥[太平天国]
+曾 国藩[规子训] 如英[丁山水泥] 志 巩 轶可 轶萱[长沙 琵琶] 子墨[凤凰卫视 冷暖人生]
+巩 俐[唐伯虎点秋香 秋菊打官司 摇啊摇 摇到外婆桥 周渔的火车 活着 霸王别姬 迈阿密风云 天山童姥 满城尽带黄金甲 美的 flight singapore][幻 姐姐 NO_TRD] 固
+顾 城[朦胧 激流岛] 工[1928 上海，1945年参加新四军，1951年加入中国共产党，曾任新四军政治部文工团团员第三野战军政治部文工团创作员 根在淮水 天虹诗友 生活与灵魂 诗的风格与流派 万态千姿 如江河峰峦] 中秋 巧珍 五一 维钧[(苏)太仓 外交 巴黎和会] 长卫[立春 孔雀]
+卓 文君 一航[白发谟女传] 流艺[中软 气候公司] 查理·卓别林[喜剧] 依婷[爱拼才会赢] 降央卓玛[走天涯]
+解 晓东[笑脸] 奇志[西中政治 字体 英语课代表 明亮背后有黑暗] 忠 发楼
+赖 二 昌星[红楼 厦门]
+贾 红阳 惠荣 志红[2] 辰熙 玲 岛[鸟宿池边树 僧敲月下门 推敲 knock] 平凹[极花]
+吕 一[新一剪梅] 凯[cola] 洞宾(Dog bite) 立萍[褚琴 激情燃烧的岁月] 兴梅[辽宁] 颂贤[笑傲江湖]
+秦 琼[隋唐演义 no.13 QQ] 东明[同济大学 同舟共济 同舟击轲] 芬[武汉 copenhagen] 博[昆明理工 山西 高级火锅] 爱平[dub 厦]
+汪 伦[桃花潭水] 波[尘埃落定 土司] 峰[春天里 存在 澳门 鲍家街43号 再见青春 晚安北京] 精卫[武汉] 明荃[京华春梦 千王之王 万水千山总是情] 国真[远方 风雨兼程 你不说 我也不说 我们之间有一条小河静静地流过]
+鲍 鲍里斯·强森[Boris Johnson 1964 英国首相 BBC] 鲍里斯·瓦西里耶夫[这里的黎明静悄悄 1972] 劳伦娜·鲍威尔·乔布斯[Laurene Powell Jobs 1964.11.06 苹果 高盛 爱默生 福布斯 宾夕法尼亚 沃顿 斯坦福] 
+伍 佰[挪威的森林 白鸽 美丽新世界] 洲彤[京 中国歌曲排行榜] 思凯[特别的爱给特别的你] 弗吉尼亚·伍尔夫[Virginia Woolf Hogarth Press 海浪 到灯塔去 奥兰多][dub 幻 厦] 伦纳德·伍尔夫[Leonard Woolf 25.11.1880-14.08.1969 political theorist Hogarth Press Economic imperialism 1920 Fear and politics 1925 Essays on literature history and politics Hunting the highbrew 1927 Imperialism and civilization 1928] 
+佟 丽娅[北京爱情故事]
+雷 锋[日记 火车 倒车] 林峰[cake nc 贵州天眼][幻 运河 纪念碑 NO_TRD] 米[激流岛] 佳音[长安十二时辰] 耶斯[隐秘的激情]
+焦 裕禄[兰考] 玲玲[哈工 ambulance] 
+沙 宝亮[暗香] 炎炎[南通 trondheim 楼上 stavanger]
+那 英[广播 好大一棵树 雾里探花 TV 风声]
+刀 郎[谢谢你 2002年的第一场雪]
+邢 团 丽媛 李源
+邓 小平[南海春天 改革开放 cat hard] 颖超 丽君[月亮代表我的心 明月千里寄相思 甜蜜蜜 我只在乎你 清迈 在水一方 美酒加咖啡] 丽媛[Åre 湘潭 HiCAP] 紫棋[雨蝶] 旭[sinosoft 大长今] 超[中国合伙人] 捷[87红楼梦] 亚平 稼先 文迪
+竺 天竺 可桢
+俞 秀莲[宝剑金钗 卧虎藏龙] 敏洪[新东方 油腻->男]
+彭 加木[1925.05.19-1980.06.17 粤·番禺 生物化学家 罗布泊 双鱼玉佩] 德怀[十大元帅 朝鲜 庐山] 丽媛[我的祖国] 丽霞[南通 哈工 sinosoft 综合] 蒙惠[ca classroom studio]
+腾 飞 格尔[草原之夜]
+袁 紫衣[飞狐外传] 世凯 腾飞[百家讲坛 当年明月 明朝那些事儿] 文萍 德全[sinosoft] 玫[87红楼梦] 晓[安勤部] 晓龙[usa] 越[2010.12 人民文学 土摩托 关于音乐的记忆碎片 诗歌 不同意象组合] 和平 咏仪 子弹[欢乐颂] 隆平[农业 水稻之父]
+农 业[微生物所 友谊宾馆 疯狂英语 穷爸爸 富爸爸]
+窦 娥 广金 保利 唯[魔岩 黑豹 梦回唐朝] 靖童[It's not a crime Island Love]
+莫 大[潇湘夜雨] 内 言[2012 nobel literature prize 红高粱] 扎特 文蔚[盛夏的果实 广岛之恋] 愁 非诚勿扰[南京] 非你莫属[津]
+荷 荷西 荷花
+莲 金莲 英莲
+灵 中国灵 美國"灵"[撒米 撒旦]
+火 锅 车
+崔 护[人面桃花] 健[一无所有 一块红布 假行僧 TV访谈] 萌芽 小红 大明 卫平[盐城 左小] 永元[实话实说 转基因] 卫星 海燕[自行车 从武侠到言情] 晓燕[2][隆镇 衬衫 心太软 千山 鞍钢 宝钢 三件套] 晓龙[motorcycle electrician] 海梅[陆小凤 大眼睛 徐焓] 柳红[恋曲1990] 九峰[毛笔字 钢笔字 班长] 琦[chicago [illinois] bell laboratory [new jersey] 1998 nobel physics prize]
+金 智娟[漂洋过海来看你] 南玲[逆流成河] 生火[人民的名义 风声 时限][dub NO_TRD] 星[奇葩说 启明] 海心[把耳朵叫醒] 澄宇[繁花] 晶哲[南安普顿 sintef 教堂 父亲 mahjong rema lade barbecue 麦当劳 苹果 山楂 面包 肉松 秋千 榴莲 乌合之众 创业] 泽泉 城武[赤壁] 喜善[神话] 金华[浙江 横店镇 影视城]
+高 平[dub 幻:甘露药汤 厦] 虹[新疆 白色] 晓松[恋恋风尘 晓松奇谈] 卫星[西中校长] 卫林 建彬[sinosoft 加班] 玉娟[怀柔 三元桥 事必躬亲] 铁男[TIT 无机化学] 震[黄山] 涛[7][化学物理] 峰[spring water flow] 尚 生[sinosoft] 琨[london 2009 nobel physics prize] 海春[红楼 测试 海底捞] 哲治 胜美[千年等一回 凤飞飞 追梦人] 秀敏 小珊[fist] 群书[东京审判 西风烈] 行健[灵山 2006 nobel literature prize] 圆圆[南京 南京]
+任 盈盈[笑傲江湖] 静[知心爱人 在相对的视线里才能发现 什么是缘] 泉[少年包青天] 达华[绝地苍狼 报喜鸟] 弼时 晓波[天大 sintef 山西窑洞 结构力学] 正非[华为] 丁丁[87卯][沙特] 家萱[selina S.H.E super star] 贤齐[心太软 伤心太平洋 只爱你一个人] 盈盈[1]
+茆 大炜[南京 长沙 sintef 蝴蝶兰 办法]
+甘 萍[潮湿的心] 凤池[归去凤池夸]
+付 鑫[sinosoft baidu 石家庄解放军学院] 超[北科 ntnu sintef 能源 热力学 华人优秀留学生奖学金] 笛声[知心爱人]
+武 苏[mo yang] 曌 志红[心理学 為何家會傷人] 治印[英明神武]
+印 幸运 志高
+特 沃特 特雷西[荒野生存] 特蕾莎[maria] 特隆赫姆 唐纳德·约翰·特朗普
+隆 詹姆斯·卡梅隆[titanic 泰坦尼克 avatar 阿凡达]
+索 伦[魔戒] 爱[音响] 额图 晓燕[3]
+图 文 腾 灵 兰朵 恩根[梁祝 好一朵茉莉花 百鸟朝凤]
+欧 豪[快乐男声 八佰 争取国际舆论同情]
+诸葛 亮[卧龙 三国演义] 青云
+卧龙 生[武侠 金剑雕翎]
+司马 相如 光[打破水缸] 迁[史记] 懿
+宇文 成都[隋唐演义]
+欧阳 奋强[87红楼梦] [津 都市夜归人 伦勃朗]
+东方 闻樱[87红楼梦]
 _________________________________________________________________________________
-Issue 1) I love you，I just can't deal with you - pissa boss
-
-When You Say Nothing At All - Song by Ronan Keating (Lyrics)
-It's amazing how you can speak right to my heart
-Without saying a word，you can light up the dark
-Try as I may，I can never explain
-What I hear when you don't say a thing
-The smile on your face lets me know that you need me
-There's a truth in your eyes saying you'll never leave me
-The touch of your hand says you'll catch me wherever I fall
-You say it best，when you say nothing at all
-All day long，I can hear people talking out loud (ooh)
-But when you hold me near (you hold me near) you drown out the crowd (out the crowd)
-Try as they may，they can never define
-What's being said between your heart and mine
-The smile on your face lets me know that you need me
-There's a truth in your eyes saying you'll never leave me
-The touch of your hand says you'll catch me wherever I fall
-You say it best (you say it best) when you say nothing at all
-Oh，the smile on your face lets me know that you need me
-There's a truth in your eyes saying you'll never leave me
-The touch of your hand says you'll catch me wherever I fall
-You say it best (you say it best) when you say nothing at all
-That smile on your face (you say it best)
-(When you say nothing at all) the truth in your eyes
-The touch of your hand lets me know that you need me (you say it best，when you say nothing at all)
-(You say it best，when you say nothing at all) nothing at all
-(You say it best，when you say nothing at all) nothing at all
-(You say it best，when you say nothing at all) nothing at all
-(You say it best，when you say nothing at all) nothing at all
-
-Answer: I can deal with you，I just can't love you，you can hate me，you don't have to deal with me，I don't worry u do，I only worry u dare not to do - queen control
-
-
-Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop
-
-Answer: 那我就证明给你看 - logic issue of god
-
-1) 逻辑 (logic)
-错与对 不能说得那么绝对 无所谓但也有所谓
-既然你认同我说你是错的 我可以证明你是错的 你要证明你是对的
-我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
-
-I don't understand the following logic of your behaviors:
-a) My life is more important than my children (the three you want)，and external people's lives are more important than mine，in other words，external people's lives are more important than my children then
-b) Birth giving == business and job，what kind of job can you offer，you didn't provide any option that deserves to think about，can you do business and job while giving birth
-c) How about issue of B operation(question through devil snakes) - you are so welcome to ask me，you can directly go to do it without need to let me know when it's done
-
-2) 选择 (choice)
-
-1 or 2
-瓢子 or 葫芦
-male female
-un or run or runing
-
-child or mentor god or ghost
-3 star or 3 gold or 3 golden
-
-米 or 十
-毛 or 笔
-王(W，K) or 丰(F，H)
-儒 or 糯
-债 or 费
-open(开) or close(关)
-权限 or 权利
-愤怒 or  厌倦
-意念(mind) or 意识(consciousness) (emphasize former，but read latter consciousness -> spectrum -> energy)
-狡猾 or 滑稽 (污蔑需要自证清白)
-死 or 生(A:birth B:life)
-灰烬 or 尘埃
-
-
-3) 命运 (destiny，books，stories)
-M: male F: female
-a) 红楼梦(stonebook，steinbok，羊|yang)
-G (hunt): 陈荷 (3 mothers: H C C) [you choose to do things you are interested in, you choose to trust youself]
-叶(F) <- holmen(M): jostein(M,1st)，turid(F)(姑，2nd)
-陈(F) & holmen:jostein(M): oddgeir(M，G，1st)，sister(F，2nd)
-C(su)：朱周
-林(F) -> (储)朱(M)(兽医): (顾)朱(M)
-(顾)朱(M) & 周(F): (储)朱(F，C)
-
-
-Far til (储)朱(M) (brother) -> C
-Mo til 叶(F) (sister) -> G
-近亲结婚的智商问题(C父的父母是表亲，C and G has similar problem)
-结论: C G*** (container - 3 daughters) != stonebook (舅舅或姨母家的故事)
-
-
-b) 神雕侠侣 (杨|yang(M) -> 龙(F))
-杨: student(学)
-龙: mentor(师)
-李(li): child (25/02)
-chemistry: 化学
-卧虎藏龙(李(M) -> 龙(F))(F !-> M)
-李(li): mentor(师)
-龙: student(学)
-结论: child or mentor，can child be mentor? mentor != professor
-总结: the history is not destiny，the artificial reality is not coincidence，and emphatically not truth
-
-
-c) 国籍 (nationality)
-norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1979) must have single citizenship(国籍) as norwegian，as his family is important for norway，his father won knight award for his significant contribution to the country in genetic field referring to establishment of biobank，which is of high national security level，this means he is norwegian，he cannot be a king of england，his role and his family background decide that he cannot change nationality(国籍)
-
-
-4) 线索 (threads)
-有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
-
-
-阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 上帝偏爱疯子(或者是有才华的人) 抑郁症 耶稣的妹妹 尔东陈 陶冬妹 仲培鑫 陶华碧 关尔郑 又尔邓 深红与浅绿 两个疫苗
-
-
-中国这么大一个国家为什么出不了天才(genius)? – 钱学森
-intelligence manufacture，made in china
-
-
-a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
-斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
-Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
-[https://www.youtube.com/watch?v=jYySvYKGong&list=PLrScLNvDqA-an3mEvadEDCE4WIQd96rVn&index=1]
-
-
-b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14) [宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
-[https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
-霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose，1931.08.08-，2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
-黑洞悖論：由于黑洞发射霍金辐射的频谱如同理想热辐射，当黑洞因霍金辐射而最终消失之時，所有信息也会不可逆地遗失
-《上帝创造整数》2006年出版的选集 收录了数学史上最重要数学论文之中的31篇论文
-父亲是法兰克·霍金(1905-1986)，母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300周年
-霍金与洁恩维持了几乎25年的婚姻 最伟大的100名英国人中第25名
-肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis) 渐冻症
-尼古拉·哥白尼(拉丁語: Nicolaus Copernicus，波兰語: Mikołaj Kopernik，1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
-伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
-艾萨克·牛顿 (Isaac Newton，1643.01.04 - 1727.03.31)[牛顿三大定律] [公式之美]
-阿尔伯特·爱因斯坦(Albert Einstein; 1879.03.14 - 1955.04.18) [相对论] [质能方程] [Imagination is more important than knowledge] [不相信上帝是个左撇子]1921年诺贝尔物理学奖(Nobelpriset i fysik)
-马克斯·普朗克 (Max Karl Ernst Ludwig Planck，1858.04.23 - 1947.10.04) 量子力学，普朗克常数，1918年诺贝尔物理学奖)
-玛丽·居里 (Maria Skłodowska-Curie，1867.11.07 - 1934.07.04) 1903年诺贝尔物理学奖[镭],1911年诺贝尔化学奖，Radioactivity (1935) [Solvay_conference_1927 电子和光子] 
-
-
-c) 杜普雷·杰奎琳(Jacqueline Mary du Pré，1945.01.26 - 1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
-「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏，恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
-42岁去世，失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century，she didn't change surname 
-
-
-d) 爱德华·蒙克(Edvard Munch，1863.12.12 - 1944.01.23) [呐喊]
-文森特·威廉·梵高(Vincent Willem van Gogh，1853.03.30 - 1890.07.29) [鸦群飞过麦田]
-纳什·福布斯·约翰(John Forbes Nash，1928.06.13 - 2015.05.23) [博弈论 美丽心灵]
-[https://zh.wikipedia.org/wiki/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98]
-纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel，Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana，Princess of Wales，1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
-天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好，比如，梵高 蒙克，梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
-DEVILS容易从具象思维中获取能量(尤其是中文，从文字中体会意象)，并且从鲜明的色彩中获得享受，尤其是红色，红色不是高光，但是一种暖色warm color，它们身上积聚了很大的能量，但是心理上怕冷也许是玄铁的缘故，它们没有办法利用自身的能量取暖，它们认为可以从暖色中获取能量，天才的画家容易被它们害，一方面让他们过不好，另一方面迫使他们创作(通过苦难的方式，对于作家也是一样)，他们的画一般都是在去世之后出名，钱都被他者得去了(从他们画作的获利者可以找到跟DEVILS有关的HOOKS)，毕加索的画转向了抽象派，通过鲜明的颜色对比，和扭曲的形态(线条轮廓)展示其作品，这是一种对DEVILS的对抗方式，它们欣赏不了，它们喜欢色彩柔和的东西
-
-DEVILS喜欢作家多一些，不喜欢诗人，喜欢法国的作家多于英国的作家，尤其是女作家，法语强调舌头(togue，shetou，蛇头)的技巧，顾城是从生活中读到模式的(英儿，深红与浅绿)
-
-e) 艾伦·图灵(Alan Mathison Turing，1912.06.23 - 1954.06.07 数学 逻辑学 计算机科学 普林斯顿 剑桥) [ENIGAMA 以序数为基础的逻辑系统 论数字计算在决断难题中的应用 机器能思考吗 苹果 图灵机 人工智能 模仿游戏]
-
-5) 解码 (Decode)
-Decode of gwascatalogue
-One womon's cross manifest
-
-
-Probability 相对论
-a. 2 outstanding british historical figures after same surname: Stephen(斯蒂芬)
-b. 2 persons (1M，1F) ever sitting besides you having same name: 李涛
-c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
-d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
-
-
-湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字) -> 梅艳芳(1963 卯)
-                | 
-                – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 
-
-毛(1893) 习(1953)
-
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
-    2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
-
-EDUROAM [NTNU，GTIIT]
-
-黑洞悖论
-What DEVIL want is 林, but what human want is 叶
-zi and mo，25 Feb
-圣经：圣父 圣子 圣灵 三位一体
-
-合约期
-EN NO 10年
-US(1619 弗吉尼亚议会 荷兰商船 1620 五月花号) (1756-1763 英法北美战争 巴黎和会) CN(house 2012)
-十 ten add(+) cross(x) 
-十年生死两茫茫 不思量 自难忘
-人生十年一瞬间 有多少朋友在你眼前浮现 又有多少朋友被你遗忘
-
-FR HL +5年
-英法百年战争(1328 瓦卢瓦王朝 腓力六世，1337 爱德华三世，1428 奥尔良 圣女贞德 兰斯 查理七世 1431 cross burning，勃艮第公爵菲利普Philippe of Burgundy法王和解，巴黎(1436) 諾曼底(1450)及波尔多(1453.10)
-法荷战争(1672-1678 路易十四 西班牙 遗产战争 比利时 荷兰 1668 荷兰 英国 瑞典 三国同盟 1670 查理二世 多佛密约 1672 威廉三世 1674 瑞典 德国 丹麦 柯尔贝关税 1676 地中海 西西里岛 努伊特 迪凯纳 1677 威廉 玛丽 1678 根特 伊珀尔 奈梅亨条约)
-十五的月亮
-十五的月亮十六圆 (+1)(?)
-
-GTIIT 5th floor
-
-
-两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
-西岐[jew 周] 东华[east 王]
-鲁迅(周氏三兄弟 朱安 鲁氏)
-陈平(三毛)(母1st送) 张爱玲(姑2) 张盈盈
-林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
-查良镛(金庸) 朱玫(2nd姑) 查海生(海子 巧珍)
-小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
-杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
-
-中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
-
-SK339  Trondheim TRD->OSL 17DEC OSLO        2021
-KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
-MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
-
-DNA碱基
-A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
-C(胞嘧啶 Cytosine) G(Guanine 鸟嘌呤)
-
-CE(电子产品) France greece iceland
-en French english
-un united nations，united states
-弗兰克 法兰克
-奥林匹斯(olympus) 奥林匹克(olympic)
-Germany DE(德) or GE? 法兰克福
-冠词(article) an(english) en(norsk)
-Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
-
-于 佘 余(yu wo) 涂
-伦 华伦天奴 斯伦贝谢 周杰伦
-切 撒切尔 切尔西[2 lions 兰帕德 杰拉德]
-特  凯尔特 萨特 沙特 克利奥帕特
-隆  隆镇 乾隆 袁隆平 吴奇隆 卡梅隆
-赫  赫本 赫胥黎 赫鲁晓夫 赫尔墨斯 赫瑞瓦特
-姆 毛姆 詹姆斯
-
-"海的来处变成了海凌厉的牙齿" comment: 2016核心关切
-
-skype: the sky hasn't crashed yet
-zoom: server in china
-choose: illumina(email) permutation(R)
-
-法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春) 方法 vs. 办法 做法 vs. 作法
-新加坡 巩 胡卢(Hu and Lu，Hulu，西藏)
-
-Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
-echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
-gwas (covariate，phenotype|phsyical property): sex or gender，scientific spirit or surface polite
-huang -> purple -> zi -> odd (3: nardo，kiwi，gtiit) -> singularity
-
-
-radio mo mo mo ...
-kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell
-sirkus beheaven torg lade citysyd
-Mcdonald's supergirl close
-lenovo bowling，sushi，de novo，shell (csh ksh bash)，ida(4)，auto，polite and hastle，dive，lovre(buss)，knock out，avfall，avatar
-piolet(2)，posten(ingen kjenner norge bedre)，allocation(2)，chancellor(2)，letter: å,ø,æ,Q
-apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
-du er ikke do，du er you，do er toilet
-pop apple | google zoom | gooogle (note) happy2ooo (youtube)
-xyon only JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades ipad screen
-大丰 丰产 Harvest
-Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue，mega green) Bunnpris(yellow and black，Bunnpris ottis BBB)
-Bank(NO) DNB(200000Kr disappeared) BnBank
-
-F 夫
-land 兰德
-state 州(zhou) 周
-gray grey
-ze se
-modeling modelling
-energy power
-GE GENOME
-
-木 -> 禾 -> 朱
-土 -> 士 -> 壬
-田 -> 苗 -> 猫
-门 问 闻 闸 阀
-口 田 回
-需 儒 糯
-國 或
-国 玉
-团 才
-圆 员
-园 元
-弗 佛
-贝 费
-子 李
-法 弗
-崔 霍
-雷 田
-雲 云
-空 红
-万 方
-力 办
-ho he
-university universe
-梦 meng mong
-
-SNAKES HOOKS 不该存在于宇宙空间
-HUMAN 集体犯罪
-
-双鱼玉佩
-彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
-他们(SNAKE HOOKS)在罗布泊养殖了大量的SNAKES，通过克隆技术用SNAKES生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩)，现在活着的79年左右出生的张李男性里面有许多是SNAKES产出来的，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩曾经在天上出现警示，那是一个特别艰难的时刻，湘云独自一身，无力挽救，彭加木80年去SNAKE AREA查看，不幸被害，现在中国40岁左右的张李男性里有一些直接SNAKES生，和几代中转SNAKES生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是SNAKES的后代
-从我的经历来看，我有两个丈夫，其中的一个是那段时期SNAKE生的，而我的孩子疑似有三个，一个是我生的，另外的两个是试管婴儿，分别来自这两个丈夫，DEVIL SNAKES的出现导致宇宙在膨胀(see later 魔兽解析)，并逐渐稀释融入黑洞，如果不及时除魔，后果不堪设想，于我来说，开弓没有回头箭，我要拿到天下，拯救宇宙
-
-Snake Hook Hierarchichy
-他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
-他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔)，92-95年在楼基初中(崔，钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
-
-top level
-SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them，they call defects as rights，they listen to conciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
-
-second level(3word name，with snake ancestry at certain generations due to mixed genes，which can be very evil to do bad，especially male，snakes won't protect their lives because of their evil contributions，they abuse them，they say 你死无葬身之地 in female voice)
-
-surname 张 王 李 马 毛 。。。
-
-middle 雪 宏 思 景 泽
-
-
-third level(3word name，with snake ancestry at certain generations，do evil according to commands)
-
-surname 崔 。。。
-
-middle 扬
-
-
-fourth level(3word name，with snake ancestry at certain generations，do evil according to commands)
-
-surname 黄 任 袁 。。。
-
-middle 晓
-
-
-6) 方法 (method)
-你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
-一些单词的含义出现了错位的现象，比如，"得罪"与"冒犯"， 魔鬼喜欢用"得罪"
-一些单词出现了多重没有关联的含义，比如letter(字母，信)，character(字母，性格)，piolet(飞行员，中试)，它们的含义因此会在一些不恰当的场合被作为恶意的置换利用(e.g.，车上印着的'piolet'到底是什么含义，e.g. 印着'posten - ingen kjenner norge bedre'的邮车在住宅区频繁地出现，e.g.，hoeggen教堂被贴着'HENT'标语的钢管栏杆圈起来)比如SAS，既然是一个航空公司的简称，就不应该把它用作一个袭卷全球的病毒的简称，比如Turkey明明是一个国家名称，美国感恩节居然把火鸡也命名为turkey，这不是霸权是什么
-既然你们认为字(word)读一部分不算错，拼音与英文之间可以对应，那就直接讲你们认为的那些字母，就不要用完整的单词了(e.g.，'k o pp' or 'pop')，而且每一个字母(letter)必须要有明确的含义，for instance，what does 'king' mean，for instance，'i da' 和 'i dia'应该是两个不同的含义，不能混淆
-
-
-表演 大西洋路(no) kristiansund eide 脸谱，3 girls，oil station "屌丝"(35-40)，coast "凶神恶煞"
-
-电磁辐射 物联网噪音 魔蛇攻击
-
-
-2个: 长江|香港(john/johan/yunhan 翰林院)，moon
-天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
-梦中幻景: 巩章赵，MH&周，Hunting 龙华站，八月初四 八月初五，魔童降世，两只凤凰就这样没了，根龙水珍 大明连芳，小鸡奄奄一息，oc(oslo)，arne，地下室的灯(关与不关 都有辐射) landlord's cat: 我知道你们要杀我 但是杀我不是那么容易的
-金刚经 军鼓(民防) 窗外大风 地下室 游泳馆(wave tide venus cupid) 到灯塔去(2)
-声学 高速公路 roundabout fly
-Tail in the sky，ring from church，st. olav: hearts on the tree，church: sculpture of the building，names on the tombstone，chorus on the square
-
-
-品 来自丈夫用火柴棒摆的一个测试题 于是想起了在IPE的课堂上的一个关于发散思维的测试 延长一条线 于是又想起了小时候看过的一个智力测试 一个人带着一只羊，一只鸡和一只狼过河 于是我又想起了在coop超市的那一幕 我拎着一堆东西放到车的后备箱 然后又把一些认为重要的拧了回去 又买了一些东西 倒是我认为不重要的可乐有2罐放在冰箱里 其中有1罐夜里在冰箱里爆炸了 我一想到将它取出来 它就在冰箱里爆炸 于是我将整盒~20易拉罐可乐(该产品来源比较可疑 看上去级别很高)全都洒在雪地里 可乐不再可乐 神女应无恙 (水调歌头) 
-
-
-历史事件
-英法战争 丹麦与瑞典 NO[1813 瑞典入侵丹麦-挪威，1814 DK -> SE，1905君主國，cat and mouse]
-
-抽签 挪威成立国家后，欧洲抽签，决定哪一个做类"特隆赫姆"事件，结果挪威抽到了，其实无论如何，挪威都会抽那只签，这一切早在瑞典与丹麦发生战争时就决定了，这也是挪威容易独立的原因，用看不见的磁性SNAKE去干扰人的意识，就能想让谁抽中就让谁抽中，同样，巩俐抽到那只生孩子的签也是预先规划好的，他们想让谁生就让谁生
-
-二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
-They (SNAKES) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan，they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou，nanjing to the middle of jiangsu mainly haian，because snake devils speak dialect，it's not easy to pollute large area，also it's easier for them to do evil secretly in small remote places，similarly taiwan，gran canaria，norway，new zealand，singapore，they used first chinese civil war (1927-1937) to make unrest of china，and second chinese civil war (1945-1950) to politically separate taiwan from mainland，they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish，they used revolution to bend the backbone of chinese intellectuals ans scholars
-They used nature communication and other journals to bribe academic groups ruled under communist government，they used fame and fortune to lure，corrupt and stain people's soul
-They used fake currency underpinned with strong military power to open the economic door of china through cities along southeast coast to corrupt the soul of human
-They allowed corrupt officials and illegal businessmen to migrate to usa to roll the swept away chinese wealth，they let children of chinese high officials to study abroad to further control the power of china
-They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan，economic threats and personal safety were applied to some important people，they hired a batches of media people and scholars to prettify their face，they hired a bathes of web worms to make fake news and abuse people they hate on internet
-
-
-辽宁陨石 唐山地震 汶川地震 十字军东征 (arn，1096-1291)
-纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
-厦门特大走私案(红楼) 汕头火灾
-Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978.08.23-2020.01.26）
-2020.01.26，科比搭乘私人直升机从橘郡飞往洛杉矶的途中，和他的二女儿吉安娜、大学棒球教练约翰·阿尔托贝利等共九人，于卡拉巴萨斯郊外山坡坠机遇难而逝世
-
-1989.06.03-1989.06.04 六四事件(海子1989.03.26) 海子走后 轮到顾城李英
-1995.08.30-09.20 北约轰炸波黑 (F-16C Markale)
-1999.05.07 美國轰炸驻扎南斯拉夫大使馆
-2001.09.11 911 纽约 五角大楼 世贸大厦(北楼) 巴基斯坦 (奥巴马 (本拉登) 拜登)
-2004.03.11 马德里311连环爆炸案
-2005.07.07 伦敦七七爆炸案
-2011.07.22 奥斯陆爆炸和于特岛枪击事件(枪手不赞成外来移民 放过了一个3岁的孩子)
-2011.07.23 温州动车追尾事件(D301 -> D3115)
-2014.03.01 301昆明火车站暴力恐怖袭击事件
-2015.01.07 巴黎查理周刊(Charlie Hebdo)枪击案(ISIS)(About 2012，Papy家的聚餐 跟中东地区的人聊过关于女人工作与否的话题)
-
-2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
-火灾，甚至核爆炸是因为魔蛇(DEVIL SNAKES)是高能物质，可以让易燃易爆物急聚到很高的温度，导致特大事故，它们之前身上以压缩的形式汇聚了很大的能量，其严重程度不亚于核，40多年，被意识流消耗了许多(文字的力量)，它们读意识读上了瘾，它们没有嘴，通过能量念意识，每念一句话都要消耗很多的能量(在能量急聚的情况下，消耗愈多，它们喜欢读文字的原因是因为它们认为文字中含有能量，文字通过大脑意识流可以转化为能量，但是对于有力量的大脑，它们的能量入不敷出)，这也是他们每天给它们补充大量能量的原因
-
-切诺贝利和日本核泄漏
-核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的魔蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突
-
-SARS，Coronavirus，Influ
-They (SNAKES) deliver virus generated from lab to other countries over the world through secret way，e.g. conference，and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus，if they have control of some key parts of those countries such as local institutes of virology，they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human，SARS and coronavirus are both such case.
-
-2014 挪威石油价格下降，OPEC会议，中国在油价低谷购进了大批石油，魔蛇喜欢从油的燃烧中获取能量，路上出现了许多机动车辆，一是用于恐吓，二是用来给魔蛇充能，它们在空中用烟制造幻景污染环境，需要补充大量的能量，他们(SNAKES)通过打压全球石油油价让中国在低价时期购进了大批石油，主要是为了给它们供能，它们对能量的需求越来越多，主要是通过机动车辆的燃烧吸热，路上的车子表现行为有些奇怪，因为它们会附在上面，它们的意识(能量芯片)很强，可以将能量聚拢，但是三维能量杂质比较多，柴油，汽油和煤烟，会出现消化不良的现象，白天频繁充电不够，晚上会出去吸大量的能量，他们给它们供得越来越多，吞吐量大得惊人，天上烟霾远比欧洲严重
-
-
-雾霾与沙尘暴
-他们(SNAKES)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
-他们(SNAKES)让它们去御人砍伐树木，造成北方的水土流失和沙漠化，生产出大量的尘土和黄沙，然后它们去调度，将天空弄得昏天暗地，2000年左右，天津的沙尘暴天气很剧烈，从教室走到宿舍几百米的距离，鞋子里全是沙子
-
-
-天才的陨落与大师的离世
-梵高 蒙克 伍尔夫 杜普雷 霍金 纳什 奥威尔 顾城 海子 王小波 苇岸 金庸(1924-2018) 钱学森(1911-2009)
-21世纪的第二个十年，可以说是以色列文学遭受重创的十年。期间，十余位不同时代希伯来语犹太作家的领军人物离开人世
-
-
-语言，话语权与说话权
-语言的纯洁度很重要 中国受灾严重是因为蛇讲中文 繁体字会让人的思维速度减缓 蛇喜欢繁体字 有些汉字里可以看到蛇的影子，比如"國" 所以繁体字能不用 尽量不要用 如果语言的快捷度要高于语言的斗争性 最好还是选择语言的快捷度 简单比什么都重要 诚然形状美也很重要 有些简体字过于锐利 可以考虑用繁体字代替 所以我希望台湾选择用简体中文 繁体字属于中国 认为繁体字属于自己的国家首先要证明自己有繁体字的历史并且会用文言文写作
-
-
-1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v)，繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
-2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes，'z' is imported from simplified chinese(2D words) ，zoom，zara，thus z was invented as a mark letter with only a few words seen in dictionary
-26 uppercase letters invented on the earth (can be by jewish)，they were preferred to be more sharp (e.g.，A，M，N，W can be inspired from 'v'，'z') - they like 'triangle' (3 corners) better than 'circle'，chinese used 口 (4 corners)，they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england'，'united states'，'america')，however，symmetric shapes were invented in uppercase as much as possible (e.g. A，H，I，M，O，T，U，V，W，X，Y)，and they preferred asymmetric letters ('B'，'C'，'D'，'E'，'F'，'G'，'J'，'K'，'L'，'N'，'P'，'Q'，'R'，'S')，they switched 'Q' to 'O'，and shifted from queen to king
-Devils (snake hook) are not good at speaking of language，they used to using symbols to indicate their meanings，they make human fall for their poison(蛊) and drive them to act，their behaviors often look like mime(哑剧)，a typical scene on the road from Lade to Nardo，the traffic policemen standing besides the yellow-and-black security warning sign，show how to drive through
-G e C c: G and e was to seal C and c,'e' devil injected evil into it looking like its mouth and even used crocodile as symbol，which is not suitable to be placed at every place，in some words，it's possible to see the shade of devil，such as，'grey'，while 'gray' is better
-'I' represents 'I'，while 'i' is not seen with the meaning 'I'，'i' represents 'in' in norsk，thus 'in' means 'inn' eller 'inne'，'m' was shaped in a symbol of two doors of house，while they preferred one door represented by 'n'，with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left，'s' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of 'pl.' - it's fine to use abbreviation，but it's important to add a '.'，they took the latter，snake and satan also have 's'，c(C)，o(O)，s(S)，v(V)，z(Z) were kept in same shapes in uppercase，it's not easy to find more suitable symbol for each of them
-they imposed additional marks (Åå，Øø，Ää，Öö) on the letters they had used to pollute other languages，especially chinese，norsk，svensk，nevertheless，the chinese pinyin is in lowercase，so it's good to pronounce 26 english letters with uppercase in regular english way，thus 'Rr' is 'R'，'Bb' is 'B'，'Jj' is 'J'，'Pp' is 'P'
-norsk bokmål is a combination of dansk and english，english could initially use en/ei/et/den/det as articles but switch to a/an/the latter，which become more flexible but lose certain accuracy and add more redundancy，such as 'posten' sounds more accurate and looks more compact than 'post office' as 'post' self is not able to express the meaning of 'posten'，english also introduced some words from norsk，such as 'ski'，shanghai/hurt is also a word of interest
-3) 字(word) and 词(term): the expression of single word of chinese looks compact telling stories in details，however，the language sentences of chinese are built upon units of terms as the inaccurate combinations of unassociated words that introduce in confused expressions of things and conceptions，such as，魔鬼，魔幻 vs. 魔术，魔方，leading to conflicts of understanding，on the contrary，the character languages，such as english is build upon single words more independent and abstract that help to reduce redundancy and vagueness
-4) language highly determines the degree of the complexity of human thoughts and influence the culture of a country a lot，the more complicated the language，the more detailed the human thoughts，while devils are good at capturing mind，they prefer chinese better because chinese is easier for sensing feeling and describing psychology as it is complicated and detailed，it's easier for them to detect their psychology and absorb their feeling，because they are cold-blood and greedy，they don't have their own sense，they want to be parasitic on human to obtain their feeling through consciousness and take them as their own experience，that is also the reason that chinese are more susceptible，it has be polluted to contain a lot of dirty words，devils are thirsty for sex，but it's not easy for them acquire sex sense，they rely on dirty words to gain the sex experience - you can take them as patients and refer their symptom to disease，however the degree of their evil and harm cannot be underestimated and ignored，they use dirty words to attack human，human behavior is dominated by language，that's also part of the reason the environment of east is worse than west，english is a good language to create distance and boundaries between human and ghost，devils are bad at character-wise languages，they draw consciousness much faster in chinsese than in english，suppose they migrate to europe，they can force people there to learn chinese，as they used to use language to read，drive and attack mind besides physical drive
-susceptibility doesn't distinguish between races，but scientific language does make sense，suppose chinese started to speak english long time it may avoid many tragedies，though a powerful mind is more important to defeat devils，devils is not good at science，they are not used to rational，abstract，regular and logic thinking，they love leisure and hate labour，english is an accurate and concise language useful for scientific expression to beat devils，as they are not good at grammar，they prefer language with loose structure，they prefer obscure expression，they hate to be graceful and elegant，chinese poems especially traditional poems have more rigid structure with restrict rhythms，music and poem are useful tools to beat the hearts of devils，on the other side，to encode your thinking to make it more abstract is very important
-devils are snobbish and deceitful，they use use colorful glass to watch people through the gap of door，they have no exact idea of science，their mind are full of illusion，but they know that science can be borrowed to beat their enemies especially people who master it well，that's why they worship people who have leadership to manage and control doing their best to please their needs，they are easy to pass pessimistic mood to human to influence their emotion
-scientific and logic language helps to purify mind and limit human to do evil，simple and concise languages fasten the conceptions of democracy，freedom，human right come true，as the consequence，the politic systems are facilitated to allocate the power in rational ways，however，some character-wise languages (e.g.，english，pinyin) have been polluted by the entering of dirty definitions of words of some other languages，they polluted chinese first by defining and attaching dirty meanings to available chinese words，then they corresponded the dirty meanings of the dirty words to characters with approximate pronunciations，such as b，p，r，caucasian american are sons of bitches，they occupy best resources and tools，but they trade with devils and did worst things
-many languages are in need of cleaning and purification，dirty meanings must be removed from being attached to words with original clean meaning，words cannot be defined with completely different meanings，such as，piolet(pilot)，additional words should not to be added to dictionary - especially according to informal stories - for available meanings which have been explained by available words unless they are more suitable to replace，for instance，wc or toilet. It's not recommended to learn chinese unless devils are completely eliminated
-
-教育与学科
-They also need education，they choose application disciplines，such as computer，they won't choose to learn chemicals，materials，mechanicals，mathematics，physics，they didn't choose basic disciplines，they may choose biology，but it requires high mathematical and statistical mind，their intelligence is not high enough to understand the principle，so for astronomy and aerospace，they prefer management and trade，but look down administration work and human resource，they don't have the mind of business rules，they don't know how human society run and have no idea of real politics，they like economy and earning money，but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth，they dislike cleaning processes，they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering，they understand energy as privilege through power at term level. They like to use power and sound to control，but they don't know electricity，light，and acoustics. They like to manage but they don't understand the underlying architecture，even for computer science，they don't have the knowledge of the basic mechanism and infrastructure，they don't understand the principle and mechanism of internet transmission，they don't have enough knowledge of hardware，and they cannot do software programing themselves，they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs，the have a lot of ads on their desktop，their knowledge structure is limited，they don't have strong scientific basis，even they go to famous universities such as ivy league，they mind the names of education institution，they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time，their time is spent on money，beauty，car，web，video，dress，watches，they cannot appreciate music，drama and performance art，they don't have interest in literature and philosophy，they don't have the talent of literature and art，they believe superstition and cult，they don't have conception of science and culture，they don't learn hard at high school，they don't learn abroad，they don't know what the real outside world is. They have wishful thinking，they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships，they don't understand what normal human think，they don't have psychology of normal human，they lack humor sense. They are curious about human brain structure，but don't understand how the structure works. They are interested in human bodies，but they are not good at sports，they have health and psychiatric problems，they occupy best rest home，but they don't know medicine and afraid of hospital. They like houses，they are not able to build themselves. They cannot do scientific research，they cannot be actors，singers，lecturers and doctors，they can only be web bugs，crossing through internet of things and search themselves on engines，they cannot be politician，they should not be that fun.
-
-
-心理与心术
-善不容易战胜恶 美不容易战胜俗 音乐不一定能战胜声音(such as，蛊惑，审问，指点) 因为后者作为一种厚黑的干扰成本比较低而且攻击力度切实有效 因为前者注重的是真理和心理而后者侧重是心术 前者注重客观事实和策略 后者是侧重的是阴谋诡计，你对它们必须要有通透的理解 并做好持久战的准备 它们在攻击你的心理弱点，such as，红与黑忧与惧爱与恨情与仇 它像一种魔力 乍一看不起眼不值一提 但是因为它的厚颜无耻不服输一遍遍卷土重来软硬兼施软磨硬泡 (跟魔鬼打赌魔鬼是不会认输的 因为它们认为它们的手段有效) 它会将你的注意力不由自主地吸过去 将你的耐心一点点地耗光 它们甚至可以将善将转成恶 将高雅转成浅薄 所以前者是脆弱的易碎的 但它的确有一种真善美的力量在那里 只不过没有后者强大雄厚霸道 你只有努力将你的意志朝着你所在意的方向凝聚 才能从中获得真正的来自内心的强大力量 大道至简 大道无形 归根到底 所有的文都是字 所有的声都是音 所有的彩都是色 所有的图都是像 所有的形都是状 所有的物都是质 所有的能都是量
-
-
-行为与动机
-同样的行为，背后的动机不一样(穿衣服，跑步，拍照片)，你穿一件背上有黑色"Five"的白衣服，如果你是觉得它好看，没有问题，但如果你是有讽刺的含义，就有问题，你跑步纯粹是为了锻炼身体，没有问题，你对着树拍照片，如果你是觉得它好看，也问题不大，但如果是为了做给其他人看就有问题，这需要你们去诚实地面对自己，动机往往比行为本身更值得探究
-什么样的场合该出现什么样的行为也应该推敲，校园的花园小径，又不是建筑场所，也不是个旅游景点，频繁地出现拉拖车，骑行车，而且旁边明明有大道不走，偏偏要走偏僻的小径，有许多的表演性质都是状 所有的物都是质 所有的能都是量
-
-
-远程桌面共享
-他们(SNAKE HOOKS)通过设置将你的电脑桌面设成与他们共享，然后，你操作你的电脑的同时，他们也在看，并且可以编辑你的文档，同时发送恶意图片，就跟自己发给自己看一样
-
-蛇行天下 大规模演戏的原理
-物联网 电脑手机 软件调度 APP 通知(message notification) 隐形的"上司" "滴滴" -> "快滴" 说不出口的戏
-他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(SNAKE HOOKS)一直隐藏在幕后，主要在西欧，中国盘踞着他们培植的亚洲人蛇，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年(挪威10年，荷兰5年，2022.05.22截止，若有1年延期，一定是在荷兰名下，从某种程度上来说，把4.5年放到挪威，把1.5年放在中国，尤其是在中国不太合理，从另一个方面来看，荷兰的背后有一股力量把这件事往外推，法国很可疑，mark:魔蛇半夜来跟我说是16年而且它们也承认是荷兰，26.05.2022)
-他们也会用看不见的微波(Microwave)去模拟魔蛇去跟人讲话或者御人的意识去做他们想让他们干的事，这就是说，世界上到处潜伏着"微波蛇"，它们跟魔蛇比就是它们不能读取人的意识，只是发送消息，他们会跟人的概念学干坏事(29.05.2022)
-
-合同与伦理
-对世界人尤其是中国和以色列：遵守合约，服从任务的安排(特别是有恶意的)，跟"军人以服从命令为天职"有何区别
-
-意识的传输
-Snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes，which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building，the receptor who the senders don't have to know pronounces all what it gets to record into audio，it pronounce all because it has to catch up with the steps and also the snake's greedy property decides that it doesn't want to miss any word，so all the snake voices sensed will be included in the audio，afterwards，they do dubbing and voice translation like a "nokia google assistant" with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable "draft" big book to the ones who they want to share though they might already had the original ones with the snake's voice，the snakes' skin can sense the airflow and heat，sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly，some of them are not able to speak，they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge，devices on construction sites to make voice，they even enter into human mouth to utilize their teeth to make voice，that is to say，they simply commit their mind to things without any techniques such as changing ways of touching，changing the wave of sounds，which is not easy to be captured by machine but alive bodies with special functions，the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers，cellphone，ipad and home devices like fridge，geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness，they don't know when they are monitoring others' machines and committing evils through their internet of things，their own machines and networks are in the control and monitors of others.
-The snakes can send your consciousness directly to the brains of the individuals who they do evil with to let them know what you are thinking and planning，that's the reason why they can react immediately to block or trick you，this way requires intensive energy，so usually they only send your key consciousness to notify them to put into action，and this must happen within short distance，so they are nearby.
-They can also send their own bad and dirty words about you to the people surrounding you to let them have negative consciousness about you，that's why they always say people dislike you，and that's why nobody shows you good face wherever you are，and this can be expanded to the people around them，and that's why you later don't require good face from anyone，because indeed the snakes can sow discord with lies，and human on the earth are used to receive consciousness committed by them.
-DEVIL SNAKES将意识念出来，声音直接通过个人电脑或就近的物联网传输，such as，家中电器设备或外面随处安插扩音设备，SNAKE HOOKS没有感知能力，他们能听到了，人也能听得到，它们会在不同扩音设备之间切换，扩音前后机器音频的改变，可以通过仪器检测，也探测它们的存在
-
-配音与翻译
-As the all the words are spoken through the "mouth" of snakes，it's not easy for the people who do dubbing to distinguish whose mind are they from，snakes used a lot of dirty，evil words to abuse and threaten individuals，countries，like "they are going to send you to hague court"，"you are going to be cut head"，"in this way，we are going to shoot your spirit"，they automatically attach a long string of dirty words to single mind and add some mark in the end like "(...raised by bitch)...(this sentence) I don't dare to say" or "...this sentence we won't say" as well as some other phrases they are used to repetitively use like "what's the meaning of …?"，"don't say unmeaningful words"，"this sentence human is uncomfortable (dislike) to listen"，"what's the reason why people don't like you?"，"you are really like this"，"you don't have a cunning gene"，"that's where you are cunning"，"could you feed me a good word to eat?" to hint that those are from them which should not to be dubbed so they are free to keep using them to bother，stain and terrify the human，but the absurd words gone through the human consciousness will be dubbed and translated，as the text size is big every day，it's difficult track，they also mark some key places that maybe of interest with keywords like "you always have a solution"，"she doesn't believe the stuff she doesn't believe"，"through this they are testing your cognition" so it's easy for them to search what kind of solution was applied and what kind of stuff was not believed，by this way，they use hiding devils to steal human mind and exhibit them in other places.
-
-
-思维剽窃 (Mind stealing)
-They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
-A more stable way is to use the means of technology to drill one or holes on the brain，one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart，and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠，quantum entanglement)，thus the consciousness stream is drawn steadily，and they enjoy the pleasant feeling of stealing the mind of powerful thinking，which cause horrible mental issues for the persons who are suffering from the mind drawing.
-For both ways，the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record，the second way is in particularly applied to super talent human with high intelligence，and they(G3) can use it to scare them，and that's the reason why they(G3) can do management and control the world.
-
-脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china，冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance，driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
-看不见的东西也会害人 细菌 病毒 肉眼也看不见 你不能说它们不存在
-
-Devil snakes insist on that it is the sounds/voices from your own brain(磁性蛇主动说这是你(脑子里)自己的声音，在没有被问的前提下）
-Answer: 1) If you are sounds/sounds from my own brain，you should be able to speak english and norsk，instead of only chinese dilect. Since you bite my thoughts，in order to prove，I can think by chinese，and you must speak in english or norsk，instead of repeating my thoughts.
-    2) Sounds given by machines can be heard by my brain too，do you think the sounds of machines are also from my brain?
-    3) 意识!=声音，how can you prove the sounds are from my brain?
-近期它们又说它们是魔鬼，而不说是我脑子里的声音，今天是第二次说(29.05.2022)
-
-密码(Password) 国家机密 ENIGAMA
-When human input password on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to 国家机密，他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
-二战期间英国用破译专家破译密码 图灵 有毒的苹果
-他们(G3)直接派DEVIL SNAKES(G2)去盗取，如果不能从编码方盗取，就从译码方盗
-
-香港情报
-他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识，操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
-
-符号推送
-资料库 图片库 声音库 隐私库 人名搜索 语音识别 人脸识别 模糊匹配(相似度)
-
-环境问题 (Environmental issue)
-acid rain，wastewater，artificial rain
-
-影视产业
-电视网络化 线上收费 横店影视(徐)是SNAKES在中国开设的影视娱乐圈钱场所 他们在中国南方圈了大面积的地 盖房子劳民伤财 从房地产影视娱乐业捞钱 建筑风格以zoom-out的形式依葫芦画瓢粗俗不堪 演员结构参差不齐，多以普通群众为主 的杂牌军，缺乏基本的专业素养，产品粗制滥造， 捞钱的同时还要去腐蚀人心，通过展示各式各样的家庭矛盾，社会矛盾，国家矛盾，潜移默化中用肤浅粗俗充满暴力的语言将人的思维向负面的单一化的方向引导，让你每天关注的就是生老病死，柴米油盐，工作住房，子女教育，福利保险，根本想不到去仰望苍穹，改善地球环境，追问存在与虚无的意义，探寻宇宙的奥秘，他们通过经济手段不断地打压中国人的生存空间，有专业素养的真正的演员歌手明星过得不如意，他们的生活中魔影重重，有一些从演艺业转向娱乐业，有一些从电视台转向了经商性质的自媒体，有一些还得街头卖唱，万达(王)家也一度由国民老公变成了负债累累
-从演艺业到娱乐业，从广播学院到传媒大学，从警察到公安，一些行业的名称在不知不觉中发生了演变
-厦门红楼 汕头火灾 广州 东莞 金华 义乌 凡是被他(它)们非法侵占的地方好像都好不起来
-
-
-空间维度 光速 时间 文字 数理 感知 阐释 体悟 
-如果是活在真正没有时间概念的世界里，是可以做到在该维度的空间里进行地理上的穿越，假如把时间当作一个维度，从哲学上来说，是一种不可能同时在两个地方存在的存在，我在这里的同时，我又到了那里，但是如果我不在乎时间，我也就不在乎同时不同时，可以在同一个瞬间在两个地方
-在四维或更高维空间存活必须具备该空间的形态
-三维以下的空间是虚无，不存在实体，只有真正的灵，只有绝对意义的精神，不要任何的能量消耗，才能实现时空的穿越，宇宙的时空穿越可能在零维空间发生
-二维空间是图文空间[Word and Image Space]
-一维空间是数理空间(Math and Logic Space]
-数和文是模式(Pattern) Colors exist in different spaces
-零维空间是精神空间[Spirit Space]
-多维空间是艺术空间[Music and Art Space]
-Music and art widely exist in different dimensional space depending on complexity out of specific shape
-龙游通感天下 high power，endless flexible extension，at least 3 circles (赤道，南北回归线) around the earth to approach 1D
-二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
-速度与大小 光粒子小所以速度快 光粒子的大小随着维度的增加而增大 光速随着维度的增加而降低 时间流淌不均匀 高维空间时间流淌的速度要比低维慢 低维的生物体活在高维的空间里是透明的(二维的物体在三维空间没有厚度 没有厚度就等于透明或者虚无) 可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越 没有维度就没有时间的概念 虚无可以在三维空间内自由穿越 达到光速 让时间静止 所以低维的物体活在高维会让生命延长 要到达更高维的空间 首先要达到零维 也即完全意义上的虚无 二维空间包含一维空间 三维空间包含二维空间 高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀 黑洞发生在零维 真正能实现穿越的只有光 
-精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 视频化烟 图像穿越 多阶魔方 多阶导数
-
-
-真实与幻象
-云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
-太阳 我眼里的颜色跟刚看的时候不一样 是我自己对于光的一种反应 他们看到的和我看到的不一定一样
-大烟囱的冒出来的滚滚浓烟(smoke)是动态的，我的眼睛是可以化，天上的云烟，我也可以化，大烟囱往外冒烟，是真实的，不是我想让它冒，它就冒，我不想，它就不冒，大烟囱的烟不是一直在冒，它在冒的时候，它就在冒，它不冒的时候，就不冒，它是一种真实的物理存在，假如天上的云烟(cloud smoke)是幻象，我不能化得了大烟囱冒出来的浓烟，我既能化得了浓烟，就说明我能化的不是我脑子里的幻象，天上的云烟(cloud smoke)被我化了，说明它不是幻象，而是一种真实的存在
-天上的云烟，是魔鬼布的景，里面包含着很强的人工辐射，它会对人脑起反应，让人处于一种迷幻状态，这样魔鬼容易去御他们做它们想让他们做的事，辐射无处不在，天空有，地上也有，GTIIT校园花园的地面设施会发出蛇一样吱吱的声音，外面的路上有许多车辆发出来的机器模拟出来的声音(超声波)，路上，到处都是车和灯，好像用不完的能源，在特隆赫姆，这些也都有，包括邻居的强辐射外灯，这些都是辐射，它们不光是针对我，对于普通人都是一样的，坏人和魔鬼就是通过这些途径去暗算他人
-
-
-魔道三部曲: 常态生活 心里映射 强制思维
-
-中国人为什么喜欢武侠
-武当 峨嵋 崆峒 嵩山 华山
-
-
-文化与心理
-月亮当你不看它的时候它是否还在(男性的自慰心理)
-生活的摧残对于不同的人有不同的影响，人情与世俗，社会的世俗化对人的外在影响很大，中外的对比很鲜明，同样是被摧残，在一个懂美的社会，美不容易陨灭，杰奎琳 伍尔夫 勃兰特三姐妹，这一串串的响亮的名字 精神面貌很重要
-张爱玲 萧红 陈平 她们的容貌并不突出 反而有所成就
-东西文化的对于女性的审美差异 东方 美丽大方 善解人意 西方 个性张扬 精神气质
-魔鬼喜欢评价你长得好看不好看(你长得难看啊 你看看你那个形象) 东方人也特别看重外表美 他们是从魔鬼的角度看问题 魔鬼喜欢看人屈服
-她们年轻的时候容颜美丽大方 善解人意，但是越往后越落于平庸
-他们年轻的时候也许血性方刚，后来也慢慢没了棱角
-西方文化对于个性的包容 即使活得不好 也不太容易失去体面
-人到中年方显铮铮铁骨的其实不多
-中国人不容易天真，他们容易早熟，因为魔鬼在中国，外国人主要是人在害，魔鬼不容易害他们的主要的原因是语言不通，所以他们反而能够保持天真的状态
-关于自杀
-魔鬼会将它们的意识灌输给人 让他们觉得那是他们自己的意识 当一个人认为是自己的意识要自己去死 他们很大的可能会选择去自杀 陈琳，张国荣就是这样的例子，当你活得不好要想一想活得不好的根源是什么 经常问问自己你的意识是否代表代表你真正的意愿，故不要轻易选择自杀，除魔才是首要的，只有把魔鬼除掉才能从根本上解决问题 
-传奇: 人物与历史
-01) 温斯顿·丘吉尔(Winston Leonard Spencer-Churchill 1874.11.30 - 1965.01.24) [温斯顿戒指]
-03) 威尔士王妃戴安娜(Diana Frances Spencer，1961.07.01 - 1997.08.31) 威尔士亲王查尔斯(1948.11.14 -)的第一任妻子(1981-1996)，威廉和哈利王子的母亲
-04) 查尔斯·罗伯特·达尔文(Charles Robert Darwin，1809.02.12 - 1882.04.19) 自然学家、自然選擇與演化論的創立者《物種起源》作者
-24) 女王伊丽莎白二世(Elizabeth II，1926.04.21 - ) 英国女王，1952年2月6日继承其父乔治六世成为英国君主
-25) 斯蒂芬·霍金(1942－2018)：理论物理学家
-41) 查尔斯·约翰·赫芬姆·狄更斯(Charles John Huffam Dickens，1812.02.07 - 1870.06.09)，英国19世紀中期(维多利亚時代)作家 《雾都孤儿》(Oliver Twist)
-51) 亚瑟王(King Arthur) 传说中的凯尔特人的国王
-
-
-圣女贞德（Jeanne d'Arc，1412.01.06 - 1431.05.30）"奥尔良的少女" (法文：La Pucelle d'Orléans，英文：The Maid of Orléans)，法国民族英雄，天主教圣人，英法百年战争中的重要人物
-达芙妮·杜·穆里埃(Daphne du Maurier，1907.05.13 - 1989.04.19)，1938 蝴蝶梦 (1997)
-莎拉·布莱曼 (Sarah Brightman，1960.08.14 -)音乐家，告别的时刻 歌剧魅影 猫 You and me 今夜无人入睡 爱丽丝漫游仙境
-阿嘉莎·克里斯蒂 (Agatha Christie) 1890.09.15 - 1976.01.12) 英国女偵探小説家，劇作家，推理文学宗師 波洛 东方快车谋杀案，尼罗河上的惨案
-乔安娜.罗琳 (Joanne Rowling，1965.07.31-) 哈利·波特(Harry Potter) 于1997～2007年所著的魔幻文学系列小说。其中前六部以霍格沃茨魔法学校 (Hogwarts School of Witchcraft and Wizardry) 为主要舞台
-拿破仑·波拿巴(法語: Napoléon Bonaparte，意大利語: Napoleone Buonaparte，1769.08.15－1821.05.05) 1804年 - 1815年为法兰西人的皇帝拿破仑一世 (阿美士德见到拿破仑之后向他讲述了自己在中国的经历，并且认为对于顽固保守落后的清朝，应该采取武力的方式敲开大门，谈是谈不下来的，好好说他们也是不会听的。拿破仑听了阿美士德的想法之后，对此表示了不同的意见: 中国是一只沉睡的狮子，一旦觉醒将会震惊世界)
-维克多·雨果(Victor Hugo，1802.02.26 - 1885.05.22) 悲惨世界 巴黎圣母院 世界上有两个强盗 一个叫英格兰 一个叫法兰西
-马塞尔普·鲁斯特(Marcel Proust，1871.07.10 - 1922.11.18) 意识流作家，1913-1927，追忆逝水年华 一生都经受着由哮喘引起的严重的呼吸问题
-让-保罗·萨特(Jean-Paul Sartre，1905.06.21 - 1980.04.15) 哲学家，哲学与戏剧，存在主义哲学，1943 存在与虚无，1944 间隔(密室 三个人 一男两女，他们死后被安排在一个房间里。每个人都需要其中另一个人，而每一个又都妨碍另外两个人彼此依靠，最后终于没有任何一个人达到自己的愿望。这次演出大获成功。戏剧中的台词"他人，就是地狱") Huis-clos NO EXIT，1964年诺贝尔文学奖，1951 魔鬼与上帝，1953 基恩，1955.09 萨特和波伏娃应邀到中国访问 
-阿尔伯特·加缪(Albert Camus，1913.11.07 - 1960.01.04) 作家，哲学家，存在主义文学，1957年诺贝尔文学奖，1943.04 结识了萨特和波伏娃 1992 局外人 西西弗的神话 1947 鼠疫 1951 反抗者 1956 堕落，1960.01.04 车祸于普罗旺斯去巴黎的途中 现实的荒诞 人在异己的世界中的孤独 知其不可而为之 (艺术的目的不在于立法与统治 而在于分析与解读)
-勒内·笛卡尔 (René Descartes，1596.03.31 - 1650.02.11) 哲学家，数学家，解析几何 我思故我在 方法论 Discours de la méthode 形而上学的沉思 Méditations métaphysiques 哲学原理 les Principes de la philosophie
-
-
-伯特兰·亚瑟·威廉·罗素 (Bertrand Arthur William Russell，3rd Earl Russell，1872.05.18－1970.02.02) 哲学家，数学家，逻辑学家，1901 罗素悖论(数理逻辑)，1913 数学原理，1945 西方哲学史，1950年诺贝尔文学奖，在数学哲学上採取戈特洛布·弗雷格(Friedrich Ludwig Gottlob Frege，1848.11.08 - 1925.07.26，数理逻辑，分析哲学，语言分析，1897 概念文字)的逻辑主义立場，认为数学是逻辑的延伸，逻辑是数学的原型，哲学可以像逻辑一樣形式系統化，主张逻辑原子论 路德维希·维特根斯坦 (Ludwig Josef Johann Wittgenstein，1889.04.26－1951.04.29) 1921 逻辑哲学论
-1948年10月2日，搭小飞机坠毁，机上19人伤亡，罗素竟完好无伤
-1954年氢弹爆破成功，罗素进一步意识到核武器将可能给人类带来的灾难
-1954年4月，罗素发表了著名的《罗素—爱因斯坦宣言》，"号召世界各政府体会并公开宣布它们的目的不能发展成世界大战，而我们号召它们，因此在解决它们之间的任何争执应该用和平手段"。除了爱因斯坦在临终前数天签了字外，汤川秀树和萊納斯·鮑林(Linus Carl Pauling；1901.02.28－1994.08.19，1954年诺贝尔化学奖(化学键)，电负度、共振论、价键理论、混成軌域、蛋白质二級结构)，1962年诺贝尔和平奖，等多位科学家也都在宣言上签字
-在肯尼迪遇刺事件发生后，罗素是最早几个对官方的事件版本提出异议的人之一，并罗列出了案件的16个疑点。他反对越南战争，和让-保罗·萨特一起于1967年5月成立了一个民间法庭(后來称为"罗素法庭")，揭露美国的战争罪行
-西方哲学史通常分为三大时期: 古代(柏拉图 苏格拉底 亚里斯多德)、中世纪、和近代。古代时期到罗马陷落为止，包括希腊哲学家比如柏拉图。中世纪大致到十五世纪晚期和文艺复兴为止。近代大约指从十六世纪晚期至十九世纪早期。当代哲学包括自十九世纪后半叶、二十世纪以来的哲学。
-德谟克利特(希腊语：Δημόκριτος ，前460年 - 前370年或前356年，英語：Democritus)來自古希腊爱琴海北部海岸的自然派哲学家，"原子论"的创始者，由原子论入手，建立了认识论
-爱因斯坦于1922年曾兩次途经上海，停留不足3天。1920年代，他应日本「改造社」邀請，赴日本講学。他乘日本船「北野丸」号出发的途中曾於1922年11月13日上午10時抵达上海。那日，瑞典驻上海总领事正式通知爱因斯坦，他獲得了1921年诺贝尔物理学奖
-
-
-乔治·奥威尔 [卯](George Orwell，1903.06.25－1950.01.21，埃里克·亚瑟·布莱尔 Eric Arthur Blair)，英国左翼作家，新闻记者和社会评论家。他的作品以清晰的散文、尖锐的社会批评、反对极权主义和直言不讳地支持民主社会主义为特点
-《动物庄园》和《一九八四》為奥威尔的传世作品，他在书中以辛辣的笔触讽刺泯灭人性的极权主义社会和追逐权力者；而小说中对极权主义政权的预言在之后的五十年中也不断地与历史相印证，所以两部作品堪称世界文坛政治讽喻小说的经典之作，其影响绝不仅仅局限于文学界。
-1948年，奥威尔写成了他的传世名著《一九八四》。在这部作品中，奥威尔描绘了一个极权主义达到顶峰的可怕的社会，在这个社会中思想自由是一种死罪，独立自主的个人被消灭干净，每一个人的思想都受到严密的控制，掌握权力的人们以追逐权力为终极目标并对权力顶礼膜拜。《一九八四》出版之后奥威尔在给朋友的信中曾经提到过他撰写这本书的初衷："我并不相信我在书中所描述的社会必定会到来，但是，我相信某些与其相似的事情可能会发生。还相信，极权主义思想已经在每一个地方的知识分子心中扎下了根，我试图从这些极权主义思想出发，通过逻辑推理，引出其发展下去的必然结果。"《一九八四》耗尽了奥威尔的全部精力，在1949年该书出版后不久，1950年一月，奥威尔去世于伦敦大学医院。 1949 麦卡锡主义
-1984(子 mari)， 云南 西双版纳 文山 (Apple 恩恩合影 沱茶 果茶) 
-1984年，首台麦金塔电脑推出，苹果公司打出电视广告《1984》，广告模仿乔治·奥威尔的著作《一九八四》(Nineteen Eighty-Four，George Orwellian 乔治·奥威尔) 史蒂夫·乔布斯(史蒂夫·保罗·賈伯斯 Steven Paul Jobs，1955.02.24 - 2011.10.05)
-1984年，微软和IBM開始合作開發一款不同以往的作业系統OS/2。1985年11月20日，微软推出了首款Microsoft Windows的零售版 (冲出你的窗口 朴树) 盖茨 西雅图 湖滨中学 波特兰的信息科学公司 俄勒冈州(旧译柯利近州 欢乐数学 井字棋(Tic–Tac-Toe) 碳中和
-Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
-2020年2月新型冠狀病毒疫情防控期间，盖茨基金会决定捐助500万美金紧急款项支持中国政府防疫作战与医护人员，並后续投资一亿美金支援長期药物研发，同時比尔·盖茨亲笔信給中国领导人表达对其行动的支持。2月22日习近平親自回信感谢盖茨夫妇
-
-
-列维·艾希科尔 (Levi Eshkol 希伯來語：לֵוִי אֶשְׁכּוֹל‬，列维·什科尔尼克，1895.10.25 - 1969.02.26) 以色列第三任总理(1963－1969)。1952－1963任财政部长，1984年前的5000谢克尔纸币紙幣和1985年发行的5谢克尔纸币上的肖像是列维·艾希科尔 1969年，在总理任内因心肌梗塞去世
-伊扎克·拉宾 (Yitzhak Rabin，希伯來語：יצחק רבין‎,1922.03.01－1995.11.04)，以色列已故政治家、军事家，曾两次出任以色列总理(1974 -1977，1992-1995)
-奧斯陆协议(Oslo I Accord，Oslo-avtalen，阿拉伯语：اتفاقية أوسلو‎)，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奧斯陆秘密会面后达成的和平协议
-沙特阿拉伯政府于2018年6月起允许女性驾车，并希望借此决策改善国家形象，同时促进经济发展
-古兰经 (al-qurʾān,「诵读」) 是伊斯兰教中最重要的经典，被广泛认为是最优秀的阿拉伯语经典及文学作品 古兰经的篇章被称为"苏拉"，节句则被称为"阿亞"
-
-青蒿素的故事 画
-那一天，天气很阴，堆满了乌云，下着蒙蒙雨，孩子跟着我去coop mega超市，我给他买了brain cooler冰镇汽水，我们坐在外面的休息区，休息区里有一些不正常的地方，我常常能看到显示屏突然打开发一些奇奇怪怪的宣传语，那里的灯光有时也很强，那里的人也有一些异常，虽然你表面不能看出来什么，他们在看报纸，聊天，也有一些老人进进出出，也有一些摊位(画，毛线织品)，后面是一些衣服店和理发店，对面是kiosk和药店appotek，那时候，外面的情况已经开始渐渐严重，我每次去购物的时候呢，不能到哪里，都有许多的车围过来，上面的文字表达，让你感觉到恶意，就是那些机动车(比如大型的集装车，冷冻车)能够四处转悠，也是一种奇景，它们的数目很庞大，但是那时，我并没有感到多么紧张，望着外面的雨时下时停，他们在lade海边和nidelva河边干了坏事，我就去jonsvannet湖边看一看，那是他们的饮用水源，总不会在那里作怪吧，(在停车场，有一次，我把东西放进车厢，其中有苹果汁和草莓汁，要把推车放回去，孩子说要坐在车里，我不放心，说那我把门锁上，你不要动，我一会儿就回来，后来，我在回来的时候，快到车门没几步，车就开始报警，好像就差那几步，还有一次，在家的carpark，我打开后座位的门，在里面坐了一会儿，门居然自动锁了，我只能去前座位开门，这时候，丈夫出现了，他打开了门，还说了我几句)，然后，我开车带着还往那个方向开，天上云露出了一个缝，太阳的光透过车窗照了进来（那段时期的太阳很奇怪，周围有许多乱七八糟的云，我吃某些东西，比如瓜子，它会露出来了，一会儿又不见了，有一次，我盯着它看，周围的黑云开始动，又有一次，"太阳"居然开始发抖，抖了几下就不见了)，我往dragvoll方向开，然后右拐去了E6，因为路线不熟悉，发现开过了，这时我已经上了E6，幸好前面有个roundabout，我及时倒了回来，然后又在一个公交站牌前，倒了好长时间车，这才从原来返回，然后我路过了那个去往湖边的roundabout看到了通往那个湖的jostein路的牌子，Lars和johanna曾经用车载我去参加山上的圣诞晚餐，不过我还是沿着原路折回，因为那条路看上去有些复杂，这个时候，太阳早已不见，天空依然是乌云密布，我在返回的路上，去了citysyd方向，我们在bamboo(越南店)买了一些食品，碰到了杨佳，我想起前一天晚上我想起了"杜克"(大学 昆山 当然还有许多其它的克: 朋克 捷克)也即"木土克"，我想到她的名字也包含"木"和"土"，她买了两包白绿包装的riceball，我们聊了几句，她说回去不容易，她说她的父亲带着刚出生的第二个孩子回国了，william没有回，她的母亲(丁阿姨)在这里帮助带，她还问彤彤，要不要帮他把东西放到结账的柜台上去 后来她自己开车走了 孩子说要去citysud玩，天上乌云密布，在停车场，孩子说起天气，我还对他说我喜欢这种天气，有一种风暴将至的感觉，然后我带他去hamburger king，我们吃完了汉堡，他在儿童游乐梯玩的时间有些久，后来我们去coop obs，里面有一些各式鬼面具骷髅头之类的，我曾经在Lade给孩子买了一个红色的飞机lego)，后来我们回家了，晚上，我在家想起了金庸的射雕三部曲，我想他们不喜欢射雕英雄传(黄蓉 欧阳克 欧阳奋强(大田) 红楼梦)，倒是这三部都是发生在宋朝的故事，这时候头顶上空出现了飞机的声音，喝了苹果汁(那是一个绿色的纸盒包装，它没有封，之前我也有一次，打开以后我发现它没有封，喝了一口肚子有些痛，我问丈夫封的事，他说新鲜的大概不需要吧)的时候，有一种预感的不适，当然，我也喝了红色塑料瓶的草莓汁，我喝了一些热水但是不管用，后来越来越痛，这种痛跟以前的痛类似，我有过两次这样的经历，第二次是阿莫西林(svesk)治好的，我于是跟丈夫说，帮我在群里问问，看看有没有中国人有阿莫西林的，他也没有说什么，第二天，越来越严重，我转了一会儿树枝，想了想日本人的细菌战，后来我想有什么可以杀菌的，我想到了蒜，我记得在过程所的时候夏师兄在食堂吃面条的时候爱吃蒜，邵磊也爱在吃饺子的时候吃蒜，他想吃，我嫌弃那个味儿，还叫他不要吃，我一连吃了3个生蒜，感觉好了一些，但是没有完全好，我又想起了西安杨森的广告，我还把它对应到参，接着对应到姜，因为它们看上去很像，所以，又吃了两片姜，然后我坐在沙发上休息看看有没有效果，丈夫从楼下领着孩子上来洗漱睡觉，之后，他走到我的面前，打开了电视柜的抽屉，取出了一幅绿色植物的画，这株植物的叶子是碎状的，原来是和另外一株牛舌状绿色植物的画一起挂在房间里，我在对面红色房子的院子见过模样很像的植物，我在国内的时候也见过类似的植物，它们开出白色的花，我有时躺着床上的时候，会对着右边这幅碎叶的画看，它的形状有些像芭蕉，但不完全一样，它属于草本类，我忽然觉得它跟我们家的那盆朋友送的植物很像，这些画是他们回国前卖了房子后，我跟他们要的，后来有一天，我把它取了下来，放在电视柜里，之前还收了一些动物的画如大象之类，孩子的四五快读，连同床底下的羊毛，还有桌上孩子的照片和过道尽头的照片框，那幅牛舌状的留下来，因为它看上去比较完整，丈夫双手捧着画，郑重其事地走了回去，我以为他会将画重新挂回卧室，但是之后我见它被挂在过道尽头，当时我倒是又想起了那个盆景，于是我认为它是青蒿素，屠呦呦(涂 -> 屠)因此得了诺贝尔奖(后来我在百度上查，它居然是茼蒿的模样)，我想起了李时珍写本草纲目神龙架尝百毒，金庸的武侠小说里也写过凡是毒Snake出没处七步之类必有解药，于是我用剪刀剪了一片叶子，将它切成碎末状，我还特意把它的茎也放了一些，用开水泡了，折腾了很长时间，喝下去感觉好些了，就是叶子的碎末有些多，第二天，我感觉还是有些隐隐的痛，我在想我是不是还中了其它的毒，因为我也喝了草莓汁，既然七步之内必有解药，我开始根据颜色找解药，我在厨柜抽屉里找到沱茶(西双版纳)，这时电视机后面的墙壁不停地发出声音(also sudo)，我有些火，没有用沱茶，下午，丈夫把冰箱里那天我从bamboo里买的桂圆拿出来吃，一个劲地说龙眼好吃，还叫我尝，我问他龙眼你敢吃吗，他说了不敢吃，晚餐他做了芹菜豆腐，后来，我想起桂圆的"桂"也包含"木"和"土"，我还发现桂圆的果壳和内核的颜色(黄红)跟沱茶包装盒的颜色很配套，沱茶也是一颗一颗的(粒)，我吃了桂圆并，丈夫坐在沙发前翻看他的绿色膜分离的书(edition for outside of usa)，他看我在哪里一直吃，就冒出了一句:你别吃多了流鼻血，然后气冲冲地下了楼梯，到让我想起了高中的同学，晚上我在床上躺着的时候，不见好转，反而出了汗，我想了想，如果青蒿素解不了这个毒，其它的也不可能，于是我又重新试了试蒜(2)，然后又剪了一片叶子重新制药，这一次，我又在研磨上花了好长时间，倒是在橱柜里找到了一个带滤网的Tieto的杯子(2 cards，2 passport bag ，fi->se->fi)，这样我比较容易地将叶子过滤出去，望着那碧绿的茶，我心里甚是欣悦，I drank two cups and felt better，and felt no pain the next day.
-
-
-四十年目睹之怪现状
-1)从GTIIT南校区学院路直走然后右拐到大学路，汕头大学和广东以色列理工学院的牌子赫然在目，右边的一幢破旧的建筑千疮百孔仿佛在释放一种无言的伤痛，它与周围正在轰轰烈烈建筑的工地形成了一种鲜明的对比，路上一如既往有许多大型机动车，油罐车在开，它们也许有该去的地方，但是问题是这么多的车是否必须要从这条道上走，它们为何不能分流，而且在教育机构周围大张旗鼓地开这么的多的车子，发出巨大的噪音，到底是什么意思？每天这这些车辆的来龙去脉必须要有明确的监控与记录，大学路的上方有一排灯，不断地轮流往外冒白光，仿佛是漏电，因为光已经溢出了灯罩，它们并不像测交通车辆通过的灯，尽管表面上看上去有车子通过的时候它们有的会闪，然而车道空着的时候它们也会闪，还有时候一个左车道上的车开过来，右车道上的灯在闪，再往前去，也有类似形状的灯，它们并没有这样
-
-2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞HOOKS仗着他们国外的SNAKES亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，SNAKES在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
-
-3)30.03.2022 汕大对面十字路口，从西往东，一辆小型货车，从左边红灯的情况下冲了过来，我幸好等了一会儿，31.03.2022 有交警在汕大十字路口维持秩序
-
-4)20.04.2022 两边的红绿灯不同步，"刹车"出现在从西往东的后窗，大学路上两边各有四条车道，车子的密度非常大，车速快得惊人，可以出现三辆车同时并排开的情况，有的根本不在道上看，而是从中间的分隔线上开过去，有的直接拐到其它的车子前面去，其疯狂程度令人惊讶，两边车道的车流量严重不对称，一边有长时间的空挡，另一边异常猛烈，不应该出现在一个很短的时间段出现很多的车子集聚往前开的情况，车子很多的情况下，红绿灯过去后，后面应该有很多的车子补上来，从种种迹象上看，车子是通过调度自动开，而不是坐在里面的'人'在开，而且是沿着一条环路，尤其在非常拥挤的情况下，居然有车子从旁边很快地超过去(从东往西，一般从外道往内道)，绝对不是正常人所为，刁冞在一边说:你不相信你不相信的东西，我问它，我应该相信什么，是故意安排的，还是正常的，它一连说了好几遍，是故意安排的，是来把你害死的
-
-5)25.04.2022 从GTIIT北校区往南校区走，沿着大学路，还是许许多多的车，有女交通员在现场维护秩序
-
-6)27.04.2022，广以路GTIIT南校区往右的一段路，两头明明是障碍物封着，人是可以过，但是车是不允许过，我从那里经过的时候，居然有两辆车在那段路上来回开，29/04/2022，学知路右转往东，从东边来的一辆大型机动车(粤D13051)，在华兴机械前的空地空转了一圈，还要往你身上撞，后来又原方向开了回去
-
-7)02.05.2022 GTIIT南校区B座 东西501的微波炉插座有时工作有时不工作 西楼分开给了两把钥匙，东楼只给了一把钥匙
-
-
-0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门被打开(CORRECTED after touch by snake hooks' dirty paws)，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
-
-0B)十个手指指纹 Trondheim Police，permanent residence renew (per 2 years)，fingerprints of ten fingers were required，not sure why so many fingers are required，and if it is applied to each applicant
-
-0C)When you say nothing at all (Ronan Keating)
-
-
-哲学与常识
-圣徒与狮子的祈祷 人的主观能动性 神无法一直去救一个人 因为DEVILS会一直害
-
-论蛇和刁(SNAKES and HOOKS)的危害性
-SNAKES and HOOKS比DEVIL SNAKES更可恶，魔蛇一天到晚忙得不亦乐乎去人那里给他们挤意识，而他们(SNAKES)在欧洲幕后操纵，他们(HOOKS)在亚洲一年到头边吃边耍子，一边派魔蛇来骚扰你(说你有个好基因，好啊没得命的基因)，读取你的意识，偷学你脑子里的东西(such as，宇宙的秘密)，一边直接通过它们发送他们肮脏的意念来攻击你，并且还瞧不起你呢，说你这里不好，那里不行，说你不好的同时通过远程桌面改你电脑上的内容，以病毒的方式发送肮脏的图片到你桌面的右下角并且自行勾，他们维护了一套自己的恶意信息库，把全世界人特别是名人的信息录在里面，并且篡改和杜撰了许多不怀好意的信息和图片，然后把你的搜索引擎(such as，google and baidu)的搜索内容替换成他们信息库里贮藏的东西，一般人看不到，只给他们要攻击的人看到，他们会从他们的自留库里用模糊匹配(包括图片)去寻找特征相似的人送到你面前做符号，他们也会用他们御用的渣子给他们拍垃圾广告专发给你看，YOUTUBE里植入了他们一些恶意的广告，他们通过魔蛇直接发送意念给用于操纵物联网的电脑(他们发送意念给魔蛇，魔蛇发很低的声音给电脑，电脑通过语音识别搜索调度恶意内容给他们要攻击的对象，这些是已经实现的自动化，速度非常快且不容易查，他们对这样的途径非常上瘾，停不下来，千百年来一直在做且升级)，他们还会制造各种各样的怪异的噪音(e.g.建筑工地声音，操场魔兽，狗叫)用来恐吓或者给魔蛇扩音攻击人的大脑，千百年来，他们(mainly HOOKS)跟蛇混交，导致他们的特性越来越恶，越来越接近蛇的本质，他们让魔蛇去吸收宇宙里的能量，并且释放有害气体腐蚀人脑污染环境，致使宇宙气化膨胀变形，并且变得越来越黑暗，宇宙可能等不到从大爆炸到奇点就没有了，因此他们是世界祸端和战争的制造者尽管他们躲在背后且性格胆怯，必须尽快除掉，甚至在魔蛇之前，不然宇宙没了，谁都不要想活命，不得不浩浩荡荡昏昏暗暗地一齐死，更谈不上开发新的世界。
+树枝[射雕] 玄铁[神雕][幻 林芳芳的回忆] 锤子[杰奎琳] 磁铁[弗吉尼亚] 音响[索爱]
+包[Giulia Pieralli 张] 墨镜[P Z87+U6L3 TIFOSI 李] 勺[北斗 卢]
+mirror[HM 镜花缘] 檀木梳[小的][2] 花瓶[5kr] 木盘[三足鼎立]
+ZARA[EUR XS MEX 24 made in china]
+五子棋:森林 乒乓球[大道至简] 手电筒[2] 吹风机[2]
+九连环 七巧板 模方 chess mahjong sudo puzzle violin 古筝 珠算[666]
+computer[3]: asus [high performance for molecular modeling] mac air[performance fine] lenovo[think book]
+curtain rod[4]: vest[2] east[2]
+mobile[3]|niddle[2]: iphone nokia sony ericsson
+vvatch[2]: renos guess
+LONGINES PSY - GANGNAM STYLE [浪琴心理 - 江南风格]
+
+
+模方 [RUBIKS].com
+白 [W]Table tennis 蒜[杀菌]
+绿 [G][青 碧] 青蒿素[解毒] Green code Spotify
+蓝 [L][兰] Blue fruits tea[光电辐射] IKEA
+红 [H][朱] Forest fruit tea Google 沱茶[蛊] 桂圆 All bright with hibiscus HM
+橙 [O][桔] Violin Table tennis
+黄 [Y][金] Omega-3 Lemon tea[清新] Olanzapin
+银 [S] Apple
+紫 [Z] Triple age renewal with purple orchid
+铅 [C] Blackcurrant tea[磁辐射] Quicktime Zither
+
+
+[eye drop and tablet]
+[skin disease]
+LAMISIL krem terbinafin [R] 1% 15g fotsopp mellom t?rne R?dovre Danmark
+Paracet [R] 500mg paracetamol - 20 filmdrasjerte tabletter smertestillende febernedsettende weifa - oslo [扑热息痛] 
+?ye droppe
+Jordan*[tooth stick]
+
+
+Lipton black tea PEFC certified NL BE SE FI DK NO
+blackcurrant
+delight your senses with the indulgent taste of black tea leaves balanced with the rich flavor of blackcurrant
+forest fruit
+delight your senses with black tea leaves blended with the irresistible taste of blackberry raspberry & strawberry. For a sweetly balanced experience
+lemon
+delight your senses with its fresh taste blended with black tea leaves. Allow the sensational flavour to virtually explode into your tea cup
+blue fruits
+delight your senses with joyous rich taste of blue fruits blended with black tea leaves. Suddenly blue is a recipe for excitement.
+melkesjokolade: et lite stykke norge kvalitet siden 1889
+
+
+普洱沱茶 云南省西双版纳州 北京吴裕泰茶业 [龙井 古茶树 吉安茶]
+
+
+TRIPPEL OMEGA-3 med VITAMIN A D OG E NY OG BEDRE! MER DHA 
+Godt for hjernen Godt for hjertet Godt for synet og immunforsvaret hver dag KOSTTILSKUDD 144 KAPSLER,
+BIOPHARMA PRODUSERT I NORGE
+
+
+Antibac h?nd desinfeksjon 85% etanolbasert glyserol 1000ml asker
+A-DERMA AVOINE RHEALBA [R]
+sterile cosmetics [R]
+EXOMEGA [CONTROL],
+Creme emolliente ANTI-GRATTAGE nouveau-ne enfant adulte
+Emollient cream ANTI-SCRATCHING newborns children adults 200 ml e Made in France
+Medisinske Munnbind Type IIR HUALIA NEX CEL LENCE *** hf Ear Loop Face Mask . Easy to breathe through 50 PCS CE Jiangsu China
+
+
+BOTANICS
+ALL BRIGHT with hibiscus
+HYDRATING DAY CREAM SPF 15
+DIRECTIONS: Use every morning after cleansing
+TRIPLE AGE RENEWAL with purple orchid
+FIRMING NIGHT CREAM
+DIRECTIONS: Use every evening after cleansing
+Nature inspired Established 1995 THE POWER OF PLANTS
+Made in the UK
+Nottingham England NG2 3AA
+New York NY 10005
+
+
+Manufacturer: Aprilmai Moomin Characters TM [C]
+and wvvw.aprilmai.fi
+
+
+Redmi airdots 3真无线蓝牙耳机[blue]
+
+
+史克 阿苯达唑片 [OTC]
+ZENTEL Albendazole Tablets
+10 tablets 0.2g
+中美天津史克制药有限公司
+天津市东丽区程林庄道澄州路口
+sino-american tianjin smithkline and french lab. Ltd.
