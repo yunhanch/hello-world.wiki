@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性——洞察本质：不在于权力，声色，在于道理]
 
-2022.03.21 (650Lines pages words letters)
+2022.03.21 (660Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -248,6 +248,8 @@ DNA碱基
 A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
 C(胞嘧啶 Cytosine) G(Guanine 鸟嘌呤)
 
+reveal，uncover，shed light on，result light
+
 CE(电子产品) France greece iceland
 en French english
 un united nations，united states
@@ -430,7 +432,11 @@ Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978
 SARS，Coronavirus，Influ
 They (SNAKES) deliver virus generated from lab to other countries over the world through secret way，e.g. conference，and use snake devils spread them to the bodies of human - this is the most direct way for initial spreading of virus，if they have control of some key parts of those countries such as local institutes of virology，they can produce the viruses directly through the labs of them nominally for research purpose and let snake devils spread among human，SARS and coronavirus are both such case.
 
+石油危机
 2014 挪威石油价格下降，OPEC会议，中国在油价低谷购进了大批石油，魔蛇喜欢从油的燃烧中获取能量，路上出现了许多机动车辆，一是用于恐吓，二是用来给魔蛇充能，它们在空中用烟制造幻景污染环境，需要补充大量的能量，他们(SNAKES)通过打压全球石油油价让中国在低价时期购进了大批石油，主要是为了给它们供能，它们对能量的需求越来越多，主要是通过机动车辆的燃烧吸热，路上的车子表现行为有些奇怪，因为它们会附在上面，它们的意识(能量芯片)很强，可以将能量聚拢，但是三维能量杂质比较多，柴油，汽油和煤烟，会出现消化不良的现象，白天频繁充电不够，晚上会出去吸大量的能量，他们给它们供得越来越多，吞吐量大得惊人，天上烟霾远比欧洲严重
+
+能量中试(PIOLET)
+DEVIL SNAKES are gone through experiments，they started with low volume of feeding energy，and it was increasted by dosages，if they absorbed more than enough，they have indigestion and gave terrible smell spreading eveywhere aroud GTIIT，then they stay at this stage until they get used to this dosage without release of bad smell，by this way，the throughout capacity go up，devil snakes don't know this，they swallow energy until that it stops feeding，they are scaried when they know this，but they will forget it soon due to bad memory，their property decides that they are not able to stop asorbing by themselves，their dependence on energy ingestion becomes more and more， which can accelerate energy crisis of the earth.
 
 
 雾霾与沙尘暴
