@@ -284,7 +284,7 @@ huang -> purple -> zi -> odd (3: nardo，kiwi，gtiit) -> singularity
 
 
 radio mo mo mo ...
-kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell
+kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell，pilot，posten
 sirkus beheaven torg lade citysyd
 Mcdonald's supergirl close
 lenovo bowling，sushi，de novo，shell (csh ksh bash)，ida(4)，auto，polite and hastle，dive，lovre(buss)，knock out，avfall，avatar
@@ -435,8 +435,8 @@ They (SNAKES) deliver virus generated from lab to other countries over the world
 石油危机
 2014 挪威石油价格下降，OPEC会议，中国在油价低谷购进了大批石油，魔蛇喜欢从油的燃烧中获取能量，路上出现了许多机动车辆，一是用于恐吓，二是用来给魔蛇充能，它们在空中用烟制造幻景污染环境，需要补充大量的能量，他们(SNAKES)通过打压全球石油油价让中国在低价时期购进了大批石油，主要是为了给它们供能，它们对能量的需求越来越多，主要是通过机动车辆的燃烧吸热，路上的车子表现行为有些奇怪，因为它们会附在上面，它们的意识(能量芯片)很强，可以将能量聚拢，但是三维能量杂质比较多，柴油，汽油和煤烟，会出现消化不良的现象，白天频繁充电不够，晚上会出去吸大量的能量，他们给它们供得越来越多，吞吐量大得惊人，天上烟霾远比欧洲严重
 
-能量中试(PIOLET)
-DEVIL SNAKES are gone through experiments，they started with low volume of feeding energy，and it was increasted by dosages，if they absorbed more than enough，they had indigestion and gave terrible smell spreading eveywhere aroud GTIIT，in this case, they let them stay at same stage until they get used to the dosage without release of bad smell，by this way，the throughout capacity go up，devil snakes don't know this，they are scaried when they know this，but they will forget it soon due to bad memory，they keep swallowing energy until that it stops feeding，their property decides that they are not able to stop absorbing by themselves，they don't know when it's enough，their are highly dependent on energy ingestion and becomes more and more up to SNAKES and HOOKS ，they are used hard to pollute the sky with terrifying effect，which can accelerate energy crisis of the earth.
+能量中试(Energy Pilot)
+DEVIL SNAKES are gone through experiments，they started with low volume of feeding energy，and it was increasted by dosages，if they absorbed more than enough，they had indigestion and gave terrible smell spreading eveywhere aroud GTIIT，in this case, they let them stay at same stage until they get used to the dosage without release of bad smell，by this way，the throughout capacity go up，devil snakes don't know this，they are scaried when they know this，but they will forget it soon due to bad memory，and they don't mind it，they keep swallowing energy until that it stops feeding，their property decides that they are not able to stop absorbing by themselves，they don't know when it's enough，their are highly dependent on energy ingestion and becomes more and more up to SNAKES and HOOKS ，they are used hard to pollute the sky with terrifying effect，which can accelerate energy crisis of the earth.
 
 
 雾霾与沙尘暴
