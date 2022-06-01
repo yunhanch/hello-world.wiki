@@ -88,6 +88,7 @@ ________________________________________________________________________________
 When Things of the Spirit Come First
 我对于乡村的爱拥有着神秘的色彩，当我踏上梅西尼亚克(Meyrignac)土地那一刻起，我的心墙不复存在，我的视野开阔膨胀。我跌入无限的世界之中，这个世界只有我自己。我感受着太阳温暖着我的眼，它的灿烂照亮一切，而此时此刻，只有我享受着它的轻抚。风绕着杨树盘旋：它从别处而来，搅乱这天地，于是我翩翩旋转，不停转，直到世界尽头。当月亮爬上天空，我便与远处的城邦、沙漠、海洋、村落相通，此刻我们一同沉浸在这月光中。我的知觉不再空空如也，我的眼神不再涣散停滞，我嗅到荞麦的强烈气味，石楠清幽的芬芳，正午时分的温热亦或是暮色悄至的微凉；我感受到生命的沉甸甸的重量，却同时蒸发散入天空，我不再受限于自己身体的局限。
 
+Room escape, intelligent decision mastic tree drops the spanish whale of athens owl, the ILIAD, Homer, rain of visitors in the k-nearest neighbourhoods of classroom studio of 6 min english bless the stochastic gradient descent fuma xceed cycling of posthuma to instinctively deliver the essay on phenomenological ontology of vrije loss-of-function intolerant genes of unique danielle fingerprint in terms of biological process, cellular component, molecular function overrepresented in pathway gene sets on her 48th birthday across a roll bead curtain between tang gallery workshop and song poplar village before tulips sprout, the amsterdam river flows over the roof.
 
 林徽因[辰](1904.06.10 - 1955.04.01(03.21) (mo til 顾)
 你是天真 庄严 你是一树一树的花开 你是爱 是暖 是希望 你是人间四月天 (回娇龙05/02 19/12，01/04 fools day 21/03) (霍金的生日是伽利略的去世日)
@@ -102,43 +103,42 @@ When Things of the Spirit Come First
 海子[辰][查朱](1964.03.24 - 1989.03.26) 金庸[子](1924.03.10 - 2018.10.30) 九月[目击众神死亡的原野上野花一片 远在远方的风被远方更远] 六四
 顾城[申](1956.09.24 - 1993.10.08)[林朱] 新西兰 激流岛(1988) 谢烨(1958.07.04 - 1993.10.08) 李英(1964 - 2014) 黑夜给了我黑色的眼睛 我却用它寻找光明
 
-张爱玲[申][1920.09.30 - 1995.09.08] 她的祖父与外曾祖父分别为张佩纶与李鸿章 母亲黄逸梵 (弗吉尼亚母亲妹妹的女儿) 半生缘(十八春) 金锁记 沉香屑 第一炉香 倾城之恋 红玫瑰与白玫瑰 无涯的荒野 
-陈平[Echo Chen，1943.03.26 - 1991.01.04][未] (张爱玲姐姐的女儿) 撒哈拉 大加那利 哭泣的骆驼 滚滚红尘 梦里花落知多少 千山万水走过 明日又天涯
+张爱玲[申][1920.09.30 - 1995.09.08] 半生缘(十八春) 沉香屑 第一炉香 倾城之恋 红玫瑰与白玫瑰 无涯的荒野
+陈平[Echo Chen，1943.03.26 - 1991.01.04][未] 撒哈拉 大加那利 哭泣的骆驼 滚滚红尘 梦里花落知多少 千山万水走过 明日又天涯
 
 九连环 七巧板 模方 古筝 chess sudo puzzle violin
 伯牙与子期 高山流水 苏武牧云 森林联想曲
-期期艾艾的她 一面是月亮 另一面是太阳
-The last emperor 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空一抹郝红的颜色 只是你我还在
-侍书与入画 文字比图画更稳定 假如我不能通过图画想象 我就用文字描述你的模样
-红袖善舞 相信未来 永远不是原来只有你自己
+The Last Emperor 群星荟萃 洋洋大观 从低往高 逐层递进 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空一抹郝红的颜色 只是你我还在
+侍书与入画 期期艾艾的她 一面是月亮 另一面是太阳 文字比图画更稳定 假如我不能通过图画想象 我就用文字描述你的模样
+红袖善舞 相信未来 只记今朝笑
+
+海子的生命里有三种幸福：诗歌 太阳 王位。闻一多写诗拯救万里山河(带着镣铐跳舞)，顾城拿诗构建童话(雨中走来两个孩子，一个深红，一个浅绿)，诗是他的信仰。海子说，"天空一无所有，为何给我安慰"。
+
+顾城 黑夜给了你黑色的眼睛 你却用它寻找光明 头脑风暴 文字的力量 一句话可以影响一代人 不仅仅是意识 还有精神
+
+《英儿》(十六 雷 晓南 G C 一九八六北京 一九八七北欧的花朵 一九八八 奥克兰 激流岛 一九九0 初到岛上) 我从这个国家走到那个国家，我们在树林里走着，在那些曾经被冰雪覆盖的岛屿上走着。北欧的夏天到处都是花朵，一层层藓苔，一层层蘑菇，简直就是童话世界，可我却跌入了一个自己的冥念。中午的静默正在过去，日光微斜，草穗依旧起伏，牧场显得有些华丽。那只白牛吃着草，依旧不时地把耳朵转向树林的方向。它一边迈进，一边让前脚躲开一个土拨鼠的洞穴。也就在这时候，它听到一声沉闷的爆响，它的耳朵马上停止了摇动，凝神细听。树声之外，只有蚊虻的声音，忽远忽近，最后竟像黄蜂一样，缠绕着响成一片。
 
 电台与校园文化
 读书人 毛毛(Mr. gray) 毛姆(月亮与六便士) 蓝指甲 康德 康拉德(海) 菲茨杰拉德 巴黎
 鹿港小镇 瓦尔登湖 普罗旺斯 追忆 赤 橙 黄 绿 青 蓝 紫
-废墟上开出了时间花 钢筋水泥在电子空气中飘来飘去 灰先生潜藏在树的影子里 像月亮如影随形 冷漠地吐着灰色的烟圈 卡西欧佩娅手腕上佩戴着的漂亮的手表 活在语言的魅力里 伴着几近淹没的内心 在那个异常静寂的夜晚 穿过周围耸立着高高的树的马路 回到了时间与生命的居所
 
+废墟上开出了时间花 钢筋水泥在电子空气中飘来飘去 灰先生潜藏在树的影子里 冷漠地吐着灰色的烟圈 月亮如影随形 卡西欧佩娅手腕上佩戴着的漂亮的手表 活在语言的魅力里 伴着几近淹没的内心 在那个异常静寂的夜晚 穿过周围耸立着高高的树的马路 回到了时间与生命的居所
 
-美有一种震慑人心的力量 但无法拯救自身，such as，妲己朝歌 清照如是
+美有一种震慑人心的力量 但无法拯救自身 妲己朝歌
 风情是源自于内心的一种对于美的感受
-妲己 怀着一种决然的一去不回的献身勇气，利用异性力量铲除了异己， 但是也摧毁了自身
-清照 她的唯美唤醒不了人心 反而造成了一生的伤痕
+妲己 怀着一种决然的一去不回的献身勇气 但也摧毁了自身
+清照 她的唯美唤醒不了世人 反而造成了一生的伤痕
 如是 学海无涯苦作舟 书山有路勤为径 independence is more important (vita)
 
 
-真有一种穿透假象的力量 但往往是易折的，such as，鉴湖女侠 秋风秋雨愁煞人
-智有一种洞察本质的力量 但是容易被围攻，such as，雪中送炭 锦上添花
-音乐的高度是一种精神的高度 也是魔鬼难以企及的高度 绝对的美是通过音乐来呈现的 魔鬼不讲逻辑规则和道理 要克敌制胜 须得领略美 坚持真 相信智 在通往精神巅峰的道路上 字也适用 画也适用 琴也适用 棋也适用
+真有一种穿透假象的力量 但往往是易折的 鉴湖女侠 秋风秋雨愁煞人
+智有一种洞察本质的力量 但是容易被围攻 雪中送炭 锦上添花
+音乐的高度是一种精神的高度 音乐的殿堂 是DEVILS难以企及的地方 绝对的美是通过音乐来呈现的 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
 
-海子的生命里有三种幸福：诗歌 太阳 王位。闻一多写诗拯救万里山河(带着镣铐跳舞)，顾城拿诗构建童话(从雨中走来两个孩子，一个深红，一个浅绿)，诗是他的信仰(黑夜给了你黑色的眼睛，你却用它寻找光明 文字的力量 一句话可以影响一代人 头脑风暴 不仅仅是意识 还有精神)。海子却说，"天空一无所有，为何给我安慰"
-《英儿》(十六 雷 晓南 G C 一九八六北京 一九八七北欧的花朵 一九八八 奥克兰 激流岛 一九九0 初到岛上) 我从这个国家走到那个国家，我们在树林里走着，在那些曾经被冰雪覆盖的岛屿上走着。北欧的夏天到处都是花朵，一层层藓苔，一层层蘑菇，简直就是童话世界，可我却跌入了一个自己的冥念。中午的静默正在过去，日光微斜，草穗依旧起伏，牧场显得有些华丽。那只白牛吃着草，依旧不时地把耳朵转向树林的方向。它一边迈进，一边让前脚躲开一个土拨鼠的洞穴。也就在这时候，它听到一声沉闷的爆响，它的耳朵马上停止了摇动，凝神细听。树声之外，只有蚊虻的声音，忽远忽近，最后竟像黄蜂一样，缠绕着响成一片。
-
-
-The last emperor 群星璀璨 洋洋大观 从低往高 逐层递进
 笑傲江湖琴箫合奏 2rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
 
-she wrote the pieces of books and threw to the earth from sky，human on the ground received inspiration from her and started to write the books，江南三部曲 - 人面桃花，茶人三部曲 - 南方有嘉木
-she painted virginia's portrait from different angles which can be used for either the fourth or the eighth star，she may spend too much time on it since it's the most proud face by her creation，later the eighth star took the 2-circle face，the fourth star took virginia's face and created woolf's appearance on the earth，the main difference was woolf had an upward mouth like her mother which makes her look always like a maid
-
+she wrote the pieces of books and threw to the earth from sky, human on the ground received inspiration from her and started to write the books，江南三部曲 - 人面桃花，茶人三部曲 - 南方有嘉木
+she painted virginia's portrait from different angles which can be used for either the fourth or the eighth star, she may spend too much time on it since it's the most proud face by her creation, later the eighth star took the 2-circle face, the fourth star took virginia's face and created woolf's appearance on the earth, the main difference was woolf had an upward mouth like her mother which makes her look always like a maid.
 
 Cross the mental world freely along the up and down stream of consciousness naturally，faster or slower，without leaving anything behind. In many cases，due to lack of carriers of keywords and sentences to rely on，my thoughts most of the time were vague，but sometimes they merged into some blurred but interesting forms，swallowing each other greedily，then live with each other in a compatible and harmonious manner as a spectacular tune chapter of an ensemble，and immediately I forgot them.
 _________________________________________________________________________________
