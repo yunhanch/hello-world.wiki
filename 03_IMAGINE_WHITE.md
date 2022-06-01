@@ -503,7 +503,7 @@ As the all the words are spoken through the "mouth" of snakes，it's not easy fo
 
 思维剽窃 (Mind stealing)
 
-意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能，这边脑子里住了一个脑虫，那边SNAKE HOOKS的脑子里也住着至少一个脑虫，他们的反应速度非常快，他们面前的电脑里能看到我视觉范围内的东西，他们的脑虫能够把我的意识直接发送到他们的脑子里，成为他们的意识，他们一碰到关键词，就会发送充满恶意和捉弄的声音到这边来(屌头开了花，屌子还在笑)，这边脑子里脑虫在脑子里不停地撩拨，配合它们的盗窃行为
+意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能，这边脑子里住了一个脑虫，那边SNAKE HOOKS的脑子里也住着至少一个脑虫，他们的反应速度非常快，他们面前的电脑里能看到我视觉范围内的东西，他们的脑虫能够把我的意识直接发送到他们的脑子里，成为他们的意识，他们一碰到关键词，就会发送充满恶意和捉弄的声音到这边来(屌头开了花，屌子还在笑)，这边脑子里脑虫在脑子里不停地撩拨，配合它们的盗窃行为，他们很喜欢捉弄，它们帮他们传送捉弄心理：他癞吓死了，他癞吓死的同时呢？（同步传输 同时句法）
 
 They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
 A more stable way is to use the means of technology to drill one or holes on the brain，one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart，and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠，quantum entanglement)，thus the consciousness stream is drawn steadily，and they enjoy the pleasant feeling of stealing the mind of powerful thinking，which cause horrible mental issues for the persons who are suffering from the mind drawing.
