@@ -17,7 +17,7 @@ ________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
-证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|QQ 杠杆|跷板|QC 莱因|滑梯|LiftOver 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique，they regard themselves not humans but spirits of United States，which means they should not have permit to live in any country on the earth)的算计里
+证悟空性 品和格局 天下形势 观其大略 我中有你 你中有我 中欧美三叶结 模方|木马|QQ 杠杆|跷板|QC 莱因|滑梯|Liftover 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique，they regard themselves not humans but spirits of United States，which means they should not have permit to live in any country on the earth)的算计里
 
 夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
@@ -211,7 +211,7 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders，emotion(mood)，cognition(mind，memory，reaction education)] 
 
-08] GENOME [EMBL-EBI(GWAS Catalog) MICHIGAN UCSC(Liftover) NIH(NCBI) AMSTERDAM(FUMA) ENIGAMA OSLO(PGC) UKB CTG NTNU FHI]
+08] GENOME [EMBL-EBI(GWAS Catalog) MICHIGAN UCSC(Liftover) NIH(NCBI) AMSTERDAM(FUMA) ENIGAMA OSLO(FDR PGC) UKB CTG NTNU FHI]
 
 09] 圖谟学 [DEVIL SNAKE，PSYCHIATRY cn uk fr no，PSYCHOLOGY cn au ua ru]
 
