@@ -72,125 +72,127 @@ DEVIL SNAKES will be dissolved in any case，while SNAKE HOOKS with human faces 
 
 A]] HISTORY CULTURE NATIONALITY CHARACTER
 
-01] Coffee cat，Childhood memory，Beauty and Beast
+01] Cat[schrodinger，coffee，curiousity，memory]，Childhood memory，Beauty and Beast
 
 02] only you，ZARA - uncover 阿姐鼓[2]
 
-03] 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰[长歌一曲] 中南海保镖
+03] [你还没有来 思念就已经发亮 我有一个蒲公英的梦 在时光的背后隐藏] [身是菩提树 心是明镜台 时常勤拂拭 勿使惹尘埃]
 
-04] 镜花缘 引子 红楼梦 序曲 猫和老鼠[cat and mouse]
+04] 天平天国 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰[长歌一曲] 中南海保镖
 
-05] 千里之外 不告而别 菊花台 一剪梅 细说往事
+05] 镜花缘 引子 红楼梦 序曲 猫和老鼠[cat and mouse]
 
-06] 夜太黑 追梦人 回声 橄榄树 越过山丘
+06] 千里之外 不告而别 菊花台 一剪梅 细说往事
 
-07] 一九八四 断背山 白色 动物庄园 看不见的客人 
+07] 夜太黑 追梦人 回声 橄榄树 越过山丘
 
-08] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
+08] 一九八四 断背山 白色 动物庄园 看不见的客人 
 
-09] 泰坦尼克号[My heart will go on] 斯卡布罗集市 卡萨布兰卡
+09] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
 
-10] 可可西里 西西里的美丽传说
+10] 泰坦尼克号[My heart will go on] 斯卡布罗集市 卡萨布兰卡
 
-11] 挪威的森林[jp cn] 可是，朋友[cn no 无印良品]
+11] 可可西里 西西里的美丽传说
 
-12] 笑傲江湖琴箫合奏曲 The last emperor
+12] 挪威的森林[jp cn] 可是，朋友[cn no 无印良品]
 
-13] 500 miles，angel，to be by your side
+13] 笑傲江湖琴箫合奏曲 The last emperor
 
-14] Lemon tree，the answer is blowing in the wind
+14] 500 miles，angel，to be by your side
 
-15] country road，taking me home
+15] Lemon tree，the answer is blowing in the wind
 
-16] Leaning on everlasting arm
+16] country road，taking me home
 
-17] California hotel，hot n cold
+17] Leaning on everlasting arm
 
-18] brightest blue[1]，like me like you do
+18] California hotel，hot n cold
 
-19] I am your man，any man of mine，feeling good
+19] brightest blue[1]，like me like you do
 
-20] hey brother 飘洋过海来看你 约克郡三朵花 你在他乡还好吗
+20] I am your man，any man of mine，feeling good
 
-21] Friday forest walk 乌合之众 穿过大半个中国
+21] hey brother 飘洋过海来看你 约克郡三朵花 你在他乡还好吗
 
-22] paw patrol，let her go，peppa pig，[disney]let it go
+22] Friday forest walk 乌合之众 穿过大半个中国
 
-23] 后来 盛夏的果实 独角戏 用心良苦
+23] paw patrol，let her go，peppa pig，[disney]let it go
 
-24] 城里的月光 庭院深深 千千阙歌 蓝色理想 飘雪 相思的债 逆流成河
+24] 后来 盛夏的果实 独角戏 用心良苦
 
-25] 都市夜归人 音乐心语 流行都市 蓝色理想 生活新概念 中国歌曲排行榜
+25] 城里的月光 庭院深深 千千阙歌 蓝色理想 飘雪 相思的债 逆流成河
 
-26] Tennessee Waltz(1959)
+26] 都市夜归人 音乐心语 流行都市 蓝色理想 生活新概念 中国歌曲排行榜
 
-27] 神的传说 铁血丹心 东邪西毒 华山论剑
+27] Tennessee Waltz(1959)
 
-28] 黄金时代 一代女皇 李清照(1981)
+28] 神的传说 铁血丹心 东邪西毒 华山论剑
 
-29] 乱世香港 东方之珠 我可以抱你吗 大海
+29] 黄金时代 一代女皇 李清照(1981)
 
-30] 东山顶上 霜叶红于二月花 古月照今尘 不装饰你的梦
+30] 乱世香港 东方之珠 我可以抱你吗 大海
 
-31] 蝴蝶梦 情人 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
+31] 东山顶上 霜叶红于二月花 古月照今尘 不装饰你的梦
 
-32] 孔雀蓝 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
+32] 蝴蝶梦 达芙妮 情人 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
 
-33] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
+33] 孔雀蓝 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
 
-34] 人海 滚滚红尘 从前慢 殇 太多 爱就爱了
+34] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
+
+35] 人海 滚滚红尘 从前慢 殇 太多 爱就爱了
  
-35] BBC - heart beating，Virginia Woolf's voice craftmanship 1937
+36] BBC - heart beating，Virginia Woolf's voice craftmanship 1937
 
 36] The troubles，Volcano，Twitter，Vita and Virginia
 
-37] 黄金时代 安和桥北 - 斑马 爱你就像爱生命
+38] 黄金时代 安和桥北 - 斑马
 
-38] 魂断蓝桥 A time for us 清华 我和我的祖国
+39] 魂断蓝桥 A time for us
 
 39] Rivers of babylon，I see a boat on the river
 
-40] 大鱼 左手指月[萨顶顶] 传奇[Legend] 黑色柳丁[暗黑霸气]
+41] 大鱼 左手指月[萨顶顶] 传奇[Legend]
 
-41] 生死劫 荒野生存(Into the wild) 密室逃生 盗梦空间
+42] 生死劫 荒野生存(Into the wild)
 
-42] 2 lions，3 idiots，trøndertaxi 07373，seven-eleven
+43] 2 lions，3 idiots，trøndertaxi 07373，seven-eleven
 
-43] 女王的棋局 幻爱(反移情) 鱼龙(ammonites) 燃烧的女子肖像
+44] 女王的棋局 幻爱(反移情) 鱼龙(ammonites)
 
-44] 钢琴家 钢琴课 海上钢琴师(1900)
+45] 钢琴家 钢琴课 海上钢琴师(1900)
 
-45] 印象日出(Claude Monet 1872)
+46] 印象日出(Claude Monet 1872)
 
-46] 海牙的屋顶(Vincent Willem van Gogh 1882)
+47] 海牙的屋顶(Vincent Willem van Gogh 1882)
 
-47] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
+48] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-48] Lipton black tea，PEFC certified，NL BE SE FI DK NO
+49] Lipton black tea，PEFC certified，NL BE SE FI DK NO
 
-49] NIVEA SUN (Protect & refresh，Cooling Sun Mist，50 HIGH)
+50] NIVEA SUN (Protect & refresh，Cooling Sun Mist，50 HIGH)
 
-50] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
+51] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
 
-51] SPOTIFY [de cn(u takes shopify，I take spotify) 森林联想曲 古刹晚钟] YOUTUBE [古月照今尘 天籁所在的地方]
+52] SPOTIFY [de cn(u takes shopify，I take spotify)] 古月照今尘 天籁所在的地方
 
-52] Megatropolis，heavy metal never dies，big hero 6 - immortals(i am mo，r ta list)[youtube]，take five
+53] Megatropolis，heavy metal never dies，big hero 6 - immortals(i am mo，r ta list)[youtube]，take five
 
-53] Caledonia-MTYYW，Iona，6979-20-Years-The-Civil-Wars-MTYYW
+54] Caledonia-MTYYW，Iona，6979-20-Years-The-Civil-Wars-MTYYW
 
-54] 特洛伊 勇敢的心 哈利波特 致爱丽丝的仙境 
+55] 特洛伊 勇敢的心 哈利波特 爱丽丝的仙境
 
-55] 时间简史 美丽心灵 模仿游戏 太平天國 以梦为马 到更远的地方去
+56] 时间简史 美丽心灵 模仿游戏  命运交响曲
 
-56] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
+57] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
-57] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
+58] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
 
-58] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
+59] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
 
-59] One woman's cross manifest 黑铁时代 魔兽解析 证悟空性 品绘格局 扶桑记事 九月天堂 小雅如是 智慧项目 化烟笔记
+60] One woman's cross manifest
 
-60] 女神[文艺 农业 战斗 战争 记忆 爱情 苏美 智慧 自由]
+61] 女神[文艺 农业 战斗 战争 记忆]
 
 
 B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
@@ -249,9 +251,11 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 27] GOOGLE [il cn(u are hook，I take google)] GITHUB [cn(u have gitlab，I take github)]
 
-28] 奥迪[audi] 迪奥[dior] 奥林匹克[olympics greece beijing london] 奥利奥[oreo] ONLY HM IKEA 英特尔 AMD
+28] 奥迪[audi] 迪奥[dior] 奥林匹克[olympics greece beijing london] 奥利奥[oreo] ONLY HM IKEA 英特尔[Intel] AMD
 
-29] 广而告之 [弗吉尼亚 比尔盖茨 蒙娜丽莎 伊丽莎白 哥伦比亚 华谊兄弟 华伦天奴 斯伦贝谢 美的空调 洽洽瓜子 纯甄香雅 盐津铺子 gjensidige telenor 中美史克 记忆集美]
+29] 广而告之 记忆集美[弗吉尼亚 比尔盖茨 蒙娜丽莎 伊丽莎白 哥伦比亚 华谊兄弟 华伦天奴 斯伦贝谢 美的空调 洽洽瓜子 纯甄香雅 盐津铺子 gjensidige telenor 中美史克]
+
+30] 空中英语教室[史蒂夫 安吉拉 米歇尔 彭蒙惠] 年代向钱看[档案 解密 明居正 马西屏 曲洋 凝观]
 
 30] LAND [WESTLAND(u took nato，I take westland - European Union and British Union) 九月天堂 西部狂野] 约[u took 大约，I take 北约]
 
