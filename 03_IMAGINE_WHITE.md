@@ -521,9 +521,9 @@ Answer: 1) If you are sounds/sounds from my own brain，you should be able to sp
 近期它们又说它们是魔鬼，而不说是我脑子里的声音，今天是第二次说(29.05.2022)
 
 密码(Password) 国家机密 ENIGAMA
-When human input password on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to 国家机密，他们可以派这些看不见的东西去偷，再厉害的译码专家也比不上它们
-二战期间英国用破译专家破译密码 图灵 有毒的苹果
-他们(G3)直接派DEVIL SNAKES(G2)去盗取，如果不能从编码方盗取，就从译码方盗
+When human input password on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to nation confidentials
+他们(G3)直接派这些看不见DEVIL SNAKES(G2)去盗取，如果不能从编码方盗取，就从译码方盗，再厉害的译码专家也比不上它们
+二战 法国进驻德国打欧洲，利用看不见的魔蛇刺探情报，图灵，"同性恋"，"苹果"
 
 香港情报
 他们(G3)通过它们(G2)监听了中国港台以及内地明星的意识，操纵和破坏他们的生活甚至迫害他们的生命，香港是一个情报中心，他们的情报百分百 因为他们有它们这一群超级敏感的看不见的意识螵虫与刁手 你在许多地方都能看到跟自己有关的东西 这也是你迷惑的原因 但你知道有人窃听了你的意识
