@@ -211,7 +211,7 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders，emotion(mood)，cognition(mind，memory，reaction education)] 
 
-08] GENOME [NTNU MICHIGAN CALIFORNIA OSLO DECODE BROAD AMSTERDAM FUMA TORONTO EMBL-EBI ENIGAMA]
+08] GENOME [EMBL-EBI(GWAS Catalog) MICHIGAN UCSC(Liftover) NIH(NCBI) AMSTERDAM(FUMA) ENIGAMA OSLO(PGC) UKB CTG NTNU FHI]
 
 09] 圖谟学 [DEVIL SNAKE，PSYCHIATRY cn uk fr no，PSYCHOLOGY cn au ua ru]
 
