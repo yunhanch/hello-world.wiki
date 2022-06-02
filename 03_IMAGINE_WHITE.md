@@ -79,10 +79,10 @@ c) How about issue of B operation(question through devil snakes) - you are so we
 
 2) 选择 (choice)
 
-1 or 2
-瓢子 or 葫芦
-male female
-un or run or runing
+1 or 2 or 3
+瓢子 葫芦
+male female neutral
+un run running
 
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
@@ -296,6 +296,7 @@ xyon only JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades i
 大丰 丰产 Harvest
 Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue，mega green) Bunnpris(yellow and black，Bunnpris ottis BBB)
 Bank(NO) DNB(200000Kr disappeared) BnBank
+"字读半边不算错"
 
 F 夫
 land 兰德
@@ -306,6 +307,7 @@ modeling modelling
 energy power
 GE GENOME
 陆 鹿
+un united kingdom，united states，united nations
 
 木 -> 禾 -> 朱
 土 -> 士 -> 壬
@@ -521,8 +523,8 @@ Answer: 1) If you are sounds/sounds from my own brain，you should be able to sp
 近期它们又说它们是魔鬼，而不说是我脑子里的声音，今天是第二次说(29.05.2022)
 
 密码(Password) 国家机密 ENIGAMA
-When human input password on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to nation confidentials
-他们(G3)直接派这些看不见DEVIL SNAKES(G2)去盗取，如果不能从编码方盗取，就从译码方盗，再厉害的译码专家也比不上它们
+When human input passwords on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to nation confidentials
+他们(SNAKES HOOKS，G3)派这些看不见DEVIL SNAKES(G2)直接去盗取意识，如果不能从编码方盗取，就从译码方盗，再厉害的译码专家也比不上它们
 二战 法国进驻德国打欧洲，利用看不见的魔蛇刺探情报，图灵，"同性恋"，"苹果"
 
 香港情报
