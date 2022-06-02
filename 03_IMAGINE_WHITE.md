@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性——洞察本质：不在于权力，声色，在于道理]
 
-2022.03.21 (660Lines pages words letters)
+2022.03.21 (670Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -214,19 +214,25 @@ zi and mo，25 Feb
 圣经：圣父 圣子 圣灵 三位一体
 
 合约期
-EN NO 10年
+EN NO 10 years (who for the 10 years，EN or FR?)
 US(1619 弗吉尼亚议会 荷兰商船 1620 五月花号) (1756-1763 英法北美战争 巴黎和会) CN(house 2012)
 十 ten add(+) cross(x) 
 十年生死两茫茫 不思量 自难忘
 人生十年一瞬间 有多少朋友在你眼前浮现 又有多少朋友被你遗忘
 
-FR HL +5年
+FR HL +5 years (how many years exactly?)
 英法百年战争(1328 瓦卢瓦王朝 腓力六世，1337 爱德华三世，1428 奥尔良 圣女贞德 兰斯 查理七世 1431 cross burning，勃艮第公爵菲利普Philippe of Burgundy法王和解，巴黎(1436) 諾曼底(1450)及波尔多(1453.10)
 法荷战争(1672-1678 路易十四 西班牙 遗产战争 比利时 荷兰 1668 荷兰 英国 瑞典 三国同盟 1670 查理二世 多佛密约 1672 威廉三世 1674 瑞典 德国 丹麦 柯尔贝关税 1676 地中海 西西里岛 努伊特 迪凯纳 1677 威廉 玛丽 1678 根特 伊珀尔 奈梅亨条约)
 十五的月亮
-十五的月亮十六圆 (+1)(?)
-
 GTIIT 5th floor
+
+(+1 神雕侠侣 16年)(?)
+"十五的月亮十六圆"  1) 如何证明这句话是对的？2)如果十五的月亮十六圆，则没有一个月的月亮在十六号是圆的，16:12(Feb)，16:14，16:15
+no association between CVD and MD - accepted by norway (22.03.22)
+23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
+April 2022 movement from BE501(east) to BW501(west)，difference between BE(1 key) and BW(2 keys)?
+
+02.06.2022 devil snakes are still in shantou，day and night，and radiation continues
 
 
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
@@ -296,7 +302,7 @@ xyon only JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades i
 大丰 丰产 Harvest
 Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue，mega green) Bunnpris(yellow and black，Bunnpris ottis BBB)
 Bank(NO) DNB(200000Kr disappeared) BnBank
-"字读半边不算错"
+"字读半边不算错"(?)
 
 F 夫
 land 兰德
@@ -471,7 +477,7 @@ scientific and logic language helps to purify mind and limit human to do evil，
 many languages are in need of cleaning and purification，dirty meanings must be removed from being attached to words with original clean meaning，words cannot be defined with completely different meanings，such as，piolet(pilot)，additional words should not to be added to dictionary - especially according to informal stories - for available meanings which have been explained by available words unless they are more suitable to replace，for instance，wc or toilet. It's not recommended to learn chinese unless devils are completely eliminated
 
 教育与学科
-They also need education，they choose application disciplines，such as computer，they won't choose to learn chemicals，materials，mechanicals，mathematics，physics，they didn't choose basic disciplines，they may choose biology，but it requires high mathematical and statistical mind，their intelligence is not high enough to understand the principle，so for astronomy and aerospace，they prefer management and trade，but look down administration work and human resource，they don't have the mind of business rules，they don't know how human society run and have no idea of real politics，they like economy and earning money，but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth，they dislike cleaning processes，they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering，they understand energy as privilege through power at term level. They like to use power and sound to control，but they don't know electricity，light，and acoustics. They like to manage but they don't understand the underlying architecture，even for computer science，they don't have the knowledge of the basic mechanism and infrastructure，they don't understand the principle and mechanism of internet transmission，they don't have enough knowledge of hardware，and they cannot do software programing themselves，they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs，the have a lot of ads on their desktop，their knowledge structure is limited，they don't have strong scientific basis，even they go to famous universities such as ivy league，they mind the names of education institution，they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time，their time is spent on money，beauty，car，web，video，dress，watches，they cannot appreciate music，drama and performance art，they don't have interest in literature and philosophy，they don't have the talent of literature and art，they believe superstition and cult，they don't have conception of science and culture，they don't learn hard at high school，they don't learn abroad，they don't know what the real outside world is. They have wishful thinking，they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships，they don't understand what normal human think，they don't have psychology of normal human，they lack humor sense. They are curious about human brain structure，but don't understand how the structure works. They are interested in human bodies，but they are not good at sports，they have health and psychiatric problems，they occupy best rest home，but they don't know medicine and afraid of hospital. They like houses，they are not able to build themselves. They cannot do scientific research，they cannot be actors，singers，lecturers and doctors，they can only be web bugs，crossing through internet of things and search themselves on engines，they cannot be politician，they should not be that fun.
+They(HUMAN SNAKES) also need education，they choose application disciplines，such as computer，they won't choose to learn chemicals，materials，mechanicals，mathematics，physics，they didn't choose basic disciplines，they may choose biology，but it requires high mathematical and statistical mind，their intelligence is not high enough to understand the principle，so for astronomy and aerospace，they prefer management and trade，but look down administration work and human resource，they don't have the mind of business rules，they don't know how human society run and have no idea of real politics，they like economy and earning money，but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth，they dislike cleaning processes，they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering，they understand energy as privilege through power at term level. They like to use power and sound to control，but they don't know electricity，light，and acoustics. They like to manage but they don't understand the underlying architecture，even for computer science，they don't have the knowledge of the basic mechanism and infrastructure，they don't understand the principle and mechanism of internet transmission，they don't have enough knowledge of hardware，and they cannot do software programing themselves，they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs，the have a lot of ads on their desktop，their knowledge structure is limited，they don't have strong scientific basis，even they go to famous universities such as ivy league，they mind the names of education institution，they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time，their time is spent on money，beauty，car，web，video，dress，watches，they cannot appreciate music，drama and performance art，they don't have interest in literature and philosophy，they don't have the talent of literature and art，they believe superstition and cult，they don't have conception of science and culture，they don't learn hard at high school，they don't learn abroad，they don't know what the real outside world is. They have wishful thinking，they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships，they don't understand what normal human think，they don't have psychology of normal human，they lack humor sense. They are curious about human brain structure，but don't understand how the structure works. They are interested in human bodies，but they are not good at sports，they have health and psychiatric problems，they occupy best rest home，but they don't know medicine and afraid of hospital. They like houses，they are not able to build themselves. They cannot do scientific research，they cannot be actors，singers，lecturers and doctors，they can only be web bugs，crossing through internet of things and search themselves on engines，they cannot be politician，they should not be that fun.
 
 
 心理与心术
