@@ -1,4 +1,4 @@
-IMAGINE WHITE[证悟空性——洞察本质：不在于权力，声色，在于道理]
+IMAGINE WHITE[证悟空性——洞察本质：不在于权力声色，在于原因道理]
 
 2022.03.21 (670Lines pages words letters)
 
@@ -158,7 +158,7 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14) 
 《上帝创造整数》2006年出版的选集 收录了数学史上最重要数学论文之中的31篇论文
 父亲是法兰克·霍金(1905-1986)，母亲伊莎贝尔·霍金(1915-2013) 霍金的去世日为爱因斯坦诞生139周年，其誕辰則為伽利略去世300周年
 霍金与洁恩维持了几乎25年的婚姻 最伟大的100名英国人中第25名
-肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis) 渐冻症
+肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis) 渐冻症 肌肉萎缩 肌拨脑梗 螵虫肌拨 脑虫作梗 阿司匹林 续命
 尼古拉·哥白尼(拉丁語: Nicolaus Copernicus，波兰語: Mikołaj Kopernik，1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
 伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
 艾萨克·牛顿 (Isaac Newton，1643.01.04 - 1727.03.31)[牛顿三大定律] [公式之美]
@@ -169,7 +169,8 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14) 
 
 c) 杜普雷·杰奎琳(Jacqueline Mary du Pré，1945.01.26 - 1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
 「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏，恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
-42岁去世，失业10年 多发性硬化症(multiple sclerosis) 渐冻症 hair: 20th century，she didn't change surname 
+42岁去世，失业10年 hair 20th century，she didn't change surname
+多发性硬化症(multiple sclerosis) 类渐冻症 肌肉萎缩 螵虫肌拨
 
 
 d) 爱德华·蒙克(Edvard Munch，1863.12.12 - 1944.01.23) [呐喊]
@@ -232,12 +233,10 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-02.06.2022 devil snakes are still in shantou，day and night，and radiation continues
-
 
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
 西岐[jew 周] 东华[east 王]
-鲁迅(周氏三兄弟 朱安 鲁氏)
+鲁迅(周氏三兄弟 朱安 鲁氏) 巩俐(周元强 周小琴) 周小琴(新加坡 周)
 陈平(三毛 张爱玲姐姐的女儿) 张爱玲(1920 祖父与外曾祖父 张佩纶与李鸿章 母亲黄逸梵 弗吉尼亚母亲妹妹的女儿 十八春) 陈喆(琼瑶 1938) 张盈盈
 林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
 查良镛(金庸) 朱玫(2nd姑) 查海生(海子 巧珍)
@@ -404,7 +403,7 @@ Tail in the sky，ring from church，st. olav: hearts on the tree，church: scul
 历史事件
 英法战争 丹麦与瑞典 NO[1813 瑞典入侵丹麦-挪威，1814 DK -> SE，1905君主國，cat and mouse]
 
-抽签 挪威成立国家后，欧洲抽签，决定哪一个做类"特隆赫姆"事件，结果挪威抽到了，其实无论如何，挪威都会抽那只签，这一切早在瑞典与丹麦发生战争时就决定了，这也是挪威容易独立的原因，用看不见的磁性SNAKE去干扰人的意识，就能想让谁抽中就让谁抽中，同样，巩俐抽到那只生孩子的签也是预先规划好的，他们想让谁生就让谁生
+抽签 挪威成立国家后，欧洲抽签，决定哪一个做类"特隆赫姆"事件，结果挪威抽到了，其实无论如何，挪威都会抽那只签，这一切早在瑞典与丹麦发生战争时就决定了，这也是挪威容易独立的原因，用看不见的磁性SNAKE去干扰人的意识，就能想让谁抽中就让谁抽中，同样，巩俐抽到那只生孩子(小琴)的签也是预先规划好的，他们想让谁生就让谁生，新加坡，小琴与周健
 
 二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
 They (SNAKES) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan，they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou，nanjing to the middle of jiangsu mainly haian，because snake devils speak dialect，it's not easy to pollute large area，also it's easier for them to do evil secretly in small remote places，similarly taiwan，gran canaria，norway，new zealand，singapore，they used first chinese civil war (1927-1937) to make unrest of china，and second chinese civil war (1945-1950) to politically separate taiwan from mainland，they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish，they used revolution to bend the backbone of chinese intellectuals ans scholars
@@ -445,7 +444,7 @@ They (SNAKES) deliver virus generated from lab to other countries over the world
 
 能量中试(Energy Pilot)
 DEVIL SNAKES are gone through experiments，they started with low volume of feeding energy，and it was increasted by dosages，if they absorbed more than enough，they had indigestion and gave terrible smell spreading eveywhere aroud GTIIT，in this case, they let them stay at same stage until they get used to the dosage without release of bad smell，by this way，the throughout capacity go up，devil snakes don't know this，they are scaried when they know this，but they will forget it soon due to bad memory，and they don't mind it，they keep swallowing energy until that it stops feeding，their property decides that they are not able to stop absorbing by themselves，they don't know when it's enough，their are highly dependent on energy ingestion and becomes more and more up to SNAKES and HOOKS，they are used hard to pollute the sky with terrifying effect (the whole sky is untransparent with smog showing below or hiding behide the fake blue for a long time), which can accelerate energy crisis of the earth.
-
+磁性烟 空中凝聚的烟变得粘稠，他们在它们吸附的能量中混进了磁性物质(它们释放出来的声音表现为磁声)
 
 雾霾与沙尘暴
 他们(SNAKES)通过大规模房地产带动一系列产业，交通运输，工厂温室气体排放，建筑，砖瓦厂，水泥厂，将大量的烟尘，废气和有毒气体排放到空中，它们(devils)去调度，将它们聚拢到一些地方例如北京，汕头制造幻景，这就是雾霾的由来，北京(devils)在2016年的雾霾天气非常严重，鸟巢就在对面，也看不真切，主要靠风吹
@@ -512,7 +511,7 @@ As the all the words are spoken through the "mouth" of snakes，it's not easy fo
 思维剽窃 (Mind stealing)
 
 意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，这边脑子里住了一个脑虫，那边SNAKE HOOKS的脑子里也住着至少一个脑虫，他们的反应速度非常快，他们面前的电脑里能看到我视觉范围内的东西，他们的脑虫能够把我的意识直接发送到他们的脑子里，成为他们的意识，他们一碰到关键词（e.g.耳朵)，就会发送充满恶意和捉弄的声音到这边来，这边脑子里脑虫也在不停地撩拨，配合它们的盗窃行为
-他们通过点击电脑，根据意识发送机械设备单个的声音，e.g. 'du'，捉弄的成本低廉，其作用一是制造恐慌，二是制造愤怒，这是一种病态的邪恶的实验式做法，目的是导致人的精神崩溃
+他们通过点击电脑，根据意识发送机械模拟单个的声音，e.g. 'du'，'嗯'，捉弄的成本不高，其作用一是制造恐慌，二是制造愤怒，这是一种病态的邪恶的实验式做法，目的是导致人的精神崩溃
 他们很喜欢捉弄，它们也特别乐于帮他们传送捉弄心理，忽远忽近，两头跑：他癞吓死了，他癞吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法
 
 They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
