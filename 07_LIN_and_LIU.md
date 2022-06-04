@@ -1,6 +1,6 @@
 LIN and LIU [小雅如是 云珊艾雅]
 
-2022.05.19 (530Lines pages words letters)
+2022.05.19 (550Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -42,9 +42,9 @@ ________________________________________________________________________________
 
 妲己说：好妹妹，当我们再次相见的那一天，便是我们的重逢之时。
 
-她有着海浪般波浪卷的头发，精灵般的漆黑的眼睛，用好奇的眼神仔细打量着对面这个有着惊世才华的女人，她没有讲话，只是轻轻地恩了两声，那一刻，她向她昭示了她的存在，似是故人来，她有梅艳芳[卯](anita 1963.10.10 - 2003.12.30)的惊世容颜，她终究是觉得她最好，她要她看清她的决心相信她的柔情，明白她对她的爱，她和她的母亲一样擅造兵器，但是有些是非不分，又有一些精神方面的困扰和性格方面的弱点，这些使她不胜任某些任务，他们说木星太大打不下来，他们说北斗七星是用来固定地球的，不能都打下来，但是打一颗不要紧，他们说她是北斗第七颗星，他们要把她打下来，但不知道确切是哪一颗，因为他们只有一次机会。
+她有着海浪般波浪卷的头发，精灵般的漆黑的眼睛，用好奇的眼神仔细打量着对面这个有着惊世才华的女人，她没有讲话，只是轻轻地恩了两声，那一刻，她向她昭示了她的存在，似是故人来，她有梅艳芳[卯](anita，1963.10.10 - 2003.12.30)的惊世容颜，她终究是觉得她最好，她要她看清她的决心相信她的柔情，明白她对她的爱，她和她的母亲一样擅造兵器，但是有些是非不分，又有一些精神方面的困扰和性格方面的弱点，这些使她不胜任某些任务，他们说木星太大打不下来，他们说北斗七星是用来固定地球的，不能都打下来，但是打一颗不要紧，他们说她是北斗第七颗星，他们要把她打下来，但不知道确切是哪一颗，因为他们只有一次机会。
 
-那时候她还很年轻，人人都说她长得美，陈圆圆([子]1624-1681)很美，她走了冲冠一怒为红颜的路线，她因此勇敢地接下了这项任务，她略通文曲，容易厌倦，但也清楚地知道自己擅长什么，不擅长什么，such as，文字解析，声音识别，更重要的是她对历史与人性有着清醒的了解，尤其是见证了大明江山的风雨飘摇，反清复明的功败垂成(郁郁佳城，中有碧血，碧亦有时尽，血亦有时灭，一缕香魂无断绝)，于是她凭借长程记忆力，通过关键词记住她读过的内容，证悟空性，洞察本质，她还记得她曾经说过：叶河华，我美不美，朱小雅，我爱你，记得当时年纪小，你爱谈天我爱笑，你爱画画，我爱写字，我们一起坐在桃树下，梦里花落知多少，天空传来她温柔的回声(Echo Chen[未]，1943.03.26－1991.01.04)恰似前世的乡愁：相见争如不见，有情也成无情。
+那时候她还很年轻，人人都说她长得美，陈圆圆([子]1624-1681)很美，她走了冲冠一怒为红颜的路线，她因此勇敢地接下了这项任务，她略通文曲，容易厌倦，但也清楚地知道自己擅长什么，不擅长什么，文字解析，声音识别，更重要的是她对历史与人性有着清醒的了解，尤其是见证了大明江山的风雨飘摇，反清复明的功败垂成(郁郁佳城，中有碧血，碧亦有时尽，血亦有时灭，一缕香魂无断绝)，于是她凭借长程记忆力，通过关键词记住她读过的内容，证悟空性，洞察本质，她还记得她曾经说过：叶河华，我美不美，朱小雅，我爱你，记得当时年纪小，你爱谈天我爱笑，你爱画画，我爱写字，我们一起坐在桃树下，梦里花落知多少，天空传来她温柔的回声(Echo Chen[未]，1943.03.26－1991.01.04)恰似前世的乡愁：相见争如不见，有情也成无情。
 
 星星不管不顾地对着天空发表她对宇宙的构思与畅想，妈妈的声音伴着弗吉尼亚姐姐中年的模样从上方传来，她说：小鸭子，你要活下去。她觉得她努起嘴说话的样子很有特色，她骑着风从窗外飞过的形象，像是天外来客。
 
@@ -61,7 +61,7 @@ ________________________________________________________________________________
 
 
 苏妲己[珍](约前1076年 - 前1046年)
-妲己朝歌 煌煌巨著 美目流转 巧兮盼兮 苏武牧云
+妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
 
 
 武则天[曌][申](624.02.17 - 705.11.26)
@@ -88,8 +88,6 @@ ________________________________________________________________________________
 When Things of the Spirit Come First
 我对于乡村的爱拥有着神秘的色彩，当我踏上梅西尼亚克(Meyrignac)土地那一刻起，我的心墙不复存在，我的视野开阔膨胀。我跌入无限的世界之中，这个世界只有我自己。我感受着太阳温暖着我的眼，它的灿烂照亮一切，而此时此刻，只有我享受着它的轻抚。风绕着杨树盘旋：它从别处而来，搅乱这天地，于是我翩翩旋转，不停转，直到世界尽头。当月亮爬上天空，我便与远处的城邦、沙漠、海洋、村落相通，此刻我们一同沉浸在这月光中。我的知觉不再空空如也，我的眼神不再涣散停滞，我嗅到荞麦的强烈气味，石楠清幽的芬芳，正午时分的温热亦或是暮色悄至的微凉；我感受到生命的沉甸甸的重量，却同时蒸发散入天空，我不再受限于自己身体的局限。
 
-Room escape, intelligent decision mastic tree drops the spanish whale of athens owl, the ILIAD, Homer, rain of visitors in the k-nearest neighbourhoods of classroom studio of 6 min english bless the stochastic gradient descent fuma xceed cycling of posthuma to instinctively deliver the essay on phenomenological ontology of vrije loss-of-function intolerant genes of unique danielle fingerprint in terms of biological process, cellular component, molecular function overrepresented in pathway gene sets on her 48th birthday across a roll bead curtain between tang gallery workshop and song poplar village before tulips sprout, the amsterdam river flows over the roof.
-
 林徽因[辰](1904.06.10 - 1955.04.01(03.21) (mo til 顾)
 你是天真 庄严 你是一树一树的花开 你是爱 是暖 是希望 你是人间四月天 (回娇龙05/02 19/12，01/04 fools day 21/03) (霍金的生日是伽利略的去世日)
 一身诗意千寻瀑 万古人间四月天
@@ -105,21 +103,25 @@ Room escape, intelligent decision mastic tree drops the spanish whale of athens 
 
 顾城[申](1956.09.24 - 1993.10.08)[林朱] 新西兰 激流岛(1988) 谢烨(1958.07.04 - 1993.10.08) 李英(1964 - 2014) 黑夜给了我黑色的眼睛 我却用它寻找光明
 
-张爱玲[申][1920.09.30 - 1995.09.08] 半生缘(十八春) 沉香屑 第一炉香 倾城之恋 红玫瑰与白玫瑰 无涯的荒野
-
-陈平[Echo Chen，1943.03.26 - 1991.01.04][未] 撒哈拉 大加那利 哭泣的骆驼 滚滚红尘 梦里花落知多少 千山万水走过 明日又天涯
-
-九连环 七巧板 模方 古筝 chess sudo puzzle violin
-伯牙与子期 高山流水 苏武牧云 森林联想曲
-The Last Emperor 群星荟萃 洋洋大观 从低往高 逐层递进 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空一抹郝红的颜色 只是你我还在
-侍书与入画 期期艾艾的她 一面是月亮 另一面是太阳 文字比图画更稳定 假如我不能通过图画想象 我就用文字描述你的模样
-红袖善舞 相信未来 只记今朝笑
-
-海子的生命里有三种幸福：诗歌 太阳 王位。闻一多写诗拯救万里山河(带着镣铐跳舞)，顾城拿诗构建童话(雨中走来两个孩子，一个深红，一个浅绿)，诗是他的信仰。海子说，"天空一无所有，为何给我安慰"。
-
-顾城 黑夜给了你黑色的眼睛 你却用它寻找光明 头脑风暴 文字的力量 一句话可以影响一代人 不仅仅是意识 还有精神
+闻一多写诗拯救万里山河(带着镣铐跳舞)，顾城拿诗构建童话(从雨中走来两个孩子，一个深红，一个浅绿)，诗是他的信仰，头脑风暴，文字的力量，一句话可以影响一代人。海子的生命里有三种幸福：诗歌 太阳 王位，他说，"天空一无所有，为何给我安慰"。
 
 《英儿》(十六 雷 晓南 G C 一九八六北京 一九八七北欧的花朵 一九八八 奥克兰 激流岛 一九九0 初到岛上) 我从这个国家走到那个国家，我们在树林里走着，在那些曾经被冰雪覆盖的岛屿上走着。北欧的夏天到处都是花朵，一层层藓苔，一层层蘑菇，简直就是童话世界，可我却跌入了一个自己的冥念。中午的静默正在过去，日光微斜，草穗依旧起伏，牧场显得有些华丽。那只白牛吃着草，依旧不时地把耳朵转向树林的方向。它一边迈进，一边让前脚躲开一个土拨鼠的洞穴。也就在这时候，它听到一声沉闷的爆响，它的耳朵马上停止了摇动，凝神细听。树声之外，只有蚊虻的声音，忽远忽近，最后竟像黄蜂一样，缠绕着响成一片。
+
+张爱玲[申][1920.09.30 - 1995.09.08] 半生缘(十八春) 沉香屑 第一炉香 倾城之恋 红玫瑰与白玫瑰 无涯的荒野
+
+陈平[未][Echo Chen，1943.03.26 - 1991.01.04] 撒哈拉 大加那利 哭泣的骆驼 滚滚红尘 梦里花落知多少 千山万水走过 明日又天涯
+
+Green breeze, pink fusion, ammonite lying on the tahiti beach under seaside starry sky lying in the novel of novelist living at a layer of one novel space kills the first sight of novelist of fish dragon living at a different layer of another novel space along the timeline, all the stupid birds look lovely, paragliders dance in the air like feathers and petals, over the forest, over the mountains, over the distance that heart cannot reach, 
+running water crowd forward and turn back with blooming spray like the intertwining dust world, the silent rocks remain motionless, 
+wales contracts elizabeth into kate’s famous marriage of k-means of royal privileges, and lives an exactly wanted fantastic comparable happily appreciated slack life of science owing to optimization, cross-stitching hydrogen bond sonar deepweb bound with nitrogen containing ATCG which are predominantly hydrophobic in biomass so can use it for something, and knitting alternating sugar-phosphate backbones between the nucleotides in carbon cornfield, where the wind from the field blows the smell of green grass, the memory of hometown brings the fragrance of earth, smoke of cooking is seen to be roaming above, the village surrounded with ten miles of peach blossom, the spring by the south side yangtze river is just about to start.
+
+Room escape, intelligent decision mastic tree drops the spanish whale of athens owl, the ILIAD, Homer, rain of visitors in the k-nearest neighborhoods of bbc classroom studio of 6 min english of loneliness bless the stochastic gradient descent fuma xceed cycling of posthuma to instinctively deliver the essay on phenomenological ontology of vrije loss-of-function intolerant genes of unique danielle fingerprint in terms of biological process, cellular component, molecular function overrepresented in pathway gene sets on her 48th birthday across a roll bead curtain between tang gallery workshop and song poplar village before tulips sprout, the amsterdam river flows over the roof.
+
+九连环 七巧板 模方 古筝 chess sudo puzzle violin
+伯牙与子期 高山流水 古刹钟声 森林联想曲
+The Last Emperor 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空一抹郝红的颜色 只是你我还在
+侍书与入画 期期艾艾的她 一面是月亮 另一面是太阳 文字比图画更稳定 假如我不能通过图画想象 我就用文字描述你的模样
+红袖善舞 相信未来 只记今朝笑
 
 电台与校园文化
 读书人 毛毛(Mr. gray) 毛姆(月亮与六便士) 蓝指甲 康德 康拉德(海) 菲茨杰拉德 巴黎
@@ -218,6 +220,25 @@ anita
 怨太阳快升东
 我俩临别依依
 要再见在梦中
+
+星语星愿
+张柏芝
+我要控制我自己
+不会让谁看见我哭泣
+装作漠不关心你
+不愿想起你
+怪自己没勇气
+心痛得无法呼吸
+找不到你留下的痕迹
+眼睁睁的看着你
+却无能为力
+任你消失在世界的尽头
+找不到坚强的理由
+再也感觉不到你的温柔
+告诉我星空在哪头
+那里是否有尽头
+就向流星许个心愿
+让你知道我爱你
 
 生如夏花
 朴树
@@ -353,7 +374,7 @@ WINDOWS窗口
 你等待吧，你要等待，
 总有一天许多人会来挽紧你的手臂。
 
-一代人 (顾城 1979)
+一代人 (顾城，1979)
 黑夜给了你黑色的眼睛，你却用它寻找光明
 
 黑夜的献诗
@@ -391,7 +412,7 @@ WINDOWS窗口
 上面是无边的天空
 
 九月
-(海子 1986)
+(海子，1986)
 目击众神死亡的草原上野花一片
 远在远方的风比远方更远
 我的琴声呜咽 泪水全无
@@ -404,7 +425,7 @@ WINDOWS窗口
 只身打马过草原
 
 面朝大海，春暖花开
-(海子 1989)
+(海子，1989)
 从明天起，做一个幸福的人
 喂马、劈柴，周游世界
 从明天起，关心粮食和蔬菜
@@ -423,7 +444,7 @@ WINDOWS窗口
 我只愿面朝大海，春暖花开
 
 春天
-(海子 1989.03.14)
+(海子，1989.03.14)
 春天，十个海子全都复活
 在光明的景色中
 你这么长久地沉睡到底是为了什么？
