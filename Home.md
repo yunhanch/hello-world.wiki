@@ -1,1 +1,1 @@
-Welcome to the hello-world kiwi hell, snakes and hooks!
+Welcome to the wiki hello-world, snakes and hooks are not allowed to visit!
