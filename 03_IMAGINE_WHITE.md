@@ -1,6 +1,6 @@
-IMAGINE WHITE[证悟空性——洞察本质：不在于权力声色，在于逻辑规则道理]
+IMAGINE WHITE[证悟空性 洞穿本质 权力声色 逻辑规则]
 
-2022.03.21 (680Lines pages words letters)
+2022.03.21 (690Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -13,7 +13,7 @@ SNAKE HOOKS are busy with editing white spaces on notepad sitting by remote desk
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
 
-证悟空性 洞穿本质: 明空 悟空 证空 破空
+证悟空性 洞穿本质: 明空 悟空 识空 证空 破空
 copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
 _________________________________________________________________________________
 Think about that the whole of your life is according to whose arrangement，and who arranged your life.
@@ -166,6 +166,7 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14) 
 這合成的聲音不僅像機器人說話，而且還有美國口音。《Meet the man who lent Stephen Hawking his voice》（將聲音借給霍金的人）這篇報導中，作者 Rachel Kraus 引述雜誌《Wired》的深入報導，寫到這個聲音原屬 Dennis Klatt 這位美國麻省理工的學者，以他自己的聲音透過電腦合成而成。在 80 年，當霍金博士失去口語能力時，找到了 Dennis Klatt 所合作的《DECtalk》公司的語音合成軟體（Speech synthesizer），透過文字輸入方式進行語音合成（Text-to-Speech，TTS）
 
 DECODE: 初期，魔蛇(Devil snakes)在霍金的附近读取他的意识，有一个脑虫住在他的大脑里，拨动神经，迫使他想，其它的虫离得远一些，直接从脑虫那里感知到他的意识，传给就近的电脑，电脑传输给霍金的播放设备，屏幕上显示的提示信息是根据他的意识提前生成的，播放会有一些延迟，等他点完以后再播放，安装到轮椅上的电脑后，直接在轮椅电脑上播放，魔蛇可以离他近一些，机器念出来的声音是魔蛇模拟人的声音的扩音，它不要懂他的话的含义，只需要念声音
+脑虫是单独的一个，它和螵虫属于撒旦组，1985年左右，它们在西方开始攻击霍金的脑部，我出生后，撒旦(组)一直在西方，在东方的是撒米(组)，我上大学的时候，撒旦来天津闹事，制造沙尘暴，我在北京的时候，天气还好，撒旦又去了西方，后来我去了挪威，撒米一直跟着我，而撒旦在海的另一边的英国害霍金，它们对霍金非常狠，霍金去世后，脑虫来挪威害我，它们之前功力还行，可以帮它从我的脑子里钻进钻出，现在我的脑子封住了，它在里面出不来，我强的时候，它只是很弱地呆在里面不出去，它强的时候会产生强大的吸力，容易导致大脑困倦，这也是最近化烟效率不高的原因，结合最近它们吸磁能产的磁性烟，我只能尽快将它在脑内化掉，它是远距离读取意识的关键，它们很看重它，表现得很焦虑，昨晚(04.06.2022)还用英语和我意识交流
 
 霍金的最后一次演讲，6分钟影响全人类，https://www.youtube.com/watch?v=jIH-6taBroQ
 霍金1988年談上帝（完整版）Stephen Hawking on God[https://www.youtube.com/watch?v=_8R939zxkgY]
