@@ -144,7 +144,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 21] 仿佛又回到了从前 黄金时代 呼兰河落英缤纷芳草鲜美的香奈儿梦境
 
-22] 群星璀璨 爱琴海浪 美的沉思 流年似水经过 电光火石 天雷地火 爱情女神从浪花里浮现
+22] 群星璀璨 爱琴海浪 美的沉思 流年似水经过 阿芙罗迪 爱情女神从浪花里浮现
 
 23] 神秘园 步非烟 临花照影 在曼珠沙华的梦里 一切都可以重新开始
 
@@ -353,7 +353,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 78] 一九八四 百慕大三角 云蒸雾绕的山峰 万马奔腾 气象万千
 
-79] 白色 动物庄园 看不见的客人 乌合之众
+79] 白色 动物庄园 天雷地火 大捭幻影手 看不见的客人 乌合之众
 
 80] 木樨地 金色的大道 春晚 为你读诗 难忘今宵 今宵多珍重
 
@@ -371,7 +371,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 87] 罗马之春 午后红茶 盛夏的果实 曾经最美 情人 爱的代价
 
-88] 战地钟声 圣女贞德 煤气灯下 后翼弃兵 幻爱 鱼龙 燃烧的女子肖像
+88] 战地钟声 圣女贞德 煤气灯下 后翼弃兵 幻爱 鱼龙 墙上的女子肖像
 
 89] 北非谍影 光年正传 太空战士 战斗女神 大英雄帝国 欲望号街车 王国的钥匙
 
