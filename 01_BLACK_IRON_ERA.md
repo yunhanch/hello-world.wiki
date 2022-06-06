@@ -285,10 +285,11 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU 澳大利亚] 02] Spain[ES 西班牙] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] Switzerland[CH 瑞士]
+01] Australia[AU 澳大利亚] 02] Spain[ES 西班牙] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] United States[US 美国]
 
 The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
+Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 L]] LANGUAGES [三国语言]
 
@@ -314,11 +315,11 @@ Likewise，the rest countries of EU are expected to transfer respective absolute
 
 02] British Union [BU 英联]
 
-British Union(BU) created by Yunhan Chu chooses to include the following seven countries into its union involving six current/former members of Commonwealth of Nations under the leadership  of Queen Alexandra Mary Elizabeth Windsor of British Royal Family together with Norway, taking Oslo as primary center.
+British Union(BU) created by Yunhan Chu chooses to include the following 8 countries into its union involving six current/former members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom together with Norway and Switzerland, taking Oslo as primary center.
 
-The seven members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 8 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] NO[Norway 挪威]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] NO[Norway 挪威] 08] CH[Switzerland 瑞士]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
@@ -329,7 +330,7 @@ ________________________________________________________________________________
 
 03] American Union [AU 美联]
 
-United States(US, 50 states) mainly including democracy(blue) and republic(red) parties，the two parties may have divergences with respect to political values and interests (freedom，democracy，human right，etc.)，there can be adjustments among states due to ethnic and value issues leading to new layout of each state with shifted center and boundary within the American map.
+United States(US, 50 states) mainly including democracy(blue) and republic(red) parties，the two parties may have divergences with respect to political values and interests (freedom，democracy，human right，etc.)，there can be adjustments among states due to ethnic and value issues leading to new layout of each state with shifted center and boundary within the map of US.
 
 As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 30.09.2022，unless it's a part of American Union(AU) created by Yunhan Chu as the queen of independent thought and free spirit.
 
