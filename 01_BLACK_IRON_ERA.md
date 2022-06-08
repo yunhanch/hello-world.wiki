@@ -255,7 +255,7 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 30] 空中英语教室[史蒂夫 安吉拉 米歇尔 彭蒙惠] 年代向钱看[档案 解密 明居正 马西屏 曲洋 凝观]
 
-30] LAND [WESTLAND(u took nato，I take westland - European Union and British Union) 九月天堂 西部狂野] 约[u took 大约，I take 北约]
+30] LAND [WESTLAND(European Union and British Union) 九月天堂 西部狂野] 约[u took 大约，I take 北约]
 
 
 C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
@@ -292,19 +292,19 @@ Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 E]] MILITARY CHESS [四洲军棋]
 
-01] European League [EL 欧联]
+01] European Union [EU 欧盟]
 
 European countries can have respective adjustments due to ethnic and value issues leading to new layouts with shifted centers and boundaries within the European map.
 
 European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
-The below 11 countries are selected based on members of European Union(EU) into European League created by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Brussels as headquarter.
+Based on the current constituion of EU，the below 11 countries are selected for the memembers of European Union redefined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Brussels as headquarter.
 
-The 11 members of European League are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Brussels，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 11 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Brussels，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
 01] DE[Germany 德国] 02] NL[The Kingdom of the Netherlands 荷兰] 03] BE[Belgium 比利时] 04] DK[Denmark 丹麦] 05] IE[Ireland 爱尔兰] 06] GR[Greece 希腊] 07] SE[Sweden 瑞典] 08] FI[Finland 芬兰] 09] PL[Poland 波兰] 10] CZ[The Czech Republic 捷克] 11] RO[Romania 罗马尼亚]
 
-Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
+Likewise，the rest countries of EU before redefinition are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
 
 02] British Union [BU 英联]
@@ -313,7 +313,7 @@ British Union(BU) created by Yunhan Chu chooses to include the following 9 count
 
 The 9 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[坦桑尼亚 Tanzania] 08] NO[Norway 挪威] 09] CH[Switzerland 瑞士]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] NO[Norway 挪威] 09] CH[Switzerland 瑞士]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
