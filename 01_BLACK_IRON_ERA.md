@@ -1,6 +1,6 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (780Lines pages words letters)
+2022.04.11 (770Lines pages words letters)
 
 Copyright (R) Yunhan Chu，2022 - 2042
 
@@ -10,7 +10,7 @@ Copyright (R) Yunhan Chu，2022 - 2042
 
 [ADDRESS 1] Prof. HE Xuezhong (FWD: Chu Yunhan)，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
 
-[ADDRESS 2] Yunhan Chu，BW501，South Campus，Guangdong Technion-Israel Institute of Technology(GTIIT)，Jinping District，Shantou，Guangdong，515063，China [广东省汕头市金平区广东以色列理工学院南校区D501，515063，中国]
+[ADDRESS 2] Yunhan Chu，BW501，South Campus，Guangdong Technion-Israel Institute of Technology(GTIIT)，Jinping District，Shantou，Guangdong，515063，China [广东省汕头市金平区广东以色列理工学院南校区BW501，515063，中国]
 _________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 奥林匹克 纵横四洲 何日天明 尚未可知 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
@@ -289,10 +289,6 @@ The above five states(nations or unions) are expected to transfer their absolute
 
 Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
-L]] LANGUAGES [三国语言]
-
-[英语(English) 西班牙语(Spanish) 中文(Chinese)]
-
 
 E]] MILITARY CHESS [四洲军棋]
 
@@ -313,11 +309,11 @@ Likewise，the rest countries of EU are expected to transfer respective absolute
 
 02] British Union [BU 英联]
 
-British Union(BU) created by Yunhan Chu chooses to include the following 8 countries into its union involving six current/former members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking Oslo as primary center.
+British Union(BU) created by Yunhan Chu chooses to include the following 9 countries into its union involving seven current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking Oslo as primary center.
 
-The 8 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 9 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] NO[Norway 挪威] 08] CH[Switzerland 瑞士]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] TZ[坦桑尼亚 Tanzania] 07] MY[Malaysia 马来西亚] 08] CH[Switzerland 瑞士] 09] NO[Norway 挪威]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
