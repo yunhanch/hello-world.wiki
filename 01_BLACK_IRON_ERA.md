@@ -309,11 +309,11 @@ Likewise，the rest countries of EU before redefinition are expected to transfer
 
 02] British Union [BU 英联]
 
-British Union(BU) created by Yunhan Chu chooses to include the following 9 countries into its union involving seven current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking Oslo as primary center.
+British Union(BU) created by Yunhan Chu chooses to include the following 10 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking Oslo as primary center.
 
-The 9 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] NO[Norway 挪威] 09] CH[Switzerland 瑞士]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
