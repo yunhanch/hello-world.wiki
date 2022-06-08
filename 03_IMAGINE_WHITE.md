@@ -68,9 +68,10 @@ Answer: 那我就证明给你看 - logic issue of god
 我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
 
 I don't understand the following logic of your behaviors:
-a) My life is more important than my children (the three you want)，and external people's lives are more important than mine，in other words，external people's lives are more important than my children then
-b) Birth giving == business and job，what kind of job can you offer，you didn't provide any option that deserves to think about，can you do business and job while giving birth
-c) How about issue of B operation(question through devil snakes) - you are so welcome to ask me，you can directly go to do it without need to let me know when it's done
+a) My life is more important than my children (the three you want)，and external people's lives are more important than mine，in other words，external people's lives are more important than my children then.
+b) Birth giving == business and job，what kind of job can you offer，you didn't provide any option that deserves thinking about，can you do business and job while giving birth.
+c) How about issue of B operation (question through devil snakes) - It seems that I have any business with you，I just don't remember. 
+d) Issue about 医保，instead of thinking about 医保 all the time，the more important is you don't get sick，if you don't get sick，you don't need 医保，only snakes always worry about sickness.
 
 2) 选择 (choice)
 
