@@ -16,18 +16,13 @@ google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 证悟空性 洞穿本质: 明空 悟空 识空 证空 破空
 copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
 _________________________________________________________________________________
-Think about that the whole of your life is according to whose arrangement，and who arranged your life.
+I know it，I don't have to be aloud.
 
+Think about that the whole of your life is according to whose arrangement，and who arranged your life.
 
 Always be alert about your consciousness，think about whether they represent your own mind，as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have，such as，abuse，anger，bordom，pessimism，suicide，which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils，it's not a good sign.
 
-
-Look at the pictures taken by your camera，how many of them are clean，you think the cloud in the sky is cloud，but they are not，they are devils，they are smoke absorbed by snake from air pollution resulted from factory exhaust，motor vehicle emission，they are ugly，dirty and toxic，they are polluting the earth and influencing the brain of human every day.
-
-
-English cannot be official language of USA，USA must have its own official language，Chinese cannot serve for USA
-
-If you prefer blue，don't hide the blue sky
+If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
 _________________________________________________________________________________
 Issue 1) I love you，I just can't deal with you - pissa boss
 
@@ -60,7 +55,7 @@ The touch of your hand lets me know that you need me (you say it best，when you
 (You say it best，when you say nothing at all) nothing at all
 (You say it best，when you say nothing at all) nothing at all
 
-Answer: I can deal with you，I just can't love you，you can hate me，you don't have to deal with me，I don't worry u do，I only worry u dare not to do - queen control
+Answer: I can deal with you，I just don't love you，you don't have to deal with me even you have a lot of love，I don't worry u do，I only worry u dare not to do - queen control
 
 
 Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop
@@ -94,7 +89,7 @@ child or mentor god or ghost
 债 or 费
 open(开) or close(关)
 权限 or 权利
-愤怒 or  厌倦
+愤怒 or 厌倦
 意念(mind) or 意识(consciousness) (emphasize former，but read latter consciousness -> spectrum -> energy)
 狡猾 or 滑稽 (污蔑需要自证清白)
 死 or 生(A:birth B:life)
@@ -137,8 +132,28 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 4) 线索 (threads)
 有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
 
-
 阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 耶稣的妹妹 尔东陈 陶冬妹 仲培鑫 陶华碧 关尔郑 又尔邓 深红与浅绿 两个疫苗 container
+
+zi and mo，25 Feb
+
+huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singularity
+
+紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋
+
+改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 8371终身不进紫禁城 圆明园 朱允文
+    2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
+
+湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字)
+                | 
+                – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 梅艳芳(1963 卯)  60年
+
+60年 1893 1953
+
+EDUROAM [NTNU，GTIIT]
+
+黑洞悖论
+What devil snakes want is 林, but what human snakes want is 叶
+圣经：圣父 圣子 圣灵 三位一体
 
 
 中国这么大一个国家为什么出不了天才(genius)? – 钱学森
@@ -151,7 +166,7 @@ Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
 [https://www.youtube.com/watch?v=jYySvYKGong&list=PLrScLNvDqA-an3mEvadEDCE4WIQd96rVn&index=1]
 
 
-b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14)（Vanessa）[宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
+b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14)（Vanessa Bell，Isabelle伊莎贝尔）[宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
 [https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
 霍金輻射：黑洞 广义相对论 共同合作提出在广义相对论框架內的潘洛斯–霍金奇性定理，以及黑洞会发放輻射的理论性預測(Roger Penrose，1931.08.08-，2020年诺贝尔物理学奖) 时空奇点(spacetime singularity)
 黑洞悖論：由于黑洞发射霍金辐射的频谱如同理想热辐射，当黑洞因霍金辐射而最终消失之時，所有信息也会不可逆地遗失
@@ -215,23 +230,6 @@ c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
 d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
 
 
-湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字) -> 梅艳芳(1963 卯)
-                | 
-                – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 
-
-
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 8371终身不进紫禁城 圆明园 朱允文
-    2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
-
-60年 毛(1893) 习(1953)
-
-EDUROAM [NTNU，GTIIT]
-
-黑洞悖论
-What DEVIL want is 林, but what human want is 叶
-zi and mo，25 Feb
-圣经：圣父 圣子 圣灵 三位一体
-
 合约期
 欧洲地图中的"RED"区域 英联邦: 英国 欧盟: 法国 (荷兰 比利时 卢森堡 爱尔兰 摩纳哥) (英法战争)
 
@@ -273,7 +271,8 @@ DNA碱基
 A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
 C(胞嘧啶 Cytosine) G(Guanine 鸟嘌呤)
 
-reveal，uncover，shed light on，result light
+reveal，uncover，result light，shed light on，spotify
+gtiit canteen，research building，teaching laboratories
 
 CE(电子产品) France greece iceland
 en French english
@@ -305,8 +304,6 @@ choose: illumina(email) permutation(R)
 Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
 echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
 gwas (covariate，phenotype|phsyical property): sex or gender，scientific spirit or surface polite
-huang -> purple -> zi -> odd (3: nardo，kiwi，gtiit) -> singularity
-
 
 radio mo mo mo ...
 kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell，pilot，posten
@@ -324,14 +321,14 @@ Bank(NO) DNB(200000Kr disappeared) BnBank
 "字读半边不算错"(?)
 
 F 夫
-land 兰德
+land 兰(德)
 state 州(zhou) 周
 gray grey
 ze se
 modeling modelling
 energy power
-GE GENOME
-陆 鹿
+GE 通用 GENOME
+陆  鹿
 un united kingdom，united states，united nations
 
 木 -> 禾 -> 朱
@@ -356,8 +353,12 @@ un united kingdom，united states，united nations
 万 方
 力 办
 ho he
+孔 hole
 university universe
 梦 meng mong
+性 心生 欲 谷欠
+姓 女生
+好 女子
 
 HUMAN SNAKES，SNAKE HOOKS 不该存在于宇宙空间
 HUMAN 集体犯罪
@@ -394,7 +395,7 @@ surname 黄 任 袁 。。。
 
 middle 晓
 
-SNAKE HOOKS对带'耳'偏旁的姓氏充满了恶意，尤其是'左耳'陈，陆，'右耳'邓，邓丽君在清迈的不幸，他们不太可能姓这些姓
+SNAKE HOOKS对带'耳'偏旁的姓氏充满了恶意，尤其是'左耳'陈，陆，'右耳'邓，邓丽君在清迈的不幸，他们不会姓这些姓
 
 
 6) 方法 (method)
@@ -686,5 +687,5 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 
 哲学与常识
-圣徒与狮子的祈祷 人的主观能动性 神无法一直去救一个人 因为DEVILS会一直害 上帝当初只造了两个人 后面选择生是蛇的引诱和人自己的决定
+圣徒与狮子的祈祷 人的主观能动性 神无法一直去救一个人 因为DEVILS会一直害 上帝当初只造了两个人(世世代代流血生孩子不是上帝的想法) 生孩子(姓)是蛇的借口(蛇引诱的目的是性，性导致姓，姓保障性，蛇知道人的寿命有限)和人自己的决定(儒: 不孝有三 无后为大 保蛇需) 人的命要靠自己 蛇害你 不要怪神不管你
 
