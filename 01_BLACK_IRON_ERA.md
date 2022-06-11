@@ -290,7 +290,7 @@ The above five states(nations or unions) are expected to transfer their absolute
 Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 
-E]] MILITARY CHESS [四洲军棋]
+E]] MILITARY CHESS [四联军棋]
 
 01] European Union [EU 欧盟]
 
@@ -298,26 +298,26 @@ European countries can have respective adjustments due to ethnic and value issue
 
 European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
-Based on the current constituion of EU，the below 11 countries are selected for the memembers of European Union redefined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Brussels as headquarter.
+Based on the current constituion of EU，the below 12 countries are selected for the memembers of European Union redefined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Brussels as headquarter.
 
-The 11 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Brussels，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Brussels，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] DE[Germany 德国] 02] NL[The Kingdom of the Netherlands 荷兰] 03] BE[Belgium 比利时] 04] DK[Denmark 丹麦] 05] IE[Ireland 爱尔兰] 06] GR[Greece 希腊] 07] SE[Sweden 瑞典] 08] FI[Finland 芬兰] 09] PL[Poland 波兰] 10] CZ[The Czech Republic 捷克] 11] RO[Romania 罗马尼亚]
+01] DE[Germany 德国] 02] BE[Belgium 比利时] 03] NL[The Kingdom of the Netherlands 荷兰] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] IE[Ireland 爱尔兰] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] PL[Poland 波兰] 12] RO[Romania 罗马尼亚]
 
 Likewise，the rest countries of EU before redefinition are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
 
 02] British Union [BU 英联]
 
-British Union(BU) created by Yunhan Chu chooses to include the following 10 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking Oslo as primary center.
+British Union(BU) created by Yunhan Chu chooses to include the following 10 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking London as primary center.
 
-The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through Oslo with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
 
 01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
 
-Any country or state out of United States other than the members of British Union and Commonwealth of Nations initiated by British Empire is not allowed to use English as official language after 31.12.2022.
+Any country other than the members of British Union and Commonwealth of Nations initiated by British Empire is not allowed to use English as official language after 31.12.2022.
 
 _________________________________________________________________________________
 
