@@ -16,7 +16,7 @@ google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 证悟空性 洞穿本质: 明空 悟空 识空 证空 破空
 copyright (R): A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
 _________________________________________________________________________________
-I know it，I don't have to be aloud.
+I know it，I don't have to be aloud. I am alway right，I have got what I need.
 
 Think about that the whole of your life is according to whose arrangement，and who arranged your life.
 
@@ -76,15 +76,12 @@ d) Issue about 医保，instead of thinking about 医保 all the time，the more
 2) 选择 (choice)
 
 1 or 2 or 3
-瓢子 葫芦
 male female neutral
 un run running
 
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
 
-米 or 十
-毛 or 笔
 王(W，K) or 丰(F，H)
 儒 or 糯
 债 or 费
@@ -294,13 +291,14 @@ Germany DE(德) or GE? 法兰克福
 冠词(article) an(english) en(norsk)
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 
-于 佘 余(yu wo) 涂
-伦 华伦天奴 斯伦贝谢 周杰伦
-切 撒切尔 切尔西[2 lions 兰帕德 杰拉德]
+于  佘 余(yu wo) 涂
+伦  华伦天奴 斯伦贝谢 周杰伦
+切  撒切尔 切尔西[2 lions 兰帕德 杰拉德]
 特  凯尔特 萨特 沙特 克利奥帕特
 隆  隆镇 乾隆 袁隆平 吴奇隆 卡梅隆
 赫  赫本 赫胥黎 赫鲁晓夫 赫尔墨斯 赫瑞瓦特
-姆 毛姆 詹姆斯
+姆  毛姆 詹姆斯
+勒  泰勒 富勒 米勒 费勒 席勒 马勒
 
 "海的来处变成了海凌厉的牙齿" comment: 2016核心关切
 
