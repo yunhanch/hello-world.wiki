@@ -280,6 +280,8 @@ un united nations，united states
 Germany DE(德) or GE? 法兰克福
 冠词(article) an(english) en(norsk)
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
+k lk(tree) ok(button) dk(kommune.dk)
+
 
 于  佘 余(yu wo) 涂
 伦  华伦天奴 斯伦贝谢 周杰伦
@@ -554,13 +556,13 @@ As the all the words are spoken through the "mouth" of snakes，it's not easy fo
 
 意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，SNAKE HOOKS是来自于蛇，他们是寄居在人样躯壳里的蛇，他们不具备任何的人性，魔蛇能够把我的意识直接发送到他们的脑部，他们之所以能听到，是由于一遍遍地训练，他们一直在听意识，其觉察能力很强，哪怕是任何一点对他们听起来有利的词(或者关键词，比如耳朵），他们都会察觉到，并且很快地发送单个戏弄的声音过来，或者是突然调低周围噪声的音量制造一种突然安静的效果(如果发现没有利用价值再逐渐调高)，他们从面前的电脑里能看到我当前的位置和周围的环境
 他们通过点击电脑，根据意识发送机械模拟单个的声音，e.g. 'du'，'嗯'，戏弄的成本不高，其作用一是制造恐慌，二是制造愤怒，这是一种变态的邪恶的实验式做法，目的是导致人的精神崩溃
-他们很喜欢戏弄，没有害怕心理，它们也乐于发送他们的戏弄心理，忽远忽近两头跑：他们吓死了，他们吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法
+他们有戏弄心理，占便宜心理，没有害怕心理，它们也乐于发送他们的戏弄心理，忽远忽近两头跑：他们吓死了，他们吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法，懂人话，但不是人的思维
 
 They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
 A more stable way is to use the means of technology to drill one or holes on the brain，one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart，and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠，quantum entanglement)，thus the consciousness stream is drawn steadily，and they enjoy the pleasant feeling of stealing the mind of powerful thinking，which cause horrible mental issues for the persons who are suffering from the mind drawing.
 For both ways，the set of beasts(G2) can be scheduled at different sites along the transmission line in order to transfer the mind into record，the second way is in particularly applied to super talent human with high intelligence，and they(G3) can use it to scare them，and that's the reason why they(G3) can do management and control the world.
 
-脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改 当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china，冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance，driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
+脑虫在大脑里撬神经 迫使你去想 蛆蚍躲在肚子里感知 蛆冞蛔冞等从脑虫或者蛆蚍那里感知意识 它们再按照序列一路排下去(第1条线) 一个感知一个(5个左右) 最后通过蛔高被人面蛇(G3)的大脑感知 它们的感知距离取决它们能量的强弱(参照天上的布景距离) 他们大概在汕头金平区GTIIT南校区3000米左右的范围内 通过直升机可以去香港 他们远程控制着我的电脑包括软件和网络 一边听 一边看着我的文档并修改，比如，增加空白(white space)，修改中式引号(前后倒置)，改文本格式，删除和修改文字，他们有每次占一点点便宜的心理，当他们听到他们认为的关键词会将带有恶意声音或图像(eg.带有男女亲昵姿态的McAfee图片)反馈到我speaker or screen上，或者通过家庭成员的电子产品(mobile ipad)和物联网机械设备(冰箱 煤气箱 china，冰箱 地热开关 钢板门 norway)制造噪音 I can imagine their terrible smiling appearance full of evil through their terrible sounds and pictures 他们还通过电脑，摄像和网路监控我的房间(电脑是它们说的) 从视频里看到我的形象 甚至通过第2条线将意识传给它们闲散着的几个来作恶(for instance，driving hunsband to complain the high sound of the music speaker without sound heard when in kitchen with false time reporting 9pm for 11pm) 他们是意识窃贼 国际罪犯 应该被抓捕并送往国际法庭受审
 看不见的东西也会害人 细菌 病毒 肉眼也看不见 你不能说它们不存在
 
 Devil snakes insist on that it is the sounds/voices from your own brain(磁性蛇主动说这是你(脑子里)自己的声音，在没有被问的前提下）
