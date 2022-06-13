@@ -22,7 +22,7 @@ Think about that the whole of your life is according to whose arrangement，and 
 
 Always be alert about your consciousness，think about whether they represent your own mind，as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have，such as，abuse，anger，bordom，pessimism，suicide，which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils，it's not a good sign.
 
-The individuals from snakes or tubes are not treated as human，they don't have right to recieve education and medication.
+The individuals from snakes or tubes are not treated as human，they don't have right to receive education and medication.
 
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
 _________________________________________________________________________________
@@ -552,9 +552,9 @@ As the all the words are spoken through the "mouth" of snakes，it's not easy fo
 
 思维剽窃 (Mind stealing)
 
-意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，这边脑子里住了一个脑虫，那边SNAKE HOOKS的脑子里也住着至少一个脑虫(他们从一出生，大脑里就被植入了一小块DEVIL SNAKES身上切下来的DEVIL片段作为一个新的脑虫，这是他们能听得到它们声音的原因，它们之间可以传感)，他们的反应速度非常快，他们面前的电脑里能看到我视觉范围内的东西，他们的脑虫能够把我的意识直接发送到他们的脑子里，成为他们的意识，他们一碰到关键词（e.g.耳朵)，就会发送充满恶意和捉弄的声音到这边来，这边脑子里脑虫也在不停地撩拨，配合它们的偷窃行为
-他们通过点击电脑，根据意识发送机械模拟单个的声音，e.g. 'du'，'嗯'，捉弄的成本不高，其作用一是制造恐慌，二是制造愤怒，这是一种病态的邪恶的实验式做法，目的是导致人的精神崩溃
-他们很喜欢捉弄，它们也特别乐于帮他们传送捉弄心理，忽远忽近，两头跑：他癞吓死了，他癞吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法
+意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，SNAKE HOOKS是来自于蛇，他们是寄居在人样躯壳里的蛇，他们不具备任何的人性，魔蛇能够把我的意识直接发送到他们的脑部，他们之所以能听到，是由于一遍遍地训练，他们一直在听意识，其觉察能力很强，哪怕是任何一点对他们听起来有利的词(或者关键词，比如耳朵），他们都会察觉到，并且能够很快地发送单个戏弄的声音过来，或者是突然调低周围噪声的音量制造一种突然安静的效果(如果发现没有利用价值再逐渐调高)，他们从面前的电脑里能看到我当前的位置和周围的环境
+他们通过点击电脑，根据意识发送机械模拟单个的声音，e.g. 'du'，'嗯'，戏弄的成本不高，其作用一是制造恐慌，二是制造愤怒，这是一种变态的邪恶的实验式做法，目的是导致人的精神崩溃
+他们很喜欢戏弄，没有害怕心理，它们也帮他们传送戏弄心理，忽远忽近，两头跑：他癞吓死了，他癞吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法
 
 They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
 A more stable way is to use the means of technology to drill one or holes on the brain，one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart，and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠，quantum entanglement)，thus the consciousness stream is drawn steadily，and they enjoy the pleasant feeling of stealing the mind of powerful thinking，which cause horrible mental issues for the persons who are suffering from the mind drawing.
