@@ -22,6 +22,8 @@ Think about that the whole of your life is according to whose arrangement，and 
 
 Always be alert about your consciousness，think about whether they represent your own mind，as devils can easily and tightly sneak into your mind to let you have the consciousness they mean you to have，such as，abuse，anger，bordom，pessimism，suicide，which can be harmful to the people around you and yourselves. If you are used to following the consciousness committed by devils，it's not a good sign.
 
+The individuals from snakes or tubes are not treated as human，they don't have right to recieve education and medication.
+
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
 _________________________________________________________________________________
 Issue 1) I love you，I just can't deal with you - pissa boss
@@ -81,18 +83,6 @@ un run running
 
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
-
-王(W，K) or 丰(F，H)
-儒 or 糯
-债 or 费
-open(开) or close(关)
-权限 or 权利
-愤怒 or 厌倦
-意念(mind) or 意识(consciousness) (emphasize former，but read latter consciousness -> spectrum -> energy)
-狡猾 or 滑稽 (污蔑需要自证清白)
-死 or 生(A:birth B:life)
-灰烬 or 尘埃
-
 
 3) 命运 (destiny，books，stories)
 M: male F: female
@@ -375,9 +365,22 @@ ho he
 孔 hole
 university universe
 梦 meng mong
+
+王(W，K) 丰(H)
+儒 糯
+债 费
+open(开) close(关)
+狡猾 滑稽 (自证清白)
+死 生(A:birth B:life)
+灰烬 尘埃
+
 性 心生
 姓 女生
 好 女子
+
+缺陷 vs 权利 自大心理
+意念(desire) vs 意识(consciousness)
+魔蛇以前是读意念，自从我开始思考问题，它们开始读意识，读了意识就停不下来，需要更多的能量去解析含义 自从读意识后 它们的能量容易散
 
 HUMAN SNAKES，SNAKE HOOKS 不该存在于宇宙空间
 HUMAN 集体犯罪
@@ -392,7 +395,7 @@ SNAKE HOOK Hierarchichy
 他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔)，92-95年在楼基初中(崔，钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
 
 top level
-SNAKE HOOKS with human faces from cross-breeding of snake hooks and ground snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human conciousness of interest for them，they call defects as rights，they listen to conciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
+SNAKE HOOKS with human faces from cross-breeding of snake hooks and ground snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human consciousness of interest for them，they call defects as rights，they listen to consciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
 
 second level(3word name，with snake ancestry at certain generations due to mixed genes，which can be very evil to do bad，especially male，snakes won't protect their lives because of their evil contributions，they abuse them，they say 你死无葬身之地 in female voice)
 
