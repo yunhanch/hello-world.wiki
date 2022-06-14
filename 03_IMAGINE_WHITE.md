@@ -122,7 +122,9 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 
 阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 耶稣的妹妹 尔东陈 陶冬妹 仲培鑫 陶华碧 关尔郑 又尔邓 深红与浅绿 两个疫苗 container
 
-zi and mo，25 Feb
+zi and mo，25 Feb， 25% snake
+
+F H O L D G
 
 huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singularity
 
