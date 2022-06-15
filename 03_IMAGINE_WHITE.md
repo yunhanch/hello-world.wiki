@@ -7,8 +7,8 @@ Copyright (R) yunhan chu，2022 - 2042
 [https://github.com/yunhanch/hello-world/wiki/03_IMAGINE_WHITE]
 _________________________________________________________________________________
 
-SNAKE HOOKS are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
-SNAKE HOOKS are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs
+HOOK SNAKES are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
+HOOK SNAKES are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs
 
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
@@ -25,8 +25,10 @@ Always be alert about your consciousness，think about whether they represent yo
 The individuals from snakes or tubes are not treated as human，they have no right to receive education and medication.
 
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
+
+Be alert with SNAKE HOOKS,  HOOK SNAKES，HUMAN HOOKS on the earth.
 _________________________________________________________________________________
-Issue 1) I love you，I just can't deal with you - pissa boss
+Issue 1) I love you，I just can't deal with you - pissa boss (snake hooks)
 
 When You Say Nothing At All - Song by Ronan Keating (Lyrics)
 It's amazing how you can speak right to my heart
@@ -60,14 +62,11 @@ The touch of your hand lets me know that you need me (you say it best，when you
 Answer: I can deal with you，I just don't love you，you don't have to deal with me even you have a lot of love，I don't worry u do，I only worry u dare not to do - queen control
 
 
-Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop
+Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop (snake hooks)
 
-Answer: 那我就证明给你看 - logic issue of god
+Answer:  既然你认为我说你是错的 我不需要证明我是对的 你要证明你是对的 - logic issue of god
 
 1) 逻辑 (logic)
-错与对 不能说得那么绝对 无所谓但也有所谓
-既然你认同我说你是错的 我可以证明你是错的 你要证明你是对的
-我不需要去证明我是对的 你若认为我是错的 你可以证明我是错的
 
 I don't understand the following logic of your behaviors:
 a) My life is more important than my children (the three you want)，and external people's lives are more important than mine，in other words，external people's lives are more important than my children then.
@@ -77,9 +76,7 @@ d) Issue about 医保，instead of thinking about 医保 all the time，the more
 
 2) 选择 (choice)
 
-1 or 2 or 3
-male female neutral
-un run running
+male female
 
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
@@ -141,10 +138,6 @@ huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singular
 
 EDUROAM [NTNU，GTIIT]
 
-黑洞悖论
-What devil snakes want is 林, but what human snakes want is 叶
-圣经：圣父 圣子 圣灵 三位一体
-
 三毛的笔法（向左倾 左上右下）父亲和祖父的笔法向右倾 左下右上)
 魔方公式 左小鱼 右小鱼
 妈妈再爱我一次(台) 巴黎圣母院
@@ -186,9 +179,7 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14)�
 霍金1988年談上帝（完整版）Stephen Hawking on God[https://www.youtube.com/watch?v=_8R939zxkgY]
 
 从霍金的状态来看，他基本不在思考，有一段时间不在看电脑用眼球追踪，也不是照着电脑念(屏幕上显示的内容跟他说的话不一致，stone之类)，他也没有用手打字，这一种是先将录音准备好了，让电脑播放
-
-魔蛇通过感知读意识，它们没有眼睛，看不见，需要被带过去并且被照看，它们跟亚洲面孔的SNAKE HOOKS混在一起，他们法国HUMAN SNAKES帮他们办的美国国籍(方便出入欧洲，免签90天)和中国工作签证(华为下面的子公司)，华为在2005年前后从子公司开始被国外势力主要是法国掌控(张首晟的离世跟华为不无联系)，中国的物联网尤其是南边在他们的操纵范围内，广东省的物联网络，物流网购，电子产品(e.g.手机)都不正常，他们的势力疑似渗透到了欧洲，"OSLO华为"，“英国5G网络“，”德国的网络安全“
-
+魔蛇通过感知读意识，它们没有眼睛，看不见，需要被带过去并且被照看，它们跟亚洲面孔的HOOK SNAKES混在一起，他们法国SNAKE HOOKS帮他们办的美国国籍(方便出入欧洲，免签90天)和中国工作签证(华为下面的子公司)，华为在2005年前后从子公司开始被国外势力主要是法国掌控(张首晟的离世跟华为不无联系)，中国的物联网尤其是南边在他们的操纵范围内，广东省的物联网络，物流网购，电子产品(e.g.手机)都不正常，他们的势力疑似渗透到了欧洲，"OSLO华为"，“英国5G网络“，”德国的网络安全“
 
 尼古拉·哥白尼(拉丁語: Nicolaus Copernicus，波兰語: Mikołaj Kopernik，1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
 伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
@@ -249,7 +240,6 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
 西岐[jew 周] 东华[east 王]
 鲁迅(周氏三兄弟 朱安 鲁氏) 巩俐(周元强 周小琴) 周小琴(新加坡 周)
@@ -276,16 +266,18 @@ gtiit canteen，research building，teaching laboratories
 
 CE(电子产品) France greece iceland
 en French english
-un united nations，united states
+un united kingdom，united nations，united states
+
+run
+
 弗兰克 法兰克
 奥林匹斯(olympus) 奥林匹克(olympic)
 Germany DE(德) or GE? 法兰克福
 冠词(article) an(english) en(norsk)
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
-k lk(tree) ok(button) dk(kommune.dk)
+k lk(on tree) ok(buttons) dk(kommune.dk)
 
-
-于  佘 余(yu wo) 涂
+于  佘 余 涂
 伦  华伦天奴 斯伦贝谢 周杰伦
 切  撒切尔 切尔西[2 lions 兰帕德 杰拉德]
 特  凯尔特 萨特 沙特 克利奥帕特
@@ -294,29 +286,31 @@ k lk(tree) ok(button) dk(kommune.dk)
 姆  毛姆 詹姆斯
 勒  泰勒 富勒 米勒 费勒 席勒 马勒
 
-"海的来处变成了海凌厉的牙齿" comment: 2016核心关切
+"海的来处变成了海凌厉的牙齿"(human hooks) 2016核心关切
 
 skype: the sky hasn't crashed yet
 zoom: server in china
 choose: illumina(email) permutation(R)
 
-法 巩 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春) 方法 vs. 办法 做法 vs. 作法
-新加坡 巩 胡卢(Hu and Lu，Hulu，西藏)
+法 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春) 办法 做法 作法
+新加坡 周 胡卢(Hu and Lu，Hulu，西藏)
+反正 -> 反证法 <- (政治人物)
 
 Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
-echo: 回音 回声 reason: 徽因 只因 基因 (barebarn eller søsken)
-gwas (covariate，phenotype|phsyical property): sex or gender，scientific spirit or surface polite
+echo: 回音 回声 
+因 徽因 只因 基因 (barebarn eller søsken)
+gwas (covariate，phenotype)，scientific spirit or surface polite
 
 z finalize
 
 radio mo mo mo ...
 kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell，pilot，posten
 sirkus beheaven torg lade citysyd
-Mcdonald's supergirl close
+Mcdonald's supergirl，close
 lenovo bowling，sushi，de novo，shell (csh ksh bash)，ida(4)，auto，polite and hastle，dive，lovre(buss)，knock out，avfall，avatar
 piolet(2)，posten(ingen kjenner norge bedre)，allocation(2)，chancellor(2)，letter: å,ø,æ,Q
 apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
-du er ikke do，du er you，do er toilet
+du er ikke do，du er u，do er toilet，so to do
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
 xyon only JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades ipad screen
 大丰 丰产 Harvest
@@ -330,10 +324,6 @@ Bank(NO) DNB(200000Kr disappeared) BnBank
 
 他们把你的文字拿过去 移植到另外的地方 并且让你看到 哪怕在你看来是极其细微的一件事 他们把针鼻大的事看得有天大 极其细作 （细作与戏作)
 
-你说，关你什么事  他们(SNAKES)会微笑地回味: 不关我的事 我还第一次听到这样的说法哎
-
-你说反正，它(他)们一遍遍地重复成了反证法(政治人物) 
-
 F 夫
 land 兰(德)
 state 州(zhou) 周
@@ -345,13 +335,14 @@ GE 通用 GENOME
 陆  鹿
 un united kingdom，united states，united nations
 
-木 -> 禾 -> 朱
+木 -> 禾
+未 -> 朱
 土 -> 士 -> 壬
 田 -> 苗 -> 猫
 门 问 闻 闸 阀
 口 田 回
 需 儒 糯
-國 或
+或 國
 国 玉
 团 才
 圆 员
@@ -360,13 +351,13 @@ un united kingdom，united states，united nations
 贝 费
 子 李
 法 弗
-崔 霍
+霍 崔
 雷 田
 雲 云
 空 红
 万 方
 力 办
-神 祀
+祀 神
 ho he
 孔 hole
 university universe
@@ -375,39 +366,31 @@ university universe
 王(W，K) 丰(H)
 儒 糯
 债 费
-open(开) close(关)
-狡猾 滑稽 (自证清白)
 死 生(A:birth B:life)
 灰烬 尘埃
 
-性 心生
-姓 女生
-好 女子
-
 缺陷 vs 权利
-魔蛇把缺陷念成权利 遭歧视但又不在乎的弱者心理 “它们不在乎它们的缺陷 因为它们感觉不到“念成了“它们不在乎它们的权利 因为它们感觉不到“
 意念(desire) vs 意识(consciousness)
-魔蛇以前是读意念，自从我开始思考问题，它们开始读意识，读了意识就停不下来，需要更多的能量去解析含义 自从读意识后 它们的能量容易散
 
-HUMAN SNAKES，SNAKE HOOKS 不该存在于宇宙空间
+SNAKE HOOKS，HOOK SNAKES 不该存在于宇宙空间
 HUMAN 集体犯罪
 
 双鱼玉佩
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
-他们(法国HUMAN SNAKES)在罗布泊养殖了大量的蛇(SNAKES)，通过克隆技术用地面上的蛇(GROUND SNAKES)生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩)，现在活着的79年左右出生的张李男性里面有许多是GROUND SNAKES产出来的SNAKE HOOKS，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩大捭幻影曾在天空出现，彭加木曾于80年去蛇区查看，不幸被害，现在中国40岁左右的张李男性里有一些直接是蛇生，和几代中转蛇生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是蛇的后代
+他们(法国SNAKE HOOKS)在罗布泊养殖了大量的蛇(SNAKES)，通过克隆技术用地面上的蛇(ground snakes)生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩)，现在活着的79年左右出生的张李男性里面有许多是ground snakes产出来的HOOK SNAKES，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩大捭幻影曾在天空出现，彭加木曾于80年去蛇区查看，不幸被害，现在中国40岁左右的张李男性里有一些直接是蛇生，和几代中转蛇生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是蛇的后代
 
-SNAKE HOOK Hierarchichy
-他们(Snake hooks)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
+HOOK SNAKE Hierarchichy
+他们(HOOK SNAKES)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
 他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔)，92-95年在楼基初中(崔，钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
 
 top level
-SNAKE HOOKS with human faces from cross-breeding of snake hooks and ground snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human consciousness of interest for them，they call defects as rights，they listen to consciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
+HOOK SNAKES with human faces from cross-breeding of HOOK SNAKES and ground snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human consciousness of interest for them，they call defects as rights，they listen to consciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
 
 second level(3word name，with snake ancestry at certain generations due to mixed genes，which can be very evil to do bad，especially male，snakes won't protect their lives because of their evil contributions，they abuse them，they say 你死无葬身之地 in female voice)
 
 surname 张 王 李 。。。
 
-SNAKE HOOKS对带'耳'偏旁的姓氏充满了恶意，尤其是'左耳'陈，陆 (邓丽君，泰国清迈)
+HOOK SNAKES对带'耳'偏旁的姓氏充满了恶意，尤其是'左耳'陈
 
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
@@ -511,7 +494,7 @@ DEVIL SNAKES are gone through experiments，they started with low volume of feed
 1) 英文是一个崭新的语言(规范化 合理化 去污化 b -> v)，繁体中文(2D)出现在英文(1D words)之后 (or - > 或 -> 國 -> 开国大典 and -> 和 -> 鸭)
 2) 26 lowercase letters invented together with the language words of english: 25 basic letters invented according to natural tunes，'z' is imported from simplified chinese(2D words) ，zoom，zara，thus z was invented as a mark letter with only a few words seen in dictionary
 26 uppercase letters invented on the earth (can be by jewish)，they were preferred to be more sharp (e.g.，A，M，N，W can be inspired from 'v'，'z') - they like 'triangle' (3 corners) better than 'circle'，chinese used 口 (4 corners)，they like imperfect shapes - they preferred 'a' but disliked 'o' (see 'england'，'united states'，'america')，however，symmetric shapes were invented in uppercase as much as possible (e.g. A，H，I，M，O，T，U，V，W，X，Y)，and they preferred asymmetric letters ('B'，'C'，'D'，'E'，'F'，'G'，'J'，'K'，'L'，'N'，'P'，'Q'，'R'，'S')，they switched 'Q' to 'O'，and shifted from queen to king
-Devils (snake hooks) are not good at speaking of language，they used to using symbols to indicate their meanings，they make human fall for their poison(蛊) and drive them to act，their behaviors often look like mime(哑剧)，a typical scene on the road from Lade to Nardo，the traffic policemen standing besides the yellow-and-black security warning sign，show how to drive through
+Devils (HOOK SNAKES) are not good at speaking of language，they used to using symbols to indicate their meanings，they make human fall for their poison(蛊) and drive them to act，their behaviors often look like mime(哑剧)，a typical scene on the road from Lade to Nardo，the traffic policemen standing besides the yellow-and-black security warning sign，show how to drive through
 G e C c: G and e was to seal C and c,'e' devil injected evil into it looking like its mouth and even used crocodile as symbol，which is not suitable to be placed at every place，in some words，it's possible to see the shade of devil，such as，'grey'，while 'gray' is better
 'I' represents 'I'，while 'i' is not seen with the meaning 'I'，'i' represents 'in' in norsk，thus 'in' means 'inn' eller 'inne'，'m' was shaped in a symbol of two doors of house，while they preferred one door represented by 'n'，with the lock typically on the right side from the outside while for the door of corridor for 'space' rather than 'room' can be on the left，'s' was marked as a warning/alarm symbol related to die\dice and plural with the abbreviation of 'pl.' - it's fine to use abbreviation，but it's important to add a '.'，they took the latter，snake and satan also have 's'，c(C)，o(O)，s(S)，v(V)，z(Z) were kept in same shapes in uppercase，it's not easy to find more suitable symbol for each of them
 they imposed additional marks (Åå，Øø，Ää，Öö) on the letters they had used to pollute other languages，especially chinese，norsk，svensk，nevertheless，the chinese pinyin is in lowercase，so it's good to pronounce 26 english letters with uppercase in regular english way，thus 'Rr' is 'R'，'Bb' is 'B'，'Jj' is 'J'，'Pp' is 'P'
@@ -524,7 +507,7 @@ scientific and logic language helps to purify mind and limit human to do evil，
 many languages are in need of cleaning and purification，dirty meanings must be removed from being attached to words with original clean meaning，words cannot be defined with completely different meanings，such as，piolet(pilot)，additional words should not to be added to dictionary - especially according to informal stories - for available meanings which have been explained by available words unless they are more suitable to replace，for instance，wc or toilet. It's not recommended to learn chinese unless devils are completely eliminated
 
 教育与学科
-HUMAN SNAKES also need education，they choose application disciplines，such as computer，they won't choose to learn chemicals，materials，mechanicals，mathematics，physics，they didn't choose basic disciplines，they may choose biology，but it requires high mathematical and statistical mind，their intelligence is not high enough to understand the principle，so for astronomy and aerospace，they prefer management and trade，but look down administration work and human resource，they don't have the mind of business rules，they don't know how human society run and have no idea of real politics，they like economy and earning money，but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth，they dislike cleaning processes，they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering，they understand energy as privilege through power at term level. They like to use power and sound to control，but they don't know electricity，light，and acoustics. They like to manage but they don't understand the underlying architecture，even for computer science，they don't have the knowledge of the basic mechanism and infrastructure，they don't understand the principle and mechanism of internet transmission，they don't have enough knowledge of hardware，and they cannot do software programing themselves，they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs，the have a lot of ads on their desktop，their knowledge structure is limited，they don't have strong scientific basis，even they go to famous universities such as ivy league，they mind the names of education institution，they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time，their time is spent on money，beauty，car，web，video，dress，watches，they cannot appreciate music，drama and performance art，they don't have interest in literature and philosophy，they don't have the talent of literature and art，they believe superstition and cult，they don't have conception of science and culture，they don't learn hard at high school，they don't learn abroad，they don't know what the real outside world is. They have wishful thinking，they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships，they don't understand what normal human think，they don't have psychology of normal human，they lack humor sense. They are curious about human brain structure，but don't understand how the structure works. They are interested in human bodies，but they are not good at sports，they have health and psychiatric problems，they occupy best rest home，but they don't know medicine and afraid of hospital. They like houses，they are not able to build themselves. They cannot do scientific research，they cannot be actors，singers，lecturers and doctors，they can only be web bugs，crossing through internet of things and search themselves on engines，they cannot be politician，they should not be that fun.
+SNAKE HOOKS also need education，they choose application disciplines，such as computer，they won't choose to learn chemicals，materials，mechanicals，mathematics，physics，they didn't choose basic disciplines，they may choose biology，but it requires high mathematical and statistical mind，their intelligence is not high enough to understand the principle，so for astronomy and aerospace，they prefer management and trade，but look down administration work and human resource，they don't have the mind of business rules，they don't know how human society run and have no idea of real politics，they like economy and earning money，but they cannot master the world economy because they don't understand theories of economics which cause financial crisis. They don't care about the environment of earth，they dislike cleaning processes，they prefer burning oil and gas instead of generating clean energy through green chemical and energy engineering，they understand energy as privilege through power at term level. They like to use power and sound to control，but they don't know electricity，light，and acoustics. They like to manage but they don't understand the underlying architecture，even for computer science，they don't have the knowledge of the basic mechanism and infrastructure，they don't understand the principle and mechanism of internet transmission，they don't have enough knowledge of hardware，and they cannot do software programing themselves，they just directly operate on graphical interface with ads and ask others to add new plugins for their weird needs，the have a lot of ads on their desktop，their knowledge structure is limited，they don't have strong scientific basis，even they go to famous universities such as ivy league，they mind the names of education institution，they prefer universities than institutes. They never do detailed scientific and technical work which cannot bring them huge benefit in a short period time，their time is spent on money，beauty，car，web，video，dress，watches，they cannot appreciate music，drama and performance art，they don't have interest in literature and philosophy，they don't have the talent of literature and art，they believe superstition and cult，they don't have conception of science and culture，they don't learn hard at high school，they don't learn abroad，they don't know what the real outside world is. They have wishful thinking，they are easy to be offended and believe people are all like this. They are good at making gaps within human relationships，they don't understand what normal human think，they don't have psychology of normal human，they lack humor sense. They are curious about human brain structure，but don't understand how the structure works. They are interested in human bodies，but they are not good at sports，they have health and psychiatric problems，they occupy best rest home，but they don't know medicine and afraid of hospital. They like houses，they are not able to build themselves. They cannot do scientific research，they cannot be actors，singers，lecturers and doctors，they can only be web bugs，crossing through internet of things and search themselves on engines，they cannot be politician，they should not be that fun.
 
 
 心理与心术
@@ -537,11 +520,11 @@ HUMAN SNAKES also need education，they choose application disciplines，such as
 
 
 远程桌面共享
-他们(SNAKE HOOKS)通过设置将你的电脑桌面设成与他们共享，然后，你操作你的电脑的同时，他们也在看，并且可以编辑你的文档，同时发送恶意图片，就跟自己发给自己看一样
+他们(HOOK SNAKES)通过设置将你的电脑桌面设成与他们共享，然后，你操作你的电脑的同时，他们也在看，并且可以编辑你的文档，同时发送恶意图片，就跟自己发给自己看一样
 
 蛇行天下 大规模演戏的原理
 物联网 电脑手机 软件调度 APP 通知(message notification) 隐形的"上司" "滴滴" -> "快滴" 说不出口的戏
-他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(HUMAN SNAKES)一直隐藏在幕后，主要在欧洲，法国，中国盘踞着他们培植的亚洲蛇刁(SNAKE HOOKS)，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年(挪威10年，荷兰5年，2022.05.22截止，若有1年延期，一定是在荷兰名下，从某种程度上来说，把4.5年放到挪威，把1.5年放在中国，尤其是在中国不太合理，从另一个方面来看，荷兰的背后有一股力量把这件事往外推，法国很可疑，mark:魔蛇半夜来跟我说是16年而且它们也承认是荷兰，26.05.2022)
+他们只是接到网络通知(说得好听，但是有暗示与恐吓的意味)或者调度，让他们去做某件事情，比如跑步，清洁，开车，他们到了现场经常会被魔蛇御，所以行为有些异常(突然发声，走路跌跌撞撞之类)，他们其实并不知道上级与第三方的合同有多长，只是一收到消息还去做APP安排的任务，哪怕他们不需要去干这个活了，他们还去一直做，至于是谁安排的任务，他们并不知晓，因为这里的上级变成了一个"隐形的上司"，而他们真正的知晓情况的上级会保持缄默，因为他们也受到了不同程度的威胁与恐吓，也就是说，地球上绝大多数人的电脑手机设备都被物理网络监控了，所以他们不敢轻举妄动，他们实施网络监控的原因是因为他们害怕打仗，他们害怕兵，他们的兵员不足，害怕打仗，企图通过逐一击破的方式控制人，他们(SNAKE HOOKS)一直隐藏在幕后，主要在欧洲，法国，中国盘踞着他们培植的亚洲蛇刁(HOOK SNAKES)，这件事情，只要从上到下整体性地停下来，他们就没有办法，这不是一个普通的工作，从国家层面上，领导人有责任让下面的人知道这件事的合同期限，我认为是15年(挪威10年，荷兰5年，2022.05.22截止，若有1年延期，一定是在荷兰名下，从某种程度上来说，把4.5年放到挪威，把1.5年放在中国，尤其是在中国不太合理，从另一个方面来看，荷兰的背后有一股力量把这件事往外推，法国很可疑，mark:魔蛇半夜来跟我说是16年而且它们也承认是荷兰，26.05.2022)
 他们也会用看不见的微波(Microwave)去模拟魔蛇去跟人讲话或者御人的意识去做他们想让他们干的事，这就是说，世界上到处潜伏着"微波蛇"，它们跟魔蛇比就是它们不能读取人的意识，只是发送消息，他们会跟人的概念学干坏事(29.05.2022)
 
 合同与伦理
@@ -551,14 +534,14 @@ HUMAN SNAKES also need education，they choose application disciplines，such as
 Devil snakes read consciousness through sense and speak them out at real time using their own or varied voices at low volumes，which are not able to be heard by normal people or machine but someone talent but mostly sensed by a snake which is located in one or more close sites that can be inside the same or neighbour building，the receptor who the senders don't have to know pronounces all what it gets to record into audio，it pronounce all because it has to catch up with the steps and also the snake's greedy property decides that it doesn't want to miss any word，so all the snake voices sensed will be included in the audio，afterwards，they do dubbing and voice translation like a "nokia google assistant" with text output that can be happen in another place and send either the audio files or the dedicated chapters of the unpublishable "draft" big book to the ones who they want to share though they might already had the original ones with the snake's voice，the snakes' skin can sense the airflow and heat，sometime they use exhaust fan and air condition to amplify their sounds to make sure that the sounds of their voices can be captured in long distance while in short distance they actually can sense each other directly，some of them are not able to speak，they rely on sounds of things such as mouse and keyboard hit by human or sounds generated by machines like fridge，devices on construction sites to make voice，they even enter into human mouth to utilize their teeth to make voice，that is to say，they simply commit their mind to things without any techniques such as changing ways of touching，changing the wave of sounds，which is not easy to be captured by machine but alive bodies with special functions，the goblin human are listening online when the snake is pronouncing and giving feedback through exhibition of malicious pictures and making notification noise on any nearby facilities (computers，cellphone，ipad and home devices like fridge，geothermal buttons and heaters) around the human they want to attack mostly the one being red of consciousness，they don't know when they are monitoring others' machines and committing evils through their internet of things，their own machines and networks are in the control and monitors of others.
 The snakes can send your consciousness directly to the brains of the individuals who they do evil with to let them know what you are thinking and planning，that's the reason why they can react immediately to block or trick you，this way requires intensive energy，so usually they only send your key consciousness to notify them to put into action，and this must happen within short distance，so they are nearby.
 They can also send their own bad and dirty words about you to the people surrounding you to let them have negative consciousness about you，that's why they always say people dislike you，and that's why nobody shows you good face wherever you are，and this can be expanded to the people around them，and that's why you later don't require good face from anyone，because indeed the snakes can sow discord with lies，and human on the earth are used to receive consciousness committed by them.
-DEVIL SNAKES将意识念出来，声音直接通过个人电脑或就近的物联网传输，such as，家中电器设备或外面随处安插扩音设备，SNAKE HOOKS没有感知能力，他们能听到了，人也能听得到，它们会在不同扩音设备之间切换，扩音前后机器音频的改变，可以通过仪器检测，也探测它们的存在
+DEVIL SNAKES将意识念出来，声音直接通过个人电脑或就近的物联网传输，such as，家中电器设备或外面随处安插扩音设备，HOOK SNAKES没有感知能力，他们能听到了，人也能听得到，它们会在不同扩音设备之间切换，扩音前后机器音频的改变，可以通过仪器检测，也探测它们的存在
 
 配音与翻译
 As the all the words are spoken through the "mouth" of snakes，it's not easy for the people who do dubbing to distinguish whose mind are they from，snakes used a lot of dirty，evil words to abuse and threaten individuals，countries，like "they are going to send you to hague court"，"you are going to be cut head"，"in this way，we are going to shoot your spirit"，they automatically attach a long string of dirty words to single mind and add some mark in the end like "(...raised by bitch)...(this sentence) I don't dare to say" or "...this sentence we won't say" as well as some other phrases they are used to repetitively use like "what's the meaning of …?"，"don't say unmeaningful words"，"this sentence human is uncomfortable (dislike) to listen"，"what's the reason why people don't like you?"，"you are really like this"，"you don't have a cunning gene"，"that's where you are cunning"，"could you feed me a good word to eat?" to hint that those are from them which should not to be dubbed so they are free to keep using them to bother，stain and terrify the human，but the absurd words gone through the human consciousness will be dubbed and translated，as the text size is big every day，it's difficult track，they also mark some key places that maybe of interest with keywords like "you always have a solution"，"she doesn't believe the stuff she doesn't believe"，"through this they are testing your cognition" so it's easy for them to search what kind of solution was applied and what kind of stuff was not believed，by this way，they use hiding devils to steal human mind and exhibit them in other places.
 
 思维剽窃 (Mind stealing)
 
-意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，SNAKE HOOKS是来自于蛇，他们是寄居在人样躯壳里的蛇，他们不具备任何的人性，魔蛇能够把我的意识直接发送到他们的脑部，他们之所以能听到，是由于一遍遍地训练，他们一直在听意识，其觉察能力很强，哪怕是任何一点对他们听起来有利的词(或者关键词，比如耳朵），他们都会察觉到，并且很快地发送单个戏弄的声音过来，或者是突然调低周围噪声的音量制造一种突然安静的效果(如果发现没有利用价值再逐渐调高)，他们从面前的电脑里能看到我当前的位置和周围的环境
+意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，HOOK SNAKES是来自于蛇，他们是寄居在人样躯壳里的蛇，他们不具备任何的人性，魔蛇能够把我的意识直接发送到他们的脑部，他们之所以能听到，是由于一遍遍地训练，他们一直在听意识，其觉察能力很强，哪怕是任何一点对他们听起来有利的词(或者关键词，比如耳朵），他们都会察觉到，并且很快地发送单个戏弄的声音过来，或者是突然调低周围噪声的音量制造一种突然安静的效果(如果发现没有利用价值再逐渐调高)，他们从面前的电脑里能看到我当前的位置和周围的环境
 他们通过点击电脑，根据意识发送机械模拟单个的声音，e.g. 'du'，'嗯'，戏弄的成本不高，其作用一是制造恐慌，二是制造愤怒，这是一种变态的邪恶的实验式做法，目的是导致人的精神崩溃
 他们有戏弄心理，占便宜心理，没有害怕心理，它们也乐于发送他们的戏弄心理，忽远忽近两头跑：他们吓死了，他们吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法，懂人话，但不是人的思维
 
@@ -576,7 +559,7 @@ Answer: 1) If you are sounds/sounds from my own brain，you should be able to sp
 近期它们又说它们是魔鬼，而不说是我脑子里的声音，今天是第二次说(29.05.2022)
 
 密码(Password) 国家机密 ENIGAMA
-When human input passwords on computer，devil snakes steal it through human mind and pass to snake hooks，it also applies to nation confidentials
+When human input passwords on computer，devil snakes steal it through human mind and pass to HOOK SNAKES，it also applies to nation confidentials
 他们(SNAKES HOOKS，G3)派这些看不见DEVIL SNAKES(G2)直接去盗取意识，如果不能从编码方盗取，就从译码方盗，再厉害的译码专家也比不上它们
 二战 法国进驻德国打欧洲，利用看不见的魔蛇刺探情报，图灵，"同性恋"，"苹果"
 
@@ -690,7 +673,7 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 四十年目睹之怪现状
 1)从GTIIT南校区学院路直走然后右拐到大学路，汕头大学和广东以色列理工学院的牌子赫然在目，右边的一幢破旧的建筑千疮百孔仿佛在释放一种无言的伤痛，它与周围正在轰轰烈烈建筑的工地形成了一种鲜明的对比，路上一如既往有许多大型机动车，油罐车在开，它们也许有该去的地方，但是问题是这么多的车是否必须要从这条道上走，它们为何不能分流，而且在教育机构周围大张旗鼓地开这么的多的车子，发出巨大的噪音，到底是什么意思？每天这这些车辆的来龙去脉必须要有明确的监控与记录，大学路的上方有一排灯，不断地轮流往外冒白光，仿佛是漏电，因为光已经溢出了灯罩，它们并不像测交通车辆通过的灯，尽管表面上看上去有车子通过的时候它们有的会闪，然而车道空着的时候它们也会闪，还有时候一个左车道上的车开过来，右车道上的灯在闪，再往前去，也有类似形状的灯，它们并没有这样
 
-2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞SNAKE HOOKS仗着他们国外的HUMAN SNAKES亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，SNAKES在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
+2)一些劳工模样的头戴黄色安全帽的的人骑着摩托车从汕头大学的大门旁若无人地横冲直撞出来，一点也不像劳动者样子，把这高等学府当成随便撒野的地方了 附近的路上也会出现形形色色的怪的现象，一些人的表现很不符合常规，完全是走戏，跟挪威如出一辙，大多是撒米人，一班流氓地痞HOOK SNAKES仗着他们国外的SNAKE HOOKS亲戚给他们撑腰还很拽的样子(America is big，can supply jobb)，他们所能干的也就是开个车（估计也就是坐在车里握个方向盘免得拐到路边去），骑个摩托车，边走边放个音响什么的，这帮横行霸道的败类是经过培训的干坏事专业户，SNAKES在许多地方都部署这类人，他们开始是聚集在厦门，天天在Hotel下面的路上开车，发出巨大的噪音，那一条看上去并不像主干道也不应该很繁忙的路被他们堵得没有一刻是消停的，有的时候居然有3辆一模一样的绿色的大巴以几乎同等的距离出现，这是不符合常理的，现在汕头又出现了类似的情况，他们又集中出现在大学路上了
 
 3)30.03.2022 汕大对面十字路口，从西往东，一辆小型货车，从左边红灯的情况下冲了过来，我幸好等了一会儿，31.03.2022 有交警在汕大十字路口维持秩序
 
@@ -703,7 +686,7 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 7)02.05.2022 GTIIT南校区B座 东西501的微波炉插座有时工作有时不工作 西楼分开给了两把钥匙，东楼只给了一把钥匙
 
 
-0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门被打开(CORRECTED after touch by snake hooks' dirty paws)，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
+0A)Dec.2021前后，送孩子上学的路上，车停在从家往南去往Steindal学校与通往Vestilia马路交叉的路边(经常有一些家长这么做)，然后很快有车从后面顶了上来停在了后面，能感觉到很强的恶意(不是第一次)，那个时候外部氛围很紧张，各种各样奇怪的事情，人和狗很多，车门是确认锁了的，孩子的教室离马路不远，很快就回来了，回来时发现车门被打开(CORRECTED after touch by HOOK SNAKES' dirty paws)，HUNT送的印着鹿的羊毛垫子(一共送了3个)被扔在了地上，显然是有人故意这么干的
 
 0B)十个手指指纹 Trondheim Police，permanent residence renew (per 2 years)，fingerprints of ten fingers were required，not sure why so many fingers are required，and if it is applied to each applicant
 
