@@ -7,8 +7,8 @@ Copyright (R) yunhan chu，2022 - 2042
 [https://github.com/yunhanch/hello-world/wiki/03_IMAGINE_WHITE]
 _________________________________________________________________________________
 
-HOOK SNAKES are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
-HOOK SNAKES are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs
+HOOKS and SNAKES are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
+They are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs
 
 google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
 
@@ -26,7 +26,7 @@ The individuals from snakes or tubes are not treated as human，they have no rig
 
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
 
-Be alert with SNAKE HOOKS,  HOOK SNAKES，HUMAN HOOKS on the earth.
+Be alert with SNAKE HOOKS，HOOK SNAKES，HUMAN HOOKS on the earth.
 _________________________________________________________________________________
 Issue 1) I love you，I just can't deal with you - pissa boss (snake hooks)
 
@@ -138,6 +138,8 @@ huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singular
 
 EDUROAM [NTNU，GTIIT]
 
+BE501锁的解法  先拧上栓子 后用钥匙锁一圈 再打开栓子 从外面打不开
+
 三毛的笔法（向左倾 左上右下）父亲和祖父的笔法向右倾 左下右上)
 魔方公式 左小鱼 右小鱼
 妈妈再爱我一次(台) 巴黎圣母院
@@ -211,7 +213,6 @@ e) 艾伦·图灵(Alan Mathison Turing，1912.06.23 - 1954.06.07 数学 逻辑�
 Decode of gwascatalogue
 One womon's cross manifest
 
-
 Probability 相对论
 a. 2 outstanding british historical figures after same surname: Stephen(斯蒂芬)
 b. 2 persons (1M，1F) ever sitting besides you having same name: 李涛
@@ -268,7 +269,11 @@ CE(电子产品) France greece iceland
 en French english
 un united kingdom，united nations，united states
 
+----
 run
+
+word and energy: weight of character，un(u:adjective) or u of n(u:noun)，gc(c of g)，ge(g of e) 
+----
 
 弗兰克 法兰克
 奥林匹斯(olympus) 奥林匹克(olympic)
@@ -333,6 +338,8 @@ modeling modelling
 energy power
 GE 通用 GENOME
 陆  鹿
+指  指鹿为马 指桑骂槐
+
 un united kingdom，united states，united nations
 
 木 -> 禾
@@ -368,6 +375,11 @@ university universe
 债 费
 死 生(A:birth B:life)
 灰烬 尘埃
+
+表演 就是指桑骂槐 你可以这样 我也可以这样 我指的是它 实际上骂的是他
+
+
+mutation of society
 
 缺陷 vs 权利
 意念(desire) vs 意识(consciousness)
@@ -541,9 +553,11 @@ As the all the words are spoken through the "mouth" of snakes，it's not easy fo
 
 思维剽窃 (Mind stealing)
 
-意识刺探  感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，HOOK SNAKES是来自于蛇，他们是寄居在人样躯壳里的蛇，他们不具备任何的人性，魔蛇能够把我的意识直接发送到他们的脑部，他们之所以能听到，是由于一遍遍地训练，他们一直在听意识，其觉察能力很强，哪怕是任何一点对他们听起来有利的词(或者关键词，比如耳朵），他们都会察觉到，并且很快地发送单个戏弄的声音过来，或者是突然调低周围噪声的音量制造一种突然安静的效果(如果发现没有利用价值再逐渐调高)，他们从面前的电脑里能看到我当前的位置和周围的环境
+原理 他们在附近安装了一些隐藏的录音设备，魔鬼读到意识后会念出来，被录音设备接受到，以流加密的形式发送到远程电脑，距离可近可远，意识流解密边播放，不时恶意回复，碰到关键词，一种是跟词典自动匹配，一种手动点击，发出异常声音(单个魔音，魔鬼附在交通工具或者机器上发出的被录下来的声音)，反馈回来，自动匹配的关键词会进行次数统计，发过一次的词会进行统计，一段时间内，不会再次播放
+
+{意识刺探 感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，HOOK SNAKES是来自于蛇，他们是寄居在人样躯壳里的蛇，他们不具备任何的人性，魔蛇能够把我的意识直接发送到他们的脑部，他们之所以能听到，是由于一遍遍地训练，他们一直在听意识，其觉察能力很强，哪怕是任何一点对他们听起来有利的词(或者关键词，比如耳朵，matlab），他们都会察觉到，并且很快地发送单个戏弄的声音过来，或者是突然调低周围噪声的音量制造一种突然安静的效果(如果发现没有利用价值再逐渐调高)，他们从面前的电脑里能看到我当前的位置和周围的环境
 他们通过点击电脑，根据意识发送机械模拟单个的声音，e.g. 'du'，'嗯'，戏弄的成本不高，其作用一是制造恐慌，二是制造愤怒，这是一种变态的邪恶的实验式做法，目的是导致人的精神崩溃
-他们有戏弄心理，占便宜心理，没有害怕心理，它们也乐于发送他们的戏弄心理，忽远忽近两头跑：他们吓死了，他们吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法，懂人话，但不是人的思维
+他们有戏弄心理，占便宜心理，没有害怕心理，它们也乐于发送他们的戏弄心理，忽远忽近两头跑：他们吓死了，他们吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法，懂人话，但不是人的思维}
 
 They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
 A more stable way is to use the means of technology to drill one or holes on the brain，one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart，and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠，quantum entanglement)，thus the consciousness stream is drawn steadily，and they enjoy the pleasant feeling of stealing the mind of powerful thinking，which cause horrible mental issues for the persons who are suffering from the mind drawing.
@@ -592,7 +606,6 @@ Music and art widely exist in different dimensional space depending on complexit
 二维穿越能够让声音达到跟电脑里木鱼的录音合并的效果
 速度与大小 光粒子小所以速度快 光粒子的大小随着维度的增加而增大 光速随着维度的增加而降低 时间流淌不均匀 高维空间时间流淌的速度要比低维慢 低维的生物体活在高维的空间里是透明的(二维的物体在三维空间没有厚度 没有厚度就等于透明或者虚无) 可以在低维没有该维度的方向或者在该空间通过转动的方式实现空间的穿越 没有维度就没有时间的概念 虚无可以在三维空间内自由穿越 达到光速 让时间静止 所以低维的物体活在高维会让生命延长 要到达更高维的空间 首先要达到零维 也即完全意义上的虚无 二维空间包含一维空间 三维空间包含二维空间 高维空间包含低维空间 收缩比膨胀需要更大的能量 宇宙在膨胀 黑洞发生在零维 真正能实现穿越的只有光 
 精神的力量取决于心理的力量 转换后的心理加心术与直接的心理无法比拟 视频化烟 图像穿越 多阶魔方 多阶导数
-
 
 真实与幻象
 云烟 我不是从它们的意念里读取的 如果是幻象不可能一直持续地存在 我自己也不可能去造 所以它们是客观存在的 我眼里的颜色应该跟他们眼里的颜色大致相同
@@ -699,7 +712,6 @@ Intel C8008是比较珍贵的紫色陶瓷镀金版本 (AMD) 中关村
 
 扶桑记事摘录
 _________________________________________________________________________________
- 
 NTNUK and SINTEF
 SINTEF is easier to get project funding than NTNU (NFR, EU (13.5))
 Norway was frequently evaluated as top 5 best livable countries about happiness (2007-2020), however, there is a big problem when it meets financial problems, it is difficult to ensure the stability of normal lives of people, a question is what factors were used to evaluate for the honour? The so-called 'best livable' is biased to norwegian, it is not a country open to outside, for those who can not speak norsk it was particularly difficult to hold for a long time. To live in norway is high cost, the salary is high, but the consumption is also high, one person to work is not enough to live an affluent life, the house price contains huge bubble, you must have stable economic plan to handle unpredictable crises, such as unemployment, unemployment is a big issue which causes severe mental health problem especially for those who have been in norway a long time, one reason, their children have grown up, difficult to move to switch language and culture environments, NAV does help with economy to maintain normal lives, but it's only two years, and it didn't provide reasonable solutions to address those unemployed people to find new jobs, some people have high education, but cannot find a job position that match their education degree, they have to do temporary jobs for long time to be able to find a permanent position, only 5% can get faculty positions in universities, the rest have to go to industrial, and the permanent positions in many companies are not really permanent as they are project based, it's easy to lose the job when there is no funding, some are unemployed at home a long time (2-3 years) to be able get a new job, which dramatically delayed the occupational development of people, in order to get a job, some need to move home several times from one place to another place, some have to pendle between different cities without enough time to stay with family, the main happiness is perhaps to have a job to release the economic pressure of the family.
