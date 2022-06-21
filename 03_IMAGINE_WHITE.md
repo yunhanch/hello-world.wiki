@@ -26,7 +26,7 @@ The individuals from snakes or tubes are not treated as human，they have no rig
 
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
 
-Be alert with DEVIL SNAKES(魔蛇){WORD SNAKES(话蛇)，SMOKE SNAKES(烟蛇)，BRAIN SNAKES(脑蛇)}，HOOK SNAKES(勾蛇) & SLY SNAKES(猾蛇) {DICTATE SNAKES(听蛇)，SOUND SNAKES(声蛇，蛇滴子 - 攻脑，哼哼，道场，哀嚎，鸣叫，微嚎，跳窜)，ELECTRIC SNAKES(电蛇)，MAGNETIC SNAKES(磁蛇)}， SNAKE HOOKS & HUMAN HOOKS(人刁){设备控制，网络监控} on the earth.
+Be alert with DEVIL SNAKES(魔蛇){WORD SNAKES(话蛇)，SMOKE SNAKES(烟蛇)，BRAIN SNAKES(脑蛇)}，HOOK SNAKES(勾蛇) & SLY SNAKES(猾蛇) {DICTATE SNAKES(听蛇)，SOUND SNAKES(声蛇，哼哼蛇，道场蛇，哀啼蛇，哀嚎蛇，微啼蛇，微嚎蛇，窜跳蛇，蛇滴子)，ELECTRIC SNAKES(电蛇)，MAGNETIC SNAKES(磁蛇)}， SNAKE HOOKS & HUMAN HOOKS(人刁){设备控制，网络监控} on the earth.
 _________________________________________________________________________________
 Issue 1) I love you，I just can't deal with you - pissa boss (HOOK SNAKES)
 
@@ -62,7 +62,12 @@ The touch of your hand lets me know that you need me (you say it best，when you
 Answer: I can deal with you，I just don't love you，you don't have to deal with me even you have a lot of love，I don't worry u do，I only worry u dare not to do - queen control
 
 
-Issue 2) 你说我是错的 那你最好证明你是对的 - king of pop (HOOK SNAKES)
+Issue 2) 我在这里等你 我知道你一定会来
+
+Answer: Good that you can send me a guarantee letter with your own signature，claiming that you can assure your cooperations with regard to all specific things supposed that I will surely come.
+
+
+Issue 3) 你说我是错的 那你最好证明你是对的 - king of pop (HOOK SNAKES)
 
 Answer:  既然你认为我说你是错的 我不需要证明我是对的 你要证明你是对的 - logic issue of god
 
@@ -358,7 +363,7 @@ un united kingdom，united states，united nations
 贝 费
 子 李
 法 弗
-霍 崔
+崔 霍
 雷 田
 雲 云
 空 红
