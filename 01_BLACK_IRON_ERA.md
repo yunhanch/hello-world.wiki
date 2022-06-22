@@ -6,13 +6,11 @@ Copyright (R) Yunhan Chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA]
 
-[PASSPORT NO. EG1767261，China] [EMAIL: yunshan.zhu@qq.com] [MOBILE: (0086)19880847074]
+[PASSPORT NO. EG1767261，China] [EMAIL: yunshan.zhu@qq.com] [MOBILE: (0086)19880847074] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
 
 [ADDRESS 1] Prof. HE Xuezhong (FWD: Chu Yunhan)，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
 
 [ADDRESS 2] Yunhan Chu，BW501，South Campus，Guangdong Technion-Israel Institute of Technology(GTIIT)，Jinping District，Shantou，Guangdong，515063，China [广东省汕头市金平区广东以色列理工学院南校区BW501，515063，中国]
-
-[GC_VOTE https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA]
 _________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
