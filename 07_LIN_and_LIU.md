@@ -6,7 +6,7 @@ Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[GOOGLE FILE](https://drive.google.com/file/d/1H62AFJom1RN8HXJTvVMraQE4WVIa_m09/view?usp=sharing)
+[GOOGLE FILE dropped]
 [图片](https://photos.app.goo.gl/QxD52zfUkCadtQrU8)
 
 与恶龙缠斗太久，自身亦会成为恶龙 - 尼采
