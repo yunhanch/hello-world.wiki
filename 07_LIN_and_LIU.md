@@ -6,9 +6,8 @@ Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[GOOGLE FILE](https://drive.google.com/file/d/1H62AFJom1RN8HXJTvVMraQE4WVIa_m09/view?usp=sharing)
-[图片](https://photos.app.goo.gl/QxD52zfUkCadtQrU8)
-
+[GOOGLE FILE]()
+[图片]()
 _________________________________________________________________________________
 北斗七星 文艺女神 缪斯(MUSES) 曲苑林语 赵[千年等一回 江南女子程怀秀] 林[沧海一声笑 东方美学 红袖善舞] 巩[舞蹈美学 行云流水 谁的江山 马蹄声乱] 张[海浪 意识流 读书人 到灯塔去] 李[电影笔记 蓝色理想 简爱 情人] 章[塞外策马 秋天的芒草 藏龙卧虎] 朱(林)[智巧美雅 文曲 武周] 陈[圆圆(陆&叶) 香香公主 沉默如谜的沧浪之水 步履不停] 周(朱)[文曲 音律 姑苏城外 苏州河 一曲新词] 朱(周)[卓越精神 幸运心理 夜航西飞 秦淮河 波光艳影]
 
@@ -39,9 +38,9 @@ X  XX[红 XX] X 木星(JUPITER) 19.07|朱翰文(朱&叶)|智慧树 紫禁城 翰
 
 _________________________________________________________________________________
 
-陆叶陈华殷周唐陈武赵甄章(章)孙巩张陈(殷)(周)周[水]
+[水] 陆叶陈华殷周唐陈武赵甄章(章)孙巩张陈(殷)(周)周
 
-李杨朱柳林朱[木]
+[木] 李杨朱柳林朱
 
 Julia Duckworth，Vanessa Stephen (bell)，Isabelle Duncan，Stephen Hawking
 
