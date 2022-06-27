@@ -6,4 +6,9 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
 [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing) [Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
 
-[[to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)]
+Jumping snake [to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)
+
+概念(conceptions)
+
+阴间蛇(阴间蛇的个概念一出来，天下大惊啊) 话蛇 烟蛇(烟蛇死的个事情啊？下雨的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇
+
