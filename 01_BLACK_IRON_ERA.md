@@ -197,7 +197,7 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 01] R [de ru cn au rigid，elegant，quality control(qc)] QQ [cn(腾讯 634522290)，cn au(genetic analysis，QQ plot)] MATLAB [cn no se(interview) membrane modeling，mollocator(orthogonal collocation)，regression]
 
-02] PYTHON [cn(gwascatalog，sudo) ru(sample select，websocket) no(telenor:dict) flexible，smart，machine learning，gwas，大数据文摘]
+02] PYTHON[AWK cn(gwascatalog，sudo) ru(sample select，websocket) no(telenor:dict) flexible，smart，machine learning，gwas，大数据文摘]
 
 03] JAVA [chemportal，molegear(topology，graph，cdk，chemaxon)]
 
@@ -221,7 +221,7 @@ B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
 
 13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] ENIGMA[pl en cn] MAHJONG [九九九九 五五 2饼3条4条5条(2)] 珠算 [1-36 666]
 
-14] ENGLISH [uk bbc 6min，ca tw classroom studio，疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål，på vei，stein på stein，her på berget，forside - klar tale]
+14] ENGLISH [uk newby bbc 6min，ca tw classroom studio，疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål，på vei，stein på stein，her på berget，forside - klar tale]
 
 15] VW Virginia Woolf，VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]，Vertex Wise
 
@@ -285,7 +285,7 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] Australia[AU 澳大利亚] 02] Spain[ES 西班牙] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] United States[US 美国]
 
-The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL) with the addresses specified at the beginning of the page by 19.07.2022.
 
 Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
@@ -300,7 +300,7 @@ European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT
 
 Based on the current constituion of EU，the below 12 countries are selected for the memembers of European Union redefined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Amsterdam as headquarter.
 
-The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Amsterdam，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Amsterdam，sending POST as well as EMAIL(OPTIONAL) with the addresses specified at the beginning of the page by 19.07.2022.
 
 01] DE[Germany 德国] 02] BE[Belgium 比利时] 03] NL[The Kingdom of the Netherlands 荷兰] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] IE[Ireland 爱尔兰] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] PL[Poland 波兰] 12] RO[Romania 罗马尼亚]
 
@@ -311,7 +311,7 @@ Likewise，the rest countries of EU before redefinition are expected to transfer
 
 British Union(BU) created by Yunhan Chu chooses to include the following 10 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking London as primary center.
 
-The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL) with the addresses specified at the beginning of the page by 19.07.2022.
 
 01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
 
@@ -328,7 +328,7 @@ United States(US, 50 states) mainly including democracy(blue) and republic(red) 
 
 As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 30.09.2022，unless it's a part of American Union(AU) created by Yunhan Chu as the queen of independent thought and free spirit.
 
-Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL with the addresses specified at the beginning of the page by 19.07.2022.
+Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL(OPTIONAL) with the addresses specified at the beginning of the page by 19.07.2022.
 
 
 [M 01 Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york，schrodinger，boston，mit，harvard，broad) 04 Rhode Island 罗德岛州(Ivy:brown) 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton，bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc，ucsc，berkeley，lawrence，san diego，san francisco，los angeles，hollywood，silicon valley，santa clara:intel,amd,sun microsystems,java) M 20 Washington 华盛顿州(white house，nasa，seattle，hawthorne:spacex)]
@@ -419,13 +419,13 @@ ________________________________________________________________________________
 
 陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，I have the following plan:
 
-1] The below three unions are selected to be members of China Nations(CN) with the first unit(广东，江苏，北京) as the center for each，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the country，sending POST as well as EMAIL with the addresses specified at the beginning of the page to deliver the management power through the top authority of each first unit no later than 05.07.2022.
+1] The below three unions are selected to be members of China Nations(CN) with (广州，苏州，北京) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the country，sending POST as well as EMAIL(OPTIONAL) with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 05.07.2022.
 
-G 广东[Guangdong] 福建[Fujian] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan]
+G 广东[Guangdong] 福建[Fujian] (OPTIONAL 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan])
 
-S 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
+S 江苏[Jiangsu] 浙江[Zhejiang] (OPTIONAL 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
 
-T 北京[Beijing] 天津[Tianjin] 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning]
+T 北京[Beijing] 天津[Tianjin] (OPTIONAL 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning])
 
 2] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU)，respectively since 22.05.2022 (salary: 200Million CNY/year in total after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page.
 
