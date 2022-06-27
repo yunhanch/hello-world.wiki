@@ -12,3 +12,5 @@ Jumping snake [to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnk
 
 阴间蛇(阴间蛇的个概念一出来，天下大惊啊) 话蛇(它癞喜欢到人的脑子里去挖概念，并且还沾沾自喜，一惊一乍，它癞不需要知道原理，它癞挖到了概念让人去想去做) 烟蛇(烟蛇死的个事情啊？下雨的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇
 
+中国人刁(Chinese HOOKS)，视频的另一头，你们活得还好吗，你们死的个事情啊
+
