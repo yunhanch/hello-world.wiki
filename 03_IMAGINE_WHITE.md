@@ -26,7 +26,7 @@ The individuals from snakes or tubes are not treated as human，they have no rig
 
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
 
-Be alert with DEVIL SNAKES(魔蛇){WORD SNAKES(话蛇)，SMOKE SNAKES(烟蛇)，BRAIN SNAKES(脑蛇)}，HOOK SNAKES(勾蛇) & SLY SNAKES(猾蛇) {DICTATE SNAKES(听蛇)，SOUND SNAKES(声蛇，哼哼蛇，道场蛇，哀啼蛇，哀嚎蛇，微啼蛇，微嚎蛇，窜跳蛇，蛇滴子)，ELECTRIC SNAKES(电蛇)，MAGNETIC SNAKES(磁蛇)}， SNAKE HOOKS & HUMAN HOOKS(人刁){设备控制，网络监控} on the earth.
+Be alert with DEVIL SNAKES(魔蛇){WORD SNAKES(话蛇)，SMOKE SNAKES(烟蛇)，BRAIN SNAKES(脑蛇)}，HOOK SNAKES(勾蛇) & SLY SNAKES(猾蛇) {DICTATE SNAKES(听蛇)，SOUND SNAKES(声蛇，哼哼蛇，道场蛇，哀啼蛇，哀嚎蛇，微啼蛇，微嚎蛇，窜跳蛇，蛇滴子)，ELECTRIC SNAKES(电蛇)，MAGNETIC SNAKES(磁蛇)}， SNAKE HOOKS(SLY SNAKES) & HUMAN HOOKS(人刁){设备控制，网络监控} on the earth.
 _________________________________________________________________________________
 Issue 1) I love you，I just can't deal with you - pissa boss (HOOK SNAKES)
 
