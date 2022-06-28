@@ -14,3 +14,6 @@ Jumping snake [to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnk
 
 中国人刁(Chinese HOOKS)，视频的另一头，你们活得还好吗，你们都去火葬场的个事情啊，你们还没有死的个原因啊
 
+18.06.2022 刁(HOOKS)，蛇(SNAKES)，龙(DRAGONS)通报合作，龙已成蛇
+
+
