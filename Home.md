@@ -11,7 +11,7 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(To 人刁: 烟蛇死的个事情啊？下雨的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing))
 
 
-18.06.2022 刁(HOOKS)，蛇(SNAKES)，龙(DRAGONS)通报合作，龙已成蛇，龙借蛇说话(她不相信她不相信的东西，汕头，"墓碑它们不相信它们不理解的东西-manifest")，蛇已经忘掉的话(你看看你的那个形象)，它们拿出来重新说(XX的形象到一下子看-风趣地把人当小丑），且更擅于讽刺("名动天下(norway)"，厦门，"惊世才华(柳)"，汕头)：他们呷才(觉得)你有惊世才华的同时呢，同时句法到一下子看(诙谐的语气)
+18.06.2022 刁(HOOKS)，蛇(SNAKES)，龙(DRAGONS)通报合作，龙已成蛇，龙借蛇说话(她不相信她不相信的东西，汕头，"墓碑不相信它们不理解的东西-manifest")，蛇已经忘掉的话(你看看你的那个形象)，它们拿出来重新说(XX的形象到一下子看-风趣地把人当小丑），且更擅于讽刺("名动天下(norway)"，厦门，"惊世才华(柳)"，汕头)：他们呷才(觉得)你有惊世才华的同时呢，同时句法到一下子看(诙谐的语气)
 
 28.06.2022 中国人刁(Chinese HOOKS)，色胆包天，视频的另一头，你们活得还好吗，你们都去火葬场的个事情啊，你们还没有死得成的个原因啊
 
