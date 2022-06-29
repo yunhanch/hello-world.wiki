@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性 洞穿本质 权力声色 逻辑规则]
 
-2022.03.21 (850Lines pages words letters)
+2022.03.21 (860Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -281,11 +281,13 @@ QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的�
 徐 德
 
 ----
+
 run
 
 word and energy: weight of character，un(u:adjective) or u of n(u:noun)，gc(c of g)，ge(g of e) 
 
-r verb
+r: verb
+
 ----
 
 Germany DE(德) or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍
