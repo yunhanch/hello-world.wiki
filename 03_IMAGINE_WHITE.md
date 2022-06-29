@@ -81,8 +81,6 @@ d) Issue about 医保，instead of thinking about 医保 all the time，the more
 
 2) 选择 (choice)
 
-male female
-
 child or mentor god or ghost
 3 star or 3 gold or 3 golden
 
@@ -277,8 +275,9 @@ QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的�
 朝鲜
 
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
+戊戌变法 戊戌六君子 方志敏
 
-徐 德
+徐 Xu (徐志摩 Su苏 戌 HUNT)
 
 ----
 
@@ -290,8 +289,7 @@ r: verb
 
 ----
 
-Germany DE(德) or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍
-
+德 Germany DE or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍
 
 弗兰克 法兰克
 奥林匹斯(olympus) 奥林匹克(olympic)
@@ -300,7 +298,7 @@ Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 k lk(on tree) ok(buttons) dk(kommune.dk)
 
 于  连(红与黑)
-余  佘 涂 
+余  佘 涂 徐
 伦  华伦天奴 斯伦贝谢 周杰伦
 切  撒切尔 切尔西[2 lions 兰帕德 杰拉德]
 特  凯尔特 萨特 沙特 克利奥帕特
@@ -327,6 +325,7 @@ gwas (covariate，phenotype)，scientific spirit or surface polite
 z finalize
 
 radio mo mo mo ...
+rabbit rabbish
 kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell，pilot，posten
 sirkus beheaven torg lade citysyd
 Mcdonald's supergirl，close
@@ -347,9 +346,11 @@ Bank(NO) DNB(200000Kr disappeared) BnBank
 
 他们把你的文字拿过去 移植到另外的地方 并且让你看到 哪怕在你看来是极其细微的一件事 他们把针鼻大的事看得有天大 极其细作与戏作
 
-F 夫
-land 兰(德)
-state 州(zhou) 周
+F 夫(woolf)
+a love(verb noun)
+i in
+land 兰
+zhou 州(state) 周 舟
 gray grey
 ze se
 modeling modelling
