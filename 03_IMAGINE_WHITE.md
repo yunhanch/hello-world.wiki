@@ -7,16 +7,16 @@ Copyright (R) yunhan chu，2022 - 2042
 [https://github.com/yunhanch/hello-world/wiki/03_IMAGINE_WHITE]
 _________________________________________________________________________________
 
-HOOKS and SNAKES are listening，watching，changing and deleting text，so it's not guaranteed that things are correctly listed
-They are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs
+HOOKS and SNAKES are listening，watching，changing and deleting，so it's not guaranteed that things are correctly listed
+They are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs under the table
 
-google - don't do evil，qq，weixin，baidu，wiki，github - don't do evil
+google - don't do evil，github - don't do evil
 
 
 证悟空性 洞穿本质: 明空 悟空 识空 证空 破空
 A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
 _________________________________________________________________________________
-I know it，I don't have to be aloud. I am alway right，I have got what I need.
+I know it，I don't have to be aloud. I am always right，I have got what I need.
 
 Think about that the whole of your life is according to whose arrangement，and who arranged your life.
 
@@ -26,7 +26,7 @@ The individuals from snakes or tubes are not treated as human，they have no rig
 
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
 
-Be alert with DEVIL SNAKES(魔蛇){WORD SNAKES(话蛇)，SMOKE SNAKES(烟蛇)，BRAIN SNAKES(脑蛇)}，HOOK SNAKES(勾蛇) & SLY SNAKES(猾蛇) {DICTATE SNAKES(听蛇)，SOUND SNAKES(声蛇，哼哼蛇，道场蛇，哀啼蛇，哀嚎蛇，微啼蛇，微嚎蛇，窜跳蛇，蛇滴子)，ELECTRIC SNAKES(电蛇)，MAGNETIC SNAKES(磁蛇)}， SNAKE HOOKS(SLY SNAKES) & HUMAN HOOKS(人刁){设备控制，网络监控} on the earth.
+Be alert with DEVIL SNAKES(魔蛇){WORD SNAKES(话蛇)，SMOKE SNAKES(烟蛇)，BRAIN SNAKES(脑蛇)}，HOOK SNAKES(勾蛇) & SLY SNAKES(猾蛇) {DICTATE SNAKES(听蛇)，SOUND SNAKES(声蛇，哼哼，道场，哀啼，哀嚎，微啼，微嚎，窜跳，泪目，蛇滴，脆尖)，ELECTRIC SNAKES(电蛇)，MAGNETIC SNAKES(磁蛇)}， SNAKE HOOKS(SLY SNAKES) & HUMAN HOOKS(人刁){设备控制，网络监控} on the earth.
 _________________________________________________________________________________
 Issue 1) I love you，I just can't deal with you - pissa boss (HOOK SNAKES)
 
@@ -59,21 +59,21 @@ The touch of your hand lets me know that you need me (you say it best，when you
 (You say it best，when you say nothing at all) nothing at all
 (You say it best，when you say nothing at all) nothing at all
 
-Answer: I can deal with you，I just don't love you，you don't have to deal with me even you have a lot of love，I don't worry u do，I only worry u dare not to do - queen control
+Answer: I can deal with you，I just don't love you，you don't have to deal with me even you have a lot of love - queen control
 
 
 Issue 2) 我在这里等你 我知道你一定会来
 
-Answer: Good that you can send me a guarantee letter with your own signature，claiming that you can assure your cooperations with regard to all specific things supposed that I will surely come.
+Answer: ok，good that you can send me a guarantee letter with own signature，claiming that you can assure your cooperations associated with all special things supposed that I will come.
 
 
-Issue 3) 你说我是错的 那你最好证明你是对的 - king of pop (HOOK SNAKES)
+Issue 3) 你说我是错的 那你最好证明你是对的 - king of pop
 
 Answer:  既然你认为我说你是错的 我不需要证明我是对的 你要证明你是对的 - logic issue of god
 
 1) 逻辑 (logic)
 
-I don't understand the following logic of your behaviors:
+I don't understand the following your logics:
 a) My life is more important than my children (the three you want)，and external people's lives are more important than mine，in other words，external people's lives are more important than my children then.
 b) Birth giving == business and job，what kind of job can you offer，you didn't provide any option that deserves thinking about，can you do business and job while giving birth.
 c) How about issue of B operation (question through devil snakes) - It seems that I have any business with you，I just don't remember. 
@@ -89,7 +89,7 @@ child or mentor god or ghost
 3) 命运 (destiny，books，stories)
 M: male F: female
 a) 红楼梦(stonebook，steinbok，羊|yang|bukke)
-G (hunt): 陈荷 (3 mothers: H C C) [you choose to do things you are interested in, you choose to trust youself]
+G (hunt): 陈H (3 mothers: H C C) [you choose to do things you are interested in, you choose to trust youself]
 叶(F) <- holmen(M): jostein(M,1st)，turid(F)(姑，2nd)
 陈(F) & holmen:jostein(M): oddgeir(M，G，1st)，sister(F，2nd)
 C(su)：朱周
@@ -132,12 +132,14 @@ huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singular
 
 紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋
 
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 tre bukkene bruse 8371终身不进紫禁城 圆明园 朱允文
+改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸 李煜) 小猪佩琦|pigs 小鸡快跑 tre bukkene bruse 8371终身不进紫禁城 圆明园 朱允文
     2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
 
 湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字)
                 | 
                 – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 梅艳芳(1963 卯)  60年
+
+锦瑟无端五十弦 一弦一柱思华年 沧海月明珠有泪 蓝田日暖玉生烟 (李商隐·锦瑟) 锦瑟 年华(周)
 
 60年 1893 1953
 
@@ -224,15 +226,29 @@ b. 2 persons (1M，1F) ever sitting besides you having same name: 李涛
 c. 2 persons (2M) ever sitting besides you having same birthday: 02.25
 d. patterns with association showing up more than one time within 2 miles : einar-alexander-jakob lars-magne-emil trine:eliz(s)abeth:øyvind
 
+DNA碱基
+A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
+C(胞嘧啶 Cytosine) G(Guanine 鸟嘌呤)
 
-合约期
+reveal，uncover，result light，sheds light on，spotify，be happy let it shed
+gtiit canteen，research building，teaching laboratories
+
+CE(电子产品) France greece iceland
+en French english
+un united kingdom，united nations，united states
+
+SK339  Trondheim TRD->OSL 17DEC OSLO        2021
+KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
+MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
+
+合同期
 欧洲地图中的"RED"区域 英联邦: 英国 欧盟: 法国 (荷兰 比利时 卢森堡 爱尔兰 摩纳哥) (英法战争)
 
 EN NO 10 years (who for the 10 years，EN or FR?)
 US(1619 弗吉尼亚议会 荷兰商船 1620 五月花号) (1756-1763 英法北美战争 巴黎和会) CN(house 2012)
 十 ten add(+) cross(x) 
 十年生死两茫茫 不思量 自难忘
-人生十年一瞬间 有多少朋友在你眼前浮现 又有多少朋友被你遗忘
+人生十年一瞬间 有多少朋友在你眼前浮现 又有多少朋友被你遗忘 (相见时难别亦难 东风无力百花残 蓬山此去无多路 青鸟殷勤为探看 李商隐·无题)
 
 FR HL +5 years (how many years exactly?)
 英法百年战争(1328 瓦卢瓦王朝 腓力六世，1337 爱德华三世，1428 奥尔良 圣女贞德 兰斯 查理七世 1431 cross burning，勃艮第公爵菲利普Philippe of Burgundy法王和解，巴黎(1436) 諾曼底(1450)及波尔多(1453.10)
@@ -255,39 +271,34 @@ April 2022 movement(3 people) from BE501(east) to BW501(west)，difference betwe
 小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
+汪伦与崔护 (桃花潭水 人面桃花)
+QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的心
+
+朝鲜
+
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
 
-汪伦与崔护 (桃花潭水 人面桃花)
-
-SK339  Trondheim TRD->OSL 17DEC OSLO        2021
-KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
-MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
-
-DNA碱基
-A(腺嘌呤 Adenine) T(Thymine 胸腺嘧啶)
-C(胞嘧啶 Cytosine) G(Guanine 鸟嘌呤)
-
-reveal，uncover，result light，sheds light on，spotify，be happy let it shed
-gtiit canteen，research building，teaching laboratories
-
-CE(电子产品) France greece iceland
-en French english
-un united kingdom，united nations，united states
+徐 德
 
 ----
 run
 
 word and energy: weight of character，un(u:adjective) or u of n(u:noun)，gc(c of g)，ge(g of e) 
+
+r verb
 ----
+
+Germany DE(德) or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍
+
 
 弗兰克 法兰克
 奥林匹斯(olympus) 奥林匹克(olympic)
-Germany DE(德) or GE? 法兰克福
 冠词(article) an(english) en(norsk)
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 k lk(on tree) ok(buttons) dk(kommune.dk)
 
-于  佘 余 涂
+于  连(红与黑)
+余  佘 涂 
 伦  华伦天奴 斯伦贝谢 周杰伦
 切  撒切尔 切尔西[2 lions 兰帕德 杰拉德]
 特  凯尔特 萨特 沙特 克利奥帕特
@@ -303,8 +314,8 @@ zoom: server in china
 choose: illumina(email) permutation(R)
 
 法 章 张(曼) 陈(双子 -> 高(NO) 妥妥的高冷) 东单(巴黎 巴黎之春) 办法 做法 作法
-新加坡 周 胡卢(Hu and Lu，Hulu，西藏)
-反正 -> 反证法 <- (政治人物)
+新加坡 周 胡卢(Hu and Lu，Hulu，西藏) 高卢 卢森堡
+反正 -> 反证法 <- (政治人物BBC 实证)
 
 Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
 echo: 回音 回声 
@@ -332,7 +343,7 @@ Bank(NO) DNB(200000Kr disappeared) BnBank
 1) 浩浩荡荡
 2) 论。。。论。。。论。。。。
 
-他们把你的文字拿过去 移植到另外的地方 并且让你看到 哪怕在你看来是极其细微的一件事 他们把针鼻大的事看得有天大 极其细作 （细作与戏作)
+他们把你的文字拿过去 移植到另外的地方 并且让你看到 哪怕在你看来是极其细微的一件事 他们把针鼻大的事看得有天大 极其细作与戏作
 
 F 夫
 land 兰(德)
@@ -344,6 +355,8 @@ energy power
 GE 通用 GENOME
 陆  鹿
 指  指鹿为马 指桑骂槐
+
+表演 就是指桑骂槐 你可以这样 我也可以这样 我指的是它 实际上骂的是他
 
 un united kingdom，united states，united nations
 
@@ -381,15 +394,12 @@ university universe
 死 生(A:birth B:life)
 灰烬 尘埃
 
-表演 就是指桑骂槐 你可以这样 我也可以这样 我指的是它 实际上骂的是他
-
-
-mutation of society
+mutation of society due to influence of snakes
 
 缺陷 vs 权利
 意念(desire) vs 意识(consciousness)
 
-HOOK SNAKES，SLY SNAKES 不该存在于宇宙空间
+HOOKS and SNAKES 不该存在于宇宙空间
 HUMAN 集体犯罪
 
 双鱼玉佩
@@ -406,8 +416,6 @@ SLY SNAKES with human faces from cross-breeding of SLY SNAKES and ground snakes 
 second level(3word name，with snake ancestry at certain generations due to mixed genes，which can be very evil to do bad，especially male，snakes won't protect their lives because of their evil contributions，they abuse them，they say 你死无葬身之地 in female voice)
 
 surname 张 王 李 。。。
-
-SLY SNAKES对带'耳'偏旁的姓氏充满了恶意，尤其是'左耳'陈
 
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
@@ -788,7 +796,7 @@ Xiamen hotel 两幅画: 国会大厦 通天塔
 人与"灵"的区别: 前者对话能力强 后者靠感知，你的字错了，它们就读错，它们主要是跟着念
 读取意识也许从一出生就开始 从厦门开始，意识开始被播放，刚开始是单一的声音，现在是它们轮流代言
 在汕头主要是后者在对话，策略上根据当地的条件不同做了变动，机器是有，但配音没有跟过来
-约翰(女声)(它们后来知道是女音后一愣，还骚乱了一下) 弗吉尼亚 月华(上海知青) 
+约翰(女声)(它们后来知道是女音后一愣，还骚乱了一阵) 弗吉尼亚 月华(上海知青) 
 它们说他们在对你进行测试
  
 中文尤其是方言 (尤其是江苏部分地区 湖南一带似乎也有一些遭殃的地方) 被污染得很严重
@@ -798,7 +806,7 @@ Xiamen hotel 两幅画: 国会大厦 通天塔
 The only meaning of it is it is not meaningful
 本出名门 偏逢末世 凯以为撒 撒以为Snake Snake以为鹰 鹰以为米 米以为星 星以为蛋 蛋以为猪 猪以为兔 兔以为菜 菜以为笔 东方不败 灵遁 只因 江南春尽 明白明空 家国破碎 山河如梦 开国大典 辛丑英美 虎门销烟
 日已昏昏 出埃及记 圣彼得堡 又见炊烟 道士下山 指点川湾 八三七一 信誓旦旦 燕王卫津 洛宾西渡 盘锦大地 大吉大利 唐山秧歌 人鬼季元 新西兰 新加坡 飞雪连天驯白鹿 大道至简去幻象 能源化工自动化
-虾米讲述-林芳芳关于杨过的回忆, 眼中的玄铁, 河边的破碎的水泥板,NO:TRD 前一天下午, 罗静文-无论是在十字架上还是挂在十字架上, 罗静雯-魔术 树脂墨镜 她让我的眼睛骨碌碌地转 她问我要那张粉丝背景的狐狸的相片 要女神带她上天, 撒米-伊甸园 她很刁钻 她和撒旦的事 她要带撒旦去美国，撒旦不肯，她来回忽悠不肯走，赖在墙上的画-海浪，头顶的飞机声，后来她说她去了美国，一边还汇报她到了哪里哪里，后来又送回来两个老"灵"，说是把这边的两个小的拿过去了，罗靖雯又回来治辐射，她歪着的嘴流着吐沫，她说一些在美国的中国人去河边找她来帮忙的，她要我给她周的形象，试了试没有办法替换她的形象, 屋外走了两圈
+虾米讲述-林芳芳关于杨过的回忆, 眼中的玄铁, 河边的破碎的水泥板,NO:TRD 前一天下午, 罗静文-无论是在十字架上还是挂在十字架上, 罗静雯-魔术 树脂墨镜 她让我的眼睛骨碌碌地转 她问我要那张粉丝背景的狐狸的相片 要女神带她上天, 撒米-伊甸园 她很刁钻 她和撒旦的事 她要带撒旦去美国，撒旦不肯，她来回忽悠不肯走，赖在墙上的画上-海浪，头顶的飞机声，后来她说她去了美国，一边还汇报她到了哪里哪里，后来又送回来两个老"灵"，说是把这边的两个小的拿过去了，罗靖雯又回来治辐射，她歪着的嘴流着吐沫，她说一些在美国的中国人去河边找她来帮忙的，她要我给她周的形象，我试了试没有办法替换她的形象, 屋外走了两圈
 _________________________________________________________________________________
 活在撒米人的世界里
 天空乌云密布 飞鸟飞行的姿势很不正常 路上维持安全的交警表现得像木偶
@@ -813,11 +821,11 @@ Lade的海边 Run, Row, ship(有一辆出了故障，开不走), child, dog, gre
 
 Othilienborg
 频繁的锯木头的声音 扔瓶子的声音 居然有一个看上去极度焦虑的赤着上身的男人在后面的树林里拿着一根劈开的木头狠狠地往树顶上砸，他看上去很生气
-傍晚足球场 有人从房子的窗户上喊olive，足球场上的没有亮，或者亮过又关了
+傍晚足球场 有人从房子的窗户上喊olive，足球场上的灯没有亮，或者亮过又关了
  
-足球训练 一个来自risvollan的女的 她的孩子和我的孩子在一个球队，她问我那天在temp的比赛怎么样(那天的天气下雨，一个手里拄着hiking杆的人从球场上穿过，我在othillienborg也看到类似的情景，一个人拄着hiking杆从山坡上下来，走到我的面前，有走回去了）又问我工作的情况 她告诉我她在saint olav做关于phyical body shape方面的工作 她说她生了3个孩子 我没怎么搭理她 她走过去狠狠地踢了一个足球并且大声喊她孩子的名字
+足球训练 一个来自risvollan的女的 她的孩子和我的孩子在一个球队，她问我那天在temp的比赛怎么样(那天的天气下雨，一个手里拄着hiking杆的人从球场上穿过，我在othillienborg也看到类似的情景，一个人拄着hiking杆从山坡上下来，走到我的面前，又走回去了）又问我工作的情况 她告诉我她在saint olav做关于phyical body shape方面的工作 她说她生了3个孩子 我没怎么搭理她 她走过去狠狠地踢了一个足球并且大声喊她孩子的名字
  
-我们刚搬家过来，厨房窗外正对面盖上了亭子，挡住了往对面山上看的视线， 后来有一天来了好几辆大型车，他们围着亭子转悠了好长，然后又把亭子顶整了整，我以为他们要把亭子拆掉，结果什么也没有做，亭子里堆的是石子，不知为何需要在上面盖个亭子，一个黄色的吊车正对着在门口的路上停了很长一段时间，那段时期，经常有大型的车辆从门口开，还有各种颜色的汽车，红色(posten)，蓝色，桔色，黑色，白色，有一些缓缓地开到正对面停一下然后继续缓缓地往前开，Snake性十足，夜里起来一进盥洗室，就听到有车从上面的那条路开下来，还非要发出个声音
+我们刚搬家过来，门口冰雪的路面很滑，法国老太太过来洒石子，厨房窗外正对面盖上了亭子，挡住了往对面山上看的视线， 后来有一天来了好几辆大型车，它们围着亭子转了很长时间，然后又把亭子顶捣鼓了一通，我以为他们要把亭子拆掉，结果什么也没有做，亭子里堆的是石子，不知为何需要在上面盖个亭子，一个黄色的吊车正对着在门口的路上停了很长一段时间，那段时期，经常有大型的车辆从门口开，还有各种颜色的汽车，红色(posten)，蓝色，桔色，黑色，白色，有一些缓缓地开到正对面停一下然后继续缓缓地往前开，蛇性十足，夜里起来一进盥洗室，就听到有车从上面的那条路开下来，还非要发出个声音
  
 01.12.2021 Trondheim
 我决定每天孩子上学必须由我们接送，我在送他去路上碰到一些问题，有一天早晨，车子停在学校路对过的路边，很快有车顶了过来停在后面，我锁了两次车门，然后我回来的时候，我的车门被打开，座位上印有鹿的黑白图案的HUNT同事送的羊毛坐垫(一共送了3个)被扔在了地上(这件事说明Trondheim针对我的紧张局势是真的而不是我的臆测）
