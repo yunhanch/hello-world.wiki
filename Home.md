@@ -6,6 +6,10 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
 [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing) [Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
 
+[[sly snake](https://drive.google.com/file/d/12ptCNymbxiPE3nS0C-kEjjGd2oGNV7ra/view?usp=sharing) [sly snake2](https://drive.google.com/file/d/10vxUh4yo-Sk28wTW1GeGk4BcTsIvfGKk/view?usp=sharing)]
+
+[[human hook](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3vnD_j/view?usp=sharing) [human hook2](https://drive.google.com/file/d/1PgbVpi4H9cvdN1I1FlhD-3wW1yksX9jx/view?usp=sharing) [human hook3](https://drive.google.com/file/d/1Q3CWlM82G-oxjZYcPtvnFVa_LUwVWKc_/view?usp=sharing) [human hook4](https://drive.google.com/file/d/18_pdPSD5mHojGA9vqHPEnnOf0Cg3HluM/view?usp=sharing)]
+
 概念(conceptions)
 
 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁: 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing))
