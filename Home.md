@@ -12,7 +12,7 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 
 HUMAN SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfIhYyqxCqJ/view?usp=sharing)]
 
-DEVIL SNAKES [SATAN [cough](https://drive.google.com/file/d/1s5EEl-Q2hMq5ooledjKTJjvyAC7U_3Z6/view?usp=sharing) [disability](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing)]
+DEVIL SNAKES [SATAN [snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1s5EEl-Q2hMq5ooledjKTJjvyAC7U_3Z6/view?usp=sharing) [disability](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing)]
 
 概念(conceptions)
 
