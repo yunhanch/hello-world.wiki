@@ -289,7 +289,9 @@ r: verb
 
 ----
 
-德 Germany DE or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍
+德 Germany DE or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 日耳曼
+
+机械化 钢铁意志 二战
 
 弗兰克 法兰克
 奥林匹斯(olympus) 奥林匹克(olympic)
