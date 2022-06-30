@@ -12,6 +12,8 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 
 HUMAN SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfIhYyqxCqJ/view?usp=sharing)]
 
+DEVIL SNAKES [SATAN [cough](https://drive.google.com/file/d/1s5EEl-Q2hMq5ooledjKTJjvyAC7U_3Z6/view?usp=sharing) [disability](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing)]
+
 概念(conceptions)
 
 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁: 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing))
