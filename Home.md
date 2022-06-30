@@ -6,9 +6,11 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
 [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing) [Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
 
-[[sly snake](https://drive.google.com/file/d/12ptCNymbxiPE3nS0C-kEjjGd2oGNV7ra/view?usp=sharing) [sly snake2](https://drive.google.com/file/d/10vxUh4yo-Sk28wTW1GeGk4BcTsIvfGKk/view?usp=sharing)]
+[Sly Snake [hoot1](https://drive.google.com/file/d/12ptCNymbxiPE3nS0C-kEjjGd2oGNV7ra/view?usp=sharing) [hoot2](https://drive.google.com/file/d/10vxUh4yo-Sk28wTW1GeGk4BcTsIvfGKk/view?usp=sharing) [hold](https://drive.google.com/file/d/1AXiFb6BlCrqYSvSL7_naTaUCwXTLRnUv/view?usp=sharing) [drain](https://drive.google.com/file/d/1ktO1PMGWXzLMCrGDdkZeOoSChjU2FYD1/view?usp=sharing)]
 
-[[human hook](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3vnD_j/view?usp=sharing) [human hook2](https://drive.google.com/file/d/1PgbVpi4H9cvdN1I1FlhD-3wW1yksX9jx/view?usp=sharing) [human hook3](https://drive.google.com/file/d/1Q3CWlM82G-oxjZYcPtvnFVa_LUwVWKc_/view?usp=sharing) [human hook4](https://drive.google.com/file/d/18_pdPSD5mHojGA9vqHPEnnOf0Cg3HluM/view?usp=sharing)]
+[Human Hook [car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3vnD_j/view?usp=sharing) [car2](https://drive.google.com/file/d/1PgbVpi4H9cvdN1I1FlhD-3wW1yksX9jx/view?usp=sharing) [car3](https://drive.google.com/file/d/1Q3CWlM82G-oxjZYcPtvnFVa_LUwVWKc_/view?usp=sharing)]
+
+[[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfIhYyqxCqJ/view?usp=sharing)] [[drop](https://drive.google.com/file/d/14m-TnXoYPwdMGfrDLxVDBu3J7J4NdKZK/view?usp=sharing)]
 
 概念(conceptions)
 
