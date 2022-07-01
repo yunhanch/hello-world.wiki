@@ -45,3 +45,6 @@ DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtP
 01.07.2022
 龙在通过蛇的意念说话给人刁和蛇刁打工，被蛇或者龙念出的意识通过各自的接受设备去往各自那里，并且通过魔音(撒旦的哼哼声)明目张胆地反馈过来，反馈给龙和人听
 
+02.07.2022
+真假天眼：紫与粉
+
