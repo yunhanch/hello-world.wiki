@@ -25,7 +25,7 @@ DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtP
 
 [意识污染] 魔对龙和人发送意识 龙和人的意识会被污染 龙有了脏的意识 光会散 渐渐地跟魔并无二致 甚至更强 因为它就是脏的意识 魔和龙的意识很强大 它们可以以3D意识的形式存在 影响作为生物体的人的思维很容易
 
-[能量污染] 魔用能量把地球排放的废烟通过意识凝聚起来在空中展示 能量被魔的意识附着 进一步扩散到全球污染环境和生态 魔本身就是一种意识 魔的意识就是魔 污染的意识会传染
+[能量污染] 魔用能量把地球排放的废烟通过意识凝聚起来在空中展示 能量被魔的意识附着 进一步扩散到全球污染环境和生态 魔本身就是一种意识 魔的意识就是魔 污染的意识会传染 被污染的能量用来运转机器 机器也带有魔性 人的意识被污染 生产出带有魔性的产品
 
 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁: 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing))
 
