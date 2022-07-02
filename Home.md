@@ -22,8 +22,7 @@ DRAMA SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfI
 DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1s5EEl-Q2hMq5ooledjKTJjvyAC7U_3Z6/view?usp=sharing) [disability](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
 
 概念(conceptions)
-
-[能量污染]
+[能量污染][环境污染]
 
 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁: 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing))
 
@@ -46,7 +45,7 @@ DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtP
 龙在通过蛇的意念说话给人刁和蛇刁打工，被蛇或者龙念出的意识通过各自的接受设备去往各自那里，并且通过魔音(撒旦的哼哼声)明目张胆地反馈过来，反馈给龙和人听
 
 02.07.2022
-真假天眼：紫与粉(绿) 石头记
+真假天眼：紫与粉(绿) 石幕
 
 _________________________________________________________________________________
 
