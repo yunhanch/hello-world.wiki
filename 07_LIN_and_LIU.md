@@ -578,7 +578,7 @@ WINDOWS窗口
 你都懒得弹落——
 香烟遂飞舞进火中
 
-相思的债
+相思的债[[LINK](https://drive.google.com/file/d/1X6os9irt3hY2YVDVqFuUJOMjDRukvuNp/view?usp=sharing)]
 我是一个痴心难改的女孩
 问世间谁能聆听我的感慨
 素弦声断 泪湿香腮
@@ -588,13 +588,13 @@ WINDOWS窗口
 如果我的爱 只能在梦里表白
 我愿沉睡万载永不醒来
 今生无缘与你相亲相爱
-来世我再还欠你的相思的债
+来世我再还欠你相思的债
 你走出了我的世界 不再回来
 我却为你爱到心碎 痴心不改
 如果我的爱 只能在梦里表白
 我愿沉睡万载永不醒来
 
-月光愛人
+月光愛人[[LINK](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
 我醒來 睡在月光裡 下弦月 讓我想你
 不想醒過來 誰明白 怕眼睜開 你不在
 愛人心 深如海 帶我去 把它找回來
