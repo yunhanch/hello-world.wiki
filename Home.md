@@ -24,7 +24,7 @@ DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtP
 概念(conceptions)
 _________________________________________________________________________________
 
-Highlight
+HighLight
 
 [意识污染] 魔对龙和人发送意识 龙和人的意识会被污染 龙有了脏的意识 光会散 渐渐地跟魔并无二致 甚至更强 因为它就是脏的意识 魔和龙的意识很强大 它们可以以3D意识的形式存在 它们的意识本身就是一种强大的能量 影响作为生物体的人的思维很容易 它们自身的意识不容易散 但是人的意识容易散 只是魔性一直存在在地球上
 
@@ -32,7 +32,7 @@ Highlight
 
 _________________________________________________________________________________
 
-微波蛇 蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁: 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing))
+微波蛇 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁: 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇
 
 话蛇 它们可以一天24小时对着你说话，哪怕你在睡觉的时候，它们还在你耳边说，刚开始你把它们的话当真(比如去西天)，实际上啊(实际唱法)，它们只是为了说话而说话，有时甚至还会抢在你的前面多说，生怕你把它说烂的话说(意识)过去，你问它是否记得上一句说的是什么，它会以一句话作为总结(来回答它回答不了的问题):你还真的呢 你还真的呢，然后继续往后追词语
 
@@ -59,7 +59,7 @@ ________________________________________________________________________________
 
 {X 3D 天王星(URANUS) 22.05|林芳芳^林如海&甄敏(甄&叶)|朱芳芳|魔幻龙女(唯美是真 唯色是图 唯数是理)|机械化 钢铁意志|(11/2021 NO)}
 
-{X 3D 海王星(NEPTUNE) 05.10|何叶华^叶政(甄&叶)&何华|叶雅卫|(09/2021 NO)}
+{X 3D 海王星(NEPTUNE) 05.10|何叶华^叶政(甄&叶)&何华|叶亚卫|(09/2021 NO)}
 
 {X 3D 土星(SATURN) 06.06|陆英^陆一&何田田|双鱼玉佩|(04/2022 汕)}
 
