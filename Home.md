@@ -9,6 +9,7 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 SNAKE HOOK(SLY SNAKE) [[listen](https://drive.google.com/file/d/1dKhS55S4mJa0mDyXF6oDyq3YNV1n0FQy/view?usp=sharing) [hoot1](https://drive.google.com/file/d/12ptCNymbxiPE3nS0C-kEjjGd2oGNV7ra/view?usp=sharing) [hoot2](https://drive.google.com/file/d/10vxUh4yo-Sk28wTW1GeGk4BcTsIvfGKk/view?usp=sharing) [hold](https://drive.google.com/file/d/1Vrb5HvHUwvc1ngQ4MoMztKlX-ELk7COd/view?usp=sharing) [disagree](https://drive.google.com/file/d/15AE9UCCrg3CX47GcT5hgX2m0-j1U3HwS/view?usp=sharing) [drain](https://drive.google.com/file/d/1ktO1PMGWXzLMCrGDdkZeOoSChjU2FYD1/view?usp=sharing)]
 
 HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3vnD_j/view?usp=sharing) [car2](https://drive.google.com/file/d/1PgbVpi4H9cvdN1I1FlhD-3wW1yksX9jx/view?usp=sharing) [car3](https://drive.google.com/file/d/1Q3CWlM82G-oxjZYcPtvnFVa_LUwVWKc_/view?usp=sharing)] [[drop](https://drive.google.com/file/d/14m-TnXoYPwdMGfrDLxVDBu3J7J4NdKZK/view?usp=sharing) [drop1](https://drive.google.com/file/d/1tKdvZVyrnDRuKpImqJKhv8S4IUGg9M_m/view?usp=sharing) [drop2](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing) [drop3](https://drive.google.com/file/d/143e0lfMrlYR9R3DHrBNwAK3vv-A9eSdO/view?usp=sharing)]
+[[thunder](https://drive.google.com/file/d/1tFQwjtHBsHQI6D4zDeNYAZIj_383lQNv/view?usp=sharing)]
 
 [[IMG_shantou_xuezhi_road_17.03.2022](https://drive.google.com/file/d/1KeaoFsmqwa_faI3p4Cf5Kmx-gWFv-Dsz/view?usp=sharing)]
 [[IMG_shantou_univ_road_such_uturn_14.03.2022](https://drive.google.com/file/d/1W0J3pHAY2NsSiIJ-oNtLrwkwK-TN--0K/view?usp=sharing)]
@@ -19,7 +20,7 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 
 DRAMA SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfIhYyqxCqJ/view?usp=sharing) [umbrella](https://drive.google.com/file/d/1TvIfobVeYKl8CjqTgp5FB2PE8KsK4yvF/view?usp=sharing) [umbrella2](https://drive.google.com/file/d/1_c8Gt_1L6smcBt0xDc3poTlKkaJiKD5r/view?usp=sharing)]
 
-DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1s5EEl-Q2hMq5ooledjKTJjvyAC7U_3Z6/view?usp=sharing) [disability](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
+DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing) [satan weak](https://drive.google.com/file/d/1pjLiwwj13jhssTZJLloUyR5gLNT9MJSY/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
 
 概念(conceptions)
 _________________________________________________________________________________
@@ -32,7 +33,7 @@ HighLight
 
 _________________________________________________________________________________
 
-微波蛇 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁: 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇
+微波蛇 阴间蛇(阴间蛇的个概念一出来，天下大惊啊 - 话蛇) 话蛇(它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇
 
 话蛇 它们可以一天24小时对着你说话，哪怕你在睡觉的时候，它们还在你耳边说，刚开始你把它们的话当真(比如去西天)，实际上啊(实际唱法)，它们只是为了说话而说话，有时甚至还会抢在你的前面多说，生怕你把它说烂的话说(意识)过去，你问它是否记得上一句说的是什么，它会以一句话作为总结(来回答它回答不了的问题):你还真的呢 你还真的呢，然后继续往后追词语
 
@@ -53,7 +54,7 @@ ________________________________________________________________________________
 龙在通过蛇的意念说话给人刁和蛇刁打工，被蛇或者龙念出的意识通过各自的接受设备去往各自那里，并且通过魔音(撒旦的哼哼声)明目张胆地反馈过来，反馈给龙和人听
 
 02.07.2022
-真假天眼：紫与粉(绿) 石幕
+真假天眼：紫与粉(绿) 粒石障
 
 _________________________________________________________________________________
 
