@@ -1,12 +1,12 @@
 BLACK IRON ERA [黑铁时代]
 
-2022.04.11 (770Lines pages words letters)
+2022.04.11 (780Lines pages words letters)
 
 Copyright (R) Yunhan Chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA]
 
-[PASSPORT NO. EG1767261，China] [EMAIL: winterstar.chun@gmail.com yunshan.zhu@qq.com yunhanch@gmail.com 634522290@qq.com] [MOBILE: (0086)18675412194 (0086)19880847074] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
+[PASSPORT NO. EG1767261，China] [EMAIL: winterstar.chun@gmail.com yunshan.zhu@qq.com yunhanch@gmail.com 634522290@qq.com] [MOBILE: (0086)19880847074] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
 
 [ADDRESS 1] Prof. HE Xuezhong (FWD: Chu Yunhan)，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
 
@@ -116,81 +116,83 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 23] paw patrol，let her go，peppa pig，[disney]let it go
 
-24] 后来 盛夏的果实 独角戏 用心良苦
+24] 冬季到台北来看雨 风中有朵雨做的云
 
-25] 城里的月光 庭院深深 千千阙歌 蓝色理想 飘雪 相思的债 逆流成河
+25] 梦醒时分 独角戏 盛夏的果实 后来 知道不知道 用心良苦 三朵花
 
-26] 都市夜归人 音乐心语 流行都市 蓝色理想 生活新概念 中国歌曲排行榜
+26] 城里的月光 庭院深深 千千阙歌 蓝色理想 飘雪
 
-27] Tennessee Waltz(1959)
+27] 都市夜归人 音乐心语 流行都市 蓝色理想 生活新概念 中国歌曲排行榜
 
-28] 神的传说 铁血丹心 东邪西毒 华山论剑
+28] Tennessee Waltz(1959)
 
-29] 黄金时代 一代女皇 李清照(1981)
+29] 神的传说 铁血丹心 东邪西毒 华山论剑
 
-30] 乱世香港 东方之珠 我可以抱你吗 大海
+30] 黄金时代 一代女皇 李清照(1981)
 
-31] 东山顶上 霜叶红于二月花 古月照今尘 不装饰你的梦
+31] 乱世香港 东方之珠 我可以抱你吗 大海
 
-32] 蝴蝶梦 达芙妮 情人 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
+32] 东山顶上 霜叶红于二月花 古月照今尘 不装饰你的梦
 
-33] 孔雀蓝 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
+33] 蝴蝶梦 达芙妮 情人 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
 
-34] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
+34] 孔雀蓝 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
 
-35] 人海 滚滚红尘 从前慢 殇 太多 爱就爱了
+35] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
+
+36] 人海 滚滚红尘 逆流成河 从前慢 殇 太多 爱就爱了
  
-36] BBC - heart beating，Virginia Woolf's voice craftmanship 1937
+37] BBC - heart beating，Virginia Woolf's voice craftmanship 1937
 
-36] The troubles，Volcano，Twitter，Vita and Virginia
+38] The troubles，Volcano，Twitter，Vita and Virginia
 
-38] 黄金时代 安和桥北 - 斑马
+39] 黄金时代 安和桥北 - 斑马
 
-39] 魂断蓝桥 A time for us
+40] 魂断蓝桥 A time for us
 
-39] Rivers of babylon，I see a boat on the river
+41] Rivers of babylon，I see a boat on the river
 
-41] 大鱼 左手指月[萨顶顶] 传奇[Legend]
+42] 大鱼 左手指月[萨顶顶] 传奇[Legend]
 
-42] 生死劫 荒野生存(Into the wild)
+43] 生死劫 荒野生存(Into the wild)
 
-43] 2 lions，3 idiots，trøndertaxi 07373，seven-eleven
+44] 2 lions，3 idiots，trøndertaxi 07373，seven-eleven
 
-44] 女王的棋局 幻爱(反移情) 鱼龙(ammonites)
+45] 女王的棋局 幻爱(反移情) 鱼龙(ammonites)
 
-45] 钢琴家 钢琴课 海上钢琴师(1900)
+46] 钢琴家 钢琴课 海上钢琴师(1900)
 
-46] 印象日出(Claude Monet 1872)
+47] 印象日出(Claude Monet 1872)
 
-47] 海牙的屋顶(Vincent Willem van Gogh 1882)
+48] 海牙的屋顶(Vincent Willem van Gogh 1882)
 
-48] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
+49] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
 
-49] Lipton black tea，PEFC certified，NL BE SE FI DK NO
+50] Lipton black tea，PEFC certified，NL BE SE FI DK NO
 
-50] NIVEA SUN (Protect & refresh，Cooling Sun Mist，50 HIGH)
+51] NIVEA SUN (Protect & refresh，Cooling Sun Mist，50 HIGH)
 
-51] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
+52] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
 
-52] SPOTIFY [de cn(u takes shopify，I take spotify)] 古月照今尘 天籁所在的地方
+53] SPOTIFY [de cn(u takes shopify，I take spotify)] 古月照今尘 天籁所在的地方
 
-53] Megatropolis，heavy metal never dies，big hero 6 - immortals(i am mo，r ta list)[youtube]，take five
+54] Megatropolis，heavy metal never dies，big hero 6 - immortals(i am mo，r ta list)[youtube]，take five
 
-54] Caledonia-MTYYW，Iona，6979-20-Years-The-Civil-Wars-MTYYW
+55] Caledonia-MTYYW，Iona，6979-20-Years-The-Civil-Wars-MTYYW
 
-55] 特洛伊 勇敢的心 哈利波特 爱丽丝的仙境
+56] 特洛伊 勇敢的心 哈利波特 爱丽丝的仙境
 
-56] 时间简史 美丽心灵 模仿游戏 命运交响曲
+57] 时间简史 美丽心灵 模仿游戏 命运交响曲
 
-57] 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
+58] 相思的债 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
 
-58] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
+59] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
 
-59] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
+60] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
 
-60] One woman's cross manifest
+61] One woman's cross manifest
 
-61] 女神[文艺 农业 战斗 战争 记忆]
+62] 女神[智慧 爱情 文艺 农业 战争 战斗 苏美 自由 记忆]
 
 
 B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
