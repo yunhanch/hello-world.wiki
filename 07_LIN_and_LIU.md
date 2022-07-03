@@ -6,7 +6,7 @@ Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[GOOGLE FILE](https://drive.google.com/file/d/1suUViUsO1FR4Tum--y3aNcFBqG5Np2Ef/view?usp=sharing)
+[GOOGLE FILE](https://drive.google.com/file/d/1V2mlsdP4O2K1eTOJFuvRzkhFDa3fNHn1/view?usp=sharing)
 [图片]()
 
 _________________________________________________________________________________
@@ -594,19 +594,19 @@ WINDOWS窗口
 如果我的爱 只能在梦里表白
 我愿沉睡万载永不醒来
 
-月光愛人[[LINK](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
-我醒來 睡在月光裡 下弦月 讓我想你
-不想醒過來 誰明白 怕眼睜開 你不在
-愛人心 深如海 帶我去 把它找回來
-請愛我 一萬年 用心愛
-我願為了愛成全 別醒來
-永恆哪 在不在 怪我的心 放不開
-北極星 帶我走 別躲藏 把愛找出來
-我愛你 每一夜
-我等待 我的心 為了愛 睡在月之海
-孤單的我 想念誰 誰明白
+月光爱人[[LINK](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
+我醒来 睡在月光里 下弦月 让我想你
+不想醒过来 谁明白 怕眼睁开 你不在
+爱人心 深如海 带我去 把它找回來
+请爱我 一万年 用心爱
+我愿为了爱成全 別醒来
+永恒哪 在不在 怪我的心 放不开
+北极星 带我走 別躲藏 把爱找出來
+我爱你 每一夜
+我等待 我的心 为了爱 睡在月之海
+孤单的我 想念谁 谁明白
 等待真心人把我吻醒
-我願為了愛沉睡 到永遠
+我愿为了爱沉睡 到永远
 
 故事集锦
 [青蒿素 画 果茶]
