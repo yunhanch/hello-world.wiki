@@ -13,6 +13,7 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 [[ads](https://drive.google.com/file/d/1N0oaTqqjgf53YW6h0uDOLGtKllcp3T0I/view?usp=sharing)]
 [[ads1](https://drive.google.com/file/d/1pMRb_wSJJ3kvUfzD6XsNlFYnyhUxfoG-/view?usp=sharing)]
 [[ads2](https://drive.google.com/file/d/1jzgWiFq4gZXU6QQdtyyaPsZjgor5Xw24/view?usp=sharing)]
+[[lot](https://drive.google.com/file/d/1Z9QLOn_aVYiujNRVJz1Utje-SM8qu0p-/view?usp=sharing)]
 
 [[IMG_shantou_xuezhi_road_17.03.2022](https://drive.google.com/file/d/1KeaoFsmqwa_faI3p4Cf5Kmx-gWFv-Dsz/view?usp=sharing)]
 [[IMG_shantou_univ_road_such_uturn_14.03.2022](https://drive.google.com/file/d/1W0J3pHAY2NsSiIJ-oNtLrwkwK-TN--0K/view?usp=sharing)]
