@@ -280,7 +280,7 @@ April 2022 movement(3 people) from BE501(east) to BW501(west)，difference betwe
 
 柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦 西斯)
 
-SNAKE 英 -> 法 -> 德 机械车团 ntnu: neuro hunt mi
+SNAKE 英 -> 法 -> 德 机械车团 ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
 
 ----
 
@@ -341,6 +341,7 @@ du er ikke do，du er u，do er toilet，so to do
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
 xyon only JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades ipad screen
 大丰 丰产 Harvest
+love
 Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue，mega green) Bunnpris(yellow and black，Bunnpris ottis BBB)
 Bank(NO) DNB(200000Kr disappeared) BnBank
 "字读半边不算错"(?)
