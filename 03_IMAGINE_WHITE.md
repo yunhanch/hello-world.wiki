@@ -257,6 +257,16 @@ SK339  Trondheim TRD->OSL 17DEC OSLO        2021
 KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
 MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
 
+----
+
+run
+
+word and energy: weight of character，un(u:adjective) or u of n(u:noun)，gc(c of g)，ge(g of e)
+
+r: verb
+
+----
+
 合同期
 欧洲地图中的"RED"区域 英联邦: 英国 欧盟: 法国 (荷兰 比利时 卢森堡 爱尔兰 摩纳哥) (英法战争)
 
@@ -278,24 +288,18 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦 西斯)
-
-SNAKE 英 -> 法 -> 德 机械车团 ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
-
-----
-
-run
-
-word and energy: weight of character，un(u:adjective) or u of n(u:noun)，gc(c of g)，ge(g of e) 
-
-r: verb
-
-----
-
 德 Germany DE or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日尔曼
 
 机械化 钢铁意志 二战
 
+柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦 西斯)
+
+SNAKE 英 -> 法 -> 德 机械车团 ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
+
+房车 world best cake
+房价 (human hooks)
+
+----
 弗兰克 法兰克
 奥林匹斯(olympus) 奥林匹克(olympic)
 冠词(article) an(english) en(norsk)
@@ -390,9 +394,12 @@ un united kingdom，united states，united nations
 雲 云
 空 红
 万 方
+方 房
+生 产 (生产 产生)
 力 办
 祀 神
 ho he
+hair tail
 孔 hole
 university universe
 梦 meng mong
