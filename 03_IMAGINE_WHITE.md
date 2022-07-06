@@ -130,7 +130,7 @@ huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singular
 
 紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋
 
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(胡兰成 金庸 李煜) 小猪佩琦|pigs 小鸡快跑 tre bukkene bruse 8371终身不进紫禁城 圆明园 朱允文
+改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(3)(李煜 胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 tre bukkene bruse 8371终身不进紫禁城 圆明园 朱允文
     2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
 
 湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字)
@@ -141,9 +141,28 @@ huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singular
 
 60年 1893 1953
 
-EDUROAM [NTNU，GTIIT]
+中国这么大一个国家为什么出不了天才(genius)? – 钱学森
+intelligence manufacture，made in china
 
-BE501锁的解法  先拧上栓子 后用钥匙锁一圈 再打开栓子 从外面打不开
+两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
+西岐[jew 周] 东华[east 王]
+王室 林 朱
+屈臣氏 林(木) -> 叶(水) 朱(木) -> 周(水)
+鲁迅(周氏三兄弟 朱安 鲁氏) 巩俐(周元强 周小琴) 周小琴(新加坡 周)
+陈平(三毛 张爱玲姐姐的女儿) 张爱玲(1920 祖父与外曾祖父 张佩纶与李鸿章 母亲黄逸梵 弗吉尼亚母亲妹妹的女儿 十八春) 陈喆(琼瑶 1938) 张盈盈
+林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
+查良镛(金庸) (穆旦) (徐志摩|陆小曼|陈赓)  朱玫(2nd姑) 查海生(海子 巧珍)
+杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
+
+汪伦与崔护 (桃花潭水 人面桃花)
+QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的心
+
+朝鲜
+
+中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
+戊戌变法 戊戌六君子 方志敏
+
+徐 Xu (徐志摩 Su苏 戌 HUNT)
 
 三毛的笔法（向左倾 左上右下）父亲和祖父的笔法向右倾 左下右上)
 魔方公式 左小鱼 右小鱼
@@ -154,15 +173,14 @@ BE501锁的解法  先拧上栓子 后用钥匙锁一圈 再打开栓子 从外�
 东东东 白白白 4饼 22万 111条 66条5饼
 999955万 554433条22饼
 
-中国这么大一个国家为什么出不了天才(genius)? – 钱学森
-intelligence manufacture，made in china
+EDUROAM [NTNU，GTIIT]
 
+BE501锁的解法  先拧上栓子 后用钥匙锁一圈 再打开栓子 从外面打不开
 
 a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
 斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
 Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
 [https://www.youtube.com/watch?v=jYySvYKGong&list=PLrScLNvDqA-an3mEvadEDCE4WIQd96rVn&index=1]
-
 
 b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14)（Vanessa Bell，Isabelle伊莎贝尔）[宇宙学 时间简史 从大爆炸到黑洞 奇点 singularity 万物理论 The Theory of Everything]
 [https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E9%9C%8D%E9%87%91]
@@ -260,24 +278,7 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
-西岐[jew 周] 东华[east 王]
-鲁迅(周氏三兄弟 朱安 鲁氏) 巩俐(周元强 周小琴) 周小琴(新加坡 周)
-陈平(三毛 张爱玲姐姐的女儿) 张爱玲(1920 祖父与外曾祖父 张佩纶与李鸿章 母亲黄逸梵 弗吉尼亚母亲妹妹的女儿 十八春) 陈喆(琼瑶 1938) 张盈盈
-林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
-查良镛(金庸) 朱玫(2nd姑) 查海生(海子 巧珍)
-小周(2): 胡兰成 金庸 (穆旦) (徐志摩|陆小曼|陈赓)
-杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
-
-汪伦与崔护 (桃花潭水 人面桃花)
-QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的心
-
-朝鲜
-
-中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
-戊戌变法 戊戌六君子 方志敏
-
-徐 Xu (徐志摩 Su苏 戌 HUNT)
+柏林墙 （1961 1989)
 
 ----
 
