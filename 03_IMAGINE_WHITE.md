@@ -278,9 +278,9 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦)
+柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦 西斯)
 
-SNAKE 英 -> 法 -> 德  机械车团
+SNAKE 英 -> 法 -> 德 机械车团 ntnu: neuro hunt mi
 
 ----
 
