@@ -13,7 +13,9 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 [[ads](https://drive.google.com/file/d/1N0oaTqqjgf53YW6h0uDOLGtKllcp3T0I/view?usp=sharing)]
 [[ads1](https://drive.google.com/file/d/1pMRb_wSJJ3kvUfzD6XsNlFYnyhUxfoG-/view?usp=sharing)]
 [[ads2](https://drive.google.com/file/d/1jzgWiFq4gZXU6QQdtyyaPsZjgor5Xw24/view?usp=sharing)]
-[[lot](https://drive.google.com/file/d/1Z9QLOn_aVYiujNRVJz1Utje-SM8qu0p-/view?usp=sharing)]
+[[mess](https://drive.google.com/file/d/1Z9QLOn_aVYiujNRVJz1Utje-SM8qu0p-/view?usp=sharing)]
+[[worm](https://drive.google.com/file/d/1NhMuM7GuyA7Z1aJ0sYnvccI1Juqx8Irk/view?usp=sharing)]
+[[crush(https://drive.google.com/file/d/1dNfw2-yurbTJxcRwBsVJsTYdbTaRiEKI/view?usp=sharing)]
 
 [[IMG_shantou_xuezhi_road_17.03.2022](https://drive.google.com/file/d/1KeaoFsmqwa_faI3p4Cf5Kmx-gWFv-Dsz/view?usp=sharing)]
 [[IMG_shantou_univ_road_such_uturn_14.03.2022](https://drive.google.com/file/d/1W0J3pHAY2NsSiIJ-oNtLrwkwK-TN--0K/view?usp=sharing)]
@@ -75,3 +77,5 @@ ________________________________________________________________________________
 蛇：你怎么不怕的？
 答: 你怎么不笑的?
 问: 我不笑的原因啊? (原因句法) 我不笑的同时呢? 同时基因到啊子看（同时句法）
+
+魔鬼用塞满了痰的咀在远处说：人刁的裤裆里塞满了杂碎 怕啊没得命啊 笑啊没得命啊
