@@ -1,6 +1,6 @@
 IMAGINE WHITE[证悟空性 洞穿本质 权力声色 逻辑规则]
 
-2022.03.21 (860Lines pages words letters)
+2022.03.21 (870Lines pages words letters)
 
 Copyright (R) yunhan chu，2022 - 2042
 
@@ -120,7 +120,7 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 4) 线索 (threads)
 有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
 
-阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 耶稣的妹妹 尔东陈 陶冬妹 仲培鑫 陶华碧 关尔郑 又尔邓 深红与浅绿 两个疫苗 container
+阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 耶稣的妹妹 尔东陈 尔东升 陈升 陶冬妹 仲培鑫 陶华碧 郑 邓 深红与浅绿 两个疫苗 container
 
 zi and mo，25 Feb， 25% snake
 
@@ -278,7 +278,9 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-柏林墙 （1961 1989)
+柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦)
+
+SNAKE 英 -> 法 -> 德  机械车团
 
 ----
 
