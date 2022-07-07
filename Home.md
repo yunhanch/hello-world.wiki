@@ -16,7 +16,8 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 [[mess](https://drive.google.com/file/d/1Z9QLOn_aVYiujNRVJz1Utje-SM8qu0p-/view?usp=sharing)]
 [[worm](https://drive.google.com/file/d/1NhMuM7GuyA7Z1aJ0sYnvccI1Juqx8Irk/view?usp=sharing)]
 [[crush](https://drive.google.com/file/d/1dNfw2-yurbTJxcRwBsVJsTYdbTaRiEKI/view?usp=sharing)]
-[[cry](https://drive.google.com/file/d/14h42k2NTFlqMhqYDGH4WIdg0PttKuOdS/view?usp=sharing)]
+[[cry](https://drive.google.com/file/d/1N3toNutAtHC1GSd9meFpxLsp4xQPF_Ax/view?usp=sharing)]
+[[cry1](https://drive.google.com/file/d/14h42k2NTFlqMhqYDGH4WIdg0PttKuOdS/view?usp=sharing)]
 [[cry2](https://drive.google.com/file/d/1tUWZ-RNWNiNICs54D_lM4NlJUJfo_LE2/view?usp=sharing)]
 
 [[IMG_shantou_xuezhi_road_17.03.2022](https://drive.google.com/file/d/1KeaoFsmqwa_faI3p4Cf5Kmx-gWFv-Dsz/view?usp=sharing)]
@@ -76,8 +77,12 @@ ________________________________________________________________________________
 神与魔 人与刁的本质区别: 知耻
 
 06.07.2022
-蛇：你怎么不怕的？
-答: 你怎么不笑的?
+蛇：你怎啊不怕的？
+答: 你怎啊不笑的?
 问: 我不笑的原因啊? (原因句法) 我不笑的同时呢? 同时基因到啊子看（同时句法）
 
 魔鬼用塞满了痰的咀在远处说：人刁的裤裆里塞满了杂碎 怕啊没得命啊 笑啊没得命啊
+
+07.07.2022
+魔 - 林 i 广鬼
+魔鬼的声音在外面说 人刁的声音在外面叫
