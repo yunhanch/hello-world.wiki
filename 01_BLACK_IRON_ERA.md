@@ -192,7 +192,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 61] One woman's cross manifest
 
-62] 女神[智慧 爱情 文艺 农业 战争 战斗 苏美 自由 记忆]
+62] 女神[智慧 爱情 文艺 农业 战争 战斗 苏美 风情 记忆 正义 自由]
 
 
 B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
