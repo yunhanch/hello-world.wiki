@@ -44,7 +44,7 @@ To Human: 知道意识不是一件值得提倡的事情 只是如果你说了关
 
 _________________________________________________________________________________
 
-黑洞意念蛇(来自黑洞的淫荡的俗气 每天叼的就是性欲基) 话蛇(黑洞蛇的个概念一出来，天下大惊啊 - 它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇 微波蛇
+黑洞意念蛇(来自黑洞的淫荡的俗气 每天叼的就是性欲基) 话蛇(黑洞蛇的个概念一出来，天下大惊啊 - 它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇 探蛇 微波蛇
 
 话蛇 它们可以一天24小时对着你说话，哪怕你在睡觉的时候，它们还在你耳边说，刚开始你把它们的话当真(比如去西天)，实际上啊(实际唱法)，它们只是为了说话而说话，有时甚至还会抢在你的前面多说，生怕你把它说烂的话说(意识)过去，你问它是否记得上一句说的是什么，它会以一句话作为总结(来回答它回答不了的问题):你还真的呢 你还真的呢，然后继续往后追词语
 
@@ -96,4 +96,4 @@ ________________________________________________________________________________
 
 还魔心法 风火劈魔 分送人刁 天绝地灭
 
-DE國心理 各种试探(车团 声蛇 场景戏 性欲基因 描述心理 解释行为 心理探测 心理挖掘) 只不过我知道你的意识呢？
+DE國心理 各种试探(车团 声蛇 场景戏 性欲基因 描述心理 解释行为 心理探测 心理挖掘) 探蛇 这里试一下 那里拱一下 只不过我知道你的意识呢？
