@@ -288,7 +288,7 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-德 Germany DE or GE? 法兰克福 Spotify Guess 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日尔曼 白 金陵体育
+德 Germany DE or GE? 法兰克福 Spotify Guess 亚历山大 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日尔曼 白 金陵体育
 
 机械化 钢铁意志 二战
 
