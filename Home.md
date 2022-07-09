@@ -97,7 +97,7 @@ OK: O K
 
 KO: K O
 
-OK is less accurate than KO，the first O is more general(GE or DE)，the second O is more exact
+OK is less accurate than KO，the first O is more general(泛指，GE or DE，你不准确，你连自己國家的简称都没有搞清楚，你不可以做Quality Control)，the second O is more exact
 
 蛇生怕你做对事情 你做对了 它会着急 用着急的口气逼迫你往不对的方向做(它强或者弱到一定程度都可以用着急和焦虑的口气让你屈服，人会从中感到无形的压力，这也是他们容易屈服的原因 他们会不由自主地往坏的方向做 通过让自己和他人过不好去满足蛇的愿望) 它也会直接告诉你它癞和他癞的焦虑：这也是他癞砸躁(着急)的原因 (当然也有咒骂: 你死无葬身之地的话呢 这个反而没有攻击力)
 
