@@ -93,9 +93,7 @@ ________________________________________________________________________________
 
 它们喜欢通过文字打，通过篡改文字的含义攻击你，并获得自己免死的权利，不知道在罪犯在被枪毙前，把'枪毙'认为成QB，是不是就可以(JKY)不死
 
-OK: O K
-
-KO: K O
+OK KO
 
 OK is less accurate than KO，the first O is more general(泛指，GE or DE，你不准确，你连自己國家的简称都没有搞清楚，你不可以做Quality Control)，the second O is more exact
 
