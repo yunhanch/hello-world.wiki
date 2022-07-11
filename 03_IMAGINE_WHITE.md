@@ -166,6 +166,8 @@ intelligence manufacture，made in china
 
 天干地支  87丁卯
 
+后羿(HY)射日 吴刚(WG)伐木 嫦娥(CE)奔月(MOON) 玉兔 守株待兔 柳 茆
+
 QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的心 面纱
 
 朝鲜
