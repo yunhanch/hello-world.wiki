@@ -48,7 +48,7 @@ ________________________________________________________________________________
 
 黑洞意念蛇(来自黑洞的淫荡的俗气 每天叼的就是性欲基) 话蛇(黑洞蛇的个概念一出来，天下大惊啊 - 它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇 探蛇 微波蛇
 
-蛇读意识的方式 它会用攻击性的方式重复同一句话 直到你往下想 比方说：这个XX丫头狡猾晐(蛇冞) 好像它很有权利去判谁的是非 它说你怎么样 你就得怎么样
+蛇读意识的方式 它会用攻击性的方式重复同一句话 直到你往下想 比方说：这个XX丫头狡猾晐(蛇冞) 好像它很有权利去判谁的是非 它说你怎么样 你就得怎么样 而且三句话不离一个脏字
 
 意念蛇 它们可以躲在你家里的任何角落制造动静，它们可以在头顶上制造烟景(因为是意念 雨打不掉)，它们可以钻到你的大脑和身体内部捣乱，作恶是它们的本质属性，它们不会因为你能制服它们，就停止作恶，它们会一直作，只要它们不死，它们能捕捉你大脑中的每一个细微的意识甚至呼吸的感觉并做出诠释，用诙谐的方式说出来，并且咬住不放说这是你说的，每时每刻都能制造心理映射，跟草原上的明镜似的，你没有任何的隐私，公的母的都在你旁边 它们特别地擅长钻空子
 
