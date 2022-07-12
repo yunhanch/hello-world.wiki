@@ -154,6 +154,8 @@ intelligence manufacture，made in china
 查良镛(金庸) (穆旦) (徐志摩|陆小曼|陈赓) 朱玫(2nd姑) 查海生(海子 巧珍)
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
+阿尔弗雷德·诺贝尔(Alfred Bernhard Nobel，1833.10.21 - 1896.12.10) 1901 物理 化学 医学 文学 和平 1968 经济
+
 鲁  鲁宾逊漂流记  齐鲁青未了
 
 汪伦与崔护 (桃花潭水 人面桃花) 丰台与房山 汕头与宁波 同济与复旦 复兴与复旦
@@ -167,6 +169,10 @@ intelligence manufacture，made in china
 天干地支  87丁卯
 
 后羿(HY)射日 吴刚(WG)伐木 嫦娥(CE)奔月(MOON) 玉兔 守株待兔 柳 茆
+
+杯弓蛇影 狐假虎威
+
+Artificial Neural Network 切诺贝利(1986.04.26)
 
 QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的心 面纱
 
@@ -295,13 +301,15 @@ FR HL +5 years (how many years exactly?)
 十五的月亮
 GTIIT 5th floor
 
+诺曼底(Normandie) 维京 查理三世
+
 (+1 神雕侠侣 16年)(?)
 "十五的月亮十六圆"  1) 如何证明这句话是对的？2)如果十五的月亮十六圆，则没有一个月的月亮在十六号是圆的，16:12(Feb)，16:14，16:15
 no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-德 Germany DE or GE? 法兰克福 Spotify Guess 亚历山大 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日尔曼 白 金陵体育
+德 Germany DE or GE? 法兰克福 Spotify Guess 亚历山大 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日耳曼 白 金陵体育
 
 机械化 钢铁意志 二战
 
@@ -344,6 +352,11 @@ echo: 回音 回声
 因 徽因 只因 基因 (barebarn eller søsken)
 gwas (covariate，phenotype)，scientific spirit or surface polite
 
+
+EN               DE
+Oddgeir          Fritsche
+Guy Frederick    Oleksander Andreassen
+                 
 z finalize
 
 radio mo mo mo ...
@@ -462,7 +475,7 @@ surname 张 王 李 。。。
 
 2个: 长江|香港(john/johan/yunhan 翰林院)，moon
 天空幻景 - 乌云压境 幻象丛生: 蒙克[呐喊] 弗吉尼亚[Virginia Woolf and Mrs. Dalloway (1987) @38min]
-梦中幻景: 巩章赵，MH&周，Hunting 龙华站，八月初四 八月初五，魔童降世，两只凤凰就这样没了，根龙水珍 大明连芳，小鸡奄奄一息，oc(oslo)，arne，地下室的灯(关与不关 都有辐射) landlord's cat: 我知道你们要杀我 但是杀我不是那么容易的
+梦中幻景: 巩章赵，MH&周，Hunting 龙华站，八月初四 八月初五，魔童降世，两只凤凰就这样没了，根龙水珍 大明连芳，小鸡奄奄一息，oc(oslo 47 48)，arne，地下室的灯(关与不关 都有辐射) landlord's cat: 我知道你们要杀我 但是杀我不是那么容易的
 金刚经 军鼓(民防) 窗外大风 地下室 游泳馆(wave tide venus cupid) 到灯塔去(2)
 声学 高速公路 roundabout fly
 Tail in the sky，ring from church，st. olav: hearts on the tree，church: sculpture of the building，names on the tombstone，chorus on the square
@@ -504,7 +517,7 @@ Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978
 2015.08.12 天津港危化品仓库爆炸事件 瑞海国际物流中心 两次爆炸 地震 蘑菇云 445吨TNT炸药
 火灾，甚至核爆炸是因为魔蛇(DEVIL SNAKES)是高能物质，可以让易燃易爆物急聚到很高的温度，导致特大事故，它们之前身上以压缩的形式汇聚了很大的能量，其严重程度不亚于核，40多年，被意识流消耗了许多(文字的力量)，它们读意识读上了瘾，它们没有嘴，通过能量念意识，每念一句话都要消耗很多的能量(在能量急聚的情况下，消耗愈多，它们喜欢读文字的原因是因为它们认为文字中含有能量，文字通过大脑意识流可以转化为能量，但是对于有力量的大脑，它们的能量入不敷出)，这也是他们每天给它们补充大量能量的原因
 
-切诺贝利和日本核泄漏
+切诺贝利(1986.04.26)
 核设施是高度机密的，每一个步骤都有严格的规范，一般人是没有权限去接触的，只有熟悉专门技术路线的专家才能被允许去操作，这里有层层关卡，不是任何人甚至是军方随随便便可以进去的，只有看不见的魔蛇可以进去，它们承认是它们干的，但是有人把它们带过去的，事先告诉它们如何做，它们会去御里面的人去干他们想让他们干的事，它们一般情况下会让他们发生不正常或非理性的行为，互相之间产生矛盾与暴力冲突
 
 SARS，Coronavirus，Influ
