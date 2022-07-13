@@ -4,6 +4,8 @@
 
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
+[[图片](https://drive.google.com/file/d/1D_WrKmCjgTfCsGSCfOB27GNaSo1qHIUm/view?usp=sharing)]
+
 [SNAKE DIRTY](https://drive.google.com/file/d/1WsrcpsuG1AoOgc8jB0O0CbeNWNllCXgf/view?usp=sharing) [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing)] [[Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
 
 SNAKE HOOK(SLY SNAKE) [[listen](https://drive.google.com/file/d/1dKhS55S4mJa0mDyXF6oDyq3YNV1n0FQy/view?usp=sharing) [hoot1](https://drive.google.com/file/d/12ptCNymbxiPE3nS0C-kEjjGd2oGNV7ra/view?usp=sharing) [hoot2](https://drive.google.com/file/d/10vxUh4yo-Sk28wTW1GeGk4BcTsIvfGKk/view?usp=sharing) [hold](https://drive.google.com/file/d/1Vrb5HvHUwvc1ngQ4MoMztKlX-ELk7COd/view?usp=sharing) [disagree](https://drive.google.com/file/d/15AE9UCCrg3CX47GcT5hgX2m0-j1U3HwS/view?usp=sharing) [drain](https://drive.google.com/file/d/1ktO1PMGWXzLMCrGDdkZeOoSChjU2FYD1/view?usp=sharing)]
