@@ -197,7 +197,7 @@ EDUROAM [NTNU，GTIIT]
 
 西藏 重庆
 
-朝鲜
+朝鲜 越南 墨西哥
 
 a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
 斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
