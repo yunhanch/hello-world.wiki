@@ -179,6 +179,8 @@ Artificial Neural Network 切诺贝利(1986.04.26)
 
 QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的心 面纱
 
+邓丽君 一代歌后 永远的亚洲情人
+
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
 戊戌变法 戊戌六君子 方志敏
 
@@ -197,7 +199,11 @@ EDUROAM [NTNU，GTIIT]
 
 西藏 重庆
 
-朝鲜 越南 墨西哥
+天津 香港 上海 青岛
+
+华盛顿 (Washington)
+
+朝鲜 越南 墨西哥 西雅图 阿尔卑斯 慕尼黑
 
 a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
 斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
