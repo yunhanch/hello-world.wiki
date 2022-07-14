@@ -429,7 +429,7 @@ S 江苏[Jiangsu] 浙江[Zhejiang] (OPTIONAL 上海[Shanghai] 安徽[Anhui] 河�
 
 T 北京[Beijing] 天津[Tianjin] (OPTIONAL 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning])
 
-2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.10.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page.
+2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.10.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page ASAP.
 
 
 世界城市和地区
