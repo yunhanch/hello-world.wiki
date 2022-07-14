@@ -425,17 +425,11 @@ ________________________________________________________________________________
 
 G 广东[Guangdong] 福建[Fujian] (OPTIONAL 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan])
 
-S 江苏[Jiangsu] 浙江[Zhejiang] (OPTIONAL 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi]
+S 江苏[Jiangsu] 浙江[Zhejiang] (OPTIONAL 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi])
 
 T 北京[Beijing] 天津[Tianjin] (OPTIONAL 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning])
 
-2] To become the rector of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU)，respectively since 22.05.2022 (salary: 200Million CNY/year in total after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page.
-
-3] Merge GTIIT and SHANTOU University into SHANZHOU University[汕州大学]
-
-4] Change the city name of SHANTOU to SHANZHOU
-
-5] Further plan
+2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.10.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page.
 
 
 世界城市和地区
