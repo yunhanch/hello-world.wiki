@@ -6,7 +6,7 @@ Copyright (R) Yunhan Chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA]
 
-[PASSPORT NO. EG1767261，China] [EMAIL yunshan.zhu@qq.com yunhanch@gmail.com 634522290@qq.com xuezhong.he@gtiit.edu.cn] [MOBILE (0086)18675412194 (0086)19880847074(x)] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
+[PASSPORT NO. EG1767261，China] [EMAIL yunshan.zhu@qq.com yunhanch@gmail.com 634522290@qq.com xuezhong.he@gtiit.edu.cn] [MOBILE (0086)18675412194 (0086)19880847074] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
 
 [ADDRESS 1] Prof. HE Xuezhong (FWD: Chu Yunhan)，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
 
@@ -306,7 +306,7 @@ The 12 selected members are expected to transfer their absolute nation power wit
 
 01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[France 法国] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] IE[Ireland 爱尔兰] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] RO[Romania 罗马尼亚]
 
-Likewise，the rest countries of EU before redefinition are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
+Likewise，the rest countries of EU before redefinition are expected to transfer respective absolute nation power separately to Yunhan Chu by ASAP.
 
 
 02] British Union [BU 英联]
@@ -317,7 +317,7 @@ The 10 members of British Union are expected to transfer their absolute politica
 
 01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
 
-Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu by 30.09.2022.
+Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
 Any country other than the members of British Union and Commonwealth of Nations initiated by British Empire is not allowed to use English as official language after 31.12.2022.
 
@@ -328,7 +328,7 @@ ________________________________________________________________________________
 
 United States(US, 50 states) mainly including democracy(blue) and republic(red) parties，the two parties may have divergences with respect to political values and interests (freedom，democracy，human right，etc.)，there can be adjustments among states due to ethnic and value issues leading to new layout of each state with shifted center and boundary within the map of US.
 
-As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 30.09.2022，unless it's a part of American Union(AU) created by Yunhan Chu as the queen of independent thought and free spirit.
+As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 31.12.2022，unless it's a part of American Union(AU) created by Yunhan Chu as the queen of independent thought and free spirit.
 
 Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
 
@@ -421,7 +421,7 @@ ________________________________________________________________________________
 
 陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，I have the following plan:
 
-1] The below three unions are selected to be members of China Nations(CN) with (广州，苏州，北京) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the country，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 05.07.2022.
+1] The below three unions are selected to be members of China Nations(CN) with (广州，苏州，北京) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the country，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 19.07.2022.
 
 G 广东[Guangdong] 福建[Fujian] (OPTIONAL 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan])
 
