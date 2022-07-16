@@ -163,8 +163,10 @@ intelligence manufacture，made in china
 鲁  鲁宾逊漂流记
 龚  自珍
 贺  子珍
+费
+易
 
-汪伦与崔护 (桃花潭水 人面桃花) 丰台与房山 汕头与宁波 同济与复旦 复兴与复旦
+汪伦与崔护 (桃花潭水 人面桃花) 丰台与房山 汕头与宁波 同济与复旦 复兴与复旦 李若飞与易中天
 
 [宁波诺丁汉大学 广东以色列理工学院]
 
@@ -432,6 +434,7 @@ un united kingdom，united states，united nations
 贝 费
 子 李
 法 弗
+洪 共
 崔 霍
 雷 田
 雲 云
