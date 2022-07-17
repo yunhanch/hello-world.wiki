@@ -433,7 +433,7 @@ G 广东[Guangdong] 福建[Fujian] (OPTIONAL 江西[Jiangxi] 湖南[Hunan] 湖�
 
 S 江苏[Jiangsu] 浙江[Zhejiang] (OPTIONAL 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi])
 
-T 北京[Beijing] 天津[Tianjin] (OPTIONAL 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning])
+T 北京[Beijing(天京)] 天津[Tianjin(津门)] (OPTIONAL 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning])
 
 H 香港[Hongkong] 珠海[Zhuhai] 澳门[Macau] 台湾[Taiwan]
 
