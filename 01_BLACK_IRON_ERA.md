@@ -310,7 +310,7 @@ Based on the current constituion of EU，the below 12 countries are selected for
 
 The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Brussels or Stockholm，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[France 法国] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] IE[Ireland 爱尔兰] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] RO[Romania 罗马尼亚] 12] Spain[ES 西班牙]
+01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[France 法国] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] ES[Spain 西班牙] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] RO[Romania 罗马尼亚] 12] IE[Ireland 爱尔兰]
 
 Likewise，the rest countries of EU before redefinition are expected to transfer respective absolute nation power separately to Yunhan Chu by ASAP.
 
