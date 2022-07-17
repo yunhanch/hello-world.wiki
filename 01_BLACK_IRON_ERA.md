@@ -423,7 +423,7 @@ G | 共和
 _________________________________________________________________________________
 
 
-04] China Nations [CN 中联]
+04] China Union [CU 中联]
 
 陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，I have the following plan:
 
