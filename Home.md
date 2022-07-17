@@ -18,7 +18,7 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 [[mess](https://drive.google.com/file/d/1Z9QLOn_aVYiujNRVJz1Utje-SM8qu0p-/view?usp=sharing)]
 [[worm](https://drive.google.com/file/d/1NhMuM7GuyA7Z1aJ0sYnvccI1Juqx8Irk/view?usp=sharing)]
 [[crush](https://drive.google.com/file/d/1dNfw2-yurbTJxcRwBsVJsTYdbTaRiEKI/view?usp=sharing)]
-[[cry](https://drive.google.com/file/d/1N3toNutAtHC1GSd9meFpxLsp4xQPF_Ax/view?usp=sharing)]
+[[cry](https://drive.google.com/file/d/1LUaUKsKVGAnoG5XYD9HZeR0L_o0ikG7-/view?usp=sharing)]
 [[cry1](https://drive.google.com/file/d/14h42k2NTFlqMhqYDGH4WIdg0PttKuOdS/view?usp=sharing)]
 [[cry2](https://drive.google.com/file/d/1tUWZ-RNWNiNICs54D_lM4NlJUJfo_LE2/view?usp=sharing)]
 
@@ -32,6 +32,9 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 DRAMA SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfIhYyqxCqJ/view?usp=sharing) [umbrella](https://drive.google.com/file/d/1TvIfobVeYKl8CjqTgp5FB2PE8KsK4yvF/view?usp=sharing)]
 
 DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing) [satan weak](https://drive.google.com/file/d/1pjLiwwj13jhssTZJLloUyR5gLNT9MJSY/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
+
+DRAGON
+[[speak](https://drive.google.com/file/d/1e3BvN4uJwmrT0O2g6acoHPdm7R335HrM/view?usp=sharing)][[listen](https://drive.google.com/file/d/15knOxveK5E4n7fGQbhZNhBCMOqy8rgk4/view?usp=sharing)]
 
 概念(conceptions)
 _________________________________________________________________________________
