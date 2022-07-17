@@ -192,11 +192,13 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 59] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
 
-60] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
+60] 星星(vitas)，Fairy tale (Alexander)
 
-61] One woman's cross manifest
+61] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
 
-62] 女神[智慧 爱情 文艺 农业 战争 战斗 苏美 风情 记忆 正义 自由]
+62] One woman's cross manifest
+
+63] 女神[智慧 爱情 文艺 农业 战争 战斗 苏美 风情 记忆 正义 自由]
 
 
 B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
@@ -289,7 +291,7 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU 澳大利亚] 02] Spain[ES 西班牙] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] United States[US 美国]
+01] Australia[AU 澳大利亚] 02] Russia[RU 俄罗斯] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] United States[US 美国]
 
 The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
 
@@ -308,7 +310,7 @@ Based on the current constituion of EU，the below 12 countries are selected for
 
 The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Brussels or Stockholm，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
 
-01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[France 法国] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] IE[Ireland 爱尔兰] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] RO[Romania 罗马尼亚]
+01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[France 法国] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] IE[Ireland 爱尔兰] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] RO[Romania 罗马尼亚] 12] Spain[ES 西班牙]
 
 Likewise，the rest countries of EU before redefinition are expected to transfer respective absolute nation power separately to Yunhan Chu by ASAP.
 
