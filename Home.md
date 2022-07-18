@@ -4,7 +4,11 @@
 
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
-[[图片](https://drive.google.com/file/d/1D_WrKmCjgTfCsGSCfOB27GNaSo1qHIUm/view?usp=sharing)]
+_________________________________________________________________________________
+[[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
+
+_________________________________________________________________________________
+[[HOOKS 图片](https://drive.google.com/file/d/1D_WrKmCjgTfCsGSCfOB27GNaSo1qHIUm/view?usp=sharing)]
 
 [SNAKE DIRTY](https://drive.google.com/file/d/1WsrcpsuG1AoOgc8jB0O0CbeNWNllCXgf/view?usp=sharing) [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing)] [[Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
 
@@ -31,7 +35,7 @@ HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3v
 
 DRAMA SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfIhYyqxCqJ/view?usp=sharing) [umbrella](https://drive.google.com/file/d/1TvIfobVeYKl8CjqTgp5FB2PE8KsK4yvF/view?usp=sharing)]
 
-DEVIL SNAKES [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing) [satan weak](https://drive.google.com/file/d/1pjLiwwj13jhssTZJLloUyR5gLNT9MJSY/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
+DEVIL SNAKE [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing) [satan weak](https://drive.google.com/file/d/1pjLiwwj13jhssTZJLloUyR5gLNT9MJSY/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
 
 DRAGON
 [[speak](https://drive.google.com/file/d/1e3BvN4uJwmrT0O2g6acoHPdm7R335HrM/view?usp=sharing)][[listen](https://drive.google.com/file/d/15knOxveK5E4n7fGQbhZNhBCMOqy8rgk4/view?usp=sharing)]
@@ -82,7 +86,6 @@ ________________________________________________________________________________
 问: 你真的是个可爱的女人(客套话) 只是你得死的话呢?
 答: 说的个什的话 我听不懂噢
 赞：你还真的呢 你还真的呢
-答：是的啊 我是真的
 
 05.07.2022
 神与魔 人与刁的本质区别: 知耻
@@ -246,6 +249,9 @@ DE國心理 各种试探(车团 声蛇 场景戏 性欲基因 描述心理 解�
 
 18.07.2022
 实在没有办法的时候去打他癞的刁子，龍已经不知廉耻到这种地步
+
+龍其实是很狡猾的 它们利用蛇和人刁对付我 利用我对付人刁和蛇 所以它们可以想说什么说什么 上帝可以和蛇一起聚在我的后脑勺后说 到时候神不知鬼不觉地逃走 它们已经习惯了逃
+
 _________________________________________________________________________________
 故事集锦
 
