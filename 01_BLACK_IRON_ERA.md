@@ -15,13 +15,13 @@ ________________________________________________________________________________
 
 叶陈东西 各表一枝 普天之下 莫非龙土 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
-证悟空性 品汇格局 天下形势 观其大略 我中有你 你中有我 奥林匹克 纵横东西 中欧美三叶结 模方|木马|QQ 杠杆|跷板|QC 莱因|滑梯|Liftover 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique，they regard themselves not humans but spirits of United States，which means they should not have permit to live in any country on the earth)的算计里
+证悟空性 品汇格局 天下形势 观其大略 我中有你 你中有我 奥林匹克 横贯东西 中欧美三叶结 模方|木马|QQ 杠杆|跷板|QC 莱因|滑梯|Liftover 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique，they regard themselves not humans but spirits of United States，which means they should not have permit to live in any country on the earth)的算计里
 
 夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
 
 煌煌巨著 开篇布局 田忌赛马 以小博大 双城奇兵 虎口脱险 长虹贯日 收复河山 绝情谷 15年的契约 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 逻辑与算法 记忆与想象 模式与心理 结构与属性 语言与行为 语言含义的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
 
-黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通感天下
+黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇 横扫蛇烟 纵横天下的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通行天下
 
 FROM EAST TO WEST，FROM COAST TO COAST，COOP[库本] 与 MEGA[美格] 彼此不相欠 方能彼此相忘
 
