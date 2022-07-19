@@ -372,7 +372,7 @@ gwas (covariate，phenotype)，scientific spirit or surface polite
 
 
 EN               DE
-Oddgeir          Fritsche
+Oddgeir(NO)      Michael Fritsche
 Guy Frederick    Oleksander Andreassen
                  
 z finalize
