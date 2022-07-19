@@ -372,11 +372,13 @@ gwas (covariate，phenotype)，scientific spirit or surface polite
 
 
 EN               DE
-Oddgeir(NO)      Michael Fritsche
-Guy Frederick    Oleksander Andreassen
-                 
-z finalize
 
+Oddgeir(NO)      Michael Fritsche
+
+Guy Frederick    Oleksander Andreassen
+
+
+z finalize
 radio mo mo mo ...
 rabbit rabbish
 kommune olavhallen，violin，position，gave mari(3)，auto，ila，chorus，use cell，pilot，posten
