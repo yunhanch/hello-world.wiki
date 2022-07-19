@@ -371,11 +371,11 @@ echo: 回音 回声
 gwas (covariate，phenotype)，scientific spirit or surface polite
 
 
-EN               DE
+EN | DE
 
-Oddgeir(NO)      Michael Fritsche
+Oddgeir(NO) | Michael Fritsche
 
-Guy Frederick    Oleksander Andreassen
+Guy Frederick | Oleksander Andreassen
 
 
 z finalize
