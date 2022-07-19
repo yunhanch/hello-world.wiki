@@ -9,7 +9,7 @@ ________________________________________________________________________________
 
 [[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
 
-新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, B德 DDDe, e - 恶, b : d)
+新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, B德 DDDe, e - 恶, b : d cut tail & reverse)
 
 多年前的一场大雪在记忆里铺陈漫卷 多年前的心情如多年前的鸟窝 不知去向 - 那天的晨光
 
