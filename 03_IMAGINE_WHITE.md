@@ -133,6 +133,8 @@ huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singular
 改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(3)(李煜 胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 tre bukkene bruse 8371终身不进紫禁城 圆明园 朱允文
     2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
 
+博雅与艾玛  茵彤  朱茵  大话西游  周  阿朱  天龙八部  花红花火
+
 湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字)
                 | 
                 – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 梅艳芳(1963 卯)  60年
@@ -230,6 +232,8 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14)�
 1997年开始，Intel电脑开始协助维护霍金使用的电脑系统，维持沟通能力，荧屏上会有1组键盘，游标定时自动跳动，抽动一下脸颊，游标停下来，选择当下指到的按键，改善后的系统，Intel采用了最新的眼球追踪技术与脑波仪(electroencephalogram)作为操作界面
 還有一個網站提供「霍金聲音生成器 （Stephen Hawking Voice Generator）」。霍金博士在影片中提到，他當時使用的語音合成軟硬體設備，是由「劍橋精益通訊公司（Cambridge Adaptive Communication）」的 David Mason 幫他裝設在電動輪椅後面；使用的是一款名為「Equalizer （等化器）」的軟體，由加州電腦專家華托茲（Walt Woltosz）於 1985 年幫霍金博士研發的，這在他的自傳中也有提到
 這合成的聲音不僅像機器人說話，而且還有美国口音。《Meet the man who lent Stephen Hawking his voice》（將聲音借給霍金的人）這篇報導中，作者 Rachel Kraus 引述雜誌《Wired》的深入報導，寫到這個聲音原屬 Dennis Klatt 這位美国麻省理工的學者，以他自己的聲音透過電腦合成而成。在 80 年，當霍金博士失去口語能力時，找到了 Dennis Klatt 所合作的《DECtalk》公司的語音合成軟體（Speech synthesizer），透過文字輸入方式進行語音合成（Text-to-Speech，TTS）
+
+蛆蚍自我出生就在我这里的事实 咳嗽 胃病(这些都是朱的安排 我要她活着 直到我看得见她的真实模样)
 
 初期，魔蛇(Devil snakes)在霍金的附近读取他的意识，有一个脑虫住在他的大脑里，拨动神经，迫使他想，其它的虫离得远一些，直接从脑虫那里感知到他的意识，传给就近的电脑，电脑传输给霍金的播放设备，屏幕上显示的提示信息是根据他的意识提前生成的，播放会有一些延迟，等他点完以后再播放，安装到轮椅上的电脑后，直接在轮椅电脑上播放，魔蛇可以离他近一些，机器念出来的声音是魔蛇模拟人的声音的扩音，它不要懂他的话的含义，只需要念声音
 脑虫是单独的一个，它和螵虫属于撒旦组，1963年，它们在西方让霍金肌萎缩，1985年左右，它们开始攻击霍金的脑部，我出生后，撒旦(组)一直在西方，在东方的是撒米(组)，我上大学的时候，撒旦来天津闹事，制造沙尘暴，我在北京的时候，天气还好，撒旦又去了西方，后来我去了挪威，撒米在读我的意识，它喜欢读词语尤其是中文(中文将来需要逐渐地淘汰，它不利于对抗魔鬼)，而撒旦在海对岸的英国害霍金，霍金去世后，脑虫来挪威害我
@@ -371,11 +375,11 @@ echo: 回音 回声
 gwas (covariate，phenotype)，scientific spirit or surface polite
 
 
-EN | DE
+EN               DE
 
-Oddgeir(NO) | Michael Fritsche
+Oddgeir(NO)      Michael Fritsche
 
-Guy Frederick | Oleksander Andreassen
+Guy Frederick    Oleksander Andreassen
 
 
 z finalize
