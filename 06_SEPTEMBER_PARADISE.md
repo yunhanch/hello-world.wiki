@@ -20,7 +20,7 @@ The remote wind far away in bergen is farther than beijing far in remoteness,
 从埃菲尔铁塔到凯旋门穿过香榭丽舍大街伊丽莎白神秘园的繁花似锦
 From eiffel tower to arc de triomphe through blooming elizabeth secret garden of avenue des champs elysees,
 
-从塞纳河边的田园印象风景到巴黎圣母院触目的万圣节穿过金色大桥女神的熠熠生辉
+从塞纳河边的田园印象风景到巴黎圣母院触目的万圣节穿过金色大桥宏大叙事女神的熠熠生辉
 From idyllic landscape of seine to striking halloween of notre dame through the shining goddesses on the pillars of pont alexandre III,
 
 从罗浮宫到迪斯尼公园穿过普罗旺斯薰衣草花海蒙娜丽莎甜蜜的微笑
@@ -100,7 +100,7 @@ But she does adore vita — every part from heel to hair — the flowers have co
 
 She said to herself，no wonder vita no longer loves you，because you bore her and if there's one thing love won't stand，it's boredom.
  
-东部是一首辽远苍茫的诗 [197rows]
+东部是一首辽远苍茫的诗 [198rows]
 
 01] 田野的风吹来绿草的清香 故乡的情给你泥土的芬芳
 
@@ -116,7 +116,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 07] 水云间 二月的水仙独自散发着 淡淡雅雅的芬芳
 
-08] 大海 生我养我的故乡 朦胧的曲巷群鸦唤不醒
+08] 大海 生我养我的故乡 艺海拾贝 朦胧的曲巷群鸦唤不醒
 
 09] 诗歌 童年时代的一颗星 人海 你对命运所知甚少
 
@@ -144,7 +144,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 21] 仿佛又回到了从前 黄金时代 呼兰河落英缤纷芳草鲜美的香奈儿梦境
 
-22] 群星璀璨 爱琴海浪 美的沉思 流年似水经过 阿芙罗迪 爱情女神从浪花里浮现
+22] 群星璀璨 爱琴海浪 美的沉思 流年似水经过 爱情女神 阿芙罗迪从浪花里浮现
 
 23] 神秘园 步非烟 临花照影 在曼珠沙华的梦里 一切都可以重新开始
 
@@ -343,7 +343,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 73] 凤凰传奇 风生水起 隧道 视频 化烟图 尘埃落定 图像穿越森林
 
-74] 星语心愿 双鱼玉佩 卓越精神 幸运心理 直觉灵感 记忆穿越想象 
+74] 星语心愿 双鱼玉佩 卓越精神 幸运心理 直觉灵感 谟涅摩叙涅 记忆穿越想象 
 
 75] 天外飞仙 仙剑奇侠传 天使 隐形的翅膀 千禧年 百花仙子 镜花缘
 
@@ -482,18 +482,20 @@ A2] 东部 是一部跌宕起伏的贞观长歌
 
 40] 桑梓田外 翡翠白菜 美国工厂 高速公路像剑一样刺向远方
 
-41] 石头记事 狗镇 人生八苦 父亲推着小车 与狗消失于衰草斜阳
+41] 平凡之路 平凡的世界 爱是不能忘记的 
 
-42] 红楼梦中 香山层林尽染 南朝烟雨 伏笔千里
+42] 石头记事 狗镇 人生八苦 父亲推着小车 与狗消失于衰草斜阳
 
-43] 东山顶上 星星点灯 百家讲坛 郁金香 在人间 古月依旧照今尘
+43] 红楼梦中 香山层林尽染 南朝烟雨 伏笔千里
 
-44] 山河故事 天空高远 平凡的世界 百年名校 多少辛酸话因果
+44] 东山顶上 星星点灯 百家讲坛 郁金香 在人间 古月依旧照今尘
 
-45] 太虚幻境 蒲公英 雏菊 因风吹过蔷薇 江南一叶绝色倾城
+45] 山河故事 天空高远 平凡的世界 百年名校 多少辛酸话因果
 
-46] 境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
+46] 太虚幻境 蒲公英 雏菊 因风吹过蔷薇 江南一叶绝色倾城
 
-47] 自由女神 春风沉醉的夜晚 明朝那些事 千江有水千江月
+47] 境由心生 菩提非树 出征的归人 爱与不爱 历史的尘埃
 
-48] 东部 是一首辽远苍茫的诗
+48] 自由女神 春风沉醉的夜晚 明朝那些事 千江有水千江月
+
+49] 东部 是一首辽远苍茫的诗
