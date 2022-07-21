@@ -7,14 +7,13 @@ Copyright (R) yunhan chu，2022 - 2042
 [https://github.com/yunhanch/hello-world/wiki/03_IMAGINE_WHITE]
 _________________________________________________________________________________
 
-HOOKS and SNAKES are listening，watching，changing and deleting，so it's not guaranteed that things are correctly listed
-They are busy with editing white spaces on notepad sitting by remote desktop，they are like some thin insects keeping shaking with their special black thin legs under the table
+HOOKS and SNAKES are listening，watching，changing and deleting，so it's not guaranteed that things are correctly addressed.
+They are busy with editing white spaces on notepad，sitting by remote desktop，they are like especially thin insects keeping shaking with black long legs under the table.
 
 google - don't do evil，github - don't do evil
 
-
-证悟空性 洞穿本质: 明空 悟空 识空 证空 破空
-A b cC D G h I L mM p R sS T u vV xX yY zZ DA GA LA NA MO MEN CAR to 0 1 2 3 4 5 6 7 8 9 RA
+明空 悟空 证空 破空
+B cC mM p u vV yY zZ da la mo MEN CAR to 0 1 2 3 4 5 6 7 8 9 na
 _________________________________________________________________________________
 I know it，I don't have to be aloud. I am always right，I have got what I need.
 
@@ -25,10 +24,8 @@ Always be alert about your consciousness，think about whether they represent yo
 The individuals from snakes or tubes are not treated as human，they have no right to receive education and medication.
 
 If you prefer blue，don't use smog and semi-transparent blue to hide the real blue sky.
-
-Be alert with DEVIL SNAKES(魔蛇){WORD SNAKES(话蛇)，SMOKE SNAKES(烟蛇)，BRAIN SNAKES(脑蛇)}，HOOK SNAKES(勾蛇) & SLY SNAKES(猾蛇) {DICTATE SNAKES(听蛇)，SOUND SNAKES(声蛇，哼哼，道场，哀啼，哀嚎，微啼，微嚎，窜跳，泪目，蛇滴，脆尖)，ELECTRIC SNAKES(电蛇)，MAGNETIC SNAKES(磁蛇)}， SNAKE HOOKS(SLY SNAKES) & HUMAN HOOKS(人刁){设备控制，网络监控} on the earth.
 _________________________________________________________________________________
-Issue 1) I love you，I just can't deal with you - pissa boss (HOOK SNAKES)
+Issue 1) I love you，I just can't deal with you - pissa boss (HUMAN HOOKS)
 
 When You Say Nothing At All - Song by Ronan Keating (Lyrics)
 It's amazing how you can speak right to my heart
@@ -62,26 +59,26 @@ The touch of your hand lets me know that you need me (you say it best，when you
 Answer: I can deal with you，I just don't love you，you don't have to deal with me even you have a lot of love - queen control
 
 
-Issue 2) 我在这里等你 我知道你一定会来
+Issue 2) 我在这里等你 我知道你一定会来(food) | 我知道你会回来的(西班牙爱情名曲)
 
 Answer: ok，good that you can send me a guarantee letter with own signature，claiming that you can assure your cooperations associated with all special things supposed that I will come.
 
 
 Issue 3) 你说我是错的 那你最好证明你是对的 - king of pop
 
-Answer:  既然你认为我说你是错的 我不需要证明我是对的 你要证明你是对的 - logic issue of god
+Answer: 既然你认为我说你是错的 我不需要证明我是对的 你要证明你是对的 - log of god
 
 1) 逻辑 (logic)
 
-I don't understand the following your logics:
-a) My life is more important than my children (the three you want)，and external people's lives are more important than mine，in other words，external people's lives are more important than my children then.
-b) Birth giving == business and job，what kind of job can you offer，you didn't provide any option that deserves thinking about，can you do business and job while giving birth.
-c) How about issue of B operation (question through devil snakes) - It seems that I have any business with you，I just don't remember. 
-d) Issue about 医保，instead of thinking about 医保 all the time，the more important is you don't get sick，if you don't get sick，you don't need 医保，only snakes always worry about sickness.
+Hard logics:
+a) Own life is more important than children，external people are more important than oneself，external people are more important than children.
+b) No birth giving，no business job - Depends on what kind of job you can offer，you didn't provide any option that deserves thinking about.
+c) How about issue of B operation (question through devil snakes) - It seems that I have any business with you，I just don't remember，btw，how about the death of smoke snake? 
+d) Issue about 医保? Instead of thinking about 医保 all the time，the more important is you don't get sick，if you don't get sick，you don't need 医保，moreover，医保 is covered by 社保.
 
 2) 选择 (choice)
 
-child or mentor god or ghost
+child or mentor，god or ghost
 3 star or 3 gold or 3 golden
 
 3) 命运 (destiny，books，stories)
@@ -118,26 +115,28 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 
 
 4) 线索 (threads)
-有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟 王庆根 杨过 郭芙
+有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟(斯坦福 丹华资本 华为) 王庆根(邓庄 斯坦福) 杨过 郭芙
 
 阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 耶稣的妹妹 尔东陈 尔东升 陈升 陶冬妹 仲培鑫 陶华碧 郑 邓 深红与浅绿 两个疫苗 container
 
-zi and mo，25 Feb， 25% snake
+zi and mo
+
+25 Feb，25% snake
 
 F H O L D G
 
-huang -> purple(紫) -> zi -> excel -> odd (3: nardo，kiwi，gtiit) -> singularity
+huang -> purple(紫 zi) -> table(spreadsheet，excel) -> odd (3 times: nardo，kiwi，gtiit) -> singularity
 
 紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋
 
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙 朱司令|周总理(客来上海 海上来客)|小周(3)(李煜 胡兰成 金庸) 小猪佩琦|pigs 小鸡快跑 tre bukkene bruse 8371终身不进紫禁城 圆明园 朱允文
-    2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
+改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙|林诗音 朱司令|周总理(客来上海 海上来客 江南一叶) 小周(3)(李煜 胡兰成 金庸) 小猪佩琦|{Porgutal Italy Greece Spain} 小鸡快跑 tre bukkene bruse 圆明园 朱允文 8371终身不进紫禁城
+  2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶
 
-博雅与艾玛  茵彤  朱茵  大话西游  周  阿朱  天龙八部  花红花火
+博雅与艾玛 茵彤彤 朱茵 大话西游 周 阿朱 天龙八部 (花红花火)
 
 湘云(红楼梦) –> 陆芳芳(画) –> 林芳芳(字)
-                | 
-                – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 梅艳芳(1963 卯)  60年
+        | 
+        – – – – > 陆小曼(1903 卯 画 ，王赓 孙传芳 宋子文) 梅艳芳(1963 卯) 60年
 
 锦瑟无端五十弦 一弦一柱思华年 沧海月明珠有泪 蓝田日暖玉生烟 (李商隐·锦瑟) 锦瑟 年华(周)
 
@@ -149,22 +148,23 @@ intelligence manufacture，made in china
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
 西岐[jew 周] 东华[east 王]
 王室 林 朱
-屈臣氏 林(木) -> 叶(水) 朱(木) -> 周(水)
-鲁迅(周氏三兄弟 朱安 鲁氏) 巩俐(周元强 周小琴) 周小琴(新加坡 周)
+屈臣氏 林(木) -> 叶(水) 朱(木) -> 周(水) 鲁氏(朱安 -> 鲁迅)
+周氏三兄弟 巩俐(周元祥 周小琴) 周小琴(新加坡 周)
 陈平(三毛 张爱玲姐姐的女儿) 张爱玲(1920 祖父与外曾祖父 张佩纶与李鸿章 母亲黄逸梵 弗吉尼亚母亲妹妹的女儿 十八春) 陈喆(琼瑶 1938) 张盈盈
 林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
 查良镛(金庸) (穆旦) (徐志摩|陆小曼|陈赓) 朱玫(2nd姑) 查海生(海子 巧珍)
 杨乃武与小白菜 (毕)章秀姑 清末四大奇案 免罪 赐归) 杨白劳 喜儿
 
 四人帮 江青 王洪文 姚文元 张春桥
+第三方 APP
 
 阿尔弗雷德·诺贝尔(Alfred Bernhard Nobel，1833.10.21 - 1896.12.10) 1901 物理 化学 医学 文学 和平 1968 经济
 
-诺贝尔奖 高行健(灵山 2000) 屠呦呦(青蒿素 2015) 莫言
+诺贝尔奖 高行健(灵山 2000) 屠(涂)呦呦(青蒿素 2015) 莫言
 
-鲁  鲁宾逊漂流记
-龚  自珍
-贺  子珍
+鲁 鲁宾逊漂流记
+龚 自珍
+贺 子珍
 费
 易
 
@@ -176,7 +176,7 @@ intelligence manufacture，made in china
 
 万历年间(1573 - 1620) 利玛窦(Matteo Ricci，1552.10.06－1610.05.11) 东西差距
 
-天干地支  87丁卯
+天干地支 87丁卯
 
 后羿(HY)射日 吴刚(WG)伐木 嫦娥(CE)奔月(MOON) 玉兔 守株待兔 柳 茆
 
@@ -214,6 +214,8 @@ EDUROAM [NTNU，GTIIT]
 
 朝鲜 越南 墨西哥 西雅图 阿尔卑斯 慕尼黑
 
+美国国籍(免签90天) 绿卡 中国工作签证 华为子公司 慧通 汕头物联网 OSLO华为 英国5G网络 德国网络安全 青年千人
+
 a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
 斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
 Manufacturing intellect: Virginia Woolf and Mrs. Dalloway (1987)
@@ -233,41 +235,37 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14)�
 還有一個網站提供「霍金聲音生成器 （Stephen Hawking Voice Generator）」。霍金博士在影片中提到，他當時使用的語音合成軟硬體設備，是由「劍橋精益通訊公司（Cambridge Adaptive Communication）」的 David Mason 幫他裝設在電動輪椅後面；使用的是一款名為「Equalizer （等化器）」的軟體，由加州電腦專家華托茲（Walt Woltosz）於 1985 年幫霍金博士研發的，這在他的自傳中也有提到
 這合成的聲音不僅像機器人說話，而且還有美国口音。《Meet the man who lent Stephen Hawking his voice》（將聲音借給霍金的人）這篇報導中，作者 Rachel Kraus 引述雜誌《Wired》的深入報導，寫到這個聲音原屬 Dennis Klatt 這位美国麻省理工的學者，以他自己的聲音透過電腦合成而成。在 80 年，當霍金博士失去口語能力時，找到了 Dennis Klatt 所合作的《DECtalk》公司的語音合成軟體（Speech synthesizer），透過文字輸入方式進行語音合成（Text-to-Speech，TTS）
 
-蛆蚍自我出生就在我这里的事实 咳嗽 胃病(这些都是朱的安排 我要她活着 直到我看得见她的真实模样)
-
-初期，魔蛇(Devil snakes)在霍金的附近读取他的意识，有一个脑虫住在他的大脑里，拨动神经，迫使他想，其它的虫离得远一些，直接从脑虫那里感知到他的意识，传给就近的电脑，电脑传输给霍金的播放设备，屏幕上显示的提示信息是根据他的意识提前生成的，播放会有一些延迟，等他点完以后再播放，安装到轮椅上的电脑后，直接在轮椅电脑上播放，魔蛇可以离他近一些，机器念出来的声音是魔蛇模拟人的声音的扩音，它不要懂他的话的含义，只需要念声音
-脑虫是单独的一个，它和螵虫属于撒旦组，1963年，它们在西方让霍金肌萎缩，1985年左右，它们开始攻击霍金的脑部，我出生后，撒旦(组)一直在西方，在东方的是撒米(组)，我上大学的时候，撒旦来天津闹事，制造沙尘暴，我在北京的时候，天气还好，撒旦又去了西方，后来我去了挪威，撒米在读我的意识，它喜欢读词语尤其是中文(中文将来需要逐渐地淘汰，它不利于对抗魔鬼)，而撒旦在海对岸的英国害霍金，霍金去世后，脑虫来挪威害我
-撒旦和撒米本就属于西方，不属于东方，它们是罪犯，从西部蛮荒之地过来闹事，它们在地球上的第一站是英国，后来又被罚了回去，它们把自己分成了两半，撒旦一般在西方，在东方干坏事的主要是撒米
-
 霍金的最后一次演讲，6分钟影响全人类，https://www.youtube.com/watch?v=jIH-6taBroQ
 霍金1988年談上帝（完整版）Stephen Hawking on God[https://www.youtube.com/watch?v=_8R939zxkgY]
 
-从霍金的状态来看，他基本不在思考，有一段时间不在看电脑用眼球追踪，也不是照着电脑念(屏幕上显示的内容跟他说的话不一致，stone之类)，他也没有用手打字，这一种是先将录音准备好了，让电脑播放
-魔蛇通过感知读意识，它们没有眼睛，看不见，需要被带过去并且被照看，它们跟亚洲面孔的SLY SNAKES混在一起，他们法国HOOK SNAKES帮他们办的美国国籍(方便出入欧洲，免签90天)和中国工作签证(华为下面的子公司)，华为在2005年前后从子公司开始被国外势力主要是法国掌控(张首晟的离世跟华为不无联系)，中国的物联网尤其是南边在他们的操纵范围内，广东省的物联网络，物流网购，电子产品(e.g.手机)都不正常，他们的势力疑似渗透到了欧洲，"OSLO华为"，“英国5G网络“，”德国的网络安全“
+{初期，魔蛇(DEVIL SNAKES)在霍金的附近读取他的意识，有一个脑虫住在他的大脑里，拨动神经，迫使他想，其它的虫离得远一些，直接从脑虫那里感知到他的意识，传给就近的电脑，电脑传输给霍金的播放设备，屏幕上显示的提示信息是根据他的意识提前生成的，播放会有一些延迟，等他点完以后再播放，安装到轮椅上的电脑后，直接在轮椅电脑上播放，魔蛇可以离他近一些，机器念出来的声音是魔蛇模拟人的声音的扩音，它不要懂他的话的含义，只需要念声音}
 
-尼古拉·哥白尼(拉丁語: Nicolaus Copernicus，波兰語: Mikołaj Kopernik，1473.02.19 - 1543.05.24) 文艺复兴时期 数学家 天文学家 日心说 1543 天体运行论
+{从霍金的状态来看，他基本不在思考，有一段时间不在看电脑用眼球追踪，也不是照着电脑念(屏幕上显示的内容跟他说的话不一致，stone之类)，他也没有用手打字，这一种是先将录音准备好了，让电脑播放}
+
 伽利略·伽利雷 (Galileo Galilei 1564.02.15 - 1642.01.08)] 比萨斜塔 两个铁球同时落地
 艾萨克·牛顿 (Isaac Newton，1643.01.04 - 1727.03.31)[牛顿三大定律] [公式之美]
 阿尔伯特·爱因斯坦(Albert Einstein; 1879.03.14 - 1955.04.18) [相对论] [质能方程] [Imagination is more important than knowledge] [不相信上帝是个左撇子]1921年诺贝尔物理学奖(Nobelpriset i fysik)
-马克斯·普朗克 (Max Karl Ernst Ludwig Planck，1858.04.23 - 1947.10.04) 量子力学，普朗克常数，1918年诺贝尔物理学奖)
 玛丽·居里 (Maria Skłodowska-Curie，1867.11.07 - 1934.07.04) 1903年诺贝尔物理学奖[镭],1911年诺贝尔化学奖，Radioactivity (1935) [Solvay_conference_1927 电子和光子] 
 
 
 c) 杜普雷·杰奎琳(Jacqueline Mary du Pré，1945.01.26 - 1987.10.19) [殇 大提琴的悲音] [她比烟花寂寞]
 「像她这样把所有复杂矛盾的感情都投入到大提琴里去演奏，恐怕根本就活不长」- 匈牙利大提琴家斯塔克 (埃尔加)
 42岁去世，失业10年 hair 20th century，she didn't change surname
-多发性硬化症(multiple sclerosis) 类渐冻症 肌肉萎缩 螵虫肌拨
+多发性硬化症(multiple sclerosis) 类渐冻症 肌肉萎缩
 
 
 d) 爱德华·蒙克(Edvard Munch，1863.12.12 - 1944.01.23) [呐喊]
 文森特·威廉·梵高(Vincent Willem van Gogh，1853.03.30 - 1890.07.29) [鸦群飞过麦田]
 纳什·福布斯·约翰(John Forbes Nash，1928.06.13 - 2015.05.23) [博弈论 美丽心灵]
 [https://zh.wikipedia.org/wiki/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98]
-纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel，Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana，Princess of Wales，1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
-天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好，比如，梵高 蒙克，梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
-DEVILS容易从具象思维中获取能量(尤其是中文，从文字中体会意象)，并且从鲜明的色彩中获得享受，尤其是红色，红色不是高光，但是一种暖色warm color，它们身上积聚了很大的能量，但是心理上怕冷也许是玄铁的缘故，它们没有办法利用自身的能量取暖，它们认为可以从暖色中获取能量，天才的画家容易被它们害，一方面让他们过不好，另一方面迫使他们创作(通过苦难的方式，对于作家也是一样)，他们的画一般都是在去世之后出名，钱都被他者得去了(从他们画作的获利者可以找到跟DEVILS有关的HOOKS)，毕加索的画转向了抽象派，通过鲜明的颜色对比，和扭曲的形态(线条轮廓)展示其作品，这是一种对DEVILS的对抗方式，它们欣赏不了，它们喜欢色彩柔和的东西
 
-DEVILS喜欢作家多一些，不喜欢诗人，喜欢法国的作家多于英国的作家，尤其是女作家，法语强调舌头(togue，shetou，蛇头)的技巧，顾城是从生活中读到模式的(英儿，深红与浅绿)
+{纳什(出生于美国西弗吉尼亚州，毕业于普林斯顿大学)在领了阿贝尔奖(Abel，Oslo)后从机场回家的路上出了车祸 波兰总统因为二战事宜去俄罗斯儿坠机 这些是小概率事件 一件大事导致另一件大事发生 它是一种因果关系 不符合数据统计的规律 假如纳什经常(比如每个月)都去挪威 波兰总统经常去俄罗斯讨论二战 发生这样的事故的机率很大 但纳什大概不会经常去挪威 而波兰总统大概不会经常去俄罗斯讨论二战 所以纳什的事故可以被推测为一种蓄意的安排 正如戴安娜因为狗仔队的穷追不舍而出车祸也很可疑 狗仔队没有那么的胆量 戴安娜(Diana，Princess of Wales，1961.07.01 - 1997.08.31)也不会因为狗仔队的穷追不舍而逃串 很大的可能是车子或是司机因为某种原因出了问题 这个世界过于模棱两可 许多的问题的真相都隐藏在黑幕里 却以一种经过包装后的新闻的形式呈现在公众面前 普通大众也会把它当作新闻来读 不去细想它们发生的原因是否违背逻辑推理 他们读什么都不重要 他们不去甄别信息的价值 而这些信息的出现是否是用来作用于某些人甚至某个人 因为它们跟个体的经历有关 因为它们想告诉你一些什么
+天才的画家一般都在死后出名 作家与画家相比 他们的作品往往更容易在他们去世前得到认可 因为文字比图画要硬一些 更容易进行量化的评估 文学跟艺术是来自有所交叉但是截然不同的角度 艺术家可以读懂文学作品的深度 文学家可以读懂艺术作品的美感 同行评审的机制其实有一些问题 画家的作品通过画家甚至商人的眼光来审视与评判 并不一定能够得到公正的评价 倒是文学可以为艺术提供深层次的解读 所以一个优秀的作品是可以在当世得到承认的 然而一些天才的画家 (他们的作品在死后多年没有在时间的流逝中遗失 这也说明了它们的价值) 在当世过得并不好，比如，梵高 蒙克，梵高出现了幻听 他以为是他的耳朵出了问题 蒙克在桥上看到了异样的景象 发出了来自内心的尖叫 而桥上其他的人看上去很正常 梵高被诊断为精神病人 然而一般来说精神病人不太容易领略到艺术的高度 梵高只有在正常的情况下才能达到那样的高度 只是他自己不太明白自己为什么会出现那样的情况 正如弗吉尼亚 一次次的精神病史 一个精神病人不容易集中注意力与能量去写那么多的文字 一个人的房间确有可能出问题 这个世界并不清清爽爽
+DEVILS容易从具象思维中获取能量(尤其是中文，从文字中体会意象)，并且从鲜明的色彩中获得享受，尤其是红色，红色不是高光，但是一种暖色warm color，它们身上积聚了很大的能量，但是心理上怕冷也许是玄铁的缘故，它们没有办法利用自身的能量取暖，它们认为可以从暖色中获取能量，天才的画家容易被它们害，一方面让他们过不好，另一方面迫使他们创作(通过苦难的方式，对于作家也是一样)，他们的画一般都是在去世之后出名，钱都被他者得去了(从他们画作的获利者可以找到跟DEVILS有关的HOOKS)，毕加索的画转向了抽象派，通过鲜明的颜色对比，和扭曲的形态(线条轮廓)展示其作品，这是一种对DEVILS的对抗方式，它们欣赏不了，它们喜欢色彩柔和的东西}
+
+{龍喜欢法国的作家多于英国的作家，尤其是女作家，法语强调舌头(togue)的技巧}
+
+{顾城从生活中读到了模式和一些奇奇怪怪的现象(英儿，深红与浅绿)}
 
 e) 艾伦·图灵(Alan Mathison Turing，1912.06.23 - 1954.06.07 数学 逻辑学 计算机科学 普林斯顿 剑桥) [ENIGAMA 以序数为基础的逻辑系统 论数字计算在决断难题中的应用 机器能思考吗 苹果 图灵机 人工智能 模仿游戏]
 
@@ -294,9 +292,9 @@ CE(电子产品) France greece iceland
 en French english
 un united kingdom，united nations，united states
 
-SK339  Trondheim TRD->OSL 17DEC OSLO        2021
-KL1144 OSLO      OSL->AMS 17DEC AMSTERDAM   2021
-MF812  AMSTERDAM AMS->XMN 18DEC XIAMEN      2021
+SK339 Trondheim TRD->OSL 17DEC OSLO    2021
+KL1144 OSLO   OSL->AMS 17DEC AMSTERDAM  2021
+MF812 AMSTERDAM AMS->XMN 18DEC XIAMEN   2021
 
 ----
 
@@ -326,7 +324,7 @@ GTIIT 5th floor
 诺曼底(Normandie) 维京 查理三世
 
 (+1 神雕侠侣 16年)(?)
-"十五的月亮十六圆"  1) 如何证明这句话是对的？2)如果十五的月亮十六圆，则没有一个月的月亮在十六号是圆的，16:12(Feb)，16:14，16:15
+"十五的月亮十六圆" 1) 如何证明这句话是对的？2)如果十五的月亮十六圆，则没有一个月的月亮在十六号是圆的，16:12(Feb)，16:14，16:15
 no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
@@ -349,15 +347,15 @@ SNAKE 英 -> 法 -> 德 机械车团 ntnu: neuro(nobel mouse membrane 爱德华E
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 k lk(on tree) ok(buttons) dk(kommune.dk)
 
-于  连(红与黑)
-余  佘 涂 徐
-伦  华伦天奴 斯伦贝谢 周杰伦
-切  撒切尔 切尔西[2 lions 兰帕德 杰拉德]
-特  凯尔特 萨特 沙特 克利奥帕特
-隆  隆镇 乾隆 袁隆平 吴奇隆 卡梅隆
-赫  赫本 赫胥黎 赫鲁晓夫 赫尔墨斯 赫瑞瓦特
-姆  毛姆 詹姆斯
-勒  泰勒 富勒 米勒 费勒 席勒 马勒
+于 连(红与黑)
+余 佘 涂 徐
+伦 华伦天奴 斯伦贝谢 周杰伦
+切 撒切尔 切尔西[2 lions 兰帕德 杰拉德]
+特 凯尔特 萨特 沙特 克利奥帕特
+隆 隆镇 乾隆 袁隆平 吴奇隆 卡梅隆
+赫 赫本 赫胥黎 赫鲁晓夫 赫尔墨斯 赫瑞瓦特
+姆 毛姆 詹姆斯
+勒 泰勒 富勒 米勒 费勒 席勒 马勒
 
 "海的来处变成了海凌厉的牙齿"(human hooks) 2016核心关切
 
@@ -374,13 +372,11 @@ echo: 回音 回声
 因 徽因 只因 基因 (barebarn eller søsken)
 gwas (covariate，phenotype)，scientific spirit or surface polite
 
+EN        DE
 
-EN               DE
+Oddgeir(NO)   Michael Fritsche
 
-Oddgeir(NO)      Michael Fritsche
-
-Guy Frederick    Oleksander Andreassen
-
+Guy Frederick  Oleksander Andreassen
 
 z finalize
 radio mo mo mo ...
@@ -402,9 +398,9 @@ Bank(NO) DNB(200000Kr disappeared) BnBank
 
 句法移植
 1) 浩浩荡荡
-2) 论。。。论。。。论。。。。
+2) 论。。。论。。。论。。。(百度洪启)
 
-他们把你的文字拿过去 移植到另外的地方 并且让你看到 哪怕在你看来是极其细微的一件事 他们把针鼻大的事看得有天大 极其细作与戏作
+他们把你的文字拿过去 移植到另外的地方 并且让你看到 哪怕是极其细微的一件事 他们把针鼻大的事看得有天大 极其细作与戏作
 
 魔 林 i 广鬼
 F 夫(woolf)
@@ -417,8 +413,8 @@ ze se
 modeling modelling
 energy power
 GE 通用 GENOME
-陆  鹿
-指  指鹿为马 指桑骂槐
+陆 鹿
+指 指鹿为马 指桑骂槐
 
 表演 就是指桑骂槐 你可以这样 我也可以这样 我指的是它 实际上骂的是他
 
@@ -468,23 +464,11 @@ mutation of society due to influence of snakes
 缺陷 vs 权利
 意念(desire) vs 意识(consciousness)
 
-HOOKS and SNAKES 不该存在于宇宙空间
 HUMAN 集体犯罪
+SNAKES HOOKS 不该存在于宇宙空间
 
-双鱼玉佩
+双鱼玉佩 克隆技术
 彭加木[1925.05.19-1980.06.17] 在1979.11.15-1979.12.20 在罗布泊考察 中国科学院新疆分院党委委员 副院长
-他们(法国HOOK SNAKES)在罗布泊养殖了大量的蛇(SNAKES)，通过克隆技术用地面上的蛇(ground snakes)生产孩子，用来替换那段时期刚刚出生的新生儿(主要为姓张和李的男孩)，现在活着的79年左右出生的张李男性里面有许多是ground snakes产出来的SLY SNAKES，他们通过各种方式将孩子骗走一段时间，比如通过亲戚接过去住一段时间再送回来，送回来的孩子已经不是原来的孩子，原来的孩子已经被他们杀害喂了SNAKES，但是他们的父母如果知情的话会被威胁孩子还活在，而孩子早就不在了，这批孩子的出生年月和我相仿，他们这么做的目的，是为了不让他们帮助我获取王位，罗布泊是一个异常黑暗的地方，双鱼玉佩大捭幻影曾在天空出现，彭加木曾于80年去蛇区查看，不幸被害，现在中国40岁左右的张李男性里有一些直接是蛇生，和几代中转蛇生，他们会跟其他的姓氏混合，GTIIT出现了大批行为不正的年轻人，大多是蛇的后代
-
-HOOK SNAKE Hierarchichy
-他们(SLY SNAKES)住在GTIIT北校区research building北边部分(他们喜欢住采光好的大厦，e.g. 北京中关村银谷大厦，他们用专门的银行管理他们的货币，e.g. 民生银行)，还有Student dorm D，他们喜欢躲在校园里，并且找最有利而且隐蔽的地理位置，因为那里让他们觉得安全，他们喜欢住6-8层，他们出去的车子是车牌都看不到的看上去很不正规的'消防巡逻'车，他们中有一些是学生，经常会去pissa店，尤其是晚餐，他们看上去嘻皮笑脸，行为怪怪的，泰友超市，你去买东西的时候，他们会不自觉地阻在你后面，Canteen里的一些，尤其是三楼，看上去傻乎乎的，肢体动作很不美观，他们是学生，但是对老师很不尊重，尤其是我的丈夫，经常会以吃饭的方式骚扰他，送一些不受欢迎的物品，e.g.，贴在实验室上的对联，甚至会逾权代传信息，代替他接受邮寄物品，GTIIT北校区大学路对面未盖完的建筑以及西边与学院路交界的废弃的房子是给Devil snakes休息和中转的地方，南校区B座教师公寓被他们安装了物联网控制，背后的圆角公寓里有一些脏的机器设备用来给它们通过触摸屏御声音来攻击和污染人的大脑与思维，它们会躲在建筑工地的空房子里休息，并通过人御机械声音，它们也会附在大学路上和南北校区许多来来往往机动车上吸能和控制它们的行为用来吓唬和害人，这些车的外貌和行为呈现出了严重的魔性
-他们跟中水蛇(black and yellow)和泰国人有关系，具备亚洲人面相，会说海安西场土话，或有中国和美国国籍，英语发音不标准，其中的一些在87-92年在立头小学(崔)，92-95年在楼基初中(崔，钱)，95-98年在西场中学呆过，五班(差班 没有升学压力)，他们的目的不是去学东西，而是去监视
-
-top level
-SLY SNAKES with human faces from cross-breeding of SLY SNAKES and ground snakes with mixed blood by clone technique with the births given through snakes over generations，they are able to hear voices of devil snakes with severe defects which read human consciousness of interest for them，they call defects as rights，they listen to consciousness as radio all the time，and do evil through internet of things via remote desktop of computer to monitor and terrify people by sending evil pictures and sounds and changing their works，documents，systems and softwares. They control the kingdom of internet of things that widely exist in everyone's life such as cars，household electric devices，They are widely spread，mainly in usa，china(hongkong，macau，guangdong，shanghai，taiwan).
-
-second level(3word name，with snake ancestry at certain generations due to mixed genes，which can be very evil to do bad，especially male，snakes won't protect their lives because of their evil contributions，they abuse them，they say 你死无葬身之地 in female voice)
-
-surname 张 王 李 。。。
 
 6) 方法 (method)
 你们知道每个单词的确切含义，但是却定义了一些隐藏的含义，分多种情况，其中的一种是把单词或短语的一部分(比如auto)拆分成单个字母(大多是英文字母，汉字是通过拼音进行了转换)，然后把这些单个的字母重新对应到一些相对固定的单词上去生成一句话，一旦这句话生成了，你们却不会对它的单词按照这种映射模式继续转换下去，否则就没完没了，从最后生成的话可以看出你们是知道每个单词的确切含义的，也即你们是遵循了词典的定义，但是你们在最初的时候却违背了词典的定义进行了拆分转换，把一个字母通过声音(比如u)或者习惯表达(比如t)定义成了一个或少数具备某种特定含义的单词，这样的话，多数单词就没有定义的必要了，你们把这种强行的恶意广泛地植入在人的日常生活中碰到的一些文字里，比如广告，歌曲和书籍，尤其是标题，它们基本上是为一件事情服务，这件事情导致的后果很严重，对于你们有利，但是对于另一些人有害，长此以往，人会活得压抑与焦虑，因为他们总会自觉或者被迫朝这个方向想，许多人的精神会错乱，它的动机的善与恶远远超过了行为的对与错
@@ -644,7 +628,7 @@ As the all the words are spoken through the "mouth" of snakes，it's not easy fo
 
 意识刺探 感知能力来自于巨大的能量，它们每一个是分布式意识模块，串起来是一个整体的意识代码，有类似于WIFI的功能（同步传输)，SLY SNAKES是来自于蛇，他们是寄居在人样躯壳里的蛇，他们不具备人性，他们能即时感知到我的想法(比如我在想某个东西在什么地方)，魔蛇很快地能感知到并且说出来，把我的意识直接发送到他们的脑部，它们的速度很快，可以来回穿梭(类似于WIFI的作用)，但是距离不能太远（500m左右)，他们之所以能听到，是由于一遍遍地训练，他们一直在听意识，其觉察能力很强，哪怕是任何一点对他们听起来有利的词(或者关键词，比如耳朵，matlab），他们都会察觉到，并且很快地发送单个戏弄的声音过来，或者是突然调低周围噪声的音量制造一种突然安静的效果(如果发现没有利用价值再逐渐调高)，他们从面前的电脑里能看到我当前的位置和周围的环境
 他们通过点击电脑，根据意识发送机械模拟单个的声音，e.g. 'du'，'嗯'，戏弄的成本不高，其作用一是制造恐慌，二是制造愤怒，这是一种变态的邪恶的实验式做法，目的是导致人的精神崩溃
-他们有戏弄心理，占便宜心理，没有害怕心理，它们也乐于发送他们的戏弄心理，忽远忽近两头跑：他们吓死了，他们吓死的同时呢？(同时句法)  他们的脑子里的有许多怪诞的想法，懂人话，但不是人的思维
+他们有戏弄心理，占便宜心理，没有害怕心理，它们也乐于发送他们的戏弄心理，忽远忽近两头跑：他们吓死了，他们吓死的同时呢？(同时句法) 他们的脑子里的有许多怪诞的想法，懂人话，但不是人的思维
 
 They(G2) can read mind outside the brain within short distance from general people，this way is not able to last long to make sure that the mind of interest is read due to security and stability issue，and what's more，they are not able to push human to always think，though it's possible to send their own mind to them to make them do bad or evil typically applied to the people of low devil immunity.
 A more stable way is to use the means of technology to drill one or holes on the brain，one of the beasts acts as sense organ living inside to attract consciousness through its magnetic body driven by its sponge heart，and the rest staying outside can receive the mind through this 'brain bug' as they can sense each other's mind without speaking which only to increase scary effect (量子纠缠，quantum entanglement)，thus the consciousness stream is drawn steadily，and they enjoy the pleasant feeling of stealing the mind of powerful thinking，which cause horrible mental issues for the persons who are suffering from the mind drawing.
@@ -655,8 +639,8 @@ For both ways，the set of beasts(G2) can be scheduled at different sites along 
 
 Devil snakes insist on that it is the sounds/voices from your own brain(磁性蛇主动说这是你(脑子里)自己的声音，在没有被问的前提下）
 Answer: 1) If you are sounds/sounds from my own brain，you should be able to speak english and norsk，instead of only chinese dilect. Since you bite my thoughts，in order to prove，I can think by chinese，and you must speak in english or norsk，instead of repeating my thoughts.
-    2) Sounds given by machines can be heard by my brain too，do you think the sounds of machines are also from my brain?
-    3) 意识!=声音，how can you prove the sounds are from my brain?
+  2) Sounds given by machines can be heard by my brain too，do you think the sounds of machines are also from my brain?
+  3) 意识!=声音，how can you prove the sounds are from my brain?
 近期它们又说它们是魔鬼，而不说是我脑子里的声音，今天是第二次说(29.05.2022)
 
 }
@@ -818,11 +802,11 @@ History and lesson：it's not always good to emphasize course beauty, Snake don'
 
 沙场夜点兵 两颗苹果树 红枫黄杨 松树 喜鹊筑巢
 红 -> 粉 -> 靛 -> 青 -> 蓝
-房子的颜色 红黄白  蓝白褐  蓝绿
+房子的颜色 红黄白 蓝白褐 蓝绿
 房子附近的地理 龙脉 土木工程 出虎口
 头顶上滚滚的雷声 只有雷声 没有闪电
 烟囱 光斑 禄
-吸铁石: 套娃 禄  kindle Manufacturer: Aprilmai, Moomin Characters TM (C)
+吸铁石: 套娃 禄 kindle Manufacturer: Aprilmai, Moomin Characters TM (C)
 万圣节的夜晚 他们用激光打天上的星星，nezha将他们的光吸了过来
  
 塑料 声音 地下室 角色 Ads
@@ -834,7 +818,7 @@ History and lesson：it's not always good to emphasize course beauty, Snake don'
 李 lslx
 钟发出声音 taxi
 苗疆的声音御楼上的杀手回来 (笑傲江湖 蓝凤凰)
-1.不主动发起战争，但也不放弃使用武力的权利 2.不张扬 3.不报复(没有答应)  -> 不主动 不拒绝 不负责
+1.不主动发起战争，但也不放弃使用武力的权利 2.不张扬 3.不报复(没有答应) -> 不主动 不拒绝 不负责
 军队: 中国 欧洲 美国 水加速了中国军舰的速度 
 蛆蚍跑到路口去查看情况
 楼上 cross 墨镜 罗静文 刁冞 2个圈 顺逆时针
@@ -919,11 +903,11 @@ Othilienborg
  
 果茶的故事 (apple 恩恩) 
 
-BE501锁的解法  先拧上栓子 后用钥匙锁一圈 再打开栓子 从外面打不开
+BE501锁的解法 先拧上栓子 后用钥匙锁一圈 再打开栓子 从外面打不开
 
 18.01.2022
  ”人刁“ 孽债 "美丽的西双版纳 留不住我的爸爸 上海那么大却没有我的家 爸爸一个家 妈妈一个家 剩下我自己 好像是多余的"
-上海  天空中的tail 人民广场 招待所
+上海 天空中的tail 人民广场 招待所
 长安 -> 西安
 大唐游侠传 段桂璋
  
