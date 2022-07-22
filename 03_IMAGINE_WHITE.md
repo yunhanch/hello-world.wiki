@@ -14,6 +14,8 @@ google - don't do evil，github - don't do evil
 
 明空 悟空 证空 破空
 B cC mM p u vV yY zZ da la mo MEN CAR to 0 1 2 3 4 5 6 7 8 9 na
+
+abcd efgh ijklm nopQrst uvwxyz
 _________________________________________________________________________________
 I know it，I don't have to be aloud. I am always right，I have got what I need.
 
@@ -178,7 +180,7 @@ intelligence manufacture，made in china
 
 天干地支 87丁卯
 
-后羿(HY)射日 吴刚(WG)伐木 嫦娥(CE)奔月(MOON) 玉兔 守株待兔 柳 茆
+后羿(HY)射日 吴刚(WG)伐木 嫦娥(CE)奔月(MOON) 玉兔 守株待兔 柳 茆 叶公好龙
 
 天仙配 七仙女 洗澡 杨绛 董永 我们仨
 
@@ -191,7 +193,7 @@ QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的�
 邓丽君 一代歌后 永远的亚洲情人
 
 中国的脊梁: 苏武 鲁迅[弃医从文] 梁启超[戌: 陆 忆否?] 李叔同
-戊戌变法 戊戌六君子 方志敏
+戊戌变法 六君子 方志敏
 
 徐 Xu (徐志摩 Su苏 戌 HUNT)
 
