@@ -77,7 +77,7 @@ To Human: 知道意识不是一件值得提倡的事情 只是如果你说了关
 
 _________________________________________________________________________________
 
-黑洞意念蛇(来自黑洞的淫荡的俗气 每天叼的就是性欲基) 话蛇(黑洞蛇的个概念一出来，天下大惊啊 - 它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(TO 人刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇 探蛇 微波蛇
+黑洞意念蛇(来自黑洞的淫荡的俗气 每天叼的就是性欲基) 话蛇(黑洞蛇的个概念一出来，天下大惊啊 - 它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(smoke snake TO 人刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇 探蛇 微波蛇
 
 蛇读意识的方式 它会用攻击性的方式重复同一句话 直到你往下想 比方说：这个XX丫头狡猾晐(蛇冞) 好像它很有权利去判谁的是非 它说你怎么样 你就得怎么样 而且三句话不离一个脏字
 
@@ -340,8 +340,6 @@ DE國心理 各种试探(车团 声蛇 场景戏 性欲基因 描述心理 解�
 它们能侦探到你脑中意识的任何一点余丝 哪怕一个字它都会计较 生怕没有捕捉到 它们在意你明确的以字表达出了的意识 但是不在意你的念头 对于不太明确的念头 它们会自动带出它们自己的脏话 那个不是你的话 但是会算在你的头上 在造假方面刁跟魔的手法并无二致 只不过一个是有形的互联网上的文本图像 一个是无形的空气里的声音
 
 在刁(HOOKS)的认知里 它们是他们的合作者 是来帮他们的 所以不会对它们防备 不会觉得它们不好 可以一起看热闹 这时候它们的魔性会自动地入侵他们的意识 加速他们朝魔的方向发展 成为新一代的魔 所以西方的SNAKES比东方的HOOKS要谨慎 他们不会轻易去沾这些东西 他们让他们去做 听取他们的汇报 然后决定后面的策略 他们的身上也带了魔性 但是他们之间是肉体与肉体的沟通 比直接跟魔接触要好一些 他们并不真正愿意把这些东西移植过去 他们不会愿意它们到他们改良后的后代那里世世代代(孩子的孩子的孩子。。。)听意识 他们愿意它们一直在东方 将东方作为生产基地 将他们生产出来的东西拿到西方用 不行或者用坏了再回来拿
-
-smoke vs snake
 _________________________________________________________________________________
 故事集锦
 
