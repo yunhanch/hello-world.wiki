@@ -119,15 +119,18 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 4) 线索 (threads)
 有一个人 她的经历似乎比别人更丰富一些 知道的人与事似乎也比别人多一些 如: 弗吉尼亚 蒙克 梵高 顾城 海子 纳什 张首晟(斯坦福 丹华资本 华为) 王庆根(邓庄 斯坦福) 杨过 郭芙
 
-阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚的后人线索始于此 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 耶稣的妹妹 尔东陈 尔东升 陈升 陶冬妹 仲培鑫 陶华碧 郑 邓 深红与浅绿 两个疫苗 container
+阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚后人的线索 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 罗马 布 cloth 耶稣的妹妹 尔东陈 尔东升 陈升 陈赟 chen chu 仲培鑫 陶冬妹 陶华碧 逃跑计划 夜空中最亮的星 陆 郑 邓 深红与浅绿 两个疫苗 container 一家人
 
-zi and mo
+
+mo and zi (Jesus -> Satan) Jesus: 我还有个逃东妹 她叫陶华碧 旧约 罗 新约 刘 Jesus Fuck!
+
+梁祝 善卷洞 微山湖
 
 25 Feb，25% snake
 
 F H O L D G
 
-huang -> purple(紫 zi) -> table(spreadsheet，excel) -> odd (3 times: nardo，kiwi，gtiit) -> singularity
+huang(yang，wang) -> purple(紫 zi) -> table(spreadsheet，excel) -> odd (3 times: nardo，kiwi，gtiit) -> singularity
 
 紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋
 
@@ -186,6 +189,10 @@ intelligence manufacture，made in china
 
 杯弓蛇影 狐假虎威
 
+宋朝 赵 李 小周 李清照 元 成吉思汗
+
+媛 宋媛 陈媛媛
+
 Artificial Neural Network 切诺贝利(1986.04.26)
 
 QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的心 面纱
@@ -216,7 +223,7 @@ EDUROAM [NTNU，GTIIT]
 
 朝鲜 越南 墨西哥 西雅图 阿尔卑斯 慕尼黑
 
-美国国籍(免签90天) 绿卡 中国工作签证 华为子公司 慧通 汕头物联网 OSLO华为 英国5G网络 德国网络安全 青年千人
+美国国籍(免签90天) 绿卡 中国工作签证 华为子公司 慧通 汕头物联网 OSLO华为 英国5G网络 德国网络安全 青年千人 欧洲人口比重
 
 a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
 斯蒂芬·阿德琳·弗吉尼亚(Stephen Adeline Virginia) [uk statistics - the number of names called virginia?]
@@ -331,18 +338,22 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-德 Germany DE or GE? 法兰克福 Spotify Guess 亚历山大 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日耳曼 白 金陵体育
+德 Germany DE or GE? 法兰克福 Spotify Guess 亚历山大 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日耳曼 白 体育金陵 终身制 no contract
 
-机械化 钢铁意志 二战
+机械化 钢铁意志 二战(德国战俘)
 
 柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦 西斯)
 
-SNAKE 英 -> 法 -> 德 机械车团 ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
-
-房车 world best cake
-房价 (human hooks)
+SNAKES 英 -> 法 --> 德  <--    机械车团 ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
+            |           |
+             ——>美 ——
+断背山 美国西部 51区
 
 ----
+房车 world best cake
+房价 (human hooks)
+----
+
 弗兰克 法兰克
 奥林匹斯(olympus) 奥林匹克(olympic)
 冠词(article) an(english) en(norsk)
