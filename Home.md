@@ -8,7 +8,7 @@
 
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
-Whoever takes me as mo，I send him a cross.
+Whoever takes me as mo，I send him a cross - red devil
 
 _________________________________________________________________________________
 展示栏
