@@ -20,7 +20,7 @@ The remote wind far away in bergen is farther than beijing far in remoteness,
 从埃菲尔铁塔到凯旋门穿过香榭丽舍大街伊丽莎白神秘园的繁花似锦
 From eiffel tower to arc de triomphe through blooming elizabeth secret garden of avenue des champs elysees,
 
-从塞纳河边的田园印象风景到巴黎圣母院触目的万圣节穿过金色大桥宏大叙事女神的熠熠生辉
+从塞纳河边的田园印象风景到巴黎圣母院触目的万圣节穿过金色大桥缪斯女神的熠熠生辉
 From idyllic landscape of seine to striking halloween of notre dame through the shining goddesses on the pillars of pont alexandre III,
 
 从罗浮宫到迪斯尼公园穿过普罗旺斯薰衣草花海蒙娜丽莎甜蜜的微笑
