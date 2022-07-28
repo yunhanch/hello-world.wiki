@@ -141,28 +141,27 @@ Room escape, intelligent decision mastic tree drops the spanish whale of athens 
 
 九连环 七巧板 模方 古筝 chess sudo puzzle violin
 伯牙与子期 高山流水 古刹钟声 森林联想曲
-The [LastEmperor](https://drive.google.com/file/d/1Ebjh_6Abb1qQOYgunnYnDKf9l32m2o2y/view?usp=sharing) 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空一抹郝红的颜色 只是你我还在
+[The LastEmperor](https://drive.google.com/file/d/1Ebjh_6Abb1qQOYgunnYnDKf9l32m2o2y/view?usp=sharing) 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空一抹郝红的颜色 只是你我还在
 侍书与入画 期期艾艾的她 一面是月亮 另一面是太阳 文字比图画更稳定 假如我不能通过图画想象 我就用文字描述你的模样
 红袖善舞 相信未来 只记今朝笑
 
-电台与校园文化
-读书人 毛毛(Mr. gray) 毛姆(月亮与六便士) 蓝指甲 康德 康拉德(海) 菲茨杰拉德 巴黎
-鹿港小镇 瓦尔登湖 追忆 赤 橙 黄 绿 青 蓝 紫
-
-废墟上开出了时间花 钢筋水泥在电子空气中飘来飘去 灰先生潜藏在树的影子里 冷漠地吐着灰色的烟圈 月亮如影随形 卡西欧佩娅手腕上佩戴着的漂亮的手表 活在语言的魅力里 伴着几近淹没的内心 在那个异常静寂的夜晚 穿过周围耸立着高高的树的马路 回到了时间与生命的居所
-
 美有一种震慑人心的力量 但无法拯救自身 妲己朝歌
+真有一种穿透假象的力量 但往往是易折的 鉴湖女侠 秋风秋雨愁煞人
+智有一种洞穿黑暗的力量 但是容易被围攻 雪中送炭 锦上添花
 风情是源自于内心的一种对于美的感受
 妲己 怀着一种决然的一去不回的献身勇气 但也摧毁了自身
 清照 她的唯美唤醒不了世人 反而造成了一生的伤痕
 如是 学海无涯苦作舟 书山有路勤为径 independence is more important (vita)
 
-真有一种穿透假象的力量 但往往是易折的 鉴湖女侠 秋风秋雨愁煞人
-智有一种洞察本质的力量 但是容易被围攻 雪中送炭 锦上添花
+电台与校园文化
+读书人 毛毛(Mr. gray) 毛姆(月亮与六便士) 蓝指甲 康德 康拉德(海) 菲茨杰拉德 巴黎
+鹿港小镇 瓦尔登湖 人生十年一瞬间 流行都市 生活新概念 追忆 赤 橙 黄 绿 青 蓝 紫
 
-[珀斯战马 战斗女神](https://youtu.be/ZWOuj_bkNRc)[[LINK](https://drive.google.com/file/d/1ODxT3Nx3QgrBmAiwHGOkZon8i6cgNGR8/view?usp=sharing)] 西洋音乐 注重节奏 滚滚向前 逐层推进 连绵不绝 周而复始
+废墟上开出了时间花 钢筋水泥在电子空气中飘来飘去 灰先生潜藏在树的影子里 冷漠地吐着灰色的烟圈 月亮如影随形 卡西欧佩娅手腕上佩戴着的漂亮的手表 活在语言的魅力里 伴着几近淹没的内心 在那个异常静寂的夜晚 穿过周围耸立着高高的树的马路 回到了时间与生命的居所
 
-[煌煌巨著 宏大叙事](https://youtu.be/aalD-NRFnk0)[[LINK](https://drive.google.com/file/d/1dm0cn1WMppAwGeQH3DGHMA-fCbykR95C/view?usp=sharing)] 音乐的高度是一种精神的高度 音乐的殿堂 是DEVILS难以企及的地方 绝对的美是通过音乐来呈现的 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
+[珀斯战马 战斗女神](https://youtu.be/ZWOuj_bkNRc)[[LINK](https://drive.google.com/file/d/1ODxT3Nx3QgrBmAiwHGOkZon8i6cgNGR8/view?usp=sharing)] 西洋音乐 注重节奏 滚滚向前 逐层推进 [BBC world new heart beating](https://youtu.be/xxqTXlMVizg)[[LINK](https://drive.google.com/file/d/1x62KGzcLBI4njJ0uq7weuR6qj7C929Zb/view?usp=sharing)] 连绵不绝 周而复始
+
+[煌煌巨著 宏大叙事](https://youtu.be/aalD-NRFnk0)[[LINK](https://drive.google.com/file/d/1dm0cn1WMppAwGeQH3DGHMA-fCbykR95C/view?usp=sharing)] 音乐的殿堂 绝对的美 是通过音乐来呈现的 音乐的高度是一种精神的高度 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
 
 [笑傲江湖 琴箫合奏](https://drive.google.com/file/d/1Hp19jks2XlkBXW034GwKNfnrJvIwHo3L/view?usp=sharing) 2 rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
 
@@ -597,12 +596,12 @@ WINDOWS窗口
 白云飘呀绿水摇
 世界多逍遥
 自由的风呀自在的鸟
-只记今朝的欢笑
+今朝的欢笑
 多么的快乐 多么的美妙
 多么的不得了 (啦……)
 唱你的歌呀唱我的调
 唱尽世间逍遥
-浮沉只记 今朝的欢笑
+浮沉随浪只记 今朝的欢笑
 心在飘呀身在摇
 唱我逍遥调
 快乐的人唱快乐的谣
