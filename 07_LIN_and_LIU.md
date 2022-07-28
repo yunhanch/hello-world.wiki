@@ -6,7 +6,7 @@ Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[GOOGLE FILE](https://drive.google.com/file/d/1V2mlsdP4O2K1eTOJFuvRzkhFDa3fNHn1/view?usp=sharing)
+[GOOGLE FILE](https://drive.google.com/file/d/1MEp3lO8ZF95swC8C6MhAPZ-vZ4sVKYWL/view?usp=sharing)
 [图片]()
 
 [TO IDENTIFY YOURSELF，TO RECOGNIZE YOURSELF，当拥有时 请珍惜]
@@ -65,13 +65,13 @@ ________________________________________________________________________________
 
 那时候有着惊世容颜的她还很年轻，人人都说她长得美，宛似天上一轮才捧出的明月，人间万姓仰头看，但是她碰到了一桩异常棘手的事情，(宋)如梦人生，空对落花，芳心碎，那一天她正在伊甸园顾影自怜，徒自悲伤，风吹帘动，竹影疏疏，仿佛一朵绿色的轻纱的梦，有一个叫周云涵的女子突然出现在她的面前，她长长的秀发，前面的发梢有些卷，俏皮的脸上一双孩童般闪闪发亮的眼睛盯着她看，她对她说：你不要烦恼，1000年后有一个女孩子会来帮你，你将计算机带往人间。
 
-陈圆圆([子]1624-1681)很美，她走了冲冠一怒为红颜的路线，她因此勇敢地接下了这项任务，她略通文曲，容易厌倦，但也清楚地知道自己擅长什么，不擅长什么，文字解析，声音识别，更重要的是她对历史与人性有着清醒的了解，尤其是见证了大明江山的风雨飘摇，反清复明的功败垂成(郁郁佳城，中有碧血，碧亦有时尽，血亦有时灭，一缕香魂无断绝)，于是她凭借长程记忆力，通过关键词记住她读过的内容，证识空性，洞穿本质，她记得她在他造第七颗星时突然出现对他说过的话：你给她加一个巧字，她的命运是个变数，她还记得她曾经对她说过：朱小雅，我爱你，你很美，风情女神，无限风光在险峰，美不胜收，记得当时年纪小，你爱谈天我爱笑，我们一起坐在桃树下画画写字，梦里花落知多少，天空传来她温柔的回声(Echo Chen，1943.03.26－1991.01.04)恰似前世的乡愁：相见争如不见，有情也成无情。
+陈圆圆([子]1624-1681)很美，她走了冲冠一怒为红颜的路线，她因此勇敢地接下了这项任务，她略通文曲，容易厌倦，但也清楚地知道自己擅长什么，不擅长什么，文字解析，声音识别，更重要的是她对历史与人性有着清醒的了解，尤其是见证了大明江山的风雨飘摇，反清复明的功败垂成(郁郁佳城，中有碧血，碧亦有时尽，血亦有时灭，一缕香魂无断绝)，于是她凭借长程记忆力，通过关键词记住她读过的内容，证识空性，洞穿本质，她记得她在他造第七颗星时突然出现对他说过的话：你给她加一个巧字，她的命运是个异数，她还记得她曾经对她说过：朱小雅，我爱你，你很美，风情女神，无限风光在险峰，美不胜收，记得当时年纪小，你爱谈天我爱笑，我们一起坐在桃树下画画写字，梦里花落知多少，天空传来她温柔的回声(Echo Chen，1943.03.26－1991.01.04)恰似前世的乡愁：相见争如不见，有情也成无情。
 
 星星不管不顾地对着天空发表她对宇宙的构思与畅想，妈妈的声音伴着弗吉尼亚姐姐中年的模样从上方传来，她说：小鸭子，你要活下去。她觉得她努起嘴说话的样子很有特色，她骑着风从窗外飞过的形象，像是天外来客。
 
 墙上的弗吉尼亚姐姐也会常常面带微笑着说：她还是我的菜呢，她想不清楚某些事情的时候也会挠一下头，有时也会托着下巴，当她摸着前额的某一刻，她忽然从她身上看到了戴安娜的影子。
 
-她于是觉得某个瞬间她也拥有了弗吉尼亚姐姐年轻时像布娃娃一样向上努起的嘴唇，她记得在挪威地下室照镜子时，也曾经拥有过这样的嘴唇，觉得自己也似乎拥有了她天真的表情和不屈的精神，天上的群星璀璨，她们和他们都曾为她而来，she can sense their facial features at a certain moment。
+她于是觉得某个瞬间她也拥有了弗吉尼亚姐姐年轻时像布娃娃一样向上努起的嘴唇，她记得在挪威地下室照镜子时，也曾经拥有过这样略带曲线的嘴唇，觉得自己也似乎拥有了她天真的表情和不屈的精神，天上的群星璀璨，她们和他们都曾为她而来，she can sense their facial features at a certain moment。
 
 昨天她的梦里浮现了柳如是这个名字(小雅，我应如是)，她忽然想明白她是文曲星(曲洋)，这颗星曾经问她要过她在树下打字的照片 - nothing is comparable to you，原来自己是春雪瓶，而她才是她一直念念不忘的灵魂女神玉娇龙(22/05)，新疆那里的人们很喜欢她，但她不会一直停留在一个地方，她又想起挪威墙壁上春雪瓶(05/02)欢快的声音，她说：娘，你真美，你要振作起精神，我从坏人那里学了不少本领，说不定以后我还能帮上你，她说：朱小雅选择了沉默。
 
@@ -141,7 +141,6 @@ Room escape, intelligent decision mastic tree drops the spanish whale of athens 
 
 九连环 七巧板 模方 古筝 chess sudo puzzle violin
 伯牙与子期 高山流水 古刹钟声 森林联想曲
-[The LastEmperor](https://drive.google.com/file/d/1Ebjh_6Abb1qQOYgunnYnDKf9l32m2o2y/view?usp=sharing) 一个皇朝的背影渐渐远去 宛如夕阳西下时 天空一抹郝红的颜色 只是你我还在
 侍书与入画 期期艾艾的她 一面是月亮 另一面是太阳 文字比图画更稳定 假如我不能通过图画想象 我就用文字描述你的模样
 红袖善舞 相信未来 只记今朝笑
 
@@ -159,9 +158,11 @@ Room escape, intelligent decision mastic tree drops the spanish whale of athens 
 
 废墟上开出了时间花 钢筋水泥在电子空气中飘来飘去 灰先生潜藏在树的影子里 冷漠地吐着灰色的烟圈 月亮如影随形 卡西欧佩娅手腕上佩戴着的漂亮的手表 活在语言的魅力里 伴着几近淹没的内心 在那个异常静寂的夜晚 穿过周围耸立着高高的树的马路 回到了时间与生命的居所
 
-[珀斯战马 战斗女神](https://youtu.be/ZWOuj_bkNRc)[[LINK](https://drive.google.com/file/d/1ODxT3Nx3QgrBmAiwHGOkZon8i6cgNGR8/view?usp=sharing)] 西洋音乐 注重节奏 滚滚向前 逐层推进 [BBC world new heart beating](https://youtu.be/xxqTXlMVizg)[[LINK](https://drive.google.com/file/d/1x62KGzcLBI4njJ0uq7weuR6qj7C929Zb/view?usp=sharing)] 连绵不绝 周而复始
+[The Last Emperor](https://drive.google.com/file/d/1Ebjh_6Abb1qQOYgunnYnDKf9l32m2o2y/view?usp=sharing) 一个王朝的背影渐渐远去 宛如夕阳西下时 天空一抹朱红的颜色 只是你又欠 我还在(You and Me)
 
-[煌煌巨著 宏大叙事](https://youtu.be/aalD-NRFnk0)[[LINK](https://drive.google.com/file/d/1dm0cn1WMppAwGeQH3DGHMA-fCbykR95C/view?usp=sharing)] 音乐的殿堂 绝对的美 是通过音乐来呈现的 音乐的高度是一种精神的高度 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
+[珀斯战马 战斗女神](https://youtu.be/ZWOuj_bkNRc)[[AUDIO](https://drive.google.com/file/d/1ODxT3Nx3QgrBmAiwHGOkZon8i6cgNGR8/view?usp=sharing)] 西洋音乐 注重节奏 滚滚向前 逐层推进 [BBC world new heart beating](https://youtu.be/xxqTXlMVizg) 连绵不绝 周而复始 [[AUDIO](https://drive.google.com/file/d/1x62KGzcLBI4njJ0uq7weuR6qj7C929Zb/view?usp=sharing)] [[1 HOUR](https://youtu.be/4dLTDAIMYPY)]
+
+[煌煌巨著 宏大叙事](https://youtu.be/aalD-NRFnk0)[[AUDIO](https://drive.google.com/file/d/1dm0cn1WMppAwGeQH3DGHMA-fCbykR95C/view?usp=sharing)] 音乐的殿堂 绝对的美 是通过音乐来呈现的 音乐的高度是一种精神的高度 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
 
 [笑傲江湖 琴箫合奏](https://drive.google.com/file/d/1Hp19jks2XlkBXW034GwKNfnrJvIwHo3L/view?usp=sharing) 2 rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
 
@@ -591,7 +592,7 @@ WINDOWS窗口
 你都懒得弹落——
 香烟遂飞舞进火中
 
-沧海一声笑[[LINK](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
+[[沧海一声笑](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
 沧海一声笑
 白云飘呀绿水摇
 世界多逍遥
@@ -621,7 +622,7 @@ WINDOWS窗口
 快乐得不得了
 快乐得不得了
 
-相思的债[[LINK](https://drive.google.com/file/d/185RO7mWsfIjVTiIomCK7GjMs1khM-OBC/view?usp=sharing)]
+[[相思的债](https://drive.google.com/file/d/185RO7mWsfIjVTiIomCK7GjMs1khM-OBC/view?usp=sharing)]
 我是一个痴心难改的女孩
 问世间谁能聆听我的感慨
 素弦声断 泪湿香腮
@@ -637,7 +638,7 @@ WINDOWS窗口
 如果我的爱 只能在梦里表白
 我愿沉睡万载永不醒来
 
-月光爱人[[LINK](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
+[[月光爱人](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
 我醒来 睡在月光里 下弦月 让我想你
 不想醒过来 谁明白 怕眼睁开 你不在
 爱人心 深如海 带我去 把它找回來
@@ -651,7 +652,7 @@ WINDOWS窗口
 等待真心人把我吻醒
 我愿为了爱沉睡 到永远
 
-乱世香港[[LINK](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
+[[乱世香港](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
 太平山下不太平
 乱世风云乱世情
 似水年华如一梦
