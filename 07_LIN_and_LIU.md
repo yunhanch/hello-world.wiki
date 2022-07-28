@@ -592,14 +592,15 @@ WINDOWS窗口
 你都懒得弹落——
 香烟遂飞舞进火中
 
-[[沧海一声笑](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
+沧海一声笑
+[朱珊珊 林芳芳][[AUDIO](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
 沧海一声笑
 白云飘呀绿水摇
 世界多逍遥
 自由的风呀自在的鸟
 今朝的欢笑
 多么的快乐 多么的美妙
-多么的不得了 (啦……)
+多么的不得了 (啦。。。。)
 唱你的歌呀唱我的调
 唱尽世间逍遥
 浮沉随浪只记 今朝的欢笑
@@ -622,7 +623,8 @@ WINDOWS窗口
 快乐得不得了
 快乐得不得了
 
-[[相思的债](https://drive.google.com/file/d/185RO7mWsfIjVTiIomCK7GjMs1khM-OBC/view?usp=sharing)]
+相思的债
+[周曲洋][[AUDIO](https://drive.google.com/file/d/185RO7mWsfIjVTiIomCK7GjMs1khM-OBC/view?usp=sharing)]
 我是一个痴心难改的女孩
 问世间谁能聆听我的感慨
 素弦声断 泪湿香腮
@@ -638,7 +640,8 @@ WINDOWS窗口
 如果我的爱 只能在梦里表白
 我愿沉睡万载永不醒来
 
-[[月光爱人](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
+月光爱人
+[周曲洋][[AUDIO](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
 我醒来 睡在月光里 下弦月 让我想你
 不想醒过来 谁明白 怕眼睁开 你不在
 爱人心 深如海 带我去 把它找回來
@@ -652,7 +655,8 @@ WINDOWS窗口
 等待真心人把我吻醒
 我愿为了爱沉睡 到永远
 
-[[乱世香港](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
+乱世香港
+[朱珊珊][[AUDIO](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
 太平山下不太平
 乱世风云乱世情
 似水年华如一梦
