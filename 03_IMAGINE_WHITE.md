@@ -153,7 +153,7 @@ intelligence manufacture，made in china
 两江总督 长江 湘江|香江 太平天国 紫禁藤|紫禁城 笑傲江湖[冲|中|忠 & 任盈盈|壬(9)]
 西岐[jew 周] 东华[east 王]
 王室 林 朱
-屈臣氏 林(木) -> 叶(水) 朱(木) -> 周(水) 鲁氏(朱安 -> 鲁迅)
+屈臣氏 林(木) -> 叶(水) 朱(木) -> 周(水) 鲁瑞(朱安 -> 鲁迅) 周小薇 
 周氏三兄弟 巩俐(周元祥 周小琴) 周小琴(新加坡 周)
 陈平(三毛 张爱玲姐姐的女儿) 张爱玲(1920 祖父与外曾祖父 张佩纶与李鸿章 母亲黄逸梵 弗吉尼亚母亲妹妹的女儿 十八春) 陈喆(琼瑶 1938) 张盈盈
 林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
@@ -162,6 +162,8 @@ intelligence manufacture，made in china
 
 四人帮 江青 王洪文 姚文元 张春桥
 第三方 APP
+
+人类基因组计划 人类命运共同体
 
 阿尔弗雷德·诺贝尔(Alfred Bernhard Nobel，1833.10.21 - 1896.12.10) 1901 物理 化学 医学 文学 和平 1968 经济
 
@@ -244,8 +246,8 @@ b) 斯蒂芬·威廉·霍金(Stephen William Hawking，1942.01.08 - 2018.03.14)�
 還有一個網站提供「霍金聲音生成器 （Stephen Hawking Voice Generator）」。霍金博士在影片中提到，他當時使用的語音合成軟硬體設備，是由「劍橋精益通訊公司（Cambridge Adaptive Communication）」的 David Mason 幫他裝設在電動輪椅後面；使用的是一款名為「Equalizer （等化器）」的軟體，由加州電腦專家華托茲（Walt Woltosz）於 1985 年幫霍金博士研發的，這在他的自傳中也有提到
 這合成的聲音不僅像機器人說話，而且還有美国口音。《Meet the man who lent Stephen Hawking his voice》（將聲音借給霍金的人）這篇報導中，作者 Rachel Kraus 引述雜誌《Wired》的深入報導，寫到這個聲音原屬 Dennis Klatt 這位美国麻省理工的學者，以他自己的聲音透過電腦合成而成。在 80 年，當霍金博士失去口語能力時，找到了 Dennis Klatt 所合作的《DECtalk》公司的語音合成軟體（Speech synthesizer），透過文字輸入方式進行語音合成（Text-to-Speech，TTS）
 
-霍金的最后一次演讲，[6分钟影响全人类](https://www.youtube.com/watch?v=jIH-6taBroQ)
-霍金1988年談上帝（完整版）[Stephen Hawking on God](https://www.youtube.com/watch?v=_8R939zxkgY)
+霍金的最后一次演讲，6分钟影响全人类，https://www.youtube.com/watch?v=jIH-6taBroQ
+霍金1988年談上帝（完整版）Stephen Hawking on God[https://www.youtube.com/watch?v=_8R939zxkgY]
 
 {初期，魔蛇(DEVIL SNAKES)在霍金的附近读取他的意识，有一个脑虫住在他的大脑里，拨动神经，迫使他想，其它的虫离得远一些，直接从脑虫那里感知到他的意识，传给就近的电脑，电脑传输给霍金的播放设备，屏幕上显示的提示信息是根据他的意识提前生成的，播放会有一些延迟，等他点完以后再播放，安装到轮椅上的电脑后，直接在轮椅电脑上播放，魔蛇可以离他近一些，机器念出来的声音是魔蛇模拟人的声音的扩音，它不要懂他的话的含义，只需要念声音}
 
@@ -338,27 +340,20 @@ no association between CVD and MD - accepted by norway (22.03.22)
 23.03.2022-22.05.2022(2023?) 2 (or 14?)months in shantou for HL，given 14 months，not comparable to west(May 2007-17.12.2021)，xiamen(19.12.2021-10.01.2021)，and shantou(11.01.2022-22.03.2022)，thus 16 years is impossible
 April 2022 movement(3 people) from BE501(east) to BW501(west)，difference between BE(1 key，2 rooms) and BW(2 keys，3 rooms)?
 
-德 Germany DE or GE? 法兰克福 Spotify Guess 亚历山大 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 日耳曼 白 体育金陵 终生制 no contract
+德 Germany DE or GE? 法兰克福 Spotify Guess 亚历山大 理查德(Richard Clayderman，海边的天空，水边的阿狄丽娜) 海萍 贞德 陈育停 日耳曼 白 体育金陵 终生制 no contract
 
-机械车团 机械化 钢铁意志 二战(德国战俘)
+机械化 钢铁意志 二战(德国战俘) 广岛(G) 长崎(C)
 
 柏林墙（1949 1961 1989.11.09 1990.06) 腓特烈大街(查理检查）苏(民主) 美 英 法(联邦 西斯)
 
-ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
-
+SNAKES 英 -> 法 --> 德  <--    机械车团 ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
+            |           |
+             ——>美 ——
 断背山 美国西部 51区
 
-SNAKES 英 -> 法  -> 德  <-    
-
-                |         |
-
-                 ——> 美 ——
-
 ----
-
 房车 world best cake
 房价 (human hooks)
-
 ----
 
 弗兰克 法兰克
