@@ -159,12 +159,15 @@ The [LastEmperor](https://drive.google.com/file/d/1Ebjh_6Abb1qQOYgunnYnDKf9l32m2
 
 真有一种穿透假象的力量 但往往是易折的 鉴湖女侠 秋风秋雨愁煞人
 智有一种洞察本质的力量 但是容易被围攻 雪中送炭 锦上添花
-音乐的高度是一种精神的高度 音乐的殿堂 是DEVILS难以企及的地方 绝对的美是通过音乐来呈现的 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
 
-[笑傲江湖琴箫合奏](https://drive.google.com/file/d/1Hp19jks2XlkBXW034GwKNfnrJvIwHo3L/view?usp=sharing) 2 rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
+[煌煌巨著 宏大叙事](https://youtu.be/aalD-NRFnk0) 音乐的高度是一种精神的高度 音乐的殿堂 是DEVILS难以企及的地方 绝对的美是通过音乐来呈现的 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
+
+[笑傲江湖 琴箫合奏](https://drive.google.com/file/d/1Hp19jks2XlkBXW034GwKNfnrJvIwHo3L/view?usp=sharing) 2 rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
 
 she wrote the pieces of books and threw to the earth from sky, human on the ground received inspiration from her and started to write the books，江南三部曲 - 人面桃花，茶人三部曲 - 南方有嘉木
 she painted virginia's portrait from different angles which can be used for either the fourth or the eighth star, she may spend too much time on it since it's the most proud face by her creation, later the eighth star took the 2-circle face, the fourth star took virginia's face and created woolf's appearance on the earth, the main difference was woolf had an upward mouth like her mother which makes her look always like a maid.
+
+[珀斯战马 战斗女神](https://youtu.be/ZWOuj_bkNRc) 西洋音乐 注重节奏 滚滚向前 逐层推进 连绵不绝 周而复始
 
 Cross the mental world freely along the up and down stream of consciousness naturally，faster or slower，without leaving anything behind. In many cases，due to lack of carriers of keywords and sentences to rely on，my thoughts most of the time were vague，but sometimes they merged into some blurred but interesting forms，swallowing each other greedily，then live with each other in a compatible and harmonious manner as a spectacular tune chapter of an ensemble，and immediately I forgot them.
 _________________________________________________________________________________
