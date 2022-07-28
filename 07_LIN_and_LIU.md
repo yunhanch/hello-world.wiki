@@ -6,8 +6,7 @@ Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[GOOGLE FILE](https://drive.google.com/file/d/1MEp3lO8ZF95swC8C6MhAPZ-vZ4sVKYWL/view?usp=sharing)
-[图片]()
+[图片](https://drive.google.com/file/d/1GRxntPcRtb36Zn9EeMde0aBPhG1P0JBO/view?usp=sharing)
 
 [TO IDENTIFY YOURSELF，TO RECOGNIZE YOURSELF，当拥有时 请珍惜]
 _________________________________________________________________________________
@@ -44,7 +43,7 @@ ________________________________________________________________________________
 [斗日心法 机械原理 精密仪器 交叉风火 齿轮内置 轮轴滚动 维度扩散 大风火 穹顶封印]
 [地元界面 混元替换 紫色天幕 浓烟滚滚 呼风唤雨 排山倒海 天边排浪 巨浪涌动]
 
-朱 哪吒 2D 星 金星(VENUS) 火星(MARS) 22/09 天狼双子 数理几何 NEZHA(MOLEGEAR@[紫] GENEGEAR@[红]) 红花紫金圈 紫金风火轮 紫烟金刚钻 紫焰火尖枪 轩辕乾坤弓 七尺混天绫 九龙紫钟罩 光伏电池 紫光芯片 紫光火球 坎天箭 烙金针 九连环 一线天|能源 智库 天网 声纳 激光 镭射 音响 空调 网格 罗盘 矩阵 导数 概率 字节 词典 像素 图元 声元 能元 特征 代码 模块 程序 管道 音频 能量 谱图 数字 编码 密钥 时戳 模板 维度 飞碟 魔方 迷宫 天梯 天纳网 天云机 云算力 分布式 区块链 能量墙 光筑构 光启动 飞行器 自动元(#) 空间站 数据库 贮能库 光转能 能转能 能转光 光转光[#] 基本意识 意识编码 意识谱图 意识标记 [x1]正识光元[#H] [x2]异光转光 [x3]混识转能 [x4]混光转光 黑客帝国 变形金刚 巨蛋结界 巨元搜索 全宙定位 太空导航|维度识别 指纹识别 语音识别|巳心识别|[北京城 狼牙山]|(10)(11/2021 Trondheim)
+朱 哪吒 2D 金星(VENUS) 火星(MARS) 22/09 天狼双子 数理几何 NEZHA(MOLEGEAR@[紫] GENEGEAR@[红]) 红花紫金圈 紫金风火轮 紫烟金刚钻 紫焰火尖枪 轩辕乾坤弓 七尺混天绫 九龙紫钟罩 光伏电池 紫光芯片 紫光火球 坎天箭 烙金针 九连环 一线天|能源 智库 天网 声纳 激光 镭射 音响 空调 网格 罗盘 矩阵 导数 概率 字节 词典 像素 图元 声元 能元 特征 代码 模块 程序 管道 音频 能量 谱图 数字 编码 密钥 时戳 模板 维度 飞碟 魔方 迷宫 天梯 天纳网 天云机 云算力 分布式 区块链 能量墙 光筑构 光启动 飞行器 自动元(#) 空间站 数据库 贮能库 光转能 能转能 能转光 光转光[#] 基本意识 意识编码 意识谱图 意识标记 [x1]正识光元[#H] [x2]异光转光 [x3]混识转能 [x4]混光转光 黑客帝国 变形金刚 巨蛋结界 巨元搜索 全宙定位 太空导航|维度识别 指纹识别 语音识别|巳心识别|[北京城 狼牙山]|(10)(11/2021 Trondheim)
 _________________________________________________________________________________
 
 [星元]
@@ -593,7 +592,7 @@ WINDOWS窗口
 香烟遂飞舞进火中
 
 沧海一声笑
-[朱珊珊 林芳芳][[AUDIO](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
+[[[朱珊珊 林芳芳][AUDIO]](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
 沧海一声笑
 白云飘呀绿水摇
 世界多逍遥
@@ -624,7 +623,7 @@ WINDOWS窗口
 快乐得不得了
 
 相思的债
-[周曲洋][[AUDIO](https://drive.google.com/file/d/185RO7mWsfIjVTiIomCK7GjMs1khM-OBC/view?usp=sharing)]
+[[[周曲洋][AUDIO]](https://drive.google.com/file/d/185RO7mWsfIjVTiIomCK7GjMs1khM-OBC/view?usp=sharing)]
 我是一个痴心难改的女孩
 问世间谁能聆听我的感慨
 素弦声断 泪湿香腮
@@ -641,7 +640,7 @@ WINDOWS窗口
 我愿沉睡万载永不醒来
 
 月光爱人
-[周曲洋][[AUDIO](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
+[[[周曲洋][AUDIO]](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
 我醒来 睡在月光里 下弦月 让我想你
 不想醒过来 谁明白 怕眼睁开 你不在
 爱人心 深如海 带我去 把它找回來
@@ -656,7 +655,7 @@ WINDOWS窗口
 我愿为了爱沉睡 到永远
 
 乱世香港
-[朱珊珊][[AUDIO](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
+[[[朱珊珊][AUDIO]](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
 太平山下不太平
 乱世风云乱世情
 似水年华如一梦
