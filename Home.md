@@ -8,6 +8,8 @@
 
 人类命运共同体 常态生活 你无法让我相信你的主要之处在于 你无法说服我我有值得别人对我好值得他们为我作贡献的过人之处
 
+人类代谢组(subset) 你不管如何改头换面 改弦换张 你的历史永远在那里 你的历史永远比我黑暗
+
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
 Whoever takes me as mo，I send him a cross - red devil
