@@ -19,7 +19,7 @@ ________________________________________________________________________________
 
 [[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
 
-新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, B德 DDDe, e - 恶, b : d cut tail & reverse) 3 - 8 right
+新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, B德 DDDe, e - 恶, b : d cut tail & reverse) 3 - 8 right, die - de i
 
 德國日本意大利
 
