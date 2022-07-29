@@ -6,6 +6,8 @@
 
 描述心理 解释行为 动机分析 意图解析
 
+你无法让我相信你的原因在于 你无法说服我我有值得别人对我好值得他们为我作贡献的特别之处
+
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
 Whoever takes me as mo，I send him a cross - red devil
