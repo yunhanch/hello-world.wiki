@@ -23,7 +23,7 @@ ________________________________________________________________________________
 
 七个月过去了 中国海关 显示器的个事情啊 音响的个事情啊？
 
-Hi China，How about the issue of traffic accident of He Genlong of Quzhou，Zhejiang，where is the one who cause it? 
+Hi China，How about the issue of traffic accident of He Genlong of Quzhou，Zhejiang，where is the one who caused it? 
 
 [[suitsbase to 衢州](https://drive.google.com/file/d/1SmaxTvYDcgWi_NR_5Z0fObrDtuR23mLa/view?usp=sharing)] [[江苏的太阳(23.07.2022)](https://drive.google.com/file/d/1QwW1Kn7Z4Wt-f3-U1kuerJ-B2GqCYRrE/view?usp=sharing)]
 _________________________________________________________________________________
