@@ -348,13 +348,7 @@ April 2022 movement(3 people) from BE501(east) to BW501(west)，difference betwe
 
 ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus海马体 磁蛋白 清华 北大 张蔡 paper文章) hunt(hi hire) mi(de korea)
 
-SNAKE 英 --> 法 --> 德  <-- 
-
-              |          |
-
-               ——> 美 ——>
-
-英->法 法->德 法->美 美(二战战俘)->德
+SNAKE 英->法 法->美 法->德 德->美(二战战俘)->德
 
 断背山 美国西部 51区 (龍的一维老土家属)
 
