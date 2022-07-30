@@ -13,7 +13,7 @@ Copyright (R) Yunhan Chu，2022 - 2042
 [ADDRESS 2] Yunhan Chu，BW501，South Campus，Guangdong Technion-Israel Institute of Technology(GTIIT)，Jinping District，Shantou，Guangdong，515063，China [广东省汕头市金平区广东以色列理工学院南校区BW501，515063，中国]
 _________________________________________________________________________________
 
-叶陈东西 各表一枝 普天之下 莫非龙土 黑铁时代 魔道泛滥 乱象丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
+叶陈东西 各表一枝 普天之下 莫非龙土 黑铁时代 乱象飞舞 魔道猖獗 魔道泛滥 魔道横行 魔道丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
 
 证悟空性 品汇格局 天下形势 观其大略 我中有你 你中有我 奥林匹克 横贯东西 中欧美三叶结 模方|木马|QQ 杠杆|跷板|QC 莱因|滑梯|Liftover 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique，they regard themselves not humans but spirits of United States，which means they should not have permit to live in any country on the earth)的算计里
 
