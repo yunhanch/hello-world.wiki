@@ -76,7 +76,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 01] Cat[schrodinger，coffee，curiousity，memory]，Childhood memory，Beauty and Beast
 
-02] 阿姐鼓，only you，ZARA - uncover，BBC， my party
+02] 阿姐鼓，only you，ZARA - uncover，BBC，my party
 
 03] [你还没有来 思念就已经发亮 我有一个蒲公英的梦 在时光的背后隐藏] [身是菩提树 心是明镜台 时常勤拂拭 勿使惹尘埃]
 
