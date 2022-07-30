@@ -150,7 +150,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 24] 绿杨烟外 风中的拥抱 花雨飞过秋千 紫色的梦 春衫薄
 
-25] 她的甜蜜 她的美 她的典雅 她的细微 她的体察
+25] 她的甜蜜 她的美 她的典雅 她的缄默 她的不语 她的细微 她的体察
 
 26] 电影笔记 爱与哀愁 记忆中的花香 风中远去的树木遮住了告别时的眼神
 
