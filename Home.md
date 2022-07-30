@@ -4,7 +4,7 @@
 
 证悟空性 品汇格局 气贯长虹 长虹贯日 盛世莲花 如我所愿
 
-乌合之众 从众心理 魔影重重 幻影重生 大道当行 立誓除魔 立 立 立 静 清 净
+乌合之众 从众心理 魔影重重 幻影重生 大道当行 立誓除魔 NB! 立 立 立 静 清 净
 
 描述心理 解释行为 动机分析 意图解析
 
@@ -23,7 +23,7 @@ ________________________________________________________________________________
 
 [[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
 
-新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, B德 DDDe, e - 恶, b : d cut tail & reverse) 3 - 8 right, die - de i
+新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, B德 DDDe, b : d cut tail & reverse) 3 - 8 right, die - de i
 
 德國日本意大利
 
@@ -44,6 +44,9 @@ ________________________________________________________________________________
 ([图片](https://drive.google.com/file/d/1hXAnxSR24GMeitHnZFcBYrjGxbR4tdcf/view?usp=sharing))
 
 刁的手法是去改下游的东西 他们控制了输出平台(EG.微信) 排放成本低 不需要原创 只要修修改改 粘粘贴贴就行了 这些也许不是你原来的内容 但是你的内容被硬性植入和修改过了 你怎么看呢
+
+刁控制了电信(EG. 移动，联通)和网络，硬件设备(EG. 手机，电脑，售货机)和公共设施(EG. 学校，医院)不属于他们，但是他们通过软件平台(EG. 微信)远程控制，限制人的生活方式，并且发送虚假消息操纵人的行为甚至进行恐吓，导致许许多多奇奇怪怪的现象，你会发现许多的东西特别的难用，收到许多额外的冗余的信息，听到许多突如其来的意料之外的粗垮的声音，比如电梯信号状态，好像把人当作盲人，他们发出的声音无论从哪里来，都特别难听，跟报丧似的，跟环境格格不入(声音不是你随随便便想发就发的)，跟统计概率格格不入，他们是躲在暗处操纵的隐藏的魔鬼，他们跟肉眼看不见的魔鬼差不多，在控制人的意识，比如，冒充学校安全部的人发消息或者打电话通知教职工去做他们份外的工作，如，看守家属，他们自己却不露面，又如，让校园物业去把某些空房间的门锁起来，防止人进去，再如，改变你的手机功能(IPHONE Temperature iPhone needs to cool down before you can use it)，这些犯罪分子在现代社会横行无忌，运营成本极低，他们只要断了你的网络(或者将你的网络信号调成无)，你就干不成事情，而且他们可以随时改动设置，让你不容易抓到证据。
+
 _________________________________________________________________________________
 
 [SNAKE DIRTY](https://drive.google.com/file/d/1WsrcpsuG1AoOgc8jB0O0CbeNWNllCXgf/view?usp=sharing) [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing)] [[Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
