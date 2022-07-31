@@ -16,7 +16,7 @@
 
 升不上天的星不叫星 飞不上天的龍不叫龙
 
-任何信息以我写的为准 不要从巳刁那里拿录音和文字
+任何信息以我发布的为准 不要从巳刁那里拿录音和文字
 
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
