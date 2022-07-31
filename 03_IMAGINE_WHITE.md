@@ -157,7 +157,7 @@ intelligence manufacture，made in china
 西岐[jew 周] 东华[east 王]
 王室 林 朱
 屈臣氏 林(木) -> 叶(水) 朱(木) -> 周(水) 鲁瑞(朱安 -> 鲁迅) 周小薇 
-周氏三兄弟 巩俐(周元祥 周小琴) 周小琴(新加坡 周)
+周氏三兄弟 巩俐(周元祥 周小琴{新加坡 周})
 陈平(三毛 张爱玲姐姐的女儿) 张爱玲(1920 祖父与外曾祖父 张佩纶与李鸿章 母亲黄逸梵 弗吉尼亚母亲妹妹的女儿 十八春) 陈喆(琼瑶 1938) 张盈盈
 林徽因(林长民 林觉民 陈意映 梁思成 林洙) 朱松山 朱英(1st姑) 顾城(林朱)(李英)] 顾巧珍(顾曾)(朱巩) [巩周]
 查良镛(金庸) (穆旦) (徐志摩|陆小曼|陈赓) 朱玫(2nd姑) 查海生(海子 巧珍)
@@ -530,8 +530,8 @@ They allowed corrupt officials and illegal businessmen to migrate to usa to roll
 They used salary and fake good environment to restrict a large number of talent academic people in usa to prevent them from helping china and achieve their secret lab baby plan，economic threats and personal safety were applied to some important people，they hired a batches of media people and scholars to prettify their face，they hired a bathes of web worms to make fake news and abuse people they hate on internet
 
 
-辽宁陨石 唐山地震 汶川地震 十字军东征 (arn，1096-1291)
-纽伦堡审判 东京审判 珍珠港 蘑菇云: 广岛(G)与长崎(C)
+辽宁陨石 1976唐山地震 2009汶川地震 十字军东征 ('arn'，1096-1291)
+纽伦堡审判 东京审判 珍珠港 蘑菇云 广岛(G)与长崎(C)
 厦门特大走私案(红楼) 汕头火灾
 Helicopter 科比坠机事件 (科比·比恩·布莱恩 Kobe Bean Bryant，1978.08.23-2020.01.26）
 2020.01.26，科比搭乘私人直升机从橘郡飞往洛杉矶的途中，和他的二女儿吉安娜、大学棒球教练约翰·阿尔托贝利等共九人，于卡拉巴萨斯郊外山坡坠机遇难而逝世
