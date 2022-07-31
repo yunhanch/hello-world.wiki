@@ -520,7 +520,7 @@ Tail in the sky，ring from church，st. olav: hearts on the tree，church: scul
 历史事件
 英法战争 丹麦与瑞典 NO[1813 瑞典入侵丹麦-挪威，1814 DK -> SE，1905君主國，cat and mouse]
 
-抽签 挪威成立国家后，欧洲抽签，决定哪一个做类"特隆赫姆"事件，结果挪威抽到了，其实无论如何，挪威都会抽那只签，这一切早在瑞典与丹麦发生战争时就决定了，这也是挪威容易独立的原因，用看不见的磁性SNAKE去干扰人的意识，就能想让谁抽中就让谁抽中，同样，巩俐抽到那只生孩子(小琴)的签也是预先规划好的，他们想让谁生就让谁生，新加坡，小琴与周健
+抽签 挪威成立国家后，欧洲抽签，决定哪一个做类"特隆赫姆"事件，结果挪威抽到了，其实无论如何，挪威都会抽那只签，这一切早在瑞典与丹麦发生战争时就决定了，这也是挪威容易独立的原因，用看不见的磁性SNAKE去干扰人的意识，就能想让谁抽中就让谁抽中
 
 二战(1931-1945)(population sizes of germany and japan) 国共战争(1945-1949) 朝鲜战争(1950.06.25-1953.07.27) 越南战争(1961-1975)
 They (SNAKES) used second war initiated through germany to force einstein(爱因斯坦) to move to usa for their genius plan，they used japanese army to force maria(玛丽亚) family to move from south of yangtze river to north for their baby plan from the area of suzhou，nanjing to the middle of jiangsu mainly haian，because snake devils speak dialect，it's not easy to pollute large area，also it's easier for them to do evil secretly in small remote places，similarly taiwan，gran canaria，norway，new zealand，singapore，they used first chinese civil war (1927-1937) to make unrest of china，and second chinese civil war (1945-1950) to politically separate taiwan from mainland，they use korean war and vietnam war to murder a large batches of heroic fighting chinese and jewish，they used revolution to bend the backbone of chinese intellectuals ans scholars
