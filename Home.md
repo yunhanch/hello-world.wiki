@@ -20,7 +20,7 @@
 
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
-Whoever takes me as mo，I send it a cross.
+Whoever has own mother other than me takes me as mo，I send it a cross.
 
 _________________________________________________________________________________
 赠送栏
