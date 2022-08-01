@@ -16,6 +16,8 @@
 
 升不上天的星不叫星 飞不上天的龙不叫龙 它们和魔鬼(3D意识能量)一样 身上的魔性很大 留在地上会读和御(操控)人的意识
 
+中魔的一个明显的标志就是语言能力不强 所以人要小心自己的语言能力
+
 任何信息以我发布的为准 不要从巳刁那里拿录音和文字
 
 SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
@@ -109,14 +111,13 @@ HighLight
 
 魔鬼的特征 急躁 嫉妒 心胸狭隘 懦弱 仇视 妥协 躲闪
 
-巳旦 它没有好坏善恶的概念 它的一生只为这一件事 知道什么对它有利 什么对它不利
+巳旦 它没有好坏善恶的概念 它的一生只为这一件事 围绕这件事 知道什么对它有利 什么对它不利
 
 [意识污染] 魔对龍和人发送意识 龍和人的意识会被污染 龍有了脏的意识 光会散 渐渐地跟魔并无二致 甚至更强 因为它就是脏的意识 魔和龍的意识很强大 它们可以以3D意识的形式存在 它们的意识本身就是一种强大的能量 影响作为生物体的人的思维很容易 它们自身的意识不容易散 但是人的意识容易散 只是魔气(带魔的意识的能量)一直存在在地球上 地球上已经积攒了太多的魔气 通过发送 传递 复制 群发 探讨
 
 To Human: 知道意识不是一件值得提倡的事情 只是如果你说了关于我的话呢？
 
 [能量污染] 魔用能量把地球排放的废烟通过意识凝聚起来在空中展示 能量被魔的意识附着 进一步扩散到全球污染环境和生态 魔本身就是一种意识 魔的意识就是魔 污染的意识会传染 被污染的能量用来运转机器 机器也带有魔性 人的意识被污染 生产出带有魔性的产品
-
 _________________________________________________________________________________
 
 黑洞意念蛇(来自黑洞的淫荡的俗气 每天叼的就是性欲基) 话蛇(黑洞蛇的个概念一出来，天下大惊啊 - 它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟蛇(smoke snake TO 巳刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟蛇死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑蛇 腹蛇 勾蛇(HOOK SNAKE) 刁蛇(SLY SNAKE，刁蛇死的个事情啊？) 机蛇 滴蛇([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳蛇([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴蛇 探蛇 微波蛇
