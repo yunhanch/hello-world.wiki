@@ -122,7 +122,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 10] 景田 云南白药 邦迪 农夫山泉 汇源妙趣友
 
-11] 沈园 岁月的青丝 圆月弯刀 浣花小笺
+11] 沈园 岁月的青丝 圆月弯刀 浣花小笺 美丽的梦 可遇不可求
 
 12] 雨 是灵魂物质 随风潜入夜 轻描淡写 不着痕迹
 
@@ -148,7 +148,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 23] 神秘园 步非烟 临花照影 在曼珠沙华的梦里 一切都可以重新开始
 
-24] 绿杨烟外 风中的拥抱 花雨飞过秋千 紫色的梦 春衫薄
+24] 绿杨烟外 沧海一声笑 风中的拥抱 花雨飞过秋千 紫色的梦 春衫薄
 
 25] 她的甜蜜 她的美 她的典雅 她的缄默 她的不语 她的细微 她的体察
 
