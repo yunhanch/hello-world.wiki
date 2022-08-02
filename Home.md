@@ -72,9 +72,13 @@ ________________________________________________________________________________
 NB！人刁 蛇刁统一改成巳刁 巳刁即刁
 _________________________________________________________________________________
 
+蛇区
+
 蛇 伸腰扭怪 當罕子 弩罕子(这样子 那样子) 各种测试
 
-[SNAKE DIRTY](https://drive.google.com/file/d/1WsrcpsuG1AoOgc8jB0O0CbeNWNllCXgf/view?usp=sharing) [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing)] [[Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
+撒旦老公猪 意识能量屎
+
+[SNAKE DIRT](https://drive.google.com/file/d/1WsrcpsuG1AoOgc8jB0O0CbeNWNllCXgf/view?usp=sharing) [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing)] [[Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
 
 SNAKE HOOK(SLY SNAKE) [[listen](https://drive.google.com/file/d/1dKhS55S4mJa0mDyXF6oDyq3YNV1n0FQy/view?usp=sharing) [hoot1](https://drive.google.com/file/d/12ptCNymbxiPE3nS0C-kEjjGd2oGNV7ra/view?usp=sharing) [hoot2](https://drive.google.com/file/d/10vxUh4yo-Sk28wTW1GeGk4BcTsIvfGKk/view?usp=sharing) [hold](https://drive.google.com/file/d/1Vrb5HvHUwvc1ngQ4MoMztKlX-ELk7COd/view?usp=sharing) [disagree](https://drive.google.com/file/d/15AE9UCCrg3CX47GcT5hgX2m0-j1U3HwS/view?usp=sharing) [drain](https://drive.google.com/file/d/1ktO1PMGWXzLMCrGDdkZeOoSChjU2FYD1/view?usp=sharing)]
 
@@ -101,8 +105,9 @@ DRAMA SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfI
 
 DEVIL SNAKE [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing) [satan weak](https://drive.google.com/file/d/1pjLiwwj13jhssTZJLloUyR5gLNT9MJSY/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
 
-DRAGON
 [[speak](https://drive.google.com/file/d/1e3BvN4uJwmrT0O2g6acoHPdm7R335HrM/view?usp=sharing)][[listen](https://drive.google.com/file/d/15knOxveK5E4n7fGQbhZNhBCMOqy8rgk4/view?usp=sharing)]
+
+_________________________________________________________________________________
 
 概念(conceptions)
 _________________________________________________________________________________
