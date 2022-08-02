@@ -24,8 +24,10 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
 Whoever has own mother other than me takes me as mo，I send it a cross.
 
-psy concert accident - google hint
+psy concert accident - google hint([图片](https://drive.google.com/file/d/1xBWTRYM9xbaq6wu6C2f7-QLuNssniToe/view?usp=sharing))
 我不知道这个事 你告诉我才知道呢
+
+他们一直缺省地认为人应该按照他们的思维逻辑来想问题 他(它)们始终活在在这里面
 _________________________________________________________________________________
 
 布告栏
@@ -56,7 +58,7 @@ ________________________________________________________________________________
 
 Hi China，How about the issue of traffic accident of He Genlong of Quzhou，Zhejiang，where is the one who caused it? 
 
-[[suitsbase to 衢州](https://drive.google.com/file/d/1SmaxTvYDcgWi_NR_5Z0fObrDtuR23mLa/view?usp=sharing)] [[江苏的太阳(23.07.2022)](https://drive.google.com/file/d/1QwW1Kn7Z4Wt-f3-U1kuerJ-B2GqCYRrE/view?usp=sharing)]
+[[suitsbase to 衢州](https://drive.google.com/file/d/1SmaxTvYDcgWi_NR_5Z0fObrDtuR23mLa/view?usp=sharing)] [[江苏的太阳(23.07.2022)](https://drive.google.com/file/d/1QwW1Kn7Z4Wt-f3-U1kuerJ-B2GqCYRrE/view?usp=sharing)][[汕头的天空](https://drive.google.com/file/d/16IxRHqA-q5sXiYlaABw1XCdvc2_fOb5N/view?usp=sharing)]
 
 _________________________________________________________________________________
 
@@ -79,7 +81,6 @@ ________________________________________________________________________________
 NB! 张袜子 张短裤 张毛巾 张口罩 张眼镜 张手机 张电脑 张实验 张高李 张山疯 张棒儿 张雄毛 
 
 撒旦警钟 油头粉面 医保蛋疼 上帝查看
-
 _________________________________________________________________________________
 
 蛇子蛆派
