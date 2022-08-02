@@ -24,6 +24,8 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 
 Whoever has own mother other than me takes me as mo，I send it a cross.
 
+psy concert accident - google hint
+我不知道这个事 你告诉我才知道呢
 _________________________________________________________________________________
 
 布告栏
