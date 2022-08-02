@@ -72,7 +72,7 @@ ________________________________________________________________________________
 NB！人刁 蛇刁统一改成巳刁 巳刁即刁
 _________________________________________________________________________________
 
-蛇 伸腰扭怪 这样子 那样子
+蛇 伸腰扭怪 當罕子 弩罕子(这样子 那样子) 各种测试
 
 [SNAKE DIRTY](https://drive.google.com/file/d/1WsrcpsuG1AoOgc8jB0O0CbeNWNllCXgf/view?usp=sharing) [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing)] [[Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
 
