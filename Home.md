@@ -27,7 +27,7 @@ Whoever has own mother other than me takes me as mo，I send it a cross.
 psy concert accident - google hint([图片](https://drive.google.com/file/d/1xBWTRYM9xbaq6wu6C2f7-QLuNssniToe/view?usp=sharing))
 我不知道这个事 你告诉我才知道呢
 
-他们一直缺省地认为人应该按照他们的思维逻辑来想问题 他(它)们始终活在在这里面
+他们一直缺省地认为人应该按照他们的思维逻辑来想问题 他(它)们始终活在在这里面(我做个符号你要看一下 我做个符号你要看一下)
 _________________________________________________________________________________
 
 布告栏
