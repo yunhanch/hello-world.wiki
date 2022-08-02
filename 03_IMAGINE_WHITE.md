@@ -132,6 +132,8 @@ F H O L D G
 
 huang(yang，wang) -> purple(紫 zi) -> table(spreadsheet，excel) -> odd (3 times: nardo，kiwi，gtiit) -> singularity
 
+zi -> 子 -> st -> STU
+
 紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋
 
 朱 朱元璋 朱茵 朱玫 朱哲琴 朱亚文
