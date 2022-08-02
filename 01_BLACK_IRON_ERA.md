@@ -88,7 +88,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 07] 夜太黑 追梦人 回声 橄榄树 越过山丘
 
-08] 一九八四 断背山 白色 动物庄园 看不见的客人 
+08] 一九八四 断背山 白色 动物庄园 看不见的客人 午夜笛声 刑警803 阿加莎侦探推理(波洛。。。)
 
 09] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
 
