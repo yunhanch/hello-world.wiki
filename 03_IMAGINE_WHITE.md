@@ -134,7 +134,9 @@ huang(yang，wang) -> purple(紫 zi) -> table(spreadsheet，excel) -> odd (3 tim
 
 zi -> 子 -> st -> STU
 
-紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋
+紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋 紫霞 紫裳
+
+琳 珠 玛 珊(王 w 册 ce)
 
 朱 朱元璋 朱茵 朱玫 朱哲琴 朱亚文
 周 周武王 周瑜 周树人 周杰伦 周华健 周星驰 周慧敏 周迅 周冬雨 周芷若
