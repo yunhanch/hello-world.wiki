@@ -82,7 +82,7 @@ OPEN 一九八四 子 罗布泊 双鱼玉佩
 
 NB! 张袜子 张短裤 张毛巾 张口罩 张眼镜 张手机 张电脑 张实验 张高李 张山疯 张棒儿 张雄毛
 
-撒旦警钟 油头粉面 医保蛋疼 物联网断 资金流失 三对眼睛 上帝查看
+撒旦警钟 油头粉面 医保蛋疼 零头零脑 物联网断 资金流失 三对眼睛 上帝查看
 
 psy concert accident - google hint([图片](https://drive.google.com/file/d/1xBWTRYM9xbaq6wu6C2f7-QLuNssniToe/view?usp=sharing))
 我不知道这个事 你告诉我才知道呢
