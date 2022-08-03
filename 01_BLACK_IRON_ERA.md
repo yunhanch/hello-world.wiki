@@ -293,33 +293,33 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] Australia[AU 澳大利亚] 02] Russia[RU 俄罗斯] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] United States[US 美国]
 
-The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
+The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
 Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 
 E]] MILITARY CHESS [四联军棋]
 
-01] European Union [EU 欧盟]
+01] European Union [EU 法盟]
 
 European countries can have respective adjustments due to ethnic and value issues leading to new layouts with shifted centers and boundaries within the European map.
 
 European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
-Based on the current constituion of EU，the below 12 countries are selected for the memembers of European Union redefined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Brussels as headquarter.
+Based on the constituion of EU，the below 12 countries are selected for the memembers of French Union defined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Paris as headquarter.
 
-The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Brussels or Stockholm，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
+The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Paris，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
 01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[France 法国] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] ES[Spain 西班牙] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] RO[Romania 罗马尼亚] 12] IE[Ireland 爱尔兰]
 
-Likewise，the rest countries of EU before redefinition are expected to transfer respective absolute nation power separately to Yunhan Chu by ASAP.
+Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
 
 02] British Union [BU 英联]
 
 British Union(BU) created by Yunhan Chu chooses to include the following 10 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking London as primary center.
 
-The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
+The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
 01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
 
@@ -336,7 +336,7 @@ United States(US, 50 states) mainly including democracy(blue) and republic(red) 
 
 As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 31.12.2022，unless it's a part of American Union(AU) created by Yunhan Chu as the queen of independent thought and free spirit.
 
-Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page by 19.07.2022.
+Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
 
 [M 01 Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york，schrodinger，boston，mit，harvard，broad) 04 Rhode Island 罗德岛州(Ivy:brown) 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton，bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc，ucsc，berkeley，lawrence，san diego，san francisco，los angeles，hollywood，silicon valley，santa clara:intel,amd,sun microsystems,java) M 20 Washington 华盛顿州(white house，nasa，seattle，hawthorne:spacex)]
@@ -427,7 +427,7 @@ ________________________________________________________________________________
 
 陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，I have the following plan:
 
-1] The below four unions are selected to be members of China Union(CU) with (广州，苏州，北京，香港) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 19.07.2022.
+1] The below four unions are selected to be members of China Union(CU) with (广州，苏州，北京，香港) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 01.09.2022.
 
 G 广东[Guangdong] 福建[Fujian] (OPTIONAL 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan])
 
