@@ -28,7 +28,7 @@ ________________________________________________________________________________
 布告栏
 
 https://www.dnb.no/
-DNB cannot logg inn with BankID: engangskode (Feil data Inntaset，vennlgst prove igjen）.
+DNB cannot logg inn with BankID: engangskode (Feil data Inntaset，vennlgst prøve igjen）.
 
 经济形势 奥林匹克 美国清空 各回老家
 
