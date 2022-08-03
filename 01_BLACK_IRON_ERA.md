@@ -300,7 +300,7 @@ Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 E]] MILITARY CHESS [四联军棋]
 
-01] European Union [EU 法盟]
+01] French Union [FU 法联]
 
 European countries can have respective adjustments due to ethnic and value issues leading to new layouts with shifted centers and boundaries within the European map.
 
