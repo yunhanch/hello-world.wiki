@@ -30,7 +30,7 @@ ________________________________________________________________________________
 https://www.dnb.no/
 DNB cannot logg inn with BankID: engangskode (Feil data Inntaset，vennlgst prøve igjen）.
 
-没有钱 中国(Z)很生气 英国(Y)很生气 美国(M)很生气
+经济窘境 中国(Z)很生气 英国(Y)很生气 美国(M)很生气
 
 经济形势 奥林匹克 美国清空 各回原处
 
