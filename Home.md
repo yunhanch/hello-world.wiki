@@ -20,7 +20,7 @@
 
 任何信息以我发布的为准 魔鬼的工作不算工作 - 公司老总
 
-拉斯维加斯 澳门 得了癌症去旅游 股票 非法经济操纵政治
+拉斯维加斯 澳门 靈操纵 得了癌症去旅游 股票 操盘手 SNAKE HOOKS 非法经济操纵政治
 
 日出东升 你要日 往东来 我去你那里 只能是夕阳 地球从西往东转 我在你的下游 我去上游不方便 我在下游等你
 
@@ -36,9 +36,9 @@ ________________________________________________________________________________
 https://www.dnb.no/
 DNB cannot logg inn with BankID: engangskode (Feil data Inntaset，vennlgst prøve igjen）.
 
-经济形势 奥林匹克 鸟巢 水立方 伦敦碗 希腊
+经济形势 奥林匹克 鸟巢 水立方 伦敦碗 希腊 多年前的一场大雪在记忆里铺陈漫卷 多年前的心情如多年前的鸟窝 不知去向 - 那天的晨光
 
-经济窘境 中国(Z)很生气 英国(Y)很生气 美国(M)很生气
+经济窘境 中国(Z)不高兴 英国(Y)不欢喜 美国(M)很生气
 
 美国清空 各回各家 美国应该是一个女性化国家 不应该雄性化气息太重 二战战犯及其后代不应该至今还滞留美国 他们去他们该去的地方 死乞白赖地活着不是个事 但是死也别死在美国 德国是个不错的去处 可以先腾出来临时用一用
 _________________________________________________________________________________
@@ -55,18 +55,19 @@ ________________________________________________________________________________
 
 [[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
 
-新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, B德 DDDe, b : d cut tail & reverse) 3 - 8 right, die - de i
+新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, b - d cut tail & reverse) 3 - 8 right half, die - de i
 
 德國日本意大利
 
-多年前的一场大雪在记忆里铺陈漫卷 多年前的心情如多年前的鸟窝 不知去向 - 那天的晨光
+_________________________________________________________________________________
+
+关切栏
 
 七个月过去了 中国海关 显示器的个事情啊 音响的个事情啊？
 
 Hi China，How about the issue of traffic accident of He Genlong of Quzhou，Zhejiang，where is the one who caused it? 
 
 [[suitsbase to 衢州](https://drive.google.com/file/d/1SmaxTvYDcgWi_NR_5Z0fObrDtuR23mLa/view?usp=sharing)] [[江苏的太阳(23.07.2022)](https://drive.google.com/file/d/1QwW1Kn7Z4Wt-f3-U1kuerJ-B2GqCYRrE/view?usp=sharing)][[汕头的天空](https://drive.google.com/file/d/16IxRHqA-q5sXiYlaABw1XCdvc2_fOb5N/view?usp=sharing)]
-
 _________________________________________________________________________________
 
 图片栏
@@ -80,66 +81,36 @@ ________________________________________________________________________________
 
 公告栏
 
-NB！人刁 蛇刁统一改成巳刁 巳刁即刁
+NB！人刁 - SLY HUMAN，巳 - SNAKE，刁 - 人面蛇 (SNAKE WITH HUMAN FACE & BODY 罗布泊 一九八四 子)，巳刁 - 巳&刁 刁
 _________________________________________________________________________________
 
 刁儿区
 
-OPEN 一九八四 子 罗布泊 双鱼玉佩
+一九八四 子 罗布泊 双鱼玉佩 张(OPEN)
 
 NB! 张袜子 张短裤 张毛巾 张口罩 张眼镜 张手机 张电脑 张实验 张高李 张山疯 张棒儿 张雄毛
 
-撒旦鸣丧 油头粉面 医保蛋疼 零头零脑 物联网断 资金流失 移动爱费 三对眼睛 上帝查看
+油头粉面 零头零脑 撒旦鸣丧 医保蛋疼 物联网断 资金流失 移动爱费 三双眼睛 上帝查看
 
 psy concert accident - google hint([图片](https://drive.google.com/file/d/1xBWTRYM9xbaq6wu6C2f7-QLuNssniToe/view?usp=sharing))
 我不知道这个事 你告诉我才知道呢
 
-他们一直缺省地认为人应该按照他们的思维逻辑来想问题 他(它)们始终活在这里面(我做个符号你要看一下 我做个符号你要看一下) 他们不知道什么时候该放一个 什么时候该放两个 他们认为所有的时候都该放两个 他们没有自己的想法 他们在围绕着你的东西做作 他(它)们想靠这个活下去 不至于由于魔性头脑发昏 这就是他(它)们为什么喜欢听意识的原因 他们不是人类 他们是人面巳(罗布泊，蛇的肚子里产出的子) 人皆可诛之
+他们一直缺省地认为人应该按照他们的思维逻辑来想问题 他(它)们始终活在这里面(我做个符号你要看一下 我做个符号你要看一下) 他们不知道什么时候该放一个 什么时候该放两个 他们认为所有的时候都该放两个 他们没有自己的想法 他们在围绕着你的东西做作 他(它)们想靠这个活下去 不至于由于魔性头脑发昏 这就是他(它)们为什么喜欢听意识的原因 他们不是人类 他们是人面巳(罗布泊，蛇肚子里产出的子) 人皆可诛之
 
-他们有GTIIT教职工南校区公寓家门和房门的钥匙(房门的钥匙在他们手里，我们没有)，趁我睡着的时候，偷偷潜入房间(因为苹果手机在我出门的时候没有离开过我) 1) 把苹果手机的silent mode打开(几天前我就注意到这个情况)，让我能够听到来电声音(之前应该即使关掉也能，但是他们后来让它听不到，并且归咎于silent mode，我上次在联通办卡的时候当时的一个女办事员飞快地给我打开，因为她打我的手机没有声音，但是后来有许多的通知骚扰，我又关掉了)，打字的时候没有滴水声，刚刚打字时突然出现了滴水声(1:40am 03.08.2022)，也就是他们在远程控制 2) 把房间柜子下层的钥匙换掉了，其中的一把可以开和锁，另一把只能开不能锁，之前是不存在这种情况的，只有一把钥匙可以开，柜子被打开过，他们动过里面的东西，包括一本旧护照。他们的确就是OPEN。
+他们有GTIIT教职工南校区公寓家门和房门的钥匙(房门的钥匙在他们手里)，趁我睡着的时候，偷偷潜入房间(因为苹果手机在我出门的时候没有离开过我) 1) 把苹果手机的silent mode打开(几天前我就注意到这个情况)，让我能够听到来电声音(之前是即使关掉也能听到，但是他们后来让它听不到，并且归咎于silent mode，我上次在联通办卡的时候当时一个女办事员飞快地给我打开，因为她打我的手机没有声音，但是后来有许多的通知骚扰，我又关掉了)，打字的时候没有声音，但是刚刚打字时突然出现了滴水声(~1:40am 03.08.2022)，也就是他们在远程控制 2) 把房间柜子下层的钥匙换掉了，其中的一把可以开和锁，另一把只能开不能锁，之前是不存在这种情况的，只有一把钥匙可以开，柜子被打开过，他们动过里面的东西，包括一本旧护照。他们的确就是OPEN。
 _________________________________________________________________________________
 
-蛇子蛆派
-
-魔鬼的特征 探测 窥视 刁钻 急躁 嫉妒 狭隘 懦弱 仇视 妥协 躲闪(逃避 不说真话) 焦虑(提前担心 因为自己笨 "实在没得办法的时候，。。。") 软弱("还就没得办法晐") 固执(一直说同样的话) 贿赂(巳旦贿赂林芳芳)
+蛇蛆派
 
 蛇是魔鬼，蛇是万恶之源，蛇是生物的死敌，蛇会导致宇宙的灭亡
 
-蛇 伸腰扭怪 當罕子 弩罕子(这样子 那样子) 各种测试
+魔鬼的特征 探测 窥视 刁钻 急躁 嫉妒 狭隘 仇视 懦弱 妥协 躲闪(逃避 不说真话) 焦虑(提前担心 因为自己笨 "实在没得办法的时候，。。。") 软弱("还就没得办法晐") 隐藏(习惯了说慌 重复说同样的话 把自己隐藏在有限的同样的话里) 贿赂(愿意用钱收买 肯花血本讨好) 轻信 要挟 安全(贪图安逸 害怕孤单)
 
-撒旦 撒旦老公猪 意识能量屎 它没有好坏善恶的概念 它的一生只为这一件事 围绕这件事 知道什么对它有利 什么对它不利
+蛇 伸腰扭怪 當罕子 弩罕子(这样子 那样子) 各种适应姿势
 
-撒米 看热潮心理 我来看热潮的
+撒旦 粗暴老公猪 它没有好坏善恶的概念 只知道什么对它有利 什么对它不利 与生俱来的黑与低贱
 
-[SNAKE DIRT](https://drive.google.com/file/d/1WsrcpsuG1AoOgc8jB0O0CbeNWNllCXgf/view?usp=sharing) [[Female](https://drive.google.com/file/d/1Wzljy-i9ShnwgUBqeNAw493lNrsK3mmS/view?usp=sharing)] [[Hole](https://drive.google.com/file/d/18tGOiBtWWlDA1iUAL-WudSmAlL6qqb8z/view?usp=sharing)]
-
-SNAKE HOOK(SLY SNAKE) [[listen](https://drive.google.com/file/d/1dKhS55S4mJa0mDyXF6oDyq3YNV1n0FQy/view?usp=sharing) [hoot1](https://drive.google.com/file/d/12ptCNymbxiPE3nS0C-kEjjGd2oGNV7ra/view?usp=sharing) [hoot2](https://drive.google.com/file/d/10vxUh4yo-Sk28wTW1GeGk4BcTsIvfGKk/view?usp=sharing) [hold](https://drive.google.com/file/d/1Vrb5HvHUwvc1ngQ4MoMztKlX-ELk7COd/view?usp=sharing) [disagree](https://drive.google.com/file/d/15AE9UCCrg3CX47GcT5hgX2m0-j1U3HwS/view?usp=sharing) [drain](https://drive.google.com/file/d/1ktO1PMGWXzLMCrGDdkZeOoSChjU2FYD1/view?usp=sharing)]
-
-HUMAN HOOK [[car1](https://drive.google.com/file/d/1nKnqZVo5cOVqhhpX2rMh7d-VMv3vnD_j/view?usp=sharing) [car2](https://drive.google.com/file/d/1PgbVpi4H9cvdN1I1FlhD-3wW1yksX9jx/view?usp=sharing) [car3](https://drive.google.com/file/d/1Q3CWlM82G-oxjZYcPtvnFVa_LUwVWKc_/view?usp=sharing)] [[drop](https://drive.google.com/file/d/14m-TnXoYPwdMGfrDLxVDBu3J7J4NdKZK/view?usp=sharing) [drop1](https://drive.google.com/file/d/1tKdvZVyrnDRuKpImqJKhv8S4IUGg9M_m/view?usp=sharing) [drop2](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing) [drop3](https://drive.google.com/file/d/143e0lfMrlYR9R3DHrBNwAK3vv-A9eSdO/view?usp=sharing)]
-[[thunder](https://drive.google.com/file/d/1tFQwjtHBsHQI6D4zDeNYAZIj_383lQNv/view?usp=sharing)]
-[[ads](https://drive.google.com/file/d/1N0oaTqqjgf53YW6h0uDOLGtKllcp3T0I/view?usp=sharing)]
-[[ads1](https://drive.google.com/file/d/1pMRb_wSJJ3kvUfzD6XsNlFYnyhUxfoG-/view?usp=sharing)]
-[[ads2](https://drive.google.com/file/d/1jzgWiFq4gZXU6QQdtyyaPsZjgor5Xw24/view?usp=sharing)]
-[[mess](https://drive.google.com/file/d/1Z9QLOn_aVYiujNRVJz1Utje-SM8qu0p-/view?usp=sharing)]
-[[worm](https://drive.google.com/file/d/1NhMuM7GuyA7Z1aJ0sYnvccI1Juqx8Irk/view?usp=sharing)]
-[[crush](https://drive.google.com/file/d/1dNfw2-yurbTJxcRwBsVJsTYdbTaRiEKI/view?usp=sharing)]
-[[cry](https://drive.google.com/file/d/1LUaUKsKVGAnoG5XYD9HZeR0L_o0ikG7-/view?usp=sharing)]
-[[cry1](https://drive.google.com/file/d/14h42k2NTFlqMhqYDGH4WIdg0PttKuOdS/view?usp=sharing)]
-[[cry2](https://drive.google.com/file/d/1tUWZ-RNWNiNICs54D_lM4NlJUJfo_LE2/view?usp=sharing)]
-
-[[IMG_shantou_xuezhi_road_17.03.2022](https://drive.google.com/file/d/1KeaoFsmqwa_faI3p4Cf5Kmx-gWFv-Dsz/view?usp=sharing)]
-[[IMG_shantou_univ_road_such_uturn_14.03.2022](https://drive.google.com/file/d/1W0J3pHAY2NsSiIJ-oNtLrwkwK-TN--0K/view?usp=sharing)]
-[[IMG_shantou_univ_road_17.03.2022](https://drive.google.com/file/d/1pEbAdPiQrMgToNCREZx2WK6Q5Fkdxubw/view?usp=sharing)]
-[[IMG_shantou_univ_road_3same_pass_one_14.03.2022](https://drive.google.com/file/d/1ACxkW-20f31Sj7aXaifdZ4WsOJKheG1t/view?usp=sharing)]
-[[IMG_shantou_cars_around_south_gtiit_15.03.2022](https://drive.google.com/file/d/1ODc8uuJZZ7bUPjtgr_VofAL7h8EffYL9/view?usp=sharing)]
-[[IMG_shantou_gtiit_fire_alarm_inside_room_14.03.2022](https://drive.google.com/file/d/1pI54_uvRKLveaFnPUsRzms8X1A2gxXR1/view?usp=sharing)]
-
-DRAMA SNAKE [[glasses](https://drive.google.com/file/d/1JM87NXwONwRlpfzoGfVGJAfIhYyqxCqJ/view?usp=sharing) [umbrella](https://drive.google.com/file/d/1TvIfobVeYKl8CjqTgp5FB2PE8KsK4yvF/view?usp=sharing)]
-
-DEVIL SNAKE [[snake hook frozen](https://drive.google.com/file/d/1HMlSnhzZJfEtPrPRY1siRkVRcVJnUUte/view?usp=sharing) [satan cough](https://drive.google.com/file/d/1RWONc6tBJn99B05bX29ZHZcnzrmHQ7Cm/view?usp=sharing) [satan weak](https://drive.google.com/file/d/1pjLiwwj13jhssTZJLloUyR5gLNT9MJSY/view?usp=sharing)，[snake old](https://drive.google.com/file/d/1utC9zDRDRcsmdFtZ7DfkhhPglRr6lSR_/view?usp=sharing) [snake nod](https://drive.google.com/file/d/1lzFDGajlfoAkwGNfgFTiRIWdQ1xE9lm3/view?usp=sharing) [snake peel](https://drive.google.com/file/d/1HnXWXR4QXqifL9B682-8o9vf5HUKkWtR/view?usp=sharing)]
-
-[[speak](https://drive.google.com/file/d/1e3BvN4uJwmrT0O2g6acoHPdm7R335HrM/view?usp=sharing)][[listen](https://drive.google.com/file/d/15knOxveK5E4n7fGQbhZNhBCMOqy8rgk4/view?usp=sharing)]
-
+撒米 被驯化过的说话的蛇 强烈的色欲 看热潮心理 我来看热潮的 害过许多人
 _________________________________________________________________________________
 
 概念(conceptions)
@@ -544,7 +515,7 @@ genome这个单词看上去很圆滑 就像黑灰相间的葵花子 就像烟巳
 _________________________________________________________________________________
 故事集锦
 
-三维黑洞里的意念巳球状油性气体魔鬼圆邪 魔鬼是黑洞的来源 只要魔鬼在那里 黑洞就会变得越来越大 魔鬼就算坐在那里一动不动 它也在不停地污染 这是为什么魔鬼需要被及时消除的原因 被掏出了球心包的奇点(奇点是虚无)爆炸产生了宇宙空间后 将自己改造成长方体 直接进入了三维空间 附着在一块黑色的玄铁岩从太阳跃迁到地球 又从英國跳到挪威 在挪威Ålesund通往Geiranger附近的一座氤氲缭绕雾气蒸腾的山上对着天空喷雲吐雾 打开了二维空间的通道 将蓝色火焰高能气体吸纳过来将自己包住作为它的身体 它读取了一维空间来客的意识 将自己切分成了多个模块巳(巳力 巳旦 巳米 围米。。。巳高) 三圆被主体二围(围米，它是假的二维，想变成二维，没有成功)压实在垂直劈开的两半等边直角三角柱玄铁的中心长方框内 并用管状中空纤维素碳膜封装 内部以凝胶填充 二围躲在暗处 目睹三圆作恶 它们是一体的 作恶对于它们来说是一种本能。。。
+三维黑洞里的意念巳球状油性气体魔鬼圆邪 魔鬼是黑洞的来源 只要魔鬼在那里 黑洞就会变得越来越大 魔鬼就算坐在那里一动不动 它也在不停地污染 它的黑 它的肮脏 坐而污染 坐而化物 这是为什么魔鬼需要被及时消除的原因 这就是造宇宙的原因 它被掏出了球心包着的奇点(奇点是虚无)爆炸产生了宇宙空间后 将自己改造成长方体 直接进入了三维空间 附着在一块黑色的玄铁岩从太阳跃迁到地球 又从英國跳到挪威 在挪威Ålesund通往Geiranger附近的一座氤氲缭绕雾气蒸腾的山上对着天空喷雲吐雾 打开了二维空间的通道 将蓝色火焰高能气体吸纳过来将自己包住作为它的身体 它读取了一维空间来客的意识 将自己切分成了多个模块巳(巳力 巳旦 巳米 围米。。。巳高) 三圆被主体二围(围米，它是假的二维，想变成二维，没有成功)压实在垂直劈开的两半等边直角三角柱玄铁的中心长方框内 并用管状中空纤维素碳膜封装 内部以凝胶填充 二围躲在暗处 目睹三圆作恶 它们是一体的 作恶对于它们来说是一种本能。。。
 
 51区 角色扮演
 
