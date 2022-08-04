@@ -31,14 +31,14 @@ SEE https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA
 Whoever has own mother other than me takes me as mo，I send it a cross.
 _________________________________________________________________________________
 
-布告栏
+经济栏
 
 https://www.dnb.no/
 DNB cannot logg inn with BankID: engangskode (Feil data Inntaset，vennlgst prøve igjen）.
 
 经济窘境 中国(Z)很生气 英国(Y)很生气 美国(M)很生气
 
-经济形势 奥林匹克 美国清空 各回各家 美国应该是一个女性化的国家
+经济形势 奥林匹克 美国清空 各回各家 美国应该是一个女性化的国家 不应该雄性化的气息太重 二战战犯及其后代不应该至今还滞留美国 他们去他们该去的地方
 
 _________________________________________________________________________________
 
