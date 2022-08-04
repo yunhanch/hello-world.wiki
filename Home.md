@@ -47,7 +47,7 @@ DNB cannot logg inn with BankID: engangskode (Feil data Inntaset，vennlgst prø
 
 经济窘境 dear中国(Z)不高兴 deer英国(Y)不欢喜 dnb美国(M)很生气
 
-美国清空 各回各家 美国应该是一个女性化的国家 不应该雄性化气息太重 二战战犯及其后代不应该至今还滞留美国 他们去他们该去的地方 死乞白赖地活着不是个事 但是死也别死在美国 德国是个不错的去处 可以先腾出来临时用一用
+美国清空 各回各家 美国应该是一个女性化的国家 不应该雄性化气息太重 二战战犯及其后代不应该至今还滞留美国 他们去他们该去的地方 死乞白赖地活着不是个事 但是死别死在美国 德国是个不错的去处 可以先腾出来临时用一用
 _________________________________________________________________________________
 
 赠送栏
@@ -123,7 +123,7 @@ HighLight
 [能量污染] 魔用能量把地球排放的废烟通过意识凝聚起来在空中展示 能量被魔的意识附着 进一步扩散到全球污染环境和生态 魔本身就是一种意识 魔的意识就是魔 污染的意识会传染 被污染的能量用来运转机器 机器也带有魔性 人的意识被污染 生产出带有魔性的产品
 _________________________________________________________________________________
 
-黑洞意念巳(来自黑洞的淫荡的俗气 每天叼的就是性欲基) 话巳(黑洞巳的个概念一出来，天下大惊啊 - 它癞喜欢到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，并且还一惊一乍，沾沾自喜，好像它(他)癞很有功劳，它(他)癞不需要知道原理，它(他)癞挖到了概念让人去想去做) 烟巳(smoke snake TO 巳刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟巳死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑巳 腹巳 勾巳(HOOK SNAKE) 刁巳(SLY SNAKE，刁巳死的个事情啊？) 机巳 滴巳([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳巳([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴巳 探巳 微波巳
+黑洞意念巳(来自黑洞的淫荡俗气 每天叼的就是性欲基) 话巳(51区 龍+巳 "黑洞巳的个概念一出来，天下大惊啊" - 它们到人的脑子里去挖概念([actually](https://drive.google.com/file/d/1aNsfI62gQLb8jzLTGTUxbahDmAXVP5i_/view?usp=sharing))，它们说出了巳刁的沾沾自喜心理，并且一惊一乍，好像他(它)们很有功劳，他(它)们挖到了概念让人去想去做，并把人的概念和技术学过来用于加强作恶，E.G. 微波->微波蛇 互联网->物联网) 烟巳(smoke snake TO 巳刁([smoke snake](https://drive.google.com/file/d/1jXK0MjMQ_3dRxYTrZOuYGJ30PJs2WoyX/view?usp=sharing)): 烟巳死的个事情啊？下雨的个事情啊？滴水的个事情啊？风吹的个事情啊?) 脑巳 腹巳 勾巳(HOOK SNAKE) 刁巳(SLY SNAKE，刁巳死的个事情啊？) 机巳 滴巳([drop](https://drive.google.com/file/d/1tIdrIxKtuYSxGTlJZqVlS1040V8jeAYc/view?usp=sharing)) 跳巳([to do](https://drive.google.com/file/d/1koK72ivJQDuNsSn73XQVoDPnkyb7tSWk/view?usp=sharing), [so do](https://drive.google.com/file/d/1EEogdeoDpAE7gaxfutHFKfstu87TQ4ss/view?usp=sharing), [so to do](https://drive.google.com/file/d/133Mzqlzpe9M6uuWyuFknnLNuoGinIsyF/view?usp=sharing)) 趴巳 探巳 微波巳
 
 巳读意识的方式 它会用攻击性的方式重复同一句话 直到你往下想 比方说：这个XX丫头狡猾晐(巳冞) 好像它很有权利去判谁的是非 它说你怎么样 你就得怎么样 而且三句话不离一个脏字
 
