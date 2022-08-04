@@ -31,9 +31,9 @@ ________________________________________________________________________________
 
 展示栏
 
-巳 - SNAKE，刁 - 人面蛇 (SNAKE WITH HUMAN FACE & BODY 罗布泊 一九八四 子)，巳刁 - 巳&刁，人刁 - SLY HUMAN，刁 - 巳刁 人刁， 巳刁 - 刁
+巳 - SNAKE DEVIL 龍 蛇 51区(可以跟着单个走)，刁 - 人面蛇 (SNAKE WITH HUMAN FACE & BODY 罗布泊 一九八四 子)，巳刁 - 巳&刁，人刁 - SLY HUMAN，刁 - 巳刁 人刁， 巳刁 - 刁
 
-巳刁离中路线 港珠澳大桥(关键) ->> 澳门 -> 里斯本(航空）
+巳刁离中路线 港珠澳大桥(关键) ->> 澳门 -> 里斯本(航空）东西巳刁 分而治之
 
 [[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
 
