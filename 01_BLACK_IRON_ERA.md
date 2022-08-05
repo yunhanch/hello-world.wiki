@@ -1,6 +1,6 @@
-EVER BLACK IRON ERA [曾铁时代]
+BLACK IRON ERA [黑铁时代]
 
-2022.07.19 (780Lines pages words letters)
+2022.04.11 (780Lines pages words letters)
 
 Copyright (R) Yunhan Chu，2022 - 2042
 
@@ -192,7 +192,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 59] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
 
-60] 星星(vitas)，Fairy tale (Alexander)
+60] 维京(Viking)，星星(vitas)，Fairy tale (Alexander)
 
 61] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
 
