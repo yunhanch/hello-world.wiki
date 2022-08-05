@@ -130,7 +130,7 @@ mo and zi (Jesus -> Satan) Jesus: 我还有个逃东妹 她叫陶华碧 旧约 �
 
 F H O L D G
 
-huang(yang，wang) -> purple(紫 zi) -> table(spreadsheet，excel) -> odd (3 times: nardo，kiwi，gtiit) -> singularity
+huang(yang，wang，周) -> purple(紫 zi) -> table(spreadsheet，excel) -> odd (3 times: nardo，kiwi，gtiit) -> singularity
 
 zi -> 子 -> st -> STU
 
@@ -141,7 +141,7 @@ zi -> 子 -> st -> STU
 朱 朱元璋 朱茵 朱玫 朱哲琴 朱亚文
 周 周武王 周瑜 周树人 周杰伦 周华健 周星驰 周慧敏 周迅 周冬雨 周芷若
 
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳 林徽因|安徽|海安|林洙|林诗音 朱司令|周总理(客来上海 海上来客 江南一叶) 小周(3)(李煜 胡兰成 金庸) 小猪佩琦|{Porgutal Italy Greece Spain} 小鸡快跑 tre bukkene bruse 圆明园 朱允文 8371终身不进紫禁城
+改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳|大明眼镜(英伦) 林徽因|安徽|海安|林洙|林诗音 朱司令|周总理(客来上海 海上来客 江南一叶) 小周(3)(李煜 胡兰成 金庸) 小猪佩琦|{Porgutal Italy Greece Spain} 小鸡快跑 tre bukkene bruse 圆明园 朱允文 8371终身不进紫禁城
     2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶 快刀浪子 龙城壁 叶一郎
 
 博雅与艾玛 茵彤彤 朱茵 大话西游 周 阿朱 天龙八部 (花红花火)
@@ -374,6 +374,16 @@ SNAKE 英->法 法->美 法->德 德->美(二战战俘)->德
 冠词(article) an(english) en(norsk)
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 k lk(on tree) ok(buttons) dk(kommune.dk)
+
+O(15) ok 圈(~圆 circle) 兕
+L(12) lk lion(狮 shi，egypt) en(10)
+H(8) hk hole 孔
+J(10)  jk  鸡 cock joker poker(11)
+G(7) 基 ge(gene 基因）通用(general) german de
+T(20) tiger(虎 hu) to ten 寅 2022
+
+虎(20 T)兕(15 O)相逢大梦[归 back 后 Q]
+
 
 于 连(红与黑)
 余 佘 涂 徐
