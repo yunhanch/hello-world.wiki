@@ -170,6 +170,8 @@ intelligence manufacture，made in china
 意念能 与 意识光
 预言色彩 红楼梦 智能 蘅芜君 衡山(笑傲江湖 爱你如长风)
 
+风中的无角鸟 拉脱维亚 危地马拉
+
 四人帮 江青 王洪文 姚文元 张春桥
 第三方 APP
 
