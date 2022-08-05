@@ -378,11 +378,11 @@ k lk(on tree) ok(buttons) dk(kommune.dk)
 O(15) ok 圈(~圆 circle) 兕
 L(12) lk lion(狮 shi，egypt) en(10)
 H(8) hk hole 孔
-J(10)  jk  鸡 cock joker poker(11)
+J(10) jk 鸡 cock joker poker(扑克 11，hook)
 G(7) 基 ge(gene 基因）通用(general) german de
 T(20) tiger(虎 hu) to ten 寅 2022
 
-虎(20 T)兕(15 O)相逢大梦[归 back 后 Q]
+虎(20 T)兕(15 O)相逢大梦[归 back 后 Q](红楼梦)
 
 
 于 连(红与黑)
