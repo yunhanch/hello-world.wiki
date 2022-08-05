@@ -152,7 +152,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 25] 她的甜蜜 她的美 她的典雅 她的缄默 她的不语 她的细微 她的体察
 
-26] 电影笔记 爱与哀愁 记忆中的花香 风中远去的树木遮住了告别时的眼神
+26] 电影笔记 爱与哀愁 记忆中的花香 兰州花儿 风中远去的树木遮住了告别时深情的眼神
 
 27] 爱在西元前 亚历山大 神话 征战 弓箭 矩阵 苏美女神的思念
 
@@ -188,7 +188,7 @@ She said to herself，no wonder vita no longer loves you，because you bore her 
 
 43] 秋分 庭院深深 月朦胧鸟朦胧 留得竹荷听雨声
 
-44] 重阳 终南山下 雅卫 浅浅黄花 怅望西风 明月千里寄相思
+44] 重阳 终南山下 雅卫 黄叶村 浅浅黄花 怅望西风 明月千里寄相思
 
 45] 寒露 秋风秋雨 遣词造句 落红归处 风流总被雨打风吹去
 
