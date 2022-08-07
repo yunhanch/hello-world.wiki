@@ -164,6 +164,8 @@ Room escape, intelligent decision mastic tree drops the spanish whale of athens 
 
 [珀斯战马 战斗女神](https://youtu.be/ZWOuj_bkNRc)[[AUDIO](https://drive.google.com/file/d/1ODxT3Nx3QgrBmAiwHGOkZon8i6cgNGR8/view?usp=sharing)] 西洋音乐 注重节奏 滚滚向前 逐层推进 [BBC world new heart beating](https://youtu.be/xxqTXlMVizg) 连绵不绝 周而复始 [[AUDIO](https://drive.google.com/file/d/1x62KGzcLBI4njJ0uq7weuR6qj7C929Zb/view?usp=sharing)] [[1 HOUR](https://youtu.be/4dLTDAIMYPY)]
 
+Every breaking wave is a piece of devil consciousness to be dissolved，so do not worry too much.
+
 [煌煌巨著 宏大叙事](https://youtu.be/aalD-NRFnk0)[[AUDIO](https://drive.google.com/file/d/1dm0cn1WMppAwGeQH3DGHMA-fCbykR95C/view?usp=sharing)] 音乐的殿堂 绝对的美 是通过音乐来呈现的 音乐的高度是一种精神的高度 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
 
 [笑傲江湖 琴箫合奏](https://drive.google.com/file/d/1Hp19jks2XlkBXW034GwKNfnrJvIwHo3L/view?usp=sharing) 2 rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
