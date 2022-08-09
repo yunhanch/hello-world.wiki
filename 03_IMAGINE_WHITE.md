@@ -199,7 +199,7 @@ intelligence manufacture，made in china
 
 后羿(HY)射日 吴刚(WG)伐木 嫦娥(CE)奔月(MOON) 玉兔 守株待兔 柳 茆 叶公好龙
 
-天仙配 七仙女 洗澡 杨绛 董永 我们仨
+天仙配 七仙女 洗澡 杨绛 董永 我们仨 围城 十月围城
 
 杯弓蛇影 狐假虎威
 
