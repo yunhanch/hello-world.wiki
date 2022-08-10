@@ -375,9 +375,9 @@ SNAKE 英->法 法->美 法->德 德->美(二战战俘)->德
 Olympic Greece(GR) -> China(CN) -> United Kingdom(UK)
 k lk(on tree) ok(buttons) dk(kommune.dk)
 
-O(15) ok 圈(~圆 circle) 兕
-L(12) lk lion(狮 shi，egypt) en(10)
-H(8) hk hole 孔
+O(15) ok 圈(~圆 circle) 孔(hole) 兕 弘时
+L(12) lk lion(狮 shi，egypt) en(10) 弘历 于连(红与黑)
+H(8) hk hongkong 弘空
 J(10) jk 鸡 cock joker poker(扑克 11，hook)
 G(7) 基 ge(gene 基因）通用(general) german de 广(广东 广岛)
 T(20) tiger(虎 hu) to ten(10) 寅 2022  卯 2010
@@ -407,7 +407,6 @@ GE 通用 GENE GENOME
 陆 鹿
 指 指鹿为马 指桑骂槐
 
-于 连(红与黑)
 余 佘 涂 徐
 伦 华伦天奴 斯伦贝谢
 撒 切尔 贝宁
