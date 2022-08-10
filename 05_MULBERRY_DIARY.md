@@ -1,6 +1,11 @@
 扶桑记事 (MULBERRY DIARY)
+
 2022.02.29 (1199Lines 50pages 4240words 44050letters)
+
 Copyright (R) yunhan chu, 2022 - 2042
+
+[[google file](https://drive.google.com/file/d/1k49tPacfPuxRGEXuLAu_lGM82wWjDe5J/view?usp=sharing)] [[2](https://drive.google.com/file/d/1XksVZnBtemcPJlV5931oAdL7bWJcWgLu/view?usp=sharing)]
+
 _________________________________________________________________________________
 
 SNAKE HOOKS are watching, changing and deleting text, so it's not guaranteed that things are correctly listed
