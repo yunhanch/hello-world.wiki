@@ -123,7 +123,7 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 
 mo and zi(小李飞刀 林仙儿) (Jesus -> Satan) Jesus: 我还有个逃东妹 她叫陶华碧 旧约 罗 新约 刘 Jesus Fuck!
 
-25 Feb(25% snake(male(H(荷叶华^荷田田(female)))) 75% female(叶 陈 )) -> st -> shit!!!
+25 Feb(25% snake(male(H(荷叶华^荷田田(female)))) 75% female(叶 陈 ))[江南可采莲 莲叶荷田田 江南 汉乐府] -> st -> shit!!!
 
 F H O L D G
 
@@ -134,6 +134,14 @@ zi -> 子 -> st -> STU
 紫 潘迎紫 袁紫衣 杨紫琼 邓紫棋 紫霞 紫裳
 
 琳 珠 玛 珊(王 w 册 ce)
+
+Y 雅 亚
+M 美
+Z 洲
+G 國
+O 奥
+
+亚洲 美洲 澳洲 -> C
 
 朱 朱元璋 朱茵 朱玫 朱哲琴 朱亚文
 周 周武王 周瑜 周树人 周杰伦 周华健 周星驰 周慧敏 周迅 周冬雨 周芷若
