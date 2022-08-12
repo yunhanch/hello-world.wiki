@@ -121,12 +121,9 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 
 阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚后人的线索 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 罗马 布 cloth 耶稣的妹妹 尔东陈 尔东升 陈升 陈赟 chen chu 仲培鑫 陶冬妹 陶华碧 逃跑计划 夜空中最亮的星 陆 郑 邓 深红与浅绿 两个疫苗 container 一家人
 
-
 mo and zi(小李飞刀 林仙儿) (Jesus -> Satan) Jesus: 我还有个逃东妹 她叫陶华碧 旧约 罗 新约 刘 Jesus Fuck!
 
-梁祝 善卷洞 微山湖
-
-25 Feb(25% snake) -> st -> shit
+25 Feb(25% snake(male(H(荷叶华^荷田田(female)))) 75% female(叶 陈 )) -> st -> shit!!!
 
 F H O L D G
 
@@ -416,10 +413,11 @@ GE 通用 GENE GENOME
 撒 切尔 贝宁
 切 尔西[2 lions 兰帕德 杰拉德]
 特 凯尔特 萨特 沙特 克利奥帕特 玛格丽特
+格 龙格库塔
 隆 隆镇 乾隆 袁隆平 卡梅隆 特隆赫姆 萧十一郎
 赫 赫本 赫胥黎 赫鲁晓夫 赫尔墨斯 赫瑞瓦特
 姆 毛姆 詹姆斯
-勒 泰勒 富勒 米勒 费勒 席勒 马勒
+勒 泰勒 富勒 米勒 费勒 席勒 马勒 威勒
 
 "海的来处变成了海凌厉的牙齿"(human hooks) 2016核心关切
 
