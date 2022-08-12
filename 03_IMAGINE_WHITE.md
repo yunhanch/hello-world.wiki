@@ -121,6 +121,8 @@ norway immigration (udi) allowed dual citizenship(国籍) from 2020，G (25/02/1
 
 阿姐鼓的一个音[zara] (网上的信息 西藏 10个月生不出孩子 圣母玛丽亚后人的线索 为何有如此经历 天才 爱因斯坦 霍金 犹太人 "上帝偏爱疯子" 抑郁症 罗马 布 cloth 耶稣的妹妹 尔东陈 尔东升 陈升 陈赟 chen chu 仲培鑫 陶冬妹 陶华碧 逃跑计划 夜空中最亮的星 陆 郑 邓 深红与浅绿 两个疫苗 container 一家人
 
+C语言(清华) 高等数学(同济) 物理化学(天津)
+
 mo and zi(小李飞刀 林仙儿) (Jesus -> Satan) Jesus: 我还有个逃东妹 她叫陶华碧 旧约 罗 新约 刘 Jesus Fuck!
 
 25 Feb(25% snake(male(H(荷叶华^荷田田(female)))) 75% female(叶 陈 ))[江南可采莲 莲叶荷田田 江南 汉乐府] -> st -> shit!!!
