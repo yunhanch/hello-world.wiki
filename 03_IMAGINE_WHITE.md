@@ -444,6 +444,8 @@ echo: 回音 回声
 因 徽因 只因 基因 (barebarn eller søsken)
 gwas (covariate，phenotype)，scientific spirit or surface polite
 
+or gr dr hr dk
+
 EN        DE
 
 Oddgeir(NO)   Michael Fritsche
@@ -461,7 +463,7 @@ piolet(2)，posten(ingen kjenner norge bedre)，allocation(2)，chancellor(2)，
 apple | pop gpg god | kin: kind king kinship | geneous: homo hetero
 du er ikke do，du er u，do er toilet，so to do
 pop apple | google zoom | gooogle (note) happy2ooo (youtube)
-xyon only JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades ipad screen
+國，choose，xyon，only， JACQUELINE de YONG，pigalle (皮加勒)，1purple2green，50 shades ipad screen
 大丰 丰产 Harvest
 love
 Supermark(NO) Rema(blue) Meny(red) KiWi(green) Coop(obs blue，mega green) Bunnpris(yellow and black，Bunnpris ottis BBB)
