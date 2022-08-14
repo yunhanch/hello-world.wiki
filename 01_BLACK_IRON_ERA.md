@@ -428,15 +428,15 @@ ________________________________________________________________________________
 
 陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，I have the following plan:
 
-1] The below four unions are selected to be members of China Union(CU) with (广州，苏州，北京，香港) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 01.09.2022.
+1] The below four unions are selected to be members of China Union(CU) with (广州，上海，北京，香港) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 01.09.2022.
 
-G 广东[Guangdong] 福建[Fujian] (OPTIONAL 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan])
+Z 江苏[Jiangsu] 上海[Shanghai] 安徽[Anhui] 浙江[Zhejiang] 山东[Shandong] (OPTIONAL 河南[Henan] 陕西[Shanxi])
 
-S 江苏[Jiangsu] 浙江[Zhejiang] (OPTIONAL 上海[Shanghai] 安徽[Anhui] 河南[Henan] 陕西[Shanxi])
+L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning] 山西[Shanxi]
 
-T 北京[Beijing(天京)] 天津[Tianjin(津门)] (OPTIONAL 河北[Hebei] 山西[Shanxi] 山东[Shandong] 辽宁[Liaoning])
+H 香港[Hongkong] 台湾[Taiwan] 澳门[Macau] 海南[Hainan]
 
-H 香港[Hongkong] 珠海[Zhuhai] 澳门[Macau] 台湾[Taiwan]
+F 福建[Fujian] 广东[Guangdong] 广西[Guangxi] 江西[Jiangxi] (OPTIONAL 湖南[Hunan] 湖北[Hubei] 四川[Sichuan])
 
 2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.09.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page ASAP.
 
