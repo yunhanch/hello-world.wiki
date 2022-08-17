@@ -246,6 +246,8 @@ EDUROAM [NTNU，GTIIT]
 
 奥兰多 荷兰 芬兰 英格兰 苏格兰 爱尔兰 英国公投 英国脱欧 未来与共 高举荣耀 益木堂 印度 any time is tea time
 
+荷花 ORANGE 中国的苹果
+
 美国国籍(免签90天) 绿卡 中国工作签证 华为子公司 慧通 汕头物联网 OSLO华为 英国5G网络 德国网络安全 青年千人 欧洲人口比重
 
 a) 伍尔夫·弗吉尼亚(Virginia Woolf，1882.01.25－1941.03.28)[意识流，stream of consciousness] [u have a history 2]
