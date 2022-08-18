@@ -568,7 +568,7 @@ C baiduole(百多乐 红压黑 R) 港澳台饮品专卖店 免费加盟热线：
 
 吃货大秘籍 - 变成巳喜欢的SHIT，在通往TOILET的路上，与巳刁会合
 
-福州隆业咸味面包 饿了？来点有劲de (what's the meaning of de?)
+名业(MY)TM 福州隆业咸味面包 饿了？来点有劲de (what's the meaning of de?) 执行标准代号: GB/T20981 电话：0591-83401115
 
 Pepsi (passion fun bla bla) - 你把e得罪啊，Pepsi (yum) - 你把鳄鱼得罪啊 你辱没了这些字母 它们不想跟你在一起
 
