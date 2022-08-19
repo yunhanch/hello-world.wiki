@@ -50,9 +50,11 @@ ________________________________________________________________________________
 巳刁离中路线 港珠澳大桥(关键) ->> 澳门 -> 里斯本(航空）
 
 -----------------------------------------------------------
-巳刁暗话 EAST: Chinese，WEST: English (-> German -> Chinese)
 
-19.08.2022 东：联动 不夹心 西: the dear(Das Reh|大死 再做)
+巳刁暗话(dark talk) EAST: Chinese，WEST: English ([translate] -> German [codebook] -> Chinese)
+
+19.08.2022 东: 联动 不夹心 西: the dear(Das Reh|大死 再做)
+
 -----------------------------------------------------------
 
 [[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
