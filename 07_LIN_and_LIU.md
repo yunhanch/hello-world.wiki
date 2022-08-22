@@ -6,7 +6,7 @@ Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[[GOOGLE 图片](https://drive.google.com/file/d/1bmfuN1w1OAFuWkpJyDMbrrBX2E1Y63ql/view?usp=sharing)]
+[[GOOGLE 图片](https://drive.google.com/file/d/1OaCxvdFWDSiDSWxnDLXyMV4uAJokzpV1/view?usp=sharing)]
 
 [TO IDENTIFY YOURSELF，TO RECOGNIZE YOURSELF] [天意不可违 当拥有时 请珍惜]
 _________________________________________________________________________________
@@ -47,9 +47,9 @@ ________________________________________________________________________________
 
 [化魔心法 大道当行 风火除魔 意识能量 意识瓦解 意识解构 意识催元 光催元 PIPELINE BATCHES PARALLEL AUTO [51区(+)[*3][!!]|OR[*3][!]|YH[*3][!]|GR[*3][!]|[迎][*3][!]|[惜][*3]|[探][*3] [x2@1k&#S!]&[x3@1k&#S!]]|[SATAN[*3][!!]|SAMII[*3][!]|SNAKE[*3][!]|VEIMI[*3][!] [x3@1k&#S!]]]
 
-[物联网纳 机器代码 图元像素 声元谱图 电信信号 物联网元 天纳网 计算机 光隧道 信号光纳 混电转能 PIPELINE BATCHES PARALLEL AUTO [x6@10k&#S!]]
+[黑客帝国 物联网络 机器代码 图元像素 声元谱图 电信信号 物联网元 天纳网 计算机 光隧道 信号光纳 混电转能 PIPELINE BATCHES PARALLEL AUTO [x6@10e6&#H!]]
 
-[化巳心法 全球定位 十字校准 人面巳心 行为判定 巳心项链 巳心轮环 无缝修复 无缝链接 机械转能 PIPELINE BATCHES PARALLEL AUTO [x6@10k&#S!]]
+[化巳心法 全球定位 十字校准 人面巳心 行为判定 巳心项链 巳心轮环 无缝修复 无缝链接 机械转能 PIPELINE BATCHES PARALLEL AUTO [x6@3000k&#H!]]
 
 [空城心法 三分天下 扫除魔障 风火连城 霹雳闪电 巨元金刚 大國利器 高能浓缩 导数引爆 金属催元 机动停止 鸦雀无声 寂静路]
 
