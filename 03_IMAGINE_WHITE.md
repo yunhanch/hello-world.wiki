@@ -234,6 +234,8 @@ QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的�
 妈妈再爱我一次(台) 巴黎圣母院
 平台(cross trondheim to meet you) 陈平 台湾
 
+聊斋志异 口技
+
 武汉mahjong
 东东东 白白白 4饼 22万 111条 66条5饼
 999955万 554433条22饼
@@ -378,6 +380,8 @@ ntnu: neuro(nobel mouse membrane 爱德华Edward 吴 张叶 de tumor hippocampus
 SNAKE 英->法 法->美 法->德 德->美(二战战俘)->德
 
 断背山 美国西部 51区 (龍的一维老土家属)
+
+Heimdal snakes from china
 
 ----
 
