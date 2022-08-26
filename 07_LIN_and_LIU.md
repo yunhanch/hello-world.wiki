@@ -620,7 +620,7 @@ Windows窗口
 香烟遂飞舞进火中
 
 沧海一声笑
-[朱珊珊][[AUDIO](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
+[朱威尔][[AUDIO](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
 沧海一声笑
 白云飘呀绿水摇
 世界多逍遥
@@ -683,7 +683,7 @@ Windows窗口
 我愿为了爱沉睡 到永远
 
 乱世香港
-[朱珊珊][[AUDIO](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
+[朱威尔][[AUDIO](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
 太平山下不太平
 乱世风云乱世情
 似水年华如一梦
