@@ -6,7 +6,7 @@ Copyright (R) yunhan chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[[GOOGLE 图片](https://drive.google.com/file/d/1F6jw9Q_mWcZEPi4YHPaKqrydjOT93QaP/view?usp=sharing)]
+[[GOOGLE 图片](https://drive.google.com/file/d/1NKZAc4cY63gWV18OHhNt6BHjj6XGS8UJ/view?usp=sharing)]
 
 [TO IDENTIFY YOURSELF，TO RECOGNIZE YOURSELF] [天意不可违 当拥有时 请珍惜]
 _________________________________________________________________________________
