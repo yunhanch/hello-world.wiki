@@ -63,7 +63,7 @@ ________________________________________________________________________________
 
 [[西雅图 周末好去处 德國小镇](https://drive.google.com/file/d/1UQnnPmFXdHIrLwKvjU-st0DBc75D5DiT/view?usp=sharing)]
 
-新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, b - d cut tail & reverse) 3 - 8 right half, die - de i, G - break in hand writhing of O, reverse of e, g - bended hook(J)，j - a dot on hook(J), C - a part of O, 8 - o on o, 6 - ‘ left ear on o
+新西兰 新加坡 美国学者 欧洲人口 B德J公R本 (B - D on D, b - d cut tail & reverse) 3 - 8 right half, die - de i, G - break in hand writhing of O, reverse of e, J - hook, g - bended J，j - a dot on J, C - a part of O, 8 - o on o, 6 - ‘ left ear on o
 
 德國日本意大利
 
