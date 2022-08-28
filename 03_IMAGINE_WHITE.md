@@ -234,7 +234,7 @@ QQ 莎士比亚四大悲剧 边城 沈从文 张兆和(三三) 凤凰 潮湿的�
 妈妈再爱我一次(台) 巴黎圣母院
 平台(cross trondheim to meet you) 陈平 台湾
 
-聊斋志异 口技
+聊斋志异 口技 配音
 
 武汉mahjong
 东东东 白白白 4饼 22万 111条 66条5饼
@@ -454,6 +454,9 @@ Lade psychiatric hospital: chinese translators(3) 霸王别姬 游园惊梦
 echo: 回音 回声 
 因 徽因 只因 基因 (barebarn eller søsken)
 gwas (covariate，phenotype)，scientific spirit or surface polite
+
+en - no
+de - dk
 
 or gr dr hr dk
 
