@@ -1,4 +1,4 @@
-EVER BLACK IRON [曾铁时代]
+BLACK IRON TIME [黑铁时代]
 
 2022.07.19 (780Lines pages words letters)
 
@@ -301,17 +301,15 @@ Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 E]] MILITARY CHESS [四联军棋]
 
-01] French Union [FU 法联]
-
-European countries can have respective adjustments due to ethnic and value issues leading to new layouts with shifted centers and boundaries within the European map.
+01] West Union [WU 联]
 
 European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
-Based on the constituion of EU，the below 12 countries are selected for the memembers of French Union defined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Paris as headquarter.
+Based on the constituion of EU，the below 12 countries are selected for the memembers of West Union defined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Stockholm as headquarter.
 
-The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Paris，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
+The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Stockholm，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
-01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[France 法国] 04] DK[Denmark 丹麦] 05] CZ[The Czech Republic 捷克] 06] AT[Austria 奥地利] 07] GR[Greece 希腊] 08] ES[Spain 西班牙] 09] SE[Sweden 瑞典] 10] FI[Finland 芬兰] 11] RO[Romania 罗马尼亚] 12] IE[Ireland 爱尔兰]
+01] BE[Belgium 比利时] 02] AT[Austria 奥地利] 03] NL[The Kingdom of the Netherlands 荷兰] 04] CZ[The Czech Republic 捷克] 5] PL[Poland 波兰] 06] DK[Denmark 丹麦] 07] SE[Sweden 瑞典] 08] FI[Finland 芬兰] 09] GR[Greece 希腊] 10] ES[Spain 西班牙] 11] IE[Ireland 爱尔兰] 12] RO[Romania 罗马尼亚] 
 
 Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
