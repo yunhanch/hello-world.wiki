@@ -403,7 +403,7 @@ S 江苏[Jiangsu] 上海[Shanghai] 安徽[Anhui] 浙江[Zhejiang]
 
 H 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning] 山西[Shanxi] 山东[Shandong] 河南[Henan] 陕西[Shanxi]
 
-T 台湾[Taiwan] 香港[Hongkong] 澳门[Macau] 海南[Hainan]
+T 台湾[Taiwan] 香港[Hongkong] 澳门[Macau] (OPTIONAL 海南[Hainan])
 
 G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi] 湖南[Hunan] 湖北[Hubei] 四川[Sichuan]
 
