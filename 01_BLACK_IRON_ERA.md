@@ -397,13 +397,15 @@ ________________________________________________________________________________
 
 陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，I have the following plan:
 
-1] The below four unions are selected to be members of China Union(CU) with (南京，北京，台北，汕头) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 30.09.2022.
+1] The below four unions are selected to be members of China Union(CU) with (南京，北京，香港，台北，汕头) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 30.09.2022.
 
 S 江苏[Jiangsu] 山东[Shandong] 上海[Shanghai] 安徽[Anhui] 浙江[Zhejiang]
 
-H 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning] 山西[Shanxi] 河南[Henan] 陕西[Shanxi]
+L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning] 山西[Shanxi] 河南[Henan] 陕西[Shanxi]
 
-T 香港[Hongkong] 台湾[Taiwan] 澳门[Macau]
+H 香港[Hongkong]
+
+T 台湾[Taiwan] 
 
 G 福建[Fujian] 广东[Guangdong] 江西[Jiangxi] 广西[Guangxi] 四川[Sichuan] 湖南[Hunan] 湖北[Hubei] 海南[Hainan]
 
