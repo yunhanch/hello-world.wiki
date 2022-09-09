@@ -592,7 +592,7 @@ MG                马达加斯加                        Madagascar             
 ML                马里                                Mali                                        223
 MM                缅甸                                Burma                                        95
 MN                蒙古                                Mongolia                                976
-MO                中国澳门特别行政区                Macao                                        853
+MO                中国澳门特别行政区                Macau                                        853
 MS                蒙特塞拉特岛                        Montserrat Island                        1664
 MT                马耳他                                Malta                                        356
 NAN                马里亚那群岛                        Mariana Islands                                1670
