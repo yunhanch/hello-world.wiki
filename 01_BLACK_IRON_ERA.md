@@ -407,7 +407,7 @@ H 香港[Hongkong]
 
 T 台湾[Taiwan] 
 
-G 福建[Fujian] 广东[Guangdong] 江西[Jiangxi] 广西[Guangxi] 四川[Sichuan] 湖南[Hunan] 湖北[Hubei] 海南[Hainan]
+G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi] 四川[Sichuan] 湖南[Hunan] 湖北[Hubei] 海南[Hainan]
 
 2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.09.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page ASAP.
 
