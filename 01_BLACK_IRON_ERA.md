@@ -401,7 +401,7 @@ ________________________________________________________________________________
 
 S 江苏[Jiangsu] 浙江[Zhejiang]
 
-L 北京[Beijing] 天津[Tianjin]
+L 北京[Beijing] 辽宁[Liaoning] 天津[Tianjin]
 
 H 香港[Hongkong]
 
