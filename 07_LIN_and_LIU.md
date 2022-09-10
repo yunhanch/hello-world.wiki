@@ -1,4 +1,4 @@
-LIN and LIU [宇宙空间 文字迷局 方云青雅 云涵曲洋 青云风华 正威威尔]
+LIN and LIU [宇宙空间 文字迷局 方云青雅 云涵曲洋 青云风华]
 
 2022.05.19 (590Lines pages words letters)
 
