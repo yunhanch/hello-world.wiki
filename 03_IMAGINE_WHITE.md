@@ -176,7 +176,7 @@ intelligence manufacture，made in china
 
 尚文 尚武 monk monk house
 
-蒙牛 蒙古(成吉思汗) 蒙克 munch munkholmen 孔(儒) 空(佛)
+蒙牛 蒙古(成吉思汗) 蒙克 munch munkholmen 孔(儒) 空(佛) 释迦摩尼 阿弥陀佛(托福) 弥撒 小弥(苏醒 mo) 张
 
 易县 周易 易卜生(ibsen)
 
@@ -189,7 +189,9 @@ intelligence manufacture，made in china
 意念能 与 意识光
 预言色彩 红楼梦 智能 蘅芜君(衡山 笑傲江湖 爱你如长风 曲洋 衡水 仪琳) 周瑞
 
-风中的无角鸟 尼日利亚 拉脱维亚 津巴布韦 危地马拉
+风中的无角鸟
+
+尼日利亚 拉脱维亚 津巴布韦 危地马拉
 
 四人帮 江青 王洪文 姚文元 张春桥
 第三方 APP
@@ -204,7 +206,10 @@ intelligence manufacture，made in china
 龚 自珍
 贺 子珍
 费 正清 玉清
-易 周易 易卜生
+易 易卜生 易中天
+
+午 午夜笛声 午夜凶铃 1978
+子 子夜 子午线(赤道) 1972 1984
 
 汪伦与崔护 (桃花潭水 人面桃花) 丰台与房山 汕头与宁波 同济与复旦 复兴与复旦 易中天与李若飞
 
