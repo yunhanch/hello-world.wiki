@@ -176,7 +176,7 @@ intelligence manufacture，made in china
 
 monk monk house 
 
-蒙克 munch munkholmen
+蒙古(成吉思汗) 蒙克 munch munkholmen 蒙牛
 
 易县 周易 易卜生(ibsen)
 
@@ -518,6 +518,7 @@ un united kingdom，united states，united nations
 弗 佛
 弗 勿
 贝 费
+奶 乃
 子 李
 洪 共
 崔 霍
