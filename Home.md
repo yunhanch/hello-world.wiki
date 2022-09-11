@@ -1,3 +1,5 @@
+[蛇的错 蛇导致的问题 最后都由蛇来承担]
+
 [List of lobal snakes/hooks register(全球巳刁列表登记)](https://docs.google.com/spreadsheets/d/1CbSapR5EoVysIQXHo4JFiyqY_sw8KsYHAd36d-85c1E/edit?usp=sharing) 怕死的不要来
 
 人面巳心 你不论如何改头换面 改弦换张 你的历史永远在那里 你的历史永远比我黑暗 不论战场在哪里 我只要在跟你打就行
