@@ -152,7 +152,7 @@ When Things of the Spirit Come First
 
 遇到她们之前，她觉得自己不俗，书读万卷气自华，像个读书人的样子，遇到她们之后，她发现原来文字还可以这样书写，情感和思绪还可以这样表达，她从她们身上看到了女性的知性和美，她们带给她的温暖她永远都不会忘记，她知道她们受到了许许多多的委屈，她们的苦她感同生死，她要她们好好活下去，耐心地等待，直到她出现的那一天。
 
-张[珍] 艾米莉·勃朗特[寅](Emily Jane Brontë，1818.07.30 - 1848.12.19，呼啸山庄)，弗吉尼亚·伍尔夫[午](Virginia Adeline Woolf，1882.01.25-1941.03.28，读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 倾听音符灿烂绽放 沉淀岁月温暖守望)
+张[珍] 艾米莉·勃朗特[寅](Emily Jane Brontë，1818.07.30 - 1848.12.19，呼啸山庄)，弗吉尼亚·伍尔夫[午](Virginia Adeline Woolf，1882.01.25-1941.03.28，[1937 – Craftsmanship](https://youtu.be/zcbY04JrMaU) 读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 倾听音符灿烂绽放 沉淀岁月温暖守望)
 
 李[芬] 夏洛蒂·勃朗特[子](Charlotte Brontë，1816.04.21 - 1855.03.31，简·爱)，玛格丽特·杜拉斯[寅] (Marguerite Duras，1914.04.04-1996.03.03，情人湖畔 爱丽丝梦游仙境 电影笔记 蓝色理想 细节被锁在刻度里 那些因为来自心灵的震颤而感到的幸福)
 
@@ -587,6 +587,55 @@ Windows窗口
 宁愿用这一生等你发现
 我一直在你身旁从未走远
 只是因为在人群中多看了你一眼
+
+[Uncover - Zara Larsson](https://youtu.be/U-PXEe-qeK4)
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is, that's how it goes
+Far from the others, close to each other
+In the daylight, in the daylight
+When the sun is shinin'
+On a late night, on a late night
+When the moon is blindin'
+In the plain sight, plain sight
+Like stars in hidin'
+You and I burn on, on
+Put two and two 'gether, forever, we'll never change
+Two and two 'gether, we'll never change
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is and that's how it goes
+Far from the others, close to each other
+That's when we uncover, 'cover, 'cover
+That's when we uncover, 'cover, 'cover
+My asylum, my asylum
+Is in your arms
+When the world gives heavy burdens
+I can bear a thousand tons
+On your shoulder, on your shoulder
+I can reach an endless sky
+Feels like paradise
+Put two and two 'gether, forever, we'll never change
+Two and two 'gether, we'll never change
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is, that's how it goes
+Far from the others, close to each other
+That's when we uncover, 'cover, 'cover
+That's when we uncover, 'cover, 'cover
+We could build a universe right here
+All the world could disappear
+Wouldn't notice, wouldn't care
+We could build a universe right here
+The world could disappear
+Yeah, I just need you near
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is (it is), that's how it goes (it goes)
+Far from the others, (we're) close to each other
+That's when we uncover (uncover), 'cover ('cover), 'cover
+That's when we uncover, 'cover, 'cover (ooh, yeah)
+That's when we uncover
 
 愿
 在山水之间
