@@ -6,7 +6,7 @@ Copyright (R) Yunhan Chu，2022 - 2042
 
 [https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA]
 
-[PASSPORT NO. EG1767261，China] [EMAIL yunshan.zhu@qq.com yunhanch@gmail.com 634522290@qq.com xuezhong.he@gtiit.edu.cn] [MOBILE (0086)18675412194(联通) (0086)19880847074(移动)] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
+[PASSPORT NO. EG1767261，China] [EMAIL 634522290@qq.com yunshan.zhu@qq.com yunhanch@gmail.com xuezhong.he@gtiit.edu.cn] [MOBILE (0086)19880847074(移动) (0086)18675412194(联通)] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
 
 [ADDRESS 1] Prof. HE Xuezhong (FWD: Chu Yunhan)，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
 
@@ -280,7 +280,7 @@ Based on the constituion of EU，the below 12 countries are selected for the mem
 
 The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Belgium，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
-01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] NL[The Kingdom of the Netherlands 荷兰] 04] [Austria 奥地利] 05] CZ[The Czech Republic 捷克] 06] DK[Denmark 丹麦] 07] SE[Sweden 瑞典] 08] FI[Finland 芬兰] 09] GR[Greece 希腊] 10] ES[Spain 西班牙] 11] IE[Ireland 爱尔兰] 12] RO[Romania 罗马尼亚] 
+01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] [Austria 奥地利] 04] NL[The Kingdom of the Netherlands 荷兰] 05] CZ[The Czech Republic 捷克] 06] FI[Finland 芬兰] 07] DK[Denmark 丹麦] 08] SE[Sweden 瑞典] 09] GR[Greece 希腊] 10] ES[Spain 西班牙] 11] IE[Ireland 爱尔兰] 12] RO[Romania 罗马尼亚]
 
 Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
@@ -399,15 +399,15 @@ ________________________________________________________________________________
 
 1] The below four unions are selected to be members of China Union(CU) with (南京，北京，香港，台北，汕头) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 30.09.2022.
 
-S 江苏[Jiangsu] 浙江[Zhejiang]
+S 江苏[Jiangsu] 山东[Shandong] 上海[Shanghai] 安徽[Anhui] 浙江[Zhejiang]
 
-L 北京[Beijing] 天津[Tianjin] 辽宁[Liaoning]
+L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning] 山西[Shanxi] 河南[Henan] 陕西[Shanxi]
 
-H 香港[Hongkong]
+H 香港[Hongkong] 澳门[Macau]
 
 T 台湾[Taiwan] 
 
-G 广东[Guangdong] 福建[Fujian]
+G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi] 四川[Sichuan] 湖南[Hunan] 湖北[Hubei] 海南[Hainan]
 
 2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.09.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page ASAP.
 
