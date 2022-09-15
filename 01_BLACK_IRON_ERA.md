@@ -289,7 +289,7 @@ Likewise，the rest countries of EU are expected to transfer respective absolute
 
 British Union(BU) created by Yunhan Chu chooses to include the following 10 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking London as primary center.
 
-The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through India with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022 (can deliver by hand to GTIIT!!).
+The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022 (can deliver by hand to GTIIT!!).
 
 01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] Canada[CA 加拿大] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] Australia[AU 澳大利亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
 
