@@ -280,10 +280,9 @@ Based on the constituion of EU，the below 12 countries are selected for the mem
 
 The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Belgium，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
-01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] NL[The Kingdom of the Netherlands 荷兰] 04] [Austria 奥地利] 05] CZ[The Czech Republic 捷克] 06] DK[Denmark 丹麦] 07] SE[Sweden 瑞典] 08] FI[Finland 芬兰] 09] GR[Greece 希腊] 10] ES[Spain 西班牙] 11] IE[Ireland 爱尔兰] 12] RO[Romania 罗马尼亚] 
+01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] [Austria 奥地利] 04] NL[The Kingdom of the Netherlands 荷兰] 05] CZ[The Czech Republic 捷克] 06] FI[Finland 芬兰] 07] DK[Denmark 丹麦] 08] SE[Sweden 瑞典] 09] GR[Greece 希腊] 10] ES[Spain 西班牙] 11] IE[Ireland 爱尔兰] 12] RO[Romania 罗马尼亚] 
 
 Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
-
 
 02] British Union [BU 英联]
 
