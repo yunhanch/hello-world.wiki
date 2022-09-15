@@ -263,7 +263,7 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] TZ[Tanzania 坦桑尼亚] 02] MX[Mexico 墨西哥] 03] IN[India 印度] 04] US[United States 美国] 05] RU[Russia 俄罗斯]
+01] CH[Switzerland 瑞士] 02] MX[Mexico 墨西哥] 03] IN[India 印度] 04] US[United States 美国] 05] RU[Russia 俄罗斯]
 
 The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022.
 
@@ -287,11 +287,11 @@ Likewise，the rest countries of EU are expected to transfer respective absolute
 
 02] British Union [BU 英联]
 
-British Union(BU) created by Yunhan Chu chooses to include the following 11 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway，Switzerland and Israel, taking London as primary center.
+British Union(BU) created by Yunhan Chu chooses to include the following 11 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Israel, taking London as primary center.
 
 The 11 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022 (can deliver by hand to GTIIT!!).
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] AU[Australia 澳大利亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士] 11] IL[Israel 以色列]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] TZ[Tanzania 坦桑尼亚] 07] MY[Malaysia 马来西亚] 08] AU[Australia 澳大利亚] 09] ZA[South Africa 南非] 10] NO[Norway 挪威] 11] IL[Israel 以色列]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
@@ -399,7 +399,7 @@ ________________________________________________________________________________
 
 1] The below four unions are selected to be members of China Union(CU) with (南京，北京，香港，台北，汕头) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 30.09.2022.
 
-S 江苏[Jiangsu] 浙江[Zhejiang] 山东[Shandong]
+S 江苏[Jiangsu] 山东[Shandong] 浙江[Zhejiang]
 
 L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning]
 
