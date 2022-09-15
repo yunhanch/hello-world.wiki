@@ -263,7 +263,7 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] CH[Switzerland 瑞士] 02] MX[Mexico 墨西哥] 03] US[United States 美国] 04] IN[India 印度] 05] RU[Russia 俄罗斯]
+01] US[United States 美国] 02] MX[Mexico 墨西哥] 03] CH[Switzerland 瑞士] 04] IN[India 印度] 05] RU[Russia 俄罗斯]
 
 The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022.
 
