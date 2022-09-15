@@ -401,11 +401,11 @@ ________________________________________________________________________________
 
 S 江苏[Jiangsu] 浙江[Zhejiang] 山东[Shandong]
 
-L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning]
+H 河北[Hebei] 北京[Beijing] 天津[Tianjin] 辽宁[Liaoning]
 
-H 香港[Hongkong] 澳门[Macau]
+X 香港[Hongkong] 澳门[Macau]
 
-T 台湾[Taiwan] 
+T 台湾[Taiwan]
 
 G 广东[Guangdong] 福建[Fujian] 广西[Guangxi]
 
