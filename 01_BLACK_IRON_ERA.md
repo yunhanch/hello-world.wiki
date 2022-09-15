@@ -291,7 +291,7 @@ British Union(BU) created by Yunhan Chu chooses to include the following 11 coun
 
 The 11 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022 (can deliver by hand to GTIIT!!).
 
-01] UK[United Kingdom 英国] 02] CA[Canada 加拿大] 03] SG[Singapore 新加坡] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] TZ[Tanzania 坦桑尼亚] 07] MY[Malaysia 马来西亚] 08] AU[Australia 澳大利亚] 09] ZA[South Africa 南非] 10] NO[Norway 挪威] 11] IL[Israel 以色列]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] CA[Canada 加拿大] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] TZ[Tanzania 坦桑尼亚] 07] MY[Malaysia 马来西亚] 08] AU[Australia 澳大利亚] 09] ZA[South Africa 南非] 10] NO[Norway 挪威] 11] IL[Israel 以色列]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
