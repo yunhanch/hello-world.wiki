@@ -263,7 +263,7 @@ C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
 
 D]] WESTLIFE Chess [五子棋 GOBANG]
 
-01] Australia[AU 澳大利亚] 02] Russia[RU 俄罗斯] 03] Canada[CA 加拿大] 04] Israel[IL 以色列] 05] United States[US 美国]
+01] TZ[Tanzania 坦桑尼亚] 02] Russia[RU 俄罗斯] 03] IN[India 印度] 04] Israel[IL 以色列] 05] United States[US 美国]
 
 The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
 
@@ -291,7 +291,7 @@ British Union(BU) created by Yunhan Chu chooses to include the following 10 coun
 
 The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through India with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022 (can deliver by hand to GTIIT!!).
 
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] IN[India 印度] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] TZ[Tanzania 坦桑尼亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
+01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] Canada[CA 加拿大] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] Australia[AU 澳大利亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
 
 Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
@@ -399,15 +399,15 @@ ________________________________________________________________________________
 
 1] The below four unions are selected to be members of China Union(CU) with (南京，北京，香港，台北，汕头) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 30.09.2022.
 
-S 江苏[Jiangsu] 山东[Shandong] 上海[Shanghai] 安徽[Anhui] 浙江[Zhejiang]
+S 江苏[Jiangsu] 浙江[Zhejiang]
 
-L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning] 山西[Shanxi] 河南[Henan] 陕西[Shanxi]
+L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning]
 
 H 香港[Hongkong] 澳门[Macau]
 
-T 台湾[Taiwan] 
+T 台湾[Taiwan]
 
-G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi] 四川[Sichuan] 湖南[Hunan] 湖北[Hubei] 海南[Hainan]
+G 广东[Guangdong] 福建[Fujian]
 
 2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.09.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page ASAP.
 
