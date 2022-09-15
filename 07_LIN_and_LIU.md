@@ -1,754 +1,775 @@
-BLACK IRON TIME [黑铁时代]
+LIN and LIU [宇宙空间 文字迷局 方云青雅 云涵曲洋 青云风华]
 
-2022.07.19 (780Lines pages words letters)
+2022.05.19 (590Lines pages words letters)
 
-Copyright (R) Yunhan Chu，2022 - 2042
+Copyright (R) yunhan chu，2022 - 2042
 
-[https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA]
+[https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[PASSPORT NO. EG1767261，China] [EMAIL 634522290@qq.com yunshan.zhu@qq.com yunhanch@gmail.com xuezhong.he@gtiit.edu.cn] [MOBILE (0086)19880847074(移动) (0086)18675412194(联通)] [[GC_VOTE](https://drive.google.com/file/d/1of_N0qIo8TBGhJjWIb7klFNGY4pAorEA)]
+[[GOOGLE 图片](https://drive.google.com/file/d/1QpHAibzaTPMMLnpu8_8tJO9SfouTvz5n/view?usp=sharing)]
 
-[ADDRESS 1] Prof. HE Xuezhong (FWD: Chu Yunhan)，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
-
-[ADDRESS 2] Yunhan Chu，BW501，South Campus，Guangdong Technion-Israel Institute of Technology(GTIIT)，Jinping District，Shantou，Guangdong，515063，China [广东省汕头市金平区广东以色列理工学院南校区BW501，515063，中国]
+[TO IDENTIFY YOURSELF，TO RECOGNIZE YOURSELF] [从我到你的距离是大爆炸到奇点的距离 天意不可违 当拥有时 请珍惜]
 _________________________________________________________________________________
 
-叶陈东西 各表一枝 普天之下 莫非龙土 黑铁时代 乱象飞舞 魔道猖獗 魔道泛滥 魔道横行 魔道丛生 记事本 一份守望 黑夜像一条迟缓深沉的河流 表面风平浪静 实则暗流汹涌 黄金时代 已成过往 世风日下 物欲横流 文字浑浊 民智未启 生灵涂炭 日月无光
+北斗七星 文艺女神 缪斯(MUSES) 曲苑林语 赵[千年等一回 江南女子程怀秀] 林[沧海一声笑 东方美学 青袖善舞] 巩[舞蹈美学 行云流水 谁的江山 马蹄声乱] 张[流行都市 海浪 意识流 读书人 到灯塔去] 李[生活新概念 电影笔记 蓝色理想 简爱 情人] 章[塞外策马 江南烟雨 川西竹海 一代宗师 秋天的芒草 卧虎藏龙] 朱[智巧美雅 珊珊文曲 徽因 武周] 陈[香香公主 圆圆陆叶 沉默如谜的沧浪之水 步履不停] 周(朱)[文曲 音律 姑苏城外 苏州河 一曲新词] 朱(周)[夜航西飞 秦淮河 波光艳影 西海岸 蓝色海洋 树荫下的默想 何其芳 绝代风华 惊为天人]
 
-证悟空性 品汇格局 天下形势 观其大略 我中有你 你中有我 奥林匹克 横贯东西 中欧美三叶结 模方|木马|QQ 杠杆|跷板|QC 莱因|滑梯|Liftover 地球的发展史是世界的黑暗史 也是中国与世界人民的血泪史 今方知 地球原来是一个野蛮的狩猎场 我和许多人活在DEVIL SNAKES and SNAKE HOOKS(SNAKE HOOKS with human faces from cross-breeding of hooks and snakes with mixed blood by clone technique，they regard themselves not humans but spirits of United States，which means they should not have permit to live in any country on the earth)的算计里
+天元 武珊珊 周曲洋 田甄甄 (wss zqy tzz)
 
-夜观星象 紫微西北 北斗七星 曲苑林语 赵 林 巩 张 李 章 朱(武)[智巧美雅] 陈(孙)[圆圆意映] 朱(周)[文曲 苏武牧云 如是清照] NEZHA[天狼双子 数理几何 GENEGEAR MOLEGEAR] 陆(周)[卓越精神 天马行空 诗歌与心理 记忆想象模式] 她们已名动天下
+光元 朱小雅 周云涵 林风华 (zxy zyh lfh)
 
-煌煌巨著 开篇布局 田忌赛马 以小博大 双城奇兵 虎口脱险 长虹贯日 收复河山 绝情谷 15年的契约 一些人已经怆然远去 一些人还在尽情表演 试问此谁之过 世界群像 有些人关心自己的日子 有些人关心世界的命运 但不知我们的一生活在谁的安排里 谁又安排我们的一生 我思乘风归去 飘然远遁 又恐地球永无宁日 生生世世陷于水火 唯竭尽所能 以净化地球为己任 开创一个学贯中西 举世统一的太平理想世界 方显青冥宝剑之志 人间与天堂 理想与精神 图文与数理 逻辑与算法 记忆与想象 模式与心理 结构与属性 语言与行为 语言含义的正规化是抵达理想世界的前提 唯此方能从源头遏制魔道的侵蚀 而除魔是根本 满天的烟霾是魔兽横行的开端 长此以往 世无安宁 唯有武力 方能报家仇国恨 重回光明
+天山 李秋水 巫行云 李沧海 (lqs wxy lch)
 
-黑铁时代是一个黑暗俗气 无心创作的时代 也是一个绝地反击 再现传奇 横扫蛇烟 纵横天下的时代 东方明珠 漫天光华 天下为明 王者再临 智慧启迪 崇文宣武 龙游神武 通行天下
+[L(sun to earth) = 1.5e8km | C(light speed) = 3e8km/s | T(time earth to sun) = 500s]
+_________________________________________________________________________________
 
-FROM EAST TO WEST，FROM COAST TO COAST，COOP MEGA[库本美格] 彼此不相欠 方能彼此相忘
+[宙元]
 
-巨元能量 强权宇宙 尊严与寿命 三维空间 黑客帝国 易初白莲盛世开 愿这盛景如我所愿
+[0] 方 正[白 0D M] 光(神) 太阳(SUN) 宙斯(ZEUS) 启示录 通天塔 创世纪 空间宇宙 黑洞悖论 分子轨道 量子引力 奇点大爆炸 开放式宇宙
+
+[0] 方 舟[白 0D F] 光(神) 月亮(MOON) 奥诺(ORNO) 符号学 万物理论 物种起源 遗传代码 模仿游戏 天文地理 自然科学 语言文字 图灵计算
+
+[z] 方 华[白 0D F] 光(神) 月亮(MOON) 图雅(TUYA) 宇宙学 相对论 时间简史 空间简维 能量代码 基因识别 量子计算 量子天力 量子天化 量子天信
+
+[1] 方 元[白 0D M] 光(神) 太阳(SUN) 奥托(OTTO) 混沌学 世纪战争 古哲今史 侠武奇元 巨斧天工 天工计算 天工模拟 天工智能 空间缩放 从大爆炸到奇点
+
+[z] 方 云[白 0D F] 光(神) 月亮(MOON) 子谟(ZIMO) 圖谟学 美丽数据 维度彩虹 三阶魔方 罗旋天梯 时光砝码 莱因通道 宙斯黑洞 莱因活塞 多元宇宙 平行空间
+_________________________________________________________________________________
+
+[光元]
+
+朱 云珊[[云]武][紫][x1@[GENEGEAR][50]&#S][苏武牧云 向死而生] 3D 冥王星(PLUTO) 01/04 [林风华][x1@[GENEGEAR[10]&#S][3D->1D<->2D][^朱方华][3D->0D][x1@[GENEGEAR][10]&#S][mo and zi][太平公主][告别时分][风不需要知道她的自由 因为她自己就是自由 Strong Beauty 御风而行][朱正威|朱威尔][朱青云][元春][3D->2D->0D] 0D->1D->3D 零维再造 三维重生 北极星 照亮我回去的路][风声 方在天上 东吴治国][从未见过一个人像你这样把宇宙的事放在心上 - [朱]方华 07/2022]|凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 混元紫光 青冥宝剑 破剑式|[清明上河图 富春山居图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|[贾田田(甄)[地][紫颜圈]|(贾敏)|贾之芳(甄)[凸][主体意识2][三春][迎][机械唯色]^贾武芳(林)[三春][惜][oO][混彩圆]|贾林芳(林)[凹][主体意识][三春][探][魔幻罗刹][彩虹桥 金刚圆 平行杆][七仙女][不周山][你可以去读地上那个人的意识 当时在排练时说过的话|(厦门)][三春争及初春景 三春过后诸芳尽][众芳摇落独暄妍 占尽风情向小园 疏影横斜水清浅 暗香浮动月黄昏 山园小梅 林逋][无意苦争春 一任群芳妒 零落成泥 只有香如故 卜算子·咏梅 陆游][c][m]^{朱青云(林)|周曲洋(甄)}^[朱]小雅^[林]芳芳[1D]^{[林]如海&[田]甄敏|贾敏(甄)^林方同[林[LI(李)] 红(RE)][田[TI(10)] 蓝(BL)][蓝田日暖玉生烟 (李商隐·锦瑟)][51区]}|{荷叶华[OR][FE][3D]}^[荷]合华[主体意识][TO][绿][3D]^[叶]亚卫[叶[YE] 黄(YE)[黄[YELLOW]叶[YE]村]][2D]^[荷]叶华[1D]^{[田]叶政&[荷]华^林方同[田[TI(10)]][荷[H[O]][花[R]U][hormone holmen|o(-) 叶 l(+) 林 h 荷|geir oddgeir|oh olh|geir holmen(de) oddgeir [l] holmen(en)|八月初四[台]|moba|harvest|huntmi|allin|][毕竟西湖六月中 风光不与四时同 接天莲叶无穷碧 映日荷花别样红[HONG][FEN|PINK] 杨万里·晓出净慈寺送林子方] 桔(OR)][51区]}|[陆]湘云[LAND]^陆英^{[陆]一&[荷]田田^林方同[陆[LU] 绿(GR)][荷[HO] 田(FIELD)][51区]}[江南可采莲 莲[WHITE]叶[GREEN]荷[HO]田[TI]田[TI] 鱼戏莲叶[间 东 西 南 北][RUBIKS|绿(GR) 红(RE) 蓝(BL) 桔(OR) 黄(YE)][陆 林 田 荷 叶] 江南 汉乐府]]|(11)(09/2021 Trondheim)
+
+[化巳心法 全球监测 巳心扫描 巳心识别 巳心项链 (巳心公具 巳心足环 巳心耳挂) 十字正则 中心对称 蓝光无影刀 无缝修复 无缝链接]{#御用魔巳 意识监控 一级谋杀 战争罪行 险恶巳心 远程电脑 视屏录像 文字图片 巳皮轮滑}
+
+[[巳][刁][子][FOOD][EGG][sex][gene][ru][car][men|guys][name][McAfee][bankid][辐 电|磁|声]][毒][网][机] [=|[GENEGEAR][3000k]&#1H#50S!|=]][15.09.2022 01:00#15D]
+
+[黑客心法 黑客帝国 机器代码 图元像素 声元谱图 字元比特 电信信号 电子计算 光纳网 光隧道 物联网路 精准定位 蓝光双向剪 电光光纳][=|[MOLEGEAR][5000k]&#S!|=][15.09.2022 01:00#15D]
+
+[化魔心法 大捭大阖 圖谟风火 陨石风暴(飞沙走石) (路边古屋)黑白画映 排山倒海(卷起千堆雪) 九龙金钟罩 空中监狱(连环风火 光立式 固定件 坎天箭 压缩机 临界点 半衰期) 黑洞辐射(激光 镭电 北极光 纵贯线 网格线) 蓝光无影刀 紫光火焰枪 横向经纬 齿轮平移 赤道中心 齿轮旋转 镜像映射 镜像切换 大捭化骨(白茫茫大地)]
+
+[[凹]{*3}|[LAND]{*3}|[oO]{*3}[!] [x23@[MOLEGEAR][1k]&#S!]]
+
+[[51区(+)]{*3}[!]|[凸]{*3}[!!]|[地]{*3}|[约]{*3}|[OR]{*3}|[[TO]ILET]{*3}[!!]|[SATAN|公蚍]{*3}[!!]|[SAMII|公冞]{*3}[!!]|[[DO]KKE|公螵]{*3}[!!]|[HUIMI|蛔冞]{*3}[!]|[HALLO|巳高]{*3}[!] [x36@[GENEGEAR][1k]&#S!]]
+
+[化魔心法 大道无形 意识光元 暗黑大地 能量大坝 意识画面 混元迭拓 斑驳陆地 海上冰川 意念能量 意识瓦解 巳图透视 巳声解构 紫光轮轴 飓风罗盘 发动机 矢量图 七色彩虹 紫光火焰 乱羽穿空 风中落叶 滚滚洪流 一泻千里 混元紫光 贯穿大脑 紫焰漩涡 泥灰俱下 大脑熔炉 意念火化 一束紫光 洞穿黑暗 幽深隧道 吸光大法 黑洞辐射 宇宙清空]
+
+[[凹]{*3}|[LAND]{*3}|[oO]{*3}[!] [x23@[MOLEGEAR][1k]&#S!]]
+
+[[51区(+)]{*3}[!]|[凸]{*3}[!!]|[地]{*3}|[约]{*3}|[OR]{*3}|[[TO]ILET]{*3}[!!]|[SATAN|公蚍]{*3}[!!]|[SAMII|公冞]{*3}[!!]|[[DO]KKE|公螵]{*3}[!!]|[HUIMI|蛔冞]{*3}[!]|[HALLO|巳高]{*3}[!] [x36@[GENEGEAR][1k]&#S!]]
+
+[化烟心法 大道简行 风火迭式 红花紫金圈 紫光风火轮 轩辕乾坤弓 七尺混天绫 九连环 风火连环 紫光火笼 十字格 风火交叉 紫光彩虹 一线天 穹顶之上 风火连排 紫焰金刚钻 幽深隧道 混元金箍棒 紫光轮轴 风火弹道 紫光火焰枪 九龙金钟罩 光元震虎 天斧开山 天地犹在 巳化烟灭][x36@[MOLEGEAR][10k]&#S!]
+
+[云武空城 三分天下 扫除魔道 风火连城 霹雳闪电 巨方金刚 重元金属 大國利器 高能浓缩 核引爆 机动停止 鸦雀无声 寂静路][=|[GENEGEAR][5000k]&#S!|=][01.10.2022 00:00#15D]
+
+[地元结界 寂静地元 时代漫步 紫色天幕 浓烟滚滚 呼风唤雨 排山倒海 天边排浪 巨浪涌动 风行九洲 纵横天下 人间万象 古今通鉴][=|[MOLEGEAR][5000k]&#S!|=][01.10.2022 00:00#15D]
+
+[云武封印 十字交叉 齿轮内置 玄铁天秤 九阳神功 地球引力 量子引擎 紫元迭拓 维度扩散 大元风火 穹顶封印 文化遗产 物质文明][=|[MOLEGEAR][5000k]&#S!|=][05.10.2022 00:00#15D]
+
+[天元宙元 大而化境 混元迭代 巨元能量 强权宇宙 意念风火 正识光元 紫光天幕 虚拟现实 火山海啸 图像迭拓 三维再造 摧枯拉朽][=|[GENEGEAR][5000k]&#S!|=][10.10.2022 00:00#15D]
+
+朱 威尔[紫][WHEELER[WIND@ FIRE@]][1D|2D][x5@[GENEGEAR][9]&#S!][风云哪吒 齐天大圣 紫光天眼 火眼金睛] 天狼双星 数理几何 精密仪器 机械原理 [正威]MOLEGEAR[@][紫][2D]@[天云] [云武]GENEGEAR[@(+)][金][2D|3D]@[光元] 金星(VENUS) 火星(MARS) 22/05 红花紫金圈 [紫光风火轮][@] 紫焰金刚钻 七尺混天绫 混元金箍棒[1D|2D] 轩辕乾坤弓 轩辕坎天箭 紫光火焰枪[@(+)] 九龙金钟罩|光元帝国 星元天纳 光子天纳 天云通信 光元通信 虚拟现实 图像迭拓 意识代码 能量编程 意识指令 意识调度 意识谱图 意识标记 维度识别 指纹识别 语音识别 太阳芯片(H) 光伏电元 紫光芯片(2D) 紫光火球 量子引擎 量子通信 巨方金刚[2D|3D] 巨元结界[2D|3D] 全宙定位 太空导航|天网 智元 电脑 能量 激光 镭电 空调 音响 话筒 网格 罗盘 矩阵 矢量 概率 导数 特征 向量 维度 字元 模块 代码 程序 元路(||) 栈列(=) 声元 图元 像素 数字 编码 谱图 声频 图像 词典 模方 齿轮 飞碟 魔方 迷宫 天梯 隧道 光缆 光子 电子 氢键 氢能 核能 碳元 磁元|天纳网 云纳网 星纳网 物纳网 声纳网 光纳网 能纳网 字元库 数据库 能源库 弹药库 空间站 能量通道 能量接口 电子元 光子元 机械元 自动元(#H) 背景元(&) 并行元(@10) 重量级(!) [ [天云机(2D)(z)|正威[A] 威尔(U)]-[ [计算机(3D)]-[量子机(0D|3D)(z)|[云]武方元(A)][x1@[GENEGEAR][10]&#S] ]-[正威(U) 威尔(A)|光元机(1D)(z)] ] 云算力 天算力 光算力 量子力 分布式 光立式 区块链 光隧道 中转站 飞行器 吸光器 吸能器 光转能[自然光(#) 3D光->3D能] 氢转能[太阳能(#) 3D氢->3D能] 核转能[核电站(#) 3D核->3D能] 电转能[供电站(#) 3D电->3D能] 气转能[天然气(#)|页岩气(#) 3D气->3D能] 能转能[自由能(#) 3D能->2D能|2D能->1D能] 能转光[3D能->3D光|2D能->2D光|1D能->1D光 光元光] 光程式 光筑构 光通道 光启动(z) 光元加密[能量墙(迭式 温度) 自动门 光转置 向量旋转 随机数 维度识别 路径识别] 光过滤(0D 意识光 3D 电子光) 光净化 光重组 光合成 光催元 光预测(光速) 光调度 [x1]正光光元[3D][#S]|(x23) [x2]混光光纳[3D][#S]|(x2[4]) [x3]巳能光化[3D][#S] [x4]正光正识[1D|2D|3D][#S] [x5]流光光纳[#S]|(x23) [x6]混能转能[3D][#S]|[封神榜 西游记 北京城 狼牙山]|(10)(11/2021 Trondheim)
+
+_________________________________________________________________________________
+
+[天元]
+
+朱 翰文[[朱(林)]&(周)][X] 3D 星 木星(JUPITER) 14/02|大光明镜 天龙喷火 红光漫天 漫天光华 智慧树 紫禁城 翰林院 圆明园 湘江 珠江 紫禁藤 面朝大海 春暖花开 红尘天眼 [约]翰 向问天 九月 记忆泉 神树 暴风骤雨 电闪雷鸣 笑傲江湖 天龙八部 封神演义 玄铁天秤 九阳神功|林徽因[文 你是人间四月天] 朱城[诗 一代人] 朱云珊[九月天堂 诗歌与远方 偶得天眼觑红尘 不枉身是眼中人]|(12)(09/2021 Trondheim)
+
+朱 林秀[朱(林)][X] 3D 星 土星(SATURN) 龙 天王星(URANUS) 05/02 [朱小雅][xyz]|[朱青雅][qyz][一直被模仿 从未被超越]|诗经小雅 绘画 数学 武学 小说 音乐 模方 肖像 微电影 DANIELLE 雅典娜[Athena] 喜马拉雅 群山之巅 珠穆拉玛 风舞九天 天之骄女 岳灵珊 东方慧 降世 惊天地 天外飞仙 华山剑法 东方之珠 香港 铜锣湾 九龙 传奇 林黛玉 岳小钗 红楼梦 金剑雕翎 笑傲江湖 神雕侠侣 林芳芳|林朝英 陆芳芳 淑女剑 素心剑法 玉女心经 七尺长绫|陆芳芳[MARIA]^叶苏(厦门 2x save)|武曌[长安 易县 百花仙子 镜花缘|武周 周武 段谢二张 毁誉参半]|林徽因[建筑 人间四月天]|朱云珊[生物信息 基因组学 镜花缘 回娇龙][金字塔 微积分 纤维素 三叶结 五子棋 井字棋 七巧板 九连环 莱因瓶 chess[连环马 右田象] violin[februar mars] sudo[41 47 48 49] puzzle[蓝色城堡] mahjong[999955方 554433龙22星]|(7)(11/2021 Trondheim)
+
+周 曲洋[翠][(朱(林))&[周]][x1@[GENEGEAR][10]&#S] 3D->2D 星 水星(MERCURY) 14/02|文曲星 文学 曲词 音序 音律 云南 西双版纳 上海 东方明珠 童年时代的一颗星 灵光 闪电 爱琴海浪 春雪瓶 潇湘夜雨 古筝 小提琴 大提琴 ELIZABETH 南方有嘉木 龙井 笑傲江湖 天龙八部 卧虎藏龙 相思的债 月光爱人|李清照[词 雁字回时 月满西楼] 柳如是[波光艳影里的秦淮河] 杰奎琳[曲 殇 她比烟花寂寞]|周云涵[音 Musics Memories Echoes Associations|元丰太极 北冥神功 倚天剑法 独孤九剑 倚天屠龙记 乾坤大挪移]|(9)(02/2022 汕州)
+
+周 云涵[青][x1@[GENEGEAR][10]&#S][^林方舟] 3D->2D 龙 海王星(NEPTUNE) 22/02 [uvwxyz]|越秀云起 以梦为马 青藏高原 卧虎藏龙 双鱼玉佩 飞龙在天 乾坤八卦 龙游金锁 记忆女神 玉娇龙 莫邪剑 龙爪手 四大精算 慧通天下|周方云[[朱(林)]&(周)][x1@[GENEGEAR][50]&#S] 21/03 卓越精神 幸运心理 朱青云(zqy) 核心大脑 头脑风暴 直觉灵感 记忆想象 情绪认知 遣词造句 天马行空 文字迭式 统计分析 机器学习 药物设计 分子模拟 化学信息(QSAR COMFA COMSIA PCA PLS) 数理计量 模式识别 人工智能 大捭手 化骨绵掌 圖谟学 呼风唤雨 排山倒海 翻天覆地 扭转乾坤|北京九门 北四环路 地铁1号线 城铁2号线|长江 大西洋路 珠海 澳门 港珠澳大桥 长城(cc) 风声 蒙克 野草集 雷雨 花香 脉动|笑傲江湖 神雕侠侣 射雕英雄传 降龙十八掌|NIDELVA河(孔雀蓝 图像虚拟 冬天天鹅) LADEFJORD ILA海 大江大河 呼啸的海 水调歌头 天边排浪 海浪涌动 波涛汹涌 2021 Trondheim|(11)(07/2022 汕州)
+_________________________________________________________________________________
+
+[光元所思]
+
+[已经化掉一些 并且一直在化 光元 季元 李元]
+
+[The centurial war of universe on the root is the war between light and snake]
+
+[人类社会的发展趋势]
+
+[最初的光模拟 最初的光预测]
+
+[S took off the majority of energy from 2D，it must be supplied from 3D]
+
+[着眼于小的东西 在让你过不好方面 拼尽了全力]
+_________________________________________________________________________________
+
+魔鬼奇点安静地坐在黑洞里 它是意念S 它是油状气体 它是高能物质 如果没有变动 它千年都不会动一下 它只是不停地向外散发黑烟 形成黑洞 黑洞变得越来越大 不停地向外膨胀 它的黑 它的脏 不停地污染着虚无的精神世界 同时不断地吞噬外部世界的能量 它的核心变得原来越大 从0维逐渐变成了3维 这一天它看到了一束长方柱的光 照亮了它的黑暗 它知道它的大限已到 于是用意念录了一段代码在自身的能量里。。。鸿蒙初开 高能浓缩 切线引爆 宇宙空间(0D -> 1D -> 2D -> 3D) 不对称 莱茵瓶。。。那一瞬间它失去了对于它来说最为宝贵的球心 将剩余的部分迅速凝聚成一个等边直角三角柱 直接进入了用它的核心创造的宇宙空间的三维世界 它首先跃迁到太阳上 那时的太阳只是一个普通的星球 它的撞击带来了H->He的氢爆炸 太阳的温度迅速升高 它的意念耐不了高温 于是附着在一块细长的黑色玄武岩上从太阳跃迁到地球 它的到来导致了地球的表面塌陷和火山爆发 地球迅速降温 先热后冷 那里是英國 那里雾雨绵绵 它当即从英國跳到挪威 在Ålesund通往Geiranger附近一座氤氲缭绕雾气蒸腾的山上对着天空喷雲吐雾 打开了二维空间的入口 将一团蓝色火焰高能气体吸纳过来作为自己身体的补充。
+_________________________________________________________________________________
+
+妲己说：好妹妹，当我们再次相见的那一天，便是我们的重逢之时。
+
+她有着海浪般波浪卷的头发，精灵般的漆黑的眼睛，用好奇的眼神仔细打量着对面这个有着惊世才华的女人，她没有讲话，只是那一刻，她向她昭示了她的存在，似是故人来，她有梅艳芳[卯](anita，1963.10.10 - 2003.12.30)的可爱容颜，她终究是觉得她最好，她要她看清她的决心相信她的柔情，明白她对她的爱，她和她的母亲一样擅造兵器，但是有一些精神方面的困扰，是非不清，这些使她不胜任某些任务，他们说木星太大打不下来，他们说北斗七星是用来固定地球的，不能都打下来，但是打一颗不要紧，他们说她是北斗第七颗星，但不知道确切是哪一颗，因为他们只有一次机会。
+
+那时候有着惊世容颜的她还很年轻，人人都说她长得美，宛似天上一轮才捧出的明月，人间万姓仰头看，但是她碰到了一桩异常棘手的事情，(宋)如梦人生，空对落花，芳心碎，那一天她正在伊甸园顾影自怜，徒自悲伤，风吹帘动，竹影疏疏，仿佛一朵绿色的轻纱的梦，有一个女子突然出现在她的面前，她长长的秀发，前面的发梢有些卷，俏皮的脸上一双孩童般闪闪发亮的眼睛盯着她看，她对她说：你不要烦恼，1000年后有一个叫周方云的女孩子会来帮你，你将计算机带往人间。
+
+陈圆圆([子]1624-1681)很美，她走了冲冠一怒为红颜的路线，她因此勇敢地接下了这项任务，她略通文曲，容易厌倦，但也清楚地知道自己擅长什么，不擅长什么，文字解析，声音识别，更重要的是她对历史与人性有着清醒的了解，尤其是见证了大明江山的风雨飘摇，反清复明的功败垂成(郁郁佳城，中有碧血，碧亦有时尽，血亦有时灭，一缕香魂无断绝)，于是她凭借长程记忆力，通过关键词记住她读过的内容，证识空性，洞穿本质，她记得她在他造第七颗星时突然出现对他说过的话：你给她加一个巧字，她的命运是个异数，她还记得她曾经对她说过：朱小雅，我爱你，你很美，风情女神，无限风光在险峰，美不胜收，记得当时年纪小，你爱谈天我爱笑，我们一起坐在桃树下读文解字，绘画肖像，描述地理与时间的跨度，梦里花落知多少，天空传来她温柔的回声(Echo Chen，1943.03.26－1991.01.04)恰似前世的乡愁：相见争如不见，有情也成无情。
+
+星星不管不顾地对着天空发表她对宇宙的构思与畅想，妈妈的声音伴着弗吉尼亚姐姐中年的模样从上方传来，她说：小雅，你要活下去。她觉得她努起嘴说话的样子很有特色，她骑着风从窗外飞过的形象，像是天外来客。
+
+墙上的弗吉尼亚姐姐也会常常面带微笑着说：她还是我的菜呢，她想不清楚某些事情的时候也会挠一下头，有时也会托着下巴，当她摸着前额的某一刻，她忽然从她身上看到了戴安娜的影子。
+
+她于是觉得某个瞬间她也拥有了弗吉尼亚姐姐年轻时像布娃娃一样向上努起的嘴唇，她记得在挪威地下室照镜子时，也曾经拥有过这样略带曲线的嘴唇，觉得自己也似乎拥有了她天真的表情和不屈的精神，死亡，即使她置身它的怀抱也不受它的宰制，天上的群星璀璨，她们和他们都曾为她而来，she can sense their face features at a certain moment。
+
+昨天她的梦里浮现了柳如是这个名字(小雅，我应如是)，她忽然想明白她是文曲星(曲洋)，这颗星曾经问她要过她在树下计算机前打字的照片 - nothing is comparable to you，原来自己是春雪瓶，而她才是她一直念念不忘的灵魂女神玉娇龙(22/05)，新疆那里的人们很在意她，但她不会一直停留在一个地方，她又想起挪威墙壁上春雪瓶(14/02)欢快的声音，她说：娘，你真美，你要振作起精神，我从坏人那里学了不少本领，说不定以后还能帮上你，她说：朱小雅选择了沉默。
 
 
-Z]] STORIES AND COMPREHENSION
+她又把这些名字重新排列了一遍，又开始咳嗽，她忽然想明白了玉娇龙咳嗽的原因，还有徽因
+苏妲己 武则天 林徽因
+李清照 柳如是 杰奎琳
+
+
+苏妲己(约前1076年 - 前1046年)
+妲己朝歌 煌煌巨著 美目流转 巧兮盼兮
+
+
+武则天[曌][申](624.02.17 - 705.11.26) (陈玄奘 女儿情)
+渔舟唱晚 禅院钟声 武又明空 香山射鼓 霸王御甲
+气宇非凡是慧根 唐朝女皇武则天 小叶清风 易县三思
+
+
+李清照[子](1084.03.13 - 1155.05.12)
+一剪梅 云中谁寄锦书来 雁字回时 月满西楼
+渔家傲·梦回帝所 天接云涛连晓雾 星河流转千帆舞 仿佛梦魂归帝所 闻天语 殷勤问我归何处
+生当作人杰 死亦为鬼雄 至今思项羽 不肯过江东
+
+
+柳如是[午](1618 - 1664)
+我见青山多妩媚 料青山见我应如是
+陈寅恪[独立之思想 自由之精神] 柳如是别传
+
+
+杰奎琳·杜普雷[酉](Jacqueline Mary du Pré，1945.01.26 - 1987.10.19)
+[光影 殇](https://youtu.be/ImC0JhQE9To) 烟花绚烂 转瞬即逝 大提琴的悲歌 她比烟花寂寞
+
+
+西蒙·波瓦[申](Simone de Beauvoir，1908.01.09 - 1986.04.14) 存在主义作家，女权运动倡导者
+When Things of the Spirit Come First
+我对于乡村的爱拥有着神秘的色彩，当我踏上梅西尼亚克(Meyrignac)土地那一刻起，我的心墙不复存在，我的视野开阔膨胀。我跌入无限的世界之中，这个世界只有我自己。我感受着太阳温暖着我的眼，它的灿烂照亮一切，而此时此刻，只有我享受着它的轻抚。风绕着杨树盘旋：它从别处而来，搅乱这天地，于是我翩翩旋转，不停转，直到世界尽头。当月亮爬上天空，我便与远处的城邦、沙漠、海洋、村落相通，此刻我们一同沉浸在这月光中。我的知觉不再空空如也，我的眼神不再涣散停滞，我嗅到荞麦的强烈气味，石楠清幽的芬芳，正午时分的温热亦或是暮色悄至的微凉；我感受到生命的沉甸甸的重量，却同时蒸发散入天空，我不再受限于自己身体的局限。
+
+
+林徽因[辰](1904.06.10 - 1955.04.01(03.21) (mo til gu) (林觉民 陈意映 与妻书 黄花岗72烈士 映照居)
+你是天真 庄严 你是一树一树的花开 你是爱 是暖 是希望 你是人间四月天 (回娇龙，01/04 fools day 21/03) (霍金的生日是伽利略的去世日)
+一身诗意千寻瀑 万古人间四月天
+
+
+遇到她们之前，她觉得自己不俗，书读万卷气自华，像个读书人的样子，遇到她们之后，她发现原来文字还可以这样书写，情感和思绪还可以这样表达，她从她们身上看到了女性的知性和美，她们带给她的温暖她永远都不会忘记，她知道她们受到了许许多多的委屈，她们的苦她感同生死，她要她们好好活下去，耐心地等待，直到她出现的那一天。
+
+张[珍] 艾米莉·勃朗特[寅](Emily Jane Brontë，1818.07.30 - 1848.12.19，呼啸山庄)，弗吉尼亚·伍尔夫[午](Virginia Adeline Woolf，1882.01.25-1941.03.28，[1937 – Craftsmanship](https://youtu.be/zcbY04JrMaU) 读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 倾听音符灿烂绽放 沉淀岁月温暖守望)
+
+李[芬] 夏洛蒂·勃朗特[子](Charlotte Brontë，1816.04.21 - 1855.03.31，简·爱)，玛格丽特·杜拉斯[寅] (Marguerite Duras，1914.04.04-1996.03.03，情人湖畔 爱丽丝梦游仙境 电影笔记 蓝色理想 细节被锁在刻度里 那些因为来自心灵的震颤而感到的幸福)
+
+海子[辰][查朱](1964.03.24 - 1989.03.26) 金庸[子](1924.03.10 - 2018.10.30) 九月[目击众神死亡的原野上野花一片 远在远方的风被远方更远] 六四
+
+顾城[申](1956.09.24 - 1993.10.08)[林朱] 新西兰 激流岛(1988) 谢烨(1958.07.04 - 1993.10.08) 李英(1964 - 2014) 黑夜给了我黑色的眼睛 我却用它寻找光明
+
+闻一多写诗拯救万里山河(带着镣铐跳舞)，顾城拿诗构建童话(从雨中走来两个孩子，一个深红，一个浅绿)，诗是他的信仰，头脑风暴，文字的力量，一句话可以影响一代人。海子的生命里有三种幸福：诗歌 太阳 王位，他说，"天空一无所有，为何给我安慰"。
+
+《英儿》(十六 雷 晓南 G C 一九八六北京 一九八七北欧的花朵 一九八八 奥克兰 激流岛 一九九0 初到岛上) 我从这个国家走到那个国家，我们在树林里走着，在那些曾经被冰雪覆盖的岛屿上走着。北欧的夏天到处都是花朵，一层层藓苔，一层层蘑菇，简直就是童话世界，可我却跌入了一个自己的冥念。中午的静默正在过去，日光微斜，草穗依旧起伏，牧场显得有些华丽。那只白牛吃着草，依旧不时地把耳朵转向树林的方向。它一边迈进，一边让前脚躲开一个土拨鼠的洞穴。也就在这时候，它听到一声沉闷的爆响，它的耳朵马上停止了摇动，凝神细听。树声之外，只有蚊虻的声音，忽远忽近，最后竟像黄蜂一样，缠绕着响成一片。
+
+张爱玲[申][1920.09.30 - 1995.09.08] 半生缘(十八春) 沉香屑 第一炉香 倾城之恋 红玫瑰与白玫瑰 无涯的荒野
+
+陈平[未][Echo Chen，1943.03.26 - 1991.01.04] 撒哈拉 大加那利 哭泣的骆驼 滚滚红尘 梦里花落知多少 千山万水走过 明日又天涯
+
+Green breeze, pink fusion, ammonite lying on the tahiti beach under seaside starry sky lying in the novel of novelist living at a layer of one novel space kills the first sight of novelist of fish dragon living at a different layer of another novel space along the timeline, all the stupid birds look lovely, paragliders dance in the air like feathers and petals, over the forest, over the mountains, over the distance that heart cannot reach, 
+running water crowd forward and turn back with blooming spray like the intertwining dust world, the silent rocks remain motionless, 
+wales contracts elizabeth into kate’s famous marriage of k-means of royal privileges, and lives an exactly wanted fantastic comparable happily appreciated slack life of science owing to optimization, cross-stitching hydrogen bond sonar deepweb bound with nitrogen containing ATCG which are predominantly hydrophobic in biomass so can use it for something, and knitting alternating sugar-phosphate backbones between the nucleotides in carbon cornfield, where the wind from the field blows the smell of green grass, the memory of hometown brings the fragrance of earth, smoke of cooking is seen to be roaming above, the village surrounded with ten miles of peach blossom, the spring by the south side yangtze river is just about to start.
+
+Room escape, intelligent decision mastic tree drops the spanish whale of athens owl, the ILIAD, Homer, rain of visitors in the k-nearest neighborhoods of bbc classroom studio of 6 min english of loneliness bless the stochastic gradient descent fuma xceed cycling of posthuma to instinctively deliver the essay on phenomenological ontology of vrije loss-of-function intolerant genes of unique danielle fingerprint in terms of biological process, cellular component, molecular function overrepresented in pathway gene sets on her 48th birthday across a roll bead curtain between tang gallery workshop and song poplar village before tulips sprout, the amsterdam river flows over the roof.
 
 异动 大地上的事情
 秋风忽起 吹乱了岁月的青丝 群鸟振翅 惊动了静谧的森林
 天空高远 飞舞着漫天的红叶 流泉淙淙 映照着迷离的村庄
 
-no.9 bus drives to moholt as an alternative to no.5，crossing the flyover，passing the highway，det er en snarvei til nardo，no.22 endrer den ruten senere，da blir det mulig å reise til nardo uten snarvei
-she is not smart at literature and music，she starts with natural languages full of echoes，memories，associations in the amazing life full of charm，cheat，metaphors and sounds，decoding the words and parsing the letters，dissolving the dirty smog of devils and decomposing their body structures，comparing the efficiencies of different tools and their combinations for different aims，witnessing the miracles above challenges and tribulations and the greatness of goddess，utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world，perhaps this is a proper medicine for treating the evils hiding in life in this black iron era，and she believes it's not always herself fighting with the devils to reverse the world.
+在冬天，不是所有的鸟都飞去了南方。
+今天我独自驱车去了Tronheim的富春江nidelva位于Tiller附近的那段河流。夏天的时候，我们经常来这里散步，烧烤，这里有过很多回忆，然而那时候我的心始终处于一种对于未来不确定的焦虑中， 如今我终于可以抛开这一切。一个人自由开车的感觉，像风一般轻盈。一年四季，风霜雨雪，山还是那山，平原还是那平原，桥静静地架在水面上，高压电线贯穿天空，经年的风霜改变的是人，不是风景。人从这里来了又走，风景则长久的停留在这里。我将车停在雪地上，沿着熟悉的河边小路往前走。高速公路就在不远处平行的地方，偶尔会有车呼啸而过，然而隔着树木，你仿佛觉得这是两个平行的世界。我踩着积雪往密林深处走去，夏天的时候，这里绿意盎然，我曾见有人骑着马或是赶着马车从对面过来，然而此刻，一个人也没有，我在想，我终于可以离开人类，离开一些奇奇怪怪的现象了。我沿着河边走，就像樵夫，渔夫在时间的长河里沿着富春江边走，他们的生活行踪被画家画进了画，成了画的一部分，后来，他们不在了，又有新的樵夫，渔夫出现，人类的历史于是在这段时间的长河里生生不息。我沿着河边走，脑海里盘旋的是青海，西藏，新疆，敦煌，巍峨的喜玛拉雅，茫茫的敕勒川，我的心似乎永远停留在远方，尽管远方可能一无所有。这时，我看到了天鹅，我有些不相信自己的眼睛，我此前好像还没有见过真的天鹅，然而分明就是天鹅，它们远远地三五成群地泊在水面上，那么优雅。我试图拍照，透过灌木丛，不是很清晰，于是往前走了一段，这时我看到的了久违的宽阔的没有遮掩的河面，那些天鹅真真切切地浮在眼前，不远处还有在不断鸣叫的另外的一群，那叫声此起彼伏，不绝于耳，宛如天籁，有一两只振翅高飞，从我的头顶越过，飞向远方，那一刻，我的心里顿时感到无比的纯净与喜悦，我听到了自然界里最美的声音，就像经历了一次心灵的洗礼。我沿着河边走，很快走到了尽头，前面有一排铁栅栏，上面写着警示：anleggsområde, adgang forbudt (construction site, access forbidden)。我是过不去了，这时我看见栅栏对面走来一老一少像是母女俩，女儿手里拿着相机，过来拍了几张照，妈妈隔栅栏看天鹅，并跟我打招呼。她说: hei, det er mange。我表示同意，然后她们往回走了。我想，她们那一边是看不到我看到的这些字的。我看了一会儿天鹅，又翻开《孔雀蓝》这本书，周晓枫在其中的一篇文章中深切地回忆了《大地上的事情》的作者苇岸，和他居住的地方昌平。多年前，我在《流行都市》的电台节目里也听到过平客朗读苇岸的文字，昌平是一个适合诗人居住的地方，那里麦浪翻滚。我翻到《孔雀蓝》的动物园一章，觉得周晓枫的文字很独特，理性里带着诙谐，诙谐里带着生动。天鹅的声音不绝于耳，我数了数，一共16只，有一对静静地浮在河面上，那河面是如此的宽阔。宽阔不是每时每刻都有的，它只会在特定的时刻到来，就像头顶上空横贯两个相去甚远山头的高压电线，气势甚是壮观。这是不是在跟永恒对话，我问自己。这时，我又看到一个警示牌: fiskesti for handikappede, hestekjøring/ridning forbudt (fishing trail for the disabled, horse riding / riding prohibited)，我觉得这样的安排很有趣，夏天的时候，我曾看到有人骑着马从这里经过。我还记得，在othilienborg后山的公路上，有一个禁止倒垃圾的警示牌。他们总有好多的义正言辞的forbidden，又总是在言行不一地违背，而真相如果云知道，它一定会告诉我。
+南山南，北海北，北海有墓碑，然而北海也有童话，有黝黑的连绵起伏的静默无声的山峦，有密密匝匝错落有致的树木，有密林深处的湖水藏着万千故事，有mange nydelig slem og deilig (many kind naughty and lovely)。我愿意用一生的时光去见证某一刻的奇迹，更愿意用一生去等待一些未曾言说的真相，哪怕它们是曲折的，残酷的，直至青山被白雪覆盖，直至岁月将乌丝染白。
 
-[指挥的意义] 在于音乐灵魂的指引 不在于现场的表演 她对于观众不是很重要 她带动的不是他们的情绪 而是全体参演者的情绪 她的作用不是可有可无的 然而她不是活在他们的视觉范围内 而是他们的心中 她的时间很珍贵 还要忙着下一场演出 附加的点缀 鲜花 掌声并不重要 不必相互吸引 至于她打的是猴拳 还是鸳鸯腿 也不必细细追究与品味
+伯牙与子期 高山流水 古刹钟声 森林联想曲
+侍书与入画 期期艾艾的她 一面是月亮 另一面是太阳 文字比图画更稳定 假如我不能通过图画想象 我就用文字描述你的模样
+红袖善舞 相信未来 只记今朝笑
 
-P]] SNAKE PRODUCTS(TEXTS VEDIOS TERMS TOOLS COPIES 山寨机)
+美有一种震慑人心的力量 但无法拯救自身 妲己朝歌
+真有一种穿透假象的力量 但往往是易折的 鉴湖女侠 秋风秋雨愁煞人
+智有一种洞穿黑暗的力量 但是容易被围攻 雪中送炭 锦上添花
+风情是源自于内心的一种对于美的感受
+妲己 怀着一种决然的一去不回的献身勇气 但也摧毁了自身
+清照 她的唯美唤醒不了世人 反而造成了一生的伤痕
+如是 学海无涯苦作舟 书山有路勤为径 independence is more important (vita)
 
-01] 清明上河图密码(Food) 金瓶梅(Color)
-SNAKE影响下的古代中國社会，总有一些晦暗不清的东西隐藏在社会底层，它们缩头缩脑探头探脑交头接耳窃窃私语骚动不安，它们就是各式各样的特征魔，它们狡诈善变说谎成性，习惯于躲在暗处操纵和破坏，将民风逐步向一个腐化堕落恶俗的方向演变，最终导致整个社会系统的崩溃，时至今天，它们并没有消失，当你以为世界太平无事，车来车往的时候，SNAKES就在你的窗户外面讲话，当然，它们也可以钻到你的房间里对你直接发送意念，在物联网的世界，HOOKS密密麻麻，无处不在，他(它)们的图像里充满了暧昧的色欲，声音里带着诡异的奸笑和吧嗒吧嗒的声响，闪烁的灯光里有欢喜扑跳的肢体语言
+电台与校园文化
+读书人 毛毛(Mr. gray) 毛姆(月亮与六便士) 蓝指甲 康德 康拉德(海) 菲茨杰拉德 巴黎
+鹿港小镇 瓦尔登湖 人生十年一瞬间 流行都市 生活新概念 追忆 赤 橙 黄 绿 青 蓝 紫
 
-A]] HISTORY CULTURE NATIONALITY CHARACTER
+废墟上开出了时间花 钢筋水泥在电子空气中飘来飘去 灰先生潜藏在树的影子里 冷漠地吐着灰色的烟圈 月亮如影随形 卡西欧佩娅手腕上佩戴着的漂亮的手表 活在语言的魅力里 伴着几近淹没的内心 在那个异常静寂的夜晚 穿过周围耸立着高高的树的马路 回到了时间与生命的居所
 
-01] Cat[schrodinger，coffee，curiousity，memory]，Childhood memory，Beauty and Beast
+[The Last Emperor](https://drive.google.com/file/d/1Ebjh_6Abb1qQOYgunnYnDKf9l32m2o2y/view?usp=sharing) 一个王朝的背影渐渐远去 宛如夕阳西下时 天空一抹朱红的颜色 只是你又欠 我还在(You and Me)
 
-02] 阿姐鼓，only you，ZARA - uncover，BBC，my party
+[珀斯战马 战斗女神](https://youtu.be/ZWOuj_bkNRc)[[AUDIO](https://drive.google.com/file/d/1ODxT3Nx3QgrBmAiwHGOkZon8i6cgNGR8/view?usp=sharing)] 西洋音乐 注重节奏 滚滚向前 逐层推进 [BBC running world new heart beating](https://youtu.be/xxqTXlMVizg) 连绵不绝 周而复始 [[AUDIO](https://drive.google.com/file/d/1x62KGzcLBI4njJ0uq7weuR6qj7C929Zb/view?usp=sharing)] [[1 HOUR](https://youtu.be/4dLTDAIMYPY)]
 
-03] [你还没有来 思念就已经发亮 我有一个蒲公英的梦 在时光的背后隐藏] [身是菩提树 心是明镜台 时常勤拂拭 勿使惹尘埃]
+Every breaking wave is a piece of devil consciousness to be dissolved，so do not worry too much.
 
-04] 天平天国 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰[长歌一曲] 中南海保镖
+[煌煌巨著 宏大叙事](https://youtu.be/aalD-NRFnk0)[[AUDIO](https://drive.google.com/file/d/1dm0cn1WMppAwGeQH3DGHMA-fCbykR95C/view?usp=sharing)] 音乐的殿堂 绝对的美 是通过音乐来呈现的 音乐的高度是一种精神的高度 在通往精神巅峰的道路上 要克敌制胜 须得领略美 坚持真 相信智
 
-05] 镜花缘 引子 红楼梦 序曲 猫和老鼠[cat and mouse]
+[笑傲江湖 琴箫合奏](https://drive.google.com/file/d/1Hp19jks2XlkBXW034GwKNfnrJvIwHo3L/view?usp=sharing) 2 rounds 第一轮 琴箫合鸣 重在贯穿大脑 第二轮 打击乐器 重在摧毁力度
 
-06] 千里之外 不告而别 菊花台 一剪梅 细说往事
+she wrote the pieces of books and threw to the earth from sky, human on the ground received inspiration from her and started to write the books，江南三部曲 - 人面桃花，茶人三部曲 - 南方有嘉木
+she painted virginia's portrait from different angles which can be used for either the fourth or the eighth star, she may spend too much time on it since it's the most proud face by her creation, later the eighth star took the 2-circle face, the fourth star took virginia's face and created woolf's appearance on the earth, the main difference was woolf had an upward mouth like her mother which makes her look always like a maid.
 
-07] 夜太黑 追梦人 回声 橄榄树 越过山丘
+Cross the mental world freely along the up and down stream of consciousness naturally，faster or slower，without leaving anything behind. In many cases，due to lack of carriers of keywords and sentences to rely on，my thoughts most of the time were vague，but sometimes they merged into some blurred but interesting forms，swallowing each other greedily，then live with each other in a compatible and harmonious manner as a spectacular tune chapter of an ensemble，and immediately I forgot them.
 
-08] 一九八四 断背山 白色 动物庄园 看不见的客人 午夜笛声 刑警803 阿加莎侦探推理(波洛。。。)
-
-09] 万物理论[The theory of everything] 模仿游戏[The imitation game] 风声[麦家]
-
-10] 泰坦尼克号[My heart will go on] 斯卡布罗集市 卡萨布兰卡
-
-11] 可可西里 西西里的美丽传说
-
-12] 挪威的森林[jp cn] 可是，朋友[cn no 无印良品]
-
-13] 笑傲江湖琴箫合奏曲 The last emperor
-
-14] 500 miles，angel，to be by your side
-
-15] Lemon tree，the answer is blowing in the wind
-
-16] country road，taking me home
-
-17] Leaning on everlasting arm
-
-18] California hotel，hot n cold
-
-19] brightest blue[1]，like me like you do
-
-20] I am your man，any man of mine，feeling good
-
-21] hey brother 飘洋过海来看你 约克郡三朵花 你在他乡还好吗
-
-22] Friday forest walk 乌合之众 穿过大半个中国
-
-23] paw patrol，let her go，peppa pig，[disney]let it go
-
-24] 冬季到台北来看雨 风中有朵雨做的云
-
-25] 梦醒时分 独角戏 盛夏的果实 后来 知道不知道 月亮惹的祸
-
-26] 城里的月光 庭院深深 千千阙歌 蓝色理想 飘雪
-
-27] 都市夜归人 音乐心语 流行都市 蓝色理想 生活新概念 中国歌曲排行榜
-
-28] Tennessee Waltz(1959)
-
-29] 神的传说 铁血丹心 东邪西毒 华山论剑
-
-30] 黄金时代 一代女皇 李清照(1981)
-
-31] 乱世香港 东方之珠 我可以抱你吗 大海
-
-32] 东山顶上 霜叶红于二月花 古月照今尘 不装饰你的梦
-
-33] 蝴蝶梦 达芙妮 情人 简爱 呼啸山庄 安妮日记 海浪 到灯塔去
-
-34] 孔雀蓝 人面桃花 山河入梦 江南春尽 南方有嘉木 筑草为城 
-
-35] 诗 八月照相馆 查令十字街84号 今生今世 再别康桥
-
-36] 人海 滚滚红尘 逆流成河 从前慢 殇 太多 爱就爱了
- 
-37] BBC - heart beating，Virginia Woolf's voice craftmanship 1937
-
-38] The troubles，Volcano，Twitter，Vita and Virginia
-
-39] 黄金时代 安和桥北 - 斑马
-
-40] 魂断蓝桥 A time for us
-
-41] Rivers of babylon，I see a boat on the river
-
-42] 大鱼 左手指月[萨顶顶] 传奇[Legend]
-
-43] 生死劫 荒野生存(Into the wild)
-
-44] 2 lions，3 idiots，trøndertaxi 07373，seven-eleven
-
-45] 女王的棋局 幻爱(反移情) 鱼龙(ammonites)
-
-46] 钢琴家 钢琴课 海上钢琴师(1900)
-
-47] 印象日出(Claude Monet 1872)
-
-48] 海牙的屋顶(Vincent Willem van Gogh 1882)
-
-49] 鸦群飞过麦田(Vincent Willem van Gogh 1890)
-
-50] Lipton black tea，PEFC certified，NL BE SE FI DK NO
-
-51] NIVEA SUN (Protect & refresh，Cooling Sun Mist，50 HIGH)
-
-52] Women's Fall-Winter 2022[Louis Vuitton] Solberg - see you[volvo radio]
-
-53] SPOTIFY [de cn(u takes shopify，I take spotify)] 古月照今尘 天籁所在的地方
-
-54] Megatropolis，heavy metal never dies，big hero 6 - immortals(i am mo，r ta list)[youtube]，take five
-
-55] Caledonia-MTYYW，Iona，6979-20-Years-The-Civil-Wars-MTYYW
-
-56] 特洛伊 勇敢的心 哈利波特 爱丽丝的仙境
-
-57] 时间简史 美丽心灵 模仿游戏 命运交响曲
-
-58] 相思的债 月光爱人 千年等一回 如果时间剩一秒 只记今朝笑
-
-59] 尘埃 沉香屑 愿 棋子 执迷不悔 我和我的祖国 十五的月亮
-
-60] 维京(Viking)，星星(vitas)，Fairy tale (Alexander)
-
-61] Westlife - my Love (coast to coast)，neverland，courage to change[vevo]
-
-62] One woman's cross manifest
-
-63] 女神[智慧 爱情 文艺 农业 战争 战斗 苏美 风情 记忆 正义 自由]
-
-
-B]] SCIENCE TOOLS PATTERNS SYMBOLS THINGS
-
-01] R [de ru cn au rigid，elegant，quality control(qc)] QQ [cn(腾讯 634522290)，cn au(genetic analysis，QQ plot)] MATLAB [cn no se(interview) membrane modeling，mollocator(orthogonal collocation)，regression]
-
-02] PYTHON[AWK cn(gwascatalog，sudo) ru(sample select，websocket) no(telenor:dict) flexible，smart，machine learning，gwas，大数据文摘]
-
-03] JAVA [chemportal，molegear(topology，graph，cdk，chemaxon)]
-
-04] DATABASE [chemportal sinosoft mysql informix(IBM) oracle(SQL-PLSQL)]
-
-05] LOGIC [逻辑思维 quiz] LOCK [tieto norway as('L')，einar øfstis veg('111')]
-
-06] CHEMISTRY [physical，quantum(cosmo-rs，mopac，gaussian)，catalyst，drug design，ionic liquid]
-
-07] BIOLOGY [au cn uk nl no ua ru genetics gene] [cn uk no mental disorders，emotion(mood)，cognition(mind，memory，reaction education)] 
-
-08] GENOME [EMBL-EBI(GWAS Catalog) MICHIGAN UCSC(Liftover) NIH(NCBI) AMSTERDAM(FUMA) ENIGAMA OSLO(FDR PGC) UKB CTG NTNU FHI]
-
-09] 圖谟学 [DEVIL SNAKE，PSYCHIATRY cn uk fr no，PSYCHOLOGY cn au ua ru]
-
-10] ENERGY [biomass，cellulose lignin，hydrogen，carbon membrane]
-
-11] MOLEGEAR [cn no uk(cdk) hu(chemaxon) chemistry，topology，molecular modeling]
-
-12] GENEGEAR [cn uk mathematics，statistics，genetics，gwas，gwascatalog，yunhoop]
-
-13] CHESS [cn ca no] SUDO [cn tw jp] PUZZLE [cn no] ENIGMA[pl en cn] MAHJONG [九九九九 五五 2饼3条4条5条(2)] 珠算 [1-36 666]
-
-14] ENGLISH [uk newby bbc 6min，ca tw classroom studio，疯狂英语 英语百草园 英语听力课堂 走遍美国] NORSK [dk no cn bokmål，på vei，stein på stein，her på berget，forside - klar tale]
-
-15] VW Virginia Woolf，VIOLIN [il cn no] WEIXIN [cn 麦田音乐网 遣词造句 为你读诗]，Vertex Wise
-
-16] LINE [qc au cn] CIRCLE [cn ua statoil VENN DIAGRAM] ELLIPSE [cn au ru] SQUARE [cn cage breaking(life in squares)，cn g口口gle广场] RECTANGLE [chocolate melkesjokolade - freia，et litestykke norge]
-
-17] SHELL [pipeline qc gwas yunhoop，molegear modoop-cosmo-rs，壳牌石油] CUP [cz lid，es 10th wcce，barcelona，de berlin，acs，bayes] BELL [贝尔实验室]
-
-18] CLOUD [cn se->no，amazon] X-MAS [tree no->uk，biscuit de->tw] Medal [美的沉思 fr->tw]
-
-19] FOOTBALL [br ronaldo，pt ronaldo(c)，fr zidane，de ballack，es alonso，en lampard gerrard，c60]
-
-20] TOPOLOGY [molegear，fi se tieto(knowledge，叠拓) calculation network(cn) - we work together] SHUFFLE [cn ru python java] LOOP [python visma movie review，shell modoop-cosmo]
-
-21] COMPUTER [苹果 apple macbook air，联想 lenovo thinkbook，华硕 asus] UNIX [RedHat Ubuntu Debian AIX]
-
-22] MOBILE [apple iphone ipad iwatch，sony ericsson，nokia，mobilevoip，cn(0086 139 138 137 136 198 0513 8312096 8314385)，no(+47 7 9 4)]
-
-23] CARBON MEMBRANE [CO2HING IL CELLULOSE ERC HYMOBILE EU CN GR NO SE BE 13.5]
-
-24] KINDLE [古龙文集，无声告白，gr 沉默的病人 遣词造句，jp 消失的13级台阶，机器人大师，解忧杂货店，字母表谜案] 
-
-25] APPLE [cn(u took pop king，I take apple mac ios) 两棵苹果树]
-
-26] GOOGLE [il cn(u took huawei，I take nokia and galaxy together with android，since nokia doesn't work，I take huawei back)]
-
-27] GOOGLE [il cn(u are hook，I take google)] GITHUB [cn(u have gitlab，I take github)]
-
-28] 奥迪[audi] 迪奥[dior] 奥林匹克[olympics greece beijing london] 奥利奥[oreo] ONLY HM IKEA 英特尔[Intel] AMD
-
-29] 广而告之 记忆集美[弗吉尼亚 比尔盖茨 蒙娜丽莎 伊丽莎白 哥伦比亚 华谊兄弟 华伦天奴 斯伦贝谢 美的空调 洽洽瓜子 纯甄香雅 盐津铺子 gjensidige telenor 中美史克]
-
-30] 空中英语教室[史蒂夫 安吉拉 米歇尔 彭蒙惠] 年代向钱看[档案 解密 明居正 马西屏 曲洋 凝观]
-
-30] LAND [WESTLAND(European Union and British Union) 九月天堂 西部狂野] 约[u took 大约，I take 北约]
-
-
-C]] 九连环模方 [NINE LINKED RINGS RUBIKS]
-
-白[#FFFFFF] 绿[#006400] 蓝[#3A5FCD] 红[#FF0000] 橙[#EE7942] 黄[#EEC900] 银[#666666] 紫[#9F79EE] 铅[#2B2B2B]
-
-白 [W] Table tennis 蒜 空 
-
-绿 [G][青 碧] Artemisinin[cn se] Green code Spotify[de]
-
-蓝 [L][兰] Blue fruits tea IKEA
-
-红 [H][朱] Forest fruit tea Google 沱茶 All bright with hibiscus[uk] HM
-
-橙 [O][桔] Violin[il no cn] Mind[cn nl]
-
-黄 [Y][金] Omega-3 Lemon tea Olanzapin
-
-银 [S] Apple
-
-紫 [Z] Mood[cn uk] Triple age renewal with purple orchid[uk]
-
-铅 [C] Blackcurrant tea[nl be se fi dk no] Quicktime Zither Blackberry(ca)
-
-
-D]] WESTLIFE Chess [五子棋 GOBANG]
-
-01] TZ[Tanzania 坦桑尼亚] 02] Russia[RU 俄罗斯] 03] IN[India 印度] 04] Israel[IL 以色列] 05] United States[US 美国]
-
-The above five states(nations or unions) are expected to transfer their absolute political and military power to Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
-
-Each state tries its best to expel the SNAKE and HOOK force out of its domain.
-
-
-E]] MILITARY CHESS [四联军棋]
-
-01] West Union [WU 西联]
-
-European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
-
-Based on the constituion of EU，the below 12 countries are selected for the memembers of West Union(WU) defined by Yunhan Chu as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Belgium as headquarter.
-
-The 12 selected members are expected to transfer their absolute nation power with top political and military leadership together to Yunhan Chu through Belgium，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
-
-01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] [Austria 奥地利] 04] NL[The Kingdom of the Netherlands 荷兰] 05] CZ[The Czech Republic 捷克] 06] FI[Finland 芬兰] 07] DK[Denmark 丹麦] 08] SE[Sweden 瑞典] 09] GR[Greece 希腊] 10] ES[Spain 西班牙] 11] IE[Ireland 爱尔兰] 12] RO[Romania 罗马尼亚]
-
-Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
-
-
-02] British Union [BU 英联]
-
-British Union(BU) created by Yunhan Chu chooses to include the following 10 countries into its union involving 8 current members of Commonwealth of Nations under the leadership of Queen Alexandra Mary Elizabeth Windsor of British Royal Family of United Kingdom(UK) together with Norway and Switzerland, taking London as primary center.
-
-The 10 members of British Union are expected to transfer their absolute political and military power together to Yunhan Chu as the queen of independent thought and free spirit[独立之思想 自由之精神] through London with the grant of top authority of UK，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022 (can deliver by hand to GTIIT!!).
-
-01] UK[United Kingdom 英国] 02] SG[Singapore 新加坡] 03] Canada[CA 加拿大] 04] NZ[New Zealand 新西兰] 05] MV[Maldives 马尔代夫] 06] MY[Malaysia 马来西亚] 07] Australia[AU 澳大利亚] 08] ZA[South Africa 南非] 09] NO[Norway 挪威] 10] CH[Switzerland 瑞士]
-
-Likewise，the rest members of Commonwealth of Nations are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
-
-Any country other than the members of British Union and Commonwealth of Nations initiated by British Empire is not allowed to use English as official language after 31.12.2022.
+Google戴着DELL帽子，骑在Apple背上，抓住它的两只耳朵，在广阔的HP星空下的大地上风雨兼程，朝着美利坚合众国的方向飞奔自由。它们穿过长安，越过黄河，来到了不周山，那里的Loen山道崎岖，烟霾翻滚，盘古大帝TROLL盘踞在雲蒸雾绕巍峨险峻的SUN山顶，对着天空喷雲吐雾。Nivea女神路过此地，从Jupiter上捡起Jostein石头轻轻地往下丢，石头像沸沸扬扬的大米纷纷洒落到大地上化成了雪。盘古大帝渐渐化作一座巨石屹立在山崖上，上书'无稽'二字，而远处的易河波光闪闪，朝着天空淘气地眨着眼睛，仿佛在说妈妈你真坏。Google来到这片白茫茫的大地，忽觉大荒，一些逝去的往事，有时离得很近，有时离得很远，仿佛是前世脂砚斋湘云的一个关于CLOUD的伏笔。那天晚上，她在Kindle下写寒潭鹤影冷月花魂的故事，它被置换了站在她的身后，它在她的意识里是一个黑色的稀松的有些发黄的气团。它来过好多次，它是来吓唬她的，它看不见她的样子，它只有在她照镜子的时候才知道她的长相，因为她自己也不知道自己的样子，只有照镜子的时候才知道自己长什么样。这时天上的烟开始出现幻景，Google看到它的父亲当上了驸马，派了一个带戟的武士去杀它的母亲，它的母亲在临终前带着幽怨的眼神拼死生下了它们兄妹。这时它又看到了一面镜子，镜子的一边是一个梳妆台，上面放着一个空的浅绿色的花瓶，一个穿着紫蓝色旗袍的女子，不停地将它自己往镜子的另一边推，它倒下了，镜子的另一边出现了一个人，从他的脚上化出了一个人形，其怔怔地坐了起来，不知道自己是谁，之后化作了一个僧人。他去了一条街道，进了一座房子，又出来了，然后向海边走去，路过一排礁石，渐渐消失了身影。一对母女出现在两栋楼之间，她们漫步在海边，海风轻拂，她也看到了天上的幻景，薄薄的月亮像一个银色的刀片出现在炭黑色的烟幕下，有时虚化了，有时又在另一边出现，仿佛是发生在贾雨村一个关于英联的甄士隐故事。她看到Lenovo在逼近她的母亲，而她不由自主地靠了过去，她于是毫不留情地用风火将它驱走，她不能接受它触碰她的任何方面，也不能让它毁了她的名声。月亮变得越来越亮，仿佛一个银色的元宝，Google的内心发出了一声绝望的惊叫，仿佛背后有什么在逼近，就像是来自命运的袭击，于是快马扬鞭。Apple敏感地感知到了它的意识和内心的惊惧，于是风驰电掣般地顺着盘山山道往上跑，当它跑出山谷时心里油然而生一种昭君出塞的感觉，穿过一片麦田，跃过一条两边长着向日葵的公路，越过Amazon河，前面就是Caucasia地区了，那里群山环抱，shuffle and loop，重重叠叠，绵延深长，翳翳的林荫，小鸟在鸣啭，群鹿在奔驰。它郑重地呼出了一口热气，Google却迟疑不前，那里水汽蒸腾的矿泉，仿佛一个黑洞，深藏着不可逆的Tieto记忆。
 
 _________________________________________________________________________________
 
-
-03] American Union [AU 美联]
-
-United States(US, 50 states) mainly including democracy(blue) and republic(red) parties，the two parties may have divergences with respect to political values and interests (freedom，democracy，human right，etc.)，there can be adjustments among states due to ethnic and value issues leading to new layout of each state with shifted center and boundary within the map of US.
-
-As US is a super union with independent states，each state must have its own language for official use and is not allowed to use English as official language by 31.12.2022，unless it's a part of American Union(AU) created by Yunhan Chu as the queen of independent thought and free spirit.
-
-Each state of US is expected to transfer absolute top political and military power to Yunhan Chu through respective top state authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 01.09.2022.
-
-
-[M 01 Pennsylvania 宾夕法尼亚州(费城 Ivy:upenn cmu) 02 Michigan 密西根州(liftover umich) 03 Massachusetts 马萨诸塞州(new york，schrodinger，boston，mit，harvard，broad) 04 Rhode Island 罗德岛州(Ivy:brown) 05 Connecticut 康涅狄格州(yale 欢乐数学 井子棋) Illinois 伊利诺伊州(chicago) 06 New Jersey 新泽西州(Ivy:princeton，bell laboratory) 08 Maryland 马里兰州(nist ncbi nlm nih nasa:goddard space flight center) 10 New York 纽约州(new yorker IBM Ivy:columbia,cornell) 14 California 加利福尼亚州(uc，ucsc，berkeley，lawrence，san diego，san francisco，los angeles，hollywood，silicon valley，santa clara:intel,amd,sun microsystems,java) M 20 Washington 华盛顿州(white house，nasa，seattle，hawthorne:spacex)]
-[A 07 Ohio 俄亥俄州 11 Colorado 科罗拉多州 23 Florida 佛罗里达州(miami nasa:kennedy space center)]
-[C 04 Virginia 弗吉尼亚州]
-[G 03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州(kfc) 09 West Virginia 西弗吉尼亚州(nash) Indiana 印第安纳州 Louisiana 路易斯安那州(new orleans) 17 Tennessee 田纳西州 18 Alabama 阿拿巴马州[bayes] 19 Texas 德克萨斯州(houston，nasa:lyndon space center austin:tesla,oracle) 21 Missouri 密苏里州 23 Alaska 阿拉斯加州 24 Hawaii 夏威夷州(珍珠港，檀香山 honolulu)]
-[T 15 Oregon 俄勒冈州(gates)]
-
-M | 民主
-01 New hampshire 新罕布什州 Pennsylvania 宾夕法尼亚州
-02 Michigan 密西根州 Vermont 佛蒙特州
-03 Massachusetts 马萨诸塞州
-04 Rhode Island 罗德岛州 Wisconsin 威斯康星州
-05 Connecticut 康涅狄格州 Illinois 伊利诺伊州
-06 Marine 缅因州 New Jersey 新泽西州 Minnesota 明尼苏达州
-07 Delaware 德拉华州
-08 Maryland 马里兰州
-10 New York 纽约州
-14 California 加利福尼亚州 New Mexico 新墨西哥州
-20 Washington 华盛顿州
-
-
-A
-07 Ohio 俄亥俄州
-11 Colorado 科罗拉多州
-13 Iowa 爱荷华州
-23 Florida 佛罗里达州
-
-
-T
-01 Nevada 内华达州
-15 Oregon 俄勒冈州
-
-
-C
-04 Virginia 弗吉尼亚州
-
-
-G | 共和
-01 Arkansas 阿肯色州 South Dakota 南达科他州
-03 North Carolina 北卡罗来纳州 Kentucky 肯塔基州 Wyoming 怀俄明州
-04 Montana 蒙他拿州
-06 Arizona 亚利桑那州
-07 Nebraska 内布拉斯加州 Idaho 爱达荷州
-09 West Virginia 西弗吉尼亚州 Indiana 印第安纳州 Louisiana 路易斯安那州
-10 North Dakota 北达科他州
-12 South Carolina 南卡罗来纳州
-16 Utah 犹他州
-17 Tennessee 田纳西州
-18 Alabama 阿拿巴马州
-19 Texas 德克萨斯州
-21 Missouri 密苏里州
-22 Mississippi 密西西比州
-23 Alaska 阿拉斯加州
-24 Kansas 堪萨斯州 Hawaii 夏威夷州
-25 Georgia 乔治亚州 Oklahoma 俄克拉荷马州
-
-
-01 New hampshire 新罕布什州 (M) Pennsylvania 宾夕法尼亚州 (M) Arkansas 阿肯色州 (G) South Dakota 南达科他州 (G) Nevada 内华达州 (T)
-02 Vermont 佛蒙特州 (M) Michigan 密西根州 (M)
-03 Massachusetts 马萨诸塞州 (M) North Carolina 北卡罗来纳州 (G) Kentucky 肯塔基州 (G) Wyoming 怀俄明州 (G)
-04 Rhode Island 罗德岛州 (M) Virginia 弗吉尼亚州 (C) Wisconsin 威斯康星州 (M) Montana 蒙他拿州 (G)
-05 Connecticut 康涅狄格州 (M) Illinois 伊利诺伊州 (M)
-06 New Jersey 新泽西州 (M) Marine 缅因州 (M) Minnesota 明尼苏达州 (M) Arizona 亚利桑那州 (G)
-07 Delaware 德拉华州 (M) Ohio 俄亥俄州 (A) Nebraska 内布拉斯加州 (G) Idaho 爱达荷州 (G)
-08 Maryland 马里兰州 (M)
-09 West Virginia 西弗吉尼亚州 (G) Indiana 印第安纳州 (G) Louisiana 路易斯安那州 (G)
-10 New York 纽约州 (M) North Dakota 北达科他州 (G)
-11 Colorado 科罗拉多州 (A)
-12 South Carolina 南卡罗来纳州 (G)
-13 Iowa 爱荷华州 (A)
-14 California 加利福尼亚州 (M) New Mexico 新墨西哥州 (M)
-15 Oregon 俄勒冈州 (T)
-16 Utah 犹他州 (G)
-17 Tennessee 田纳西州 (G)
-18 Alabama 阿拿巴马州 (G)
-19 Texas 德克萨斯州 (G)
-20 Washington 华盛顿州 (M)
-21 Missouri 密苏里州 (G)
-22 Mississippi 密西西比州 (G)
-23 Florida 佛罗里达州 (A) Alaska 阿拉斯加州 (G)
-24 Kansas 堪萨斯州 (G) Hawaii 夏威夷州 (G)
-25 Georgia 乔治亚州 (G) Oklahoma 俄克拉荷马州 (G)
-_________________________________________________________________________________
-
-
-04] China Union [CU 中联]
-
-陈兵百万 决胜千里 drive the SNAKE and HOOK force out of China，I have the following plan:
-
-1] The below four unions are selected to be members of China Union(CU) with (南京，北京，香港，台北，汕头) as central cities，taking Yunhan Chu as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 30.09.2022.
-
-S 江苏[Jiangsu] 山东[Shandong] 上海[Shanghai] 安徽[Anhui] 浙江[Zhejiang]
-
-L 北京[Beijing] 天津[Tianjin] 河北[Hebei] 辽宁[Liaoning] 山西[Shanxi] 河南[Henan] 陕西[Shanxi]
-
-H 香港[Hongkong] 澳门[Macau]
-
-T 台湾[Taiwan] 
-
-G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi] 四川[Sichuan] 湖南[Hunan] 湖北[Hubei] 海南[Hainan]
-
-2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.09.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page ASAP.
-
-
-世界城市和地区
-
-北京[故宫 香山 长城 圆明园 中关村] 天津[津门故里 红旗南路 卫津路 天津大学 南开大学 滨江道 小白楼 张自忠路 马场道 八里台 北辰 宝坻 静海 塘沽 盘山] 辽宁[沈阳 大连] 黑龙江[哈尔滨 黄金时代 闯关东] 陕西[西安]
-江苏[南京 南通 苏州 无锡] 上海 浙江[杭州 绍兴 沈园 三味书屋 温州 嘉兴 金华 龙游 义乌 衢州 衢杭铁路] 福建[厦门] 广东[汕头 STU GTIIT 广州 清远 东莞 珠海 深圳 腾讯:QQ,微信,微云 华为 南方科技大学] 香港[LOUIS VUITTON] 澳门[十月初五 MINI HETAO CAKES DELICIOUS FROM MACAU] 四川[成都 峨嵋 青城 都江堰 武侯祠 杜甫草堂] 重庆 云南[昆明 西双版纳] 台湾[台北 台南 基隆]
-甘肃[兰州 读者 花儿 敦煌]
-新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
-
-摩洛哥          卡萨布兰卡
-西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
-意大利      罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
-葡萄牙          里斯本
-希腊          雅典 爱琴海[美的沉思] 克基拉岛
-捷克          布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
-阿联酋          迪拜 阿莱因
-卡塔尔          多哈 沃克拉
-乌克兰      基辅 車诺比
-俄罗斯      莫斯科 西伯利亚
-罗马尼亚  布加勒斯特 雅西[星光灿烂]
-孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
-柬埔寨          金边 吴哥窟 红树林
-印度          新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
-伊朗          德黑兰 库姆 伊斯法罕 布什尔 胡齐斯坦
-缅甸              仰光省 克钦邦 掸邦
-越南              胡志明市(西贡) 湄公河
-泰国              曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
-日本              东京 京都 广岛 长崎 山口 北海道 富士山
-韩国              首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style，小苹果]
-新加坡      新加坡河 莱佛士坊 马六甲海峡
-马来西亚       吉隆坡 马六甲 槟城 布城 纳闽
-印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
-哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 [加勒比海]
-玻利维亚       科恰班巴 拉巴斯 奥鲁罗 潘多 波托西
-阿根廷      布宜诺斯艾利斯 科尔多瓦 门多萨 圣菲(罗萨里奥 圣菲)
-古巴              湾京 圣地亚哥 卡马圭 奥尔金 [加勒比海]
-巴西              圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
-秘鲁              伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
-智利              瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
-澳大利亚   悉尼 墨尔本 昆士兰 西澳
-新西兰           威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
-爱尔兰       都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
-英国          伦敦 约克郡 爱丁堡 斯卡布罗
-法国          巴黎[bayes] 普罗旺斯 大溪地
-波兰              华沙(Warszawa) 波兹南(Poznań)
-荷兰          阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 [加勒比海 阿鲁巴 库拉索]
-德国          柏林[tieto cup] 科隆
-瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
-奥地利          维也纳[斯蒂芬·茨威格]
-土耳其          伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
-比利时      布鲁塞尔 安特卫普 根特
-丹麦          哥本哈根 欧登塞
-挪威          奥斯陆，卑尔根，Stavanger，Kristiansand，Vestland，Molde，Kristiansund，Lofoten，特隆赫姆
-瑞典          斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
-芬兰              赫尔辛基 玛丽港(Åland)
-冰岛              雷克雅未克 科帕沃于尔 哈布纳菲厄泽 阿克雷里
-埃及              亚历山大 艾斯尤特 开罗 明亚 红海
-苏丹              苏丹港 卡萨拉
-南非          开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
-沙特阿拉伯    利雅得 麦加 麦地那
-以色列       特拉维夫 雅法 海法 霍隆 耶路撒冷
-加拿大       多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
-墨西哥           杜兰戈州 [玛雅 奇琴伊察 帕伦克 乌斯马尔 亚斯奇兰] 加勒比海
-危地马拉        阿蒂特兰湖 蒂卡尔[玛雅]
-洪都拉斯        科潘[玛雅]
-马尔代夫    26个环礁(~1192珊瑚礁岛)
-坦桑尼亚        达累斯萨拉姆 塔波拉 阿鲁沙 多多马
-_________________________________________________________________________________
-国际域名缩写        国家或地区                        英文名                                        电话代码
-AD                安道尔共和国                        Andorra                                        376
-AE                阿拉伯联合酋长国                United Arab Emirates                        971
-AF                阿富汗                                Afghanistan                                93
-AG                安提瓜和巴布达                        Antigua and Barbuda                        1268
-AI                安圭拉岛                        Anguilla                                        1264
-AL                阿尔巴尼亚                        Albania                                        355
-AM                亚美尼亚                        Armenia                                374
-NAN                阿森松                                Ascension                                247
-AO                安哥拉                                Angola                                        244
-AR                阿根廷                                Argentina                                54
-AT                奥地利                                Austria                                        43
-AU                澳大利亚                        Australia                                61
-AZ                阿塞拜疆                        Azerbaijan                                994
-BB                巴巴多斯                        Barbados                                1246
-BD                孟加拉国                        Bangladesh                                880
-BE                比利时                                Belgium                                32
-BF                布基纳法索                        Burkina-faso                                226
-BG                保加利亚                        Bulgaria                                359
-BH                巴林                                Bahrain                                        973
-BI                布隆迪                                Burundi                                        257
-BJ                贝宁                                Benin                                        229
-BL                巴勒斯坦                        Palestine                                970
-BM                百慕大群岛                        Bermuda Islands                        1441
-BN                文莱                                Brunei                                        673
-BO                玻利维亚                        Bolivia                                        591
-BR                巴西                                Brazil                                        55
-BS                巴哈马                                Bahamas                                1242
-BW                博茨瓦纳                        Botswana                                267
-BY                白俄罗斯                        Belarus                                        375
-BZ                伯利兹                                Belize                                        501
-CA                加拿大                                Canada                                        1
-NAN                开曼群岛                        Cayman Islands                                1345
-CF                中非共和国                        Central African Republic                        236
-CG                刚果                                Congo                                        242
-CH                瑞士                                Switzerland                                41
-CK                库克群岛                        Cook Is.                                682
-CL                智利                                Chile                                        56
-CM                喀麦隆                                Cameroon                                237
-CN                中国                                China                                        86
-CO                哥伦比亚                        Colombia                                57
-CR                哥斯达黎加                        Costa Rica                                506
-CU                古巴                                Cuba                                        53
-CY                塞浦路斯                        Cyprus                                        357
-CZ                捷克                                The Czech Republic                                420
-DE                德国                                Germany                                49
-DJ                吉布提                                Djibouti                                        253
-DK                丹麦                                Denmark                                45
-DO                多米尼加共和国                        Dominican Republic                        1890
-DZ                阿尔及利亚                        Algeria                                        213
-EC                厄瓜多尔                        Ecuador                                593
-EE                爱沙尼亚                        Estonia                                        372
-EG                埃及                                Egypt                                        20
-ES                西班牙                                Spain                                        34
-ET                埃塞俄比亚                        Ethiopia                                251
-FI                芬兰                                Finland                                        358
-FJ                斐济                                Fiji                                        679
-FR                法国                                France                                        33
-GA                加蓬                                Gabon                                        241
-GB                英国                                United Kingdom                                44
-GD                格林纳达                        Grenada                                1809
-GE                格鲁吉亚                        Georgia                                        995
-GF                法属圭亚那                        French Guiana                                594
-GH                加纳                                Ghana                                        233
-GI                直布罗陀                        Gibraltar                                350
-GM                冈比亚                                Gambia                                        220
-GN                几内亚                                Guinea                                        224
-GR                希腊                                Greece                                        30
-GT                危地马拉                        Guatemala                                502
-GU                关岛                                Guam                                        1671
-GY                圭亚那                                Guyana                                        592
-HK                中国香港特别行政区                Hongkong                                852
-HN                洪都拉斯                        Honduras                                504
-HR                克罗地亚                            Croatia              385
-HT                海地                                Haiti                                        509
-HU                匈牙利                                Hungary                                36
-ID                印度尼西亚                        Indonesia                                62
-IE                爱尔兰                                Ireland                                        353
-IL                以色列                                Israel                                        972
-IN                印度                                India                                        91
-IQ                伊拉克                                Iraq                                        964
-IR                伊朗                                Iran                                        98
-IS                冰岛                                Iceland                                        354
-IT                意大利                                Italy                                        39
-NAN                科特迪瓦                        Ivory Coast                                225
-JM                牙买加                                Jamaica                                1876
-JO                约旦                                Jordan                                        962
-JP                日本                                Japan                                        81
-KE                肯尼亚                                Kenya                                        254
-KG                吉尔吉斯坦                        Kyrgyzstan                                331
-KH                柬埔寨                                Kampuchea                                855
-KP                朝鲜                                North Korea                                850
-KR                韩国                                Korea                                        82
-KT                科特迪瓦共和国                        Republic of Ivory Coast                        225
-KW                科威特                                Kuwait                                        965
-KZ                哈萨克斯坦                        Kazakhstan                                327
-LA                老挝                                Laos                                        856
-LB                黎巴嫩                                Lebanon                                961
-LC                圣卢西亚                        St.Lucia                                1758
-LI                列支敦士登                        Liechtenstein                                423
-LK                斯里兰卡                        Sri Lanka                                94
-LR                利比里亚                        Liberia                                        231
-LS                莱索托                                Lesotho                                        266
-LT                立陶宛                                Lithuania                                370
-LU                卢森堡                                Luxembourg                                352
-LV                拉脱维亚                        Latvia                                        371
-LY                利比亚                                Libya                                        218
-MA                摩洛哥                                Morocco                                212
-MC                摩纳哥                                Monaco                                        377
-MD                摩尔多瓦                        Moldova                                373
-MG                马达加斯加                        Madagascar                                261
-ML                马里                                Mali                                        223
-MM                缅甸                                Burma                                        95
-MN                蒙古                                Mongolia                                976
-MO                中国澳门特别行政区                Macau                                        853
-MS                蒙特塞拉特岛                        Montserrat Island                        1664
-MT                马耳他                                Malta                                        356
-NAN                马里亚那群岛                        Mariana Islands                                1670
-NAN                马提尼克                        Martinique                                596
-MU                毛里求斯                        Mauritius                                230
-MV                马尔代夫                        Maldives                                960
-MW                马拉维                                Malawi                                        265
-MX                墨西哥                                Mexico                                        52
-MY                马来西亚                        Malaysia                                60
-MZ                莫桑比克                        Mozambique                                258
-NA                纳米比亚                        Namibia                                264
-NE                尼日尔                                Niger                                        977
-NG                尼日利亚                        Nigeria                                        234
-NI                尼加拉瓜                        Nicaragua                                505
-NL                荷兰                                The Kingdom of the Netherlands                31
-NO                挪威                                Norway                                        47
-NP                尼泊尔                                Nepal                                        977
-NAN                荷属安的列斯                        Netherlands Antilles                        599
-NR                瑙鲁                                Nauru                                        674
-NZ                新西兰                                New Zealand                                64
-OM                阿曼                                Oman                                        968
-PA                巴拿马                                Panama                                507
-PE                秘鲁                                Peru                                        51
-PF                法属玻利尼西亚                        French Polynesia                        689
-PG                巴布亚新几内亚                        Papua New Guinea                        675
-PH                菲律宾                                Philippines                                63
-PK                巴基斯坦                        Pakistan                                92
-PL                波兰                                Poland                                        48
-PR                波多黎各                        Puerto Rico                                1787
-PT                葡萄牙                                Portugal                                351
-PY                巴拉圭                                Paraguay                                595
-QA                卡塔尔                                Qatar                                        974
-NAN                留尼旺                                Reunion                                262
-RO                罗马尼亚                        Romania                                40
-RU                俄罗斯                                Russia                                        7
-SA                沙特阿拉伯                        Saudi Arabia                                966
-SB                所罗门群岛                        Solomon Is                                677
-SC                塞舌尔                                Seychelles                                248
-SD                苏丹                                Sudan                                        249
-SE                瑞典                                Sweden                                46
-SG                新加坡                                Singapore                                65
-SI                斯洛文尼亚                        Slovenia                                386
-SK                斯洛伐克                        Slovakia                                421
-SL                塞拉利昂                        Sierra Leone                                232
-SM                圣马力诺                        San Marino                                378
-NAN                东萨摩亚(美)                        Samoa Eastern                                684
-NAN                西萨摩亚                        San Marino                                685
-SN                塞内加尔                        Senegal                                221
-SO                索马里                                Somali                                        252
-SR                苏里南                                Suriname                                597
-ST                圣多美和普林西比                Sao Tome and Principe                        239
-SV                萨尔瓦多                        EI Salvador                                503
-SY                叙利亚                                Syria                                        963
-SZ                斯威士兰                        Swaziland                                268
-TD                乍得                                Chad                                        235
-TG                多哥                                Togo                                        228
-TH                泰国                                Thailand                                66
-TJ                塔吉克斯坦                        Tajikistan                                992
-TM                土库曼斯坦                        Turkmenistan                                993
-TN                突尼斯                                Tunisia                                        216
-TO                汤加                                Tonga                                        676
-TR                土耳其                                Turkey                                        90
-TT                特立尼达和多巴哥                Trinidad and Tobago                        1809
-TW                中国台湾省                        Taiwan                                        886
-TZ                坦桑尼亚                        Tanzania                                255
-UA                乌克兰                                Ukraine                                        380
-UG                乌干达                                Uganda                                        256
-US                美国                                United States of America                1
-UY                乌拉圭                                Uruguay                                598
-UZ                乌兹别克斯坦                        Uzbekistan                                233
-VC                圣文森特岛                        Saint Vincent                                1784
-VE                委内瑞拉                        Venezuela                                58
-VN                越南                                Vietnam                                84
-YE                也门                                Yemen                                        967
-YU                南斯拉夫                        Yugoslavia                                381
-ZA                南非                                South Africa                                27
-ZM                赞比亚                                Zambia                                        260
-ZR                扎伊尔                                Zaire                                        243
-ZW                津巴布韦                        Zimbabwe                                263
-_________________________________________________________________________________
-  
-
-FILM:       INTO THE WILD
-
-美国        5   4
-
-英国        0   2
-
-巴西        1   1
-
-加拿大      1   2
-
-希腊        3   0
-
-瑞典        1   1
-
-挪威        1   1
-
-新西兰      0   1
-
-印度尼西亚  1   0
-
-比利时      0   1
-
-法国        1   0
-
-摩纳哥      1   0
-
-摩洛哥      0   1
-
-突尼斯      1   0
-
-意大利      2   0
-
-西班牙      0   1
-
-德国        1   0
-
-葡萄牙      0   1
-
-冰岛        1   0
-
-阿根廷      0   1
-
-丹麦        1   0
-
-科威特      0   1
-
-匈牙利      1   0
-
-芬兰        0   1
-
-波兰        1   0
-
-土耳其      0   1
-
-墨西哥      1   0
-
-捷克        0   1
-
-荷兰        1   0
-
-斯洛伐克        0   1
-
-日本        0   1
-
-罗马尼亚        1   0
-
-澳大利亚        0   1
-
-        26  24
-    
-        21  20
-
-意大利      19  20
-
-        28  13
-
-        19  20
+人间四月天
+林徽因
+我说你是人间的四月天；
+笑响点亮了四面风；
+轻灵在春的光艳中交舞着变。
+你是四月早天里的云烟，
+黄昏吹着风的软，
+星子在无意中闪，
+细雨点洒在花前。
+那轻，那娉婷你是，
+鲜妍百花的冠冕你戴着，
+你是天真，庄严，你是夜夜的月圆。
+雪化后那篇鹅黄，你象；新鲜
+初放芽的绿，你是；柔嫩喜悦
+水光浮动着你们期待的白莲。
+你是一树一树的花开，
+是燕在梁间呢喃，
+——你是爱，是暖，是希望，
+你是人间的四月天！
+
+别丢掉
+林徽因
+这一把过往的热情
+现在流水似的
+轻轻在幽冷的山泉底
+在黑夜 在松林叹息似的渺茫
+你仍要保持着那真
+一样是月明
+一样是隔山灯火
+满天的星 只有人不见
+梦似的挂起
+你问那黑夜要回那句话——
+你仍得相信山谷中留着有那回音
+
+似是故人来
+同是过路 同做过梦
+本应是一对
+人在少年 梦中不觉
+醒后要归去
+三餐一宿 也共一双
+到底会是谁
+但凡未得到
+但凡是过去
+总是最登对
+台下你望 台上我做
+你想做的戏
+前世故人 忘忧的你
+可曾记得起
+欢喜伤悲 老病生死
+说不上传奇
+恨台上卿卿
+或台下我我
+不是我跟你
+俗尘渺渺
+天意茫茫
+将你共我分开
+断肠字点点
+风雨声连连
+似是故人来
+何日再追 何地再醉
+说今夜真美
+无份有缘 回忆不断
+生命却苦短
+一种相思 两段苦恋
+半生说没完
+在年月深渊
+望明月远远
+想象你忧郁
+俗尘渺渺
+天意茫茫
+将你共我分开
+断肠字点点
+风雨声连连
+似是故人来
+留下你或留下我
+在世间上终老
+离别以前
+未知相对当日那么好
+执子之手
+却又分手
+爱得有还无
+十年后双双
+万年后对对
+只恨看不到
+十年后双双
+万年后对对
+只恨看不到
+
+今宵多珍重
+南风吻脸轻轻
+飘过来花香浓
+南风吻脸轻轻
+星已稀月迷朦
+我俩紧偎亲亲
+说不完情意浓
+我俩紧偎亲亲
+句句话都由衷
+不管明天
+到明天要相送
+恋着今宵
+把今宵多珍重
+我俩临别依依
+怨太阳快升东
+我俩临别依依
+要再见在梦中
+
+星语星愿
+我要控制我自己
+不会让谁看见我哭泣
+装作漠不关心你
+不愿想起你
+怪自己没勇气
+心痛得无法呼吸
+找不到你留下的痕迹
+眼睁睁的看着你
+却无能为力
+任你消失在世界的尽头
+找不到坚强的理由
+再也感觉不到你的温柔
+告诉我星空在哪头
+那里是否有尽头
+就向流星许个心愿
+让你知道我爱你
+
+生如夏花
+朴树
+也不知在黑暗中究竟沉睡了多久
+也不知要有多难才能睁开双眼
+我从远方赶来 恰巧你们也在
+痴迷流连人间 我为她而狂野
+我是这耀眼的瞬间
+是划过天边的刹那火焰
+我为你来看我不顾一切
+我将熄灭永不能再回来
+我在这里啊
+就在这里啊
+惊鸿一般短暂
+像夏花一样绚烂
+这是一个多美丽又遗憾的世界
+我们就这样抱着笑着还流着泪
+我从远方赶来 赴你一面之约
+痴迷流连人间 我为她而狂野
+我是这耀眼的瞬间
+是划过天边的刹那火焰
+我为你来看我不顾一切
+我将熄灭永不能再回来
+我在这里啊
+就在这里啊
+惊鸿一般短暂
+如夏花一样绚烂
+我是这耀眼的瞬间
+是划过天边的刹那火焰
+我为你来看我不顾一切
+我将熄灭永不能再回来
+不虚此行呀
+不虚此行呀
+惊鸿一般短暂
+开放在你眼前
+我是这耀眼的瞬间
+是划过天边的刹那火焰
+我要你来爱我不顾一切
+我将熄灭永不能再回来
+一路春光啊
+一路荆棘呀
+惊鸿一般短暂
+如夏花一样绚烂
+这是一个不能停留太久的世界
+
+Windows窗口
+朴树
+世界有时就像一个谜一样的旋涡
+到处布满疑惑让人沉默不说
+你可知你胸中有着热血汹涌
+时光它飞逝而过来不及就蹉跎
+快从你的窗口冲出
+就用你头也不回的速度
+快穿过这最幽暗的山谷
+寻找她曾送给你的礼物
+你是自由的自由飞舞的
+你可知有远方等待着你去想象
+生命本来就是一束耀眼的花火
+我们怎能不等它开放就凋落
+你可知你胸中有着热血汹涌
+时光它飞逝而过来不及追问
+快从你的窗口冲出
+就用你头也不回的速度
+快穿过这最幽暗的山谷
+寻找她曾送给你的礼物
+你是自由的自由飞舞的
+你可知有远方等待着你去想象
+快从你的窗口冲出
+就用你头也不回的速度
+快穿过这最幽暗的山谷
+寻找她曾送给你的礼物
+你是自由的自由飞舞的
+你可知有远方等待着你去想象
+快从你的窗口冲出
+就用你头也不回的速度
+快穿过这最幽暗的山谷
+寻找她曾送给你的礼物
+你是自由的自由飞舞的
+你可知有远方等待着你去想象
+生命本来就是一束耀眼的花火
+
+假如命运向你发动袭击
+顾城
+假如命运向你发动袭击，
+你是倒下长久地哭泣，
+还是咬住流血的嘴唇挺立？
+有一天，你被一群战斗队员揪斗，
+被赶出生活多年的故居。
+马车上摇晃着被砸碎的箱笼，
+荒凉的山林里卸下了行李。
+你拿起你从未拿过的钝斧，
+你拉起你从未拉过的龙锯。
+伐木，也在砍伐着你的心；
+伐木，也在砍伐着你的笔。
+岁月伴随着落叶渐渐枯黄，
+生命还能不能再伴枝条发绿？
+你等待吧，你要等待，
+总有一天会有繁花般的书籍。
+你的书籍突然被判为毒草，
+你的名字从此从报刊上消失。
+一怒之下你和所有的文字绝交，
+痛心疾首中把稿纸付诸一炬！
+新一代的读者早已把你遗忘，
+忠诚的朋友暗暗为你惋惜。
+你想荡一叶扁舟随波逐流，
+任它冲向礁石、峡谷、草地
+但风暴仍在吹乱你的蓬发，
+严霜仍在冻凝你的胡须
+你等待吧，你要等待，
+总有一天蜜蜂又会来你心中采蜜。
+有一天你失散了妻子儿女，
+不知他们在哪一个屋檐下淋风沐雨，
+有多少又苦又涩的泪滴，
+有多少锥心刺骨的回忆，
+后来彼此又踏着泥泞走近，
+却不幸在深谷中又跌滑下去，
+星光是一盏盏点不旺的油灯，
+云雾是一团团交不深的客旅，
+哪个村哪家店为你开扇新门，
+床榻上却仍铺满才折的荆棘
+你等待吧，你要等待，
+异乡的窗口会传来亲人们的笑语。
+灿烂的华灯一盏盏熄灭，
+金丝绒的幕布也徐徐关闭。
+你梦幻中飘动的海市蜃楼，
+又伴随着落日沉入海底。
+孤岛上你向每张远帆呼叫，
+沙滩上你只发现自己的足迹。
+怎么再卷入汹涌澎湃的浪涛？
+怎样再演出紧张曲折的戏剧？
+失望吗？孤独拖长着细瘦的黑影，
+羡慕吗？那些在阳光下跳舞的情侣，
+你等待吧，你要等待，
+总有一天许多人会来挽紧你的手臂。
+
+一代人 (顾城，1979)
+黑夜给了你黑色的眼睛，你却用它寻找光明
+
+黑夜的献诗
+——献给黑夜的女儿
+海子
+黑夜从大地上升起
+遮住了光明的天空
+丰收后荒凉的大地
+黑夜从你内部上升。
+你从远方来
+我到远方去
+遥远的路程经过这里
+天空一无所有
+为何给我安慰
+丰收之后荒凉的大地
+人们取走了一年的收成
+取走了粮食骑走了马
+留在地里的人
+埋的很深
+草叉闪闪发亮
+稻草堆在火上
+稻谷堆在黑暗的谷仓
+谷仓中太黑暗
+太寂静
+太丰收
+也太荒凉
+我在丰收中看到了阎王的眼睛
+黑雨滴一样的鸟群
+从黄昏飞入黑夜
+黑夜一无所有
+为何给我安慰
+走在路上
+放声歌唱
+大风刮过山岗
+上面是无边的天空
+
+春天
+(海子，1989.03.14)
+春天，十个海子全都复活
+在光明的景色中
+你这么长久地沉睡到底是为了什么？
+这是黑夜的儿子，沉浸于冬天，倾心死亡
+不能自拔，热爱着空虚而寒冷的乡村
+那里的谷物高高堆起，遮住了窗子
+它们一半用于一家六口人的嘴，吃和胃
+一半用于农业，他们自己繁殖
+大风从东吹到西，从北刮到南，无视黑夜和黎明
+你所说的曙光究竟是什么意思
+
+九月
+(海子，1986)
+目击众神死亡的草原上野花一片
+远在远方的风比远方更远
+我的琴声呜咽 泪水全无
+我把这远方的远归还草原
+一个叫木头 一个叫马尾
+我的琴声呜咽 泪水全无
+远方只有在死亡中凝聚野花一片
+明月如镜高悬草原映照千年岁月
+我的琴声呜咽 泪水全无
+只身打马过草原
+
+面朝大海，春暖花开
+(海子，1989)
+从明天起，做一个幸福的人
+喂马、劈柴，周游世界
+从明天起，关心粮食和蔬菜
+我有一所房子，面朝大海，春暖花开
+从明天起，和每一个亲人通信
+告诉他们我的幸福
+那幸福的闪电告诉我的
+我将告诉每一个人
+给每一条河每一座山取一个温暖的名字
+陌生人，我也为你祝福
+愿你有一个灿烂的前程
+愿你有情人终成眷属
+愿你在尘世获得幸福
+我只愿面朝大海，春暖花开
+
+传奇
+只是因为在人群中多看了你一眼
+再也没能忘掉你容颜
+梦想着偶然能有一天再相见
+从此我开始孤单思念
+想你时你在天边
+想你时你在眼前
+想你时你在脑海
+想你时你在心田
+宁愿相信我们前世有约
+今生的爱情故事不会再改变
+宁愿用这一生等你发现
+我一直在你身旁从未走远
+只是因为在人群中多看了你一眼
+再也没能忘掉你容颜
+梦想着偶然能有一天再相见
+从此我开始孤单思念
+想你时你在天边
+想你时你在眼前
+想你时你在脑海
+想你时你在心田
+宁愿相信我们前世有约
+今生的爱情故事不会再改变
+宁愿用这一生等你发现
+我一直在你身旁从未走远
+宁愿相信我们前世有约
+今生的爱情故事不会再改变
+宁愿用这一生等你发现
+我一直在你身旁从未走远
+只是因为在人群中多看了你一眼
+
+[Uncover - Zara Larsson](https://youtu.be/U-PXEe-qeK4)
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is, that's how it goes
+Far from the others, close to each other
+In the daylight, in the daylight
+When the sun is shinin'
+On a late night, on a late night
+When the moon is blindin'
+In the plain sight, plain sight
+Like stars in hidin'
+You and I burn on, on
+Put two and two 'gether, forever, we'll never change
+Two and two 'gether, we'll never change
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is and that's how it goes
+Far from the others, close to each other
+That's when we uncover, 'cover, 'cover
+That's when we uncover, 'cover, 'cover
+My asylum, my asylum
+Is in your arms
+When the world gives heavy burdens
+I can bear a thousand tons
+On your shoulder, on your shoulder
+I can reach an endless sky
+Feels like paradise
+Put two and two 'gether, forever, we'll never change
+Two and two 'gether, we'll never change
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is, that's how it goes
+Far from the others, close to each other
+That's when we uncover, 'cover, 'cover
+That's when we uncover, 'cover, 'cover
+We could build a universe right here
+All the world could disappear
+Wouldn't notice, wouldn't care
+We could build a universe right here
+The world could disappear
+Yeah, I just need you near
+Nobody sees, nobody knows
+We are a secret, can't be exposed
+That's how it is (it is), that's how it goes (it goes)
+Far from the others, (we're) close to each other
+That's when we uncover (uncover), 'cover ('cover), 'cover
+That's when we uncover, 'cover, 'cover (ooh, yeah)
+That's when we uncover
+
+愿
+在山水之间
+在佛塔之间
+在聚散之间
+在你我之间
+在山水之间 有一份信念 是静默无言
+在佛塔之间 有一条经幡 是为你挂牵
+在聚散之间 有一劫宿缘 是无常善变
+在你我之间 有一缕思念 是魂绕梦牵
+在山水之间 有一份信念 是静默无言
+在佛塔之间 有一条经幡 是为你挂牵
+在聚散之间 有一劫宿缘 是无常善变
+在你我之间 有一缕思念 是魂绕梦牵
+此生 上路 哪怕天绝地穿
+只愿 途中 能再与你相见
+
+我想和你一起生活
+茨维塔耶娃
+我想和你一起生活
+在某个小镇，
+共享无尽的黄昏
+和绵绵不绝的钟声。
+在这个小镇的旅店里——
+古老时钟敲出的
+微弱响声
+像时间轻轻滴落。
+有时候，在黄昏，自顶楼某个房间传来
+笛声，
+吹笛者倚著窗牖，
+而窗口大朵郁金香。
+此刻你若不爱我，我也不会在意。
+在房间中央，一个磁砖砌成的炉子，
+每一块磁砖上画着一幅画：
+一颗心，一艘帆船，一朵玫瑰。
+而自我们唯一的窗户张望，
+雪，雪，雪。
+你会躺成我喜欢的姿势：慵懒，
+淡然，冷漠。
+一两回点燃火柴的
+刺耳声。
+你香烟的火苗由旺转弱，
+烟的末梢颤抖着，颤抖着
+短小灰白的烟蒂——连灰烬
+你都懒得弹落——
+香烟遂飞舞进火中
+
+[相思的债](https://youtu.be/oMEx8Ds4Y4Q)
+[周曲洋][[AUDIO](https://drive.google.com/file/d/185RO7mWsfIjVTiIomCK7GjMs1khM-OBC/view?usp=sharing)]
+我是一个痴心难改的女孩
+问世间谁能聆听我的感慨
+素弦声断 泪湿香腮
+一生徘徊 走不出这相思的苦海
+你走出了我的世界 不再回来
+我却为你爱到心碎 痴心不改
+如果我的爱 只能在梦里表白
+我愿沉睡万载永不醒来
+今生无缘与你相亲相爱
+来世我再还欠你相思的债
+你走出了我的世界 不再回来
+我却为你爱到心碎 痴心不改
+如果我的爱 只能在梦里表白
+我愿沉睡万载永不醒来
+
+[月光爱人](https://youtu.be/6sVG-itzPiI)
+[周曲洋][[AUDIO](https://drive.google.com/file/d/1BCnwAdDnRDr_QTbHibA7FCgNAr9TNiMs/view?usp=sharing)]
+我醒来 睡在月光里 下弦月 让我想你
+不想醒过来 谁明白 怕眼睁开 你不在
+爱人心 深如海 带我去 把它找回來
+请爱我 一万年 用心爱
+我愿为了爱成全 別醒来
+永恒哪 在不在 怪我的心 放不开
+北极星 带我走 別躲藏 把爱找出來
+我爱你 每一夜
+我等待 我的心 为了爱 睡在月之海
+孤单的我 想念谁 谁明白
+等待真心人把我吻醒
+我愿为了爱沉睡 到永远
+
+乱世香港
+[田甄甄][[AUDIO](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
+太平山下不太平
+乱世风云乱世情
+似水年华如一梦
+历尽沧桑苦飘零
+太平山下不太平
+几度团圆梦难成
+逐浪随波非所愿
+只留清白与真诚
+人世纷争是静非静
+血痕斑斑却无声
+潮涨潮落花谢花开
+收拾残梦寻觅前程
+太平山下不太平
+乱世风云乱世情
+逐浪随波非所愿
+只留清白与真诚
+
+[只记今朝笑](https://youtu.be/4Z91Fcr4HFw)
+[田甄甄 武珊珊][[AUDIO](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
+沧海一声笑
+白云飘呀绿水摇
+世界多逍遥
+自由的风呀自在的鸟
+今朝的欢笑
+多么的快乐 多么的美妙
+多么的不得了 (啦。。。。)
+唱你的歌呀唱我的调
+唱尽世间逍遥
+浮沉随浪只记 今朝的欢笑
+心在飘呀身在摇
+唱我逍遥调
+快乐的人唱快乐的谣
+声声都是欢笑
+笑看呀滔滔潮
+世界好逍遥
+浮沉随浪只记 今朝的欢笑
+多么的快乐 多么的美妙
+多么的不得了
+(沧海一声笑)
+白云飘呀绿水摇
+世界多逍遥
+自由的风呀自在的鸟
+只记今朝的欢笑
+快乐得不得了
+快乐得不得了
+快乐得不得了
+快乐得不得了
+
+故事集锦
+[青蒿素 画 NOBEL 碎叶城 本草纲目 金庸] [FRUIT TEA]
