@@ -37,7 +37,7 @@ Z]] STORIES AND COMPREHENSION
 no.9 bus drives to moholt as an alternative to no.5，crossing the flyover，passing the highway，det er en snarvei til nardo，no.22 endrer den ruten senere，da blir det mulig å reise til nardo uten snarvei
 she is not smart at literature and music，she starts with natural languages full of echoes，memories，associations in the amazing life full of charm，cheat，metaphors and sounds，decoding the words and parsing the letters，dissolving the dirty smog of devils and decomposing their body structures，comparing the efficiencies of different tools and their combinations for different aims，witnessing the miracles above challenges and tribulations and the greatness of goddess，utilise pattern wise writing to bring scientific and philosophical thoughts into literature to leverage power and reverse the world，perhaps this is a proper medicine for treating the evils hiding in life in this black iron era，and she believes it's not always herself fighting with the devils to reverse the world.
 
-[指挥的意义] 在于音乐灵魂的指引 不在于现场的表演 她对于观众不是很重要 她带动的不是他们的情绪 而是全体参演者的情绪 她的作用不是可有可无的 然而她不是活在他们的视觉范围内 而是他们的心中 她的时间很珍贵 还要忙着下一场演出 附加的点缀 鲜花 掌声并不重要 不必相互吸引 至于她打的是猴拳 还是鸳鸯腿 也不必细细追究与品味
+[指挥的意义] 在于音乐灵魂的指引 不在于现场的表演 她对于观众不是很重要 她带动的不是他们的情绪 而是全体参演者的情绪 她的作用不是可有可无的 然而她不是活在他们的视觉范围内 而是他们的心中 她的时间很珍贵 还要忙着下一场演出 附加的点缀 鲜花 掌声并不重要 不必相互吸引 至于她的表现如何 也不必细细追究与品味
 
 P]] SNAKE PRODUCTS(TEXTS VEDIOS TERMS TOOLS COPIES 山寨机)
 
