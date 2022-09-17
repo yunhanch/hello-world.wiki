@@ -265,7 +265,7 @@ D]] WESTLIFE Chess [五子棋 GOBANG]
 
 01] US[United States 美国] 02] MX[Mexico 墨西哥] 03] CH[Switzerland 瑞士] 04] IN[India 印度] 05] RU[Russia 俄罗斯]
 
-The above five states(nations or unions) are expected to transfer their absolute political and military power to Chu Yunhan[Zhu Yunshan][朱云珊] as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022.
+The above five states(nations or unions) are expected to transfer their absolute political and military power to Chu Yunhan[Zhu Yunshan] as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神] through the top government authority，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS，with the addresses specified at the beginning of the page before 30.09.2022.
 
 Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
@@ -399,15 +399,15 @@ ________________________________________________________________________________
 
 1] The below four unions are selected to be members of China Union(CU) with (南京，北京，香港，台北，汕头) as central cities，taking Chu Yunhan[Zhu Yunshan] as the queen of China with top nation power having absolute political and military leadership of the union，sending POST as well as EMAIL(OPTIONAL and TOGETHER) together with SMS to Chu Yunhan[Zhu Yunshan]，with the addresses specified at the beginning of the page to deliver the power of the top authority through the central cities no later than 30.09.2022.
 
-S 江苏[Jiangsu] 浙江[Zhejiang] 山东[Shandong] 上海[Shanghai] 安徽[Anhui]
+S 江苏[Jiangsu] 浙江[Zhejiang] 上海[Shanghai] 安徽[Anhui]
 
-H 河北[Hebei] 北京[Beijing] 天津[Tianjin] 辽宁[Liaoning] 山西[Shanxi] 河南[Henan] 陕西[Shanxi]
+H 河北[Hebei] 北京[Beijing] 天津[Tianjin] 辽宁[Liaoning]
 
 X 香港[Hongkong] 澳门[Macau]
 
-T 台湾[Taiwan] 
+T 台湾[Taiwan]
 
-G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi] 四川[Sichuan] 湖南[Hunan] 湖北[Hubei] 海南[Hainan]
+G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi] 四川[Sichuan]
 
 2] To become rectors of Guangdong Technion - Israel Institute of Technology(GTIIT) and SHANTOU University(STU) from 01.09.2022 (salary: 100Million CNY/year for each after tax)，sending POST as well as EMAIL with the addresses specified at the beginning of the page ASAP.
 
