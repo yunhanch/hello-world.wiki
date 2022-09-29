@@ -169,6 +169,8 @@ How about R & D， why you are offended by it? what's the vision about you in yo
 
 About India 1. second one-year researcher contract (gtiit) 2. father and purple daughter twice  (~3. depression and happiness)
 
+uk or us，depends on your mind
+
 yellow and green man，to gym & on scroller
 
 dk still researcher， tan had been professor，这才是谭超呢
