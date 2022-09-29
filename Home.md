@@ -157,7 +157,17 @@ ________________________________________________________________________________
 
 他不高兴时声音里有虎的气势 撒旦的样子像猪 但是它的哼哼里也有虎的气势
 
+28.09.2022
 无论是摩托车还是滑板车都是预先设计好的安排 魔鬼会利用日常生活中的物作符号 将它们一遍遍地送到你的生活中来 并且让你往他(它)们愿意的方向想 不考虑逻辑的一致性(eg. 花与花生)
+
+29.09.2022
+送到梦里来的东西 1. youtube research(我不确定那里叫做research) 2. 不智 不接纳
+
+How about R & D， why you are offended by it? what's the vision about you in your mind?
+
+About India 1. second one-year researcher contract (gtiit) 2. father and purple daughter twice  (~3. depression and happiness)
+
+yellow and green man，to gym & on scroller
 
 _________________________________________________________________________________
 广告
