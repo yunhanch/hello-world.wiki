@@ -270,7 +270,7 @@ The above five states(nations or unions) are expected to transfer their absolute
 Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 
-E]] MILITARY CHESS [四联军棋]
+E]] MILITARY CHESS [四联王牌]
 
 01] West Union [WU 西联]
 
