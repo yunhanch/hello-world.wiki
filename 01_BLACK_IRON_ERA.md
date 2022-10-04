@@ -280,11 +280,11 @@ E]] MILITARY CHESS [四联王牌]
 
 European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
 
-Based on the constitution of EU，the below 11 countries are selected for the members of West Union(WU) defined by Chu Yunhan[Zhu Yunshan] as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Belgium as headquarter.
+Based on the constitution of EU，the below 10 countries are selected for the members of West Union(WU) defined by Chu Yunhan[Zhu Yunshan] as the queen of lucky psychology and excellent spirit[幸运心理 卓越精神]，taking Belgium as headquarter.
 
-The 11 selected members are expected to transfer their absolute nation power with top political and military leadership together to Chu Yunhan[Zhu Yunshan] through Belgium，sending POST as well as EMAIL and SMS(OPTIONAL and TOGETHER)，with the addresses specified at the beginning of the page before 15.11.2022.
+The 10 selected members are expected to transfer their absolute nation power with top political and military leadership together to Chu Yunhan[Zhu Yunshan] through Belgium，sending POST as well as EMAIL and SMS(OPTIONAL and TOGETHER)，with the addresses specified at the beginning of the page before 15.11.2022.
 
-01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] AT[Austria 奥地利] 04] NL[The Kingdom of the Netherlands 荷兰] 05] CZ[The Czech Republic 捷克] 06] DK[Denmark 丹麦] 07] GR[Greece 希腊] 08] FI[Finland 芬兰] 09] IE[Ireland 爱尔兰] 10] ES[Spain 西班牙] 11] RO[Romania 罗马尼亚]
+01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] AT[Austria 奥地利] 04] NL[The Kingdom of the Netherlands 荷兰] 05] CZ[The Czech Republic 捷克] 06] DK[Denmark 丹麦] 07] GR[Greece 希腊] 08] FI[Finland 芬兰] 09] IE[Ireland 爱尔兰] 10] RO[Romania 罗马尼亚]
 
 Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
