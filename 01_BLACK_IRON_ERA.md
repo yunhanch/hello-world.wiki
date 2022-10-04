@@ -284,7 +284,7 @@ Based on the constitution of EU，the below 10 countries are selected for the me
 
 The 10 selected members are expected to transfer their absolute nation power with top political and military leadership together to Chu Yunhan[Zhu Yunshan] through Belgium，sending POST as well as EMAIL and SMS(OPTIONAL and TOGETHER)，with the addresses specified at the beginning of the page before 15.11.2022.
 
-01] BE[Belgium 比利时] 02] FR[FRANCE 法国] 03] AT[Austria 奥地利] 04] NL[The Kingdom of the Netherlands 荷兰] 05] CZ[The Czech Republic 捷克] 06] DK[Denmark 丹麦] 07] GR[Greece 希腊] 08] FI[Finland 芬兰] 09] IE[Ireland 爱尔兰] 10] RO[Romania 罗马尼亚]
+01] BE[Belgium 比利时] 02] NL[The Kingdom of the Netherlands 荷兰] 03] FR[FRANCE 法国] 04] AT[Austria 奥地利] 05] CZ[The Czech Republic 捷克] 06] DK[Denmark 丹麦] 07] GR[Greece 希腊] 08] FI[Finland 芬兰] 09] IE[Ireland 爱尔兰] 10] RO[Romania 罗马尼亚]
 
 Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
