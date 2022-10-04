@@ -272,6 +272,10 @@ Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 E]] MILITARY CHESS [四联王牌]
 
+全球人脸作下列迁移调整
+
+欧洲的犹太人去法国 全球的巳刁去英国 北美洲的犹太人和中国人可留守北美洲 全世界所有不支持Chu Yunhan[Zhu Yunshan]为王的去英国 
+
 01] West Union [WU 西联]
 
 European Union(EU，欧盟，1993-，27 countries，24 language) 1965: [DE FR IT NL BE LU] 1973: [DK IE] [UK(英)]1981: [GR] 1986: [ES PT] 1994-1995: [AT SE FI] [NO(挪)] 2004: [MT CY PL HU CZ SK SI EE LV LT] 2007: [RO BG] 2009: [IS] 2011: [HR]
