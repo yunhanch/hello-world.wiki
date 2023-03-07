@@ -393,9 +393,11 @@ ________________________________________________________________________________
 
 [analytical chemistry applied chemistry phyiscal chemistry]
 
-[or:wl live|birth sex work|interview cn am no en se yq:wl|威联] # {nci} # {浮城谜事 钟南山}
+[or:wo live|birth sex work|interview cn am no en se yq:wl|威联] # {nci} # {浮城谜事 钟南山}
 
 [1)TR(5)(ok) 2)AM(5)(lk:lin) 3)MI(5)(lk:li) 4)AM(1)][1)林黛玉(lz|林朱(l->z)|zl|云南|yn [芙蓉|FR|法] ma[马|午|wu|龙马精神] and zi[子|紫])^(gwas|chemaxon) 2)林芳芳(薛宝钗|葛英莲)(gz|贵州 mo til dan|sat 牡丹|MD|橙|major depression|-|stockholm syndrome)^(cosmo) 3)李元春^(jupyter) 4)朱青云^(qc) # moba hunt-cloud huntmi allin kjartan]
+
+[president black woman]
 _________________________________________________________________________________
 
 [草药]
