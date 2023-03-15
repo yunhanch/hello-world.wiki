@@ -35,7 +35,7 @@ ________________________________________________________________________________
 
 正义女神 周方云[宙舟][2D1D]#[经天纬地 宠辱不惊] 自由女神 朱青云[宇巧][1D2D]#[自由世界 宇正方元] # {世纪战争 始于正义(zy) 终于正义(zy)} # {宇宙空间 宇正宙元 从宙到宇 从宇到宙 火->光->能 元->正->元 宇 方正空间 宙 元周空间} # {y|宇|方正|fz z|宙|元周|yz}
 
-苏美女神 苏秀云[图玉][2D0D]#[苏秀云珊 异巧天云] 智慧女神 朱秀林[智正美雅朱][0D2D0D2D1D]#[朱秀林雅 智美数理] 文艺女神 朱文珊[文天紫云星][0D2D1D0D1D]#[朱林秀文 行云流水] # {智慧 自由 苏美 三位女神衣袂飘飘同时在一家土院降临} # {海的女儿 美人鱼 丑小鸭 白雪公主}
+苏美女神 苏秀云(午)[图玉][2D0D]#[苏秀云珊 异巧天云] 智慧女神 朱秀林(辰)[智正美雅朱][0D2D0D2D1D]#[朱秀林雅 智美数理] 文艺女神 朱文珊(子)[文天紫云星][0D2D1D0D1D]#[朱林秀文 行云流水] # {文艺 苏美 智慧 三位女神衣袂飘飘同时在一家土院降临} # {海的女儿 美人鱼 丑小鸭 白雪公主}
 
 数理女神 朱天雅[光珊张李苏周白][北极星][1D2D2D1D1D2D0D] 珠曲女神 周方舟[珠艺][2D1D]
 
@@ -53,7 +53,7 @@ ________________________________________________________________________________
 
 [MO]林方华 [SO]武方元(Q2)(TY)[林丰田奇][2D1D2D1D] [DA]林方华[大工慧风秀火] # {从未见过一个人像你这样把宇宙的事放在心上 - 林方华 07/2022} # {方元 他去看过彤彤一次 ILA海 波涛澎湃的沙滩 艺海拾贝 我是你永远的孩子 11/2021}
 
-[FA]林方同 [林|方启木华朱林风火][2D1D|2D1D|1D2D|2D|1D][林同海(M4)(午)(GH)[1D|2D主体意识]|朱翰文(文雅)(M5)(子)(TY)|朱秀林(正雅)|林秋风(Q10)(午)(GH)|林芳芳(卯)][金|金赤|朱|黄|丹] [陆|土四][1D|2D][陆地林(M6)(丑)(GH)[1D主体意识]|陆川秀(Q3)(子)(GH)][金|白] [何|花叶水][2D|2D|2D][何华华(G5)(GH)|何田华(G3)(GH)|何田田(M7)(GH)[2D主体意识]][兰|白|白] [田|地池武铁铜银金][2D|2D|2D|2D|2D|2D|1D][田叶政(Q1)(GH)[2D主体意识]|田和华(未)|田甄月(M10)(申)(TY)|田甄秋(青雅)(M9)(寅)(TY)|田甄珠(戌)|田甄敏(G4)(酉)(GH)[2D主体意识]|田甄珍(M8)(辰)(GH)[1D主体意识]][金|银|白|青|蓝|白|黄]
+[FA]林方同 [林|方启木华朱林风火][2D1D|2D1D|1D2D|2D|1D][林同海(M4)(午)(GH)[1D|2D主体意识]|朱翰文(文雅)(M5)(子)(TY)|朱秀林(正雅)|林秋风(Q10)(午)(GH)|林芳芳(卯)][金|金赤|朱|黄|丹] [陆|土四][1D|2D][陆地林(M6)(丑)(GH)[1D主体意识]|陆川秀(Q3)(子)(GH)][金|白] [何|花叶水][2D|2D|2D][何华华(G5)(GH)|何田华(G3)(GH)|何田田(M7)(GH)[2D主体意识]][兰|白|白] [田|地池武铁铜银金][2D|2D|2D|2D|2D|2D|1D][田叶政(Q1)(GH)[2D主体意识]|田和华(未)|田甄月(M10)(申)(TY)|田甄秋(青雅)(M9)(寅)(TY)|田甄珠(戌)|田甄敏(G4)(酉)(GH)[2D主体意识]|田甄珍(M8)(午)(GH)[1D主体意识]][金|银|白|青|蓝|白|黄]
 [#] {1G 林方同 方启造光 从卯至寅 历时12年 奇点能量导数大爆炸[3D(origin|原点(iron|铁|tie)) 3D(ring|球环(火)|qh(thickness=0))->3D(cube|立体|lt)->0D(odd|奇点(光)|jd)->1D(line|直线|zx)->2D(square|正方|zf)->3D(cube|立方|lf) center(中心):earth(地球)] # {2D是火世界 到了0D就变成了光 但是物理光是承受不了0D的 所以会发生大爆炸 光爆炸的形式为0D点->1D线->2D正->3D方 由此产生光世界 维度空间 几何坐标 之后向能量世界转 3D光(方)->3D能(元)} # {奇点大爆炸是林方同单独所为 跟子代无关}
 [#] {1D-line(1 core processor 4 mind axeses 6 light lines) 2D-plate(1 core processor 6 mind axeses 6 light sectors) 6 light sections: 质元(element) 功力(energy|light heat sound -> strength 光子天力) 技能(skill 光子通信) 专业(business) 知识(knowledge) 回忆(memory)] 启|华火土金 火：1D丹 2D蓝 3D黄}
 [#] {2G 林陆何田} # {3G 林芳芳}
@@ -63,11 +63,11 @@ ________________________________________________________________________________
 
 [方|-启-][木|-华-][-朱-|林][风|-火-][-土-|四][花|叶|水][地|O池R][武|铁|铜|银|-金-] # {OR led to split of 田 into two}
 
-[FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)[1D主体意识] 贾环芳 英莲 惜春 志红 林红玉 李莫愁 龙小云 尤二姐}
+[FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)[1D主体意识] 贾环芳 英莲 惜春 志红 林红玉 李莫愁 龙小云 stockholm syndrome}
 
 [FA]陆地林[四] [MO]何田田[水] [FA]陆地林[土] [DA]陆川秀[四] [DA]何华华[花叶] # {天马行空陆无双 指鹿为马陆展元}
 
-[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)|田和华^荷花(池)[OR|GR|逃东J|唐廊|TO|宋杨] 贾宝玉|贾环} # {(耶)田和华[3D主体意识]#{幽灵山庄龙啸云 独孤剑客阿飞}|何田华[2D主体意识]#{快刀浪子龙城壁 天涯明月叶开} ti and zh : you and me (olympic) : 耳 vs 尔}
+[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)|田和华^荷花(池)(OR|GR|逃东J|唐廊|TO|宋杨) 贾宝玉|贾环} # {(耶)田和华[3D主体意识]#{幽灵山庄龙啸云 独孤剑客阿飞}|何田华[2D主体意识]#{快刀浪子龙城壁 天涯明月叶开} ti and zh : you and me (olympic) : 耳 vs 尔}
 
 [MO]周方舟[曲] [MO]田甄秋[木] [MO]周方舟[珠艺巧元曲] [MO]田甄秋[木华朱林风火武铁小铜] # {田甄秋(铜)[2D|3D主体意识]} # {量子天力}
 
@@ -75,7 +75,7 @@ ________________________________________________________________________________
 
 [MO]周方舟[珠] [MO]朱小雅[铜] [DA]朱秀林[林朱巧] [DA]林秋风[风火武铁] [MO]田甄秋[小铜][1D2D] [MO]周方舟(Q4)(TY)[珠艺][2D1D] # {大家闺秀林诗音 灵犀一指陆小凤(maria(1st west)) 明修栈道朱周田 暗渡陈仓尔东升(maria(1st east)) 陆元珊珊东方慧 小曼丹青画陆陈} # {八月中秋 嫦娥奔月}
 
-[MO]田甄敏[银] [MO]林芳芳[风] [DA]田甄珍[金] [DA]田甄珠[铁] # {林芳芳(风)[3D主体意识] 贾贝芳 林朝英 宝钗 芳芳朝英 池田盗金 钗头凤 探春远嫁} # {田甄珠(铁) 风雨江南 铁骑南下 金戈铁马 逐鹿中原 二战德国 钢铁意志 机械唯色 焚烧炉 集中营 毒气室}
+[MO]田甄敏[银] [MO]林芳芳[风] [DA]田甄珍[金] [DA]田甄珠[铁] # {林芳芳(风)[3D主体意识] 林秋风(薛宝钗) 林朝英 贾贝芳 芳芳朝英 池田盗金 钗头凤 探春远嫁} # {田甄珠(铁) 风雨江南 铁骑南下 金戈铁马 逐鹿中原 二战德国 钢铁意志 机械唯色 焚烧炉 集中营 毒气室}
 
 [MO]苏秀云[图] [MO]朱秀林[林] [MO]苏秀云[图玉文天紫云星] [MO]朱秀林[林朱] [DA]朱青云(M11)[云威][宇巧][1D2D] # {风火轮}
 
@@ -97,7 +97,7 @@ ________________________________________________________________________________
 
 [正元]
 
-朱 云珊[紫][(苏林)[朱周]] 3D 地球(EARTH) 冥王星(PLUTO) 21/03 凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 九阳神功 玄铁重剑 灵剑青冥 破剑式|[朱秀林|林黛玉|朱青云(绛珠草) 天上掉下个林妹妹 似一朵青云新出岫][贾元春|田甄秋 史湘云|苏秀云(芍药) 冷眼看世界 美幻红楼梦][神的视角 记忆写实 广袤大地 山陆河峦 图元映射 文情并茂][智慧树 文曲星][风声 方在天上 东吴治国][苏武牧云 向死而生 三维重生 零维再造 北极星 照亮我回去的路]|[清明上河图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|(11)(09/2022 汕头)
+朱 云珊[紫][(苏林)[朱周]] 3D 地球(EARTH) 冥王星(PLUTO) 21/03 凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 九阳神功 玄铁重剑 灵剑青冥 破剑式|[朱秀林|林黛玉|朱青云 绛珠草 天上掉下个林妹妹 似一朵青云新出岫][贾元春|田甄秋 史湘云|苏秀云 芍药 冷眼看世界 美幻红楼梦][神的视角 记忆写实 广袤大地 山陆河峦 图元映射 文情并茂][智慧树 文曲星][风声 方在天上 东吴治国][苏武牧云 向死而生 三维重生 零维再造 北极星 照亮我回去的路]|[清明上河图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|(11)(09/2022 汕头)
 
 [黑客帝国 虚拟现实 机器代码 能量谱图 图元像素 声元谱图 字元比特]
 
@@ -278,7 +278,7 @@ ________________________________________________________________________________
 
 [南京 朱雀玄武 北京路 金陵十三钗]
 
-[宜兴 中国的陶都][瓷器 江西景德镇](china)
+[宜兴 中国的陶都][瓷器 江西景德镇] # {china}
 
 [郑州 河南 李家湾 理发店 超女(McDonald's^nardo gwas ch nl|时间很重要 时限更重要 风声 光速 如果人类基因组是你的 为何破译不能在指定时限内完成) 路上风景 自行车 蒲公英 河边的芦苇 田中古屋 火车呼啸而过]
 
@@ -294,9 +294,9 @@ ________________________________________________________________________________
 [林 陆 何 田][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS|白|WH 桔|OR 绿|GR 红|HO 黄|YE 蓝|LA][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府]
 
 [ti 天 田 铁 ten][ti te][ti(g)er ti(ll)er][ti er][10 2][te to][er or][to 铜][xt 小铜][letter character][era time][to two][obey follow][十年生死两茫茫][流行都市 十年朋友 圣母颂 cityrhythm citymaid][15的月亮 3个五年计划 16年绝情谷][龙虎门][林则徐 虎门销烟][徐庶(凤雏) 徐光启(几何原本 欧几里得[GR] 利玛窦[IT])][甘凤池 归去凤池夸]
-# 26 letters carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
-# Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not fact and ethics，but wrong symbol schedule since the eden era with the plan of making human by 池
-# Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
+[#] 26 letters carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
+[#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historic fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池
+[#] Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
 
 [名字 历史 名人 面对面 章子怡 文怀沙 苏乞儿 苏珊 虹影 马悦]
 
@@ -412,9 +412,9 @@ ________________________________________________________________________________
 
 [or:wo live|birth sex work|interview cn am no en se yq:wl|威联] # {nci} # {浮城谜事 钟南山}
 
-[1)TR(5)(ok) 2)AM(5)(lk:lin) 3)MI(5)(lk:li) 4)AM(1)][1)林黛玉(lz|林朱(l->z)|zl|云南|yn [芙蓉|FR|法] ma[马|午|wu|龙马精神] and zi[子|紫])^(gwas) 2)林芳芳(薛宝钗|葛英莲)(gz|贵州 mo til dan|sat 牡丹|MD|橙|major depression|-|stockholm syndrome)^(cosmo) 3)李元春^(jupyter|chemaxon) 4)朱青云^(qc) # moba hunt-cloud huntmi allin kjartan]
+[1)TR(5)(ok) 2)AM(5)(lk:lin) 3)MI(5)(lk:li) 4)AM(1)][1)林黛玉(lz|林朱(l->z)|云南|yn [芙蓉|FR|法] ma[马|午|wu|龙马精神] and zi[子])^(gwas)(no) 2)薛宝钗(gz|贵州 mo til dan|sat 牡丹|MD|橙|major depression)^(cosmo)(no) 3)李元春^(jupyter|chemaxon)(no) 4)史湘云^(qc)(no) # moba hunt-cloud huntmi allin kjartan]
 
-[president black woman]
+[mz president black woman]
 _________________________________________________________________________________
 
 [草药]
@@ -1607,4 +1607,4 @@ That's when we uncover
 快乐得不得了
 
 故事集锦
-[GR|WH:青蒿|大蒜 芹菜|豆腐 竹子|汤元 画 青蒿素 NOBEL 碎叶城 李白 李时珍 本草纲目 金庸 百度 茼蒿 风清扬 轻舟已过万重山 北极光|北极星] [FRUIT TEA]
+[GR|WH:青蒿|大蒜 芹菜|豆腐 竹子|汤元 画 青蒿素 NOBEL 碎叶城 李白 李时珍 本草纲目 金庸 百度 茼蒿 风清扬 北极光|北极星 轻舟已过万重山] [FRUIT TEA]
