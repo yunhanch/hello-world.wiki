@@ -24,7 +24,7 @@ ________________________________________________________________________________
 
 [z] 周 方舟 [F] 光 月亮(MOON) 奥诺(ORNO) 符号学 万物理论 物种起源 遗传代码 模仿游戏 天文地理 自然科学 语言文字 图灵计算
 
-[l] 林 方华 [F] 光 太阳(SONA) 图雅(TUYA) 宇宙学 相对论 时间简史 空间简维 能量代码 基因识别 巨元天工 天工智能 天工模拟 天工计算 天云通信
+[l] 林 方华 [F] 光 太阳(SONA) 图雅(TUYA) 宇宙学 相对论 时间简史 空间简维 能量代码 基因序列 巨元天工 天工智能 天工模拟 天工计算 天云通信
 
 [w] 武 方元 [M] 光 太阳(SONA) 奥托(OTTO) 混元学 世纪战争 古哲今史 侠武奇元 量子天力 量子天化 量子天信 量子计算 空间缩放 从大爆炸到奇点
 
@@ -58,8 +58,8 @@ ________________________________________________________________________________
 [#] {1D-line(1 core processor 4 mind axeses 6 light lines) 2D-plate(1 core processor 6 mind axeses 6 light sectors) 6 light sections: 质元(element) 功力(energy|light heat sound -> strength 光子天力) 技能(skill 光子通信) 专业(business) 知识(knowledge) 回忆(memory)] 启|华火土金 火：1D丹 2D蓝 3D黄}
 [#] {2G 林陆何田} # {3G 林芳芳}
 [#] {光线原理 数元方启 金字塔尖 圆顶教堂}
-[#] {TY 光化修复 天元回归 甄秋(M9)方元(Q2)方华(M1)翰文(M5)曲洋(G2)[主体意识]:[qu][汕]#正阳(3)#华为#HW#答案(曲) 武周(M10|Q4)[主体意识]:[mo][汕]#光通道|墙上电影}
-[#] {GH 光化重组 维度识别 before 19.12.2022 风土[非主体意识]:[mo][厦]#紫光风火(门)(lz)[汕]#大脑熔炉 四[非主体意识]:[mo][汕]#天马行空|34 曲叶珍&51区[非主体意识]:[mo][汕]#天网 抽屉 TV} # {池[厦]#强势风火(门)[汕]#紫光风火(抽屉) 铁[汕]#紫光风火(抽屉) 火[汕]#紫光风火(TV)#朱元正阳(镭射)#大脑熔炉}
+[#] {TY 光化修复 天元回归 甄秋(M9)方元(Q2)方华(M1)翰文(M5)[主体意识]:[qu][汕]#正阳(3)#华为#HW 武周曲(M10|Q4|G2)[主体意识]:[mo][汕]#光通道|墙上电影#答案(曲)}
+[#] {GH 意识合并 光化重组 before 19.12.2022 风土[非主体意识]:[mo][厦]#紫光风火(门)(lz)[汕]#大脑熔炉 四[非主体意识]:[mo][汕]#天马行空|34 曲叶珍&51区[非主体意识]:[mo][汕]#天网 抽屉 TV} # {池[厦]#强势风火(门)[汕]#紫光风火(抽屉) 铁[汕]#紫光风火(抽屉) 火[汕]#紫光风火(TV)#朱元正阳(镭射)#大脑熔炉}
 
 [方|-启-][木|-华-][-朱-|林][风|-火-][-土-|四][花|叶|水][地|O池R][武|铁|铜|银|-金-] # {OR led to split of 田 into two}
 
@@ -303,7 +303,7 @@ ________________________________________________________________________________
 
 [ti 天 田 铁 ten][ti te][ti(g)er ti(ll)er][ti er][10 2][te to][er or][to 铜][xt 小铜][letter character][era time][to two][obey follow][十年生死两茫茫][流行都市 十年朋友 圣母颂 cityrhythm citymaid][15的月亮 3个五年计划 16年绝情谷][龙虎门][林则徐 虎门销烟][徐庶(凤雏) 徐光启(几何原本 欧几里得[GR] 利玛窦[IT])][甘凤池 归去凤池夸]
 [#] 26 letters carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
-[#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historic fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池
+[#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historic fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池，they should stick to 'me' instead of 'mo'
 [#] Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
 
 [名字 历史 名人 面对面 章子怡 文怀沙 苏乞儿 苏珊 虹影 马悦]
@@ -809,7 +809,7 @@ Hawking question 很多年前孙子把爷爷杀了 很多年后 孙子以超光�
 
 它只是在暗中作恶 跑到人家里 使劲地不让人过得好 但是在很长一段时间里人不知道它的存在 后来才慢慢知道的 它最可笑的地方是它没有让人知道他过不好的原因是他把它给得罪了 你总得让人晓得你的存在才行呢 好多人死得不明不白 不知道是它和它的同党弄的
 
-它跑到好多人家里做符号 到处钻 到处掏 包括黄 万 李 黄和李用来给它做形象代言 后来觉得李的名字不好 还让他改了名字 它不是个刚的事 而是掏的事 它喜欢掏沼气池 它喜欢往老师和领导人的身份上沾 尽管它连个身份证都没有 还管着中国人的档案 从大学生开始 它知道学生有文化 会给它找麻烦
+它跑到好多人家里做符号 到处钻 到处掏 包括黄 万 李 何 李是给木作的符号后来给自己用 何用来给它做形象代言 为了跟Holmen对应起来 后来遇到了黄就逐渐放弃了何 因为地处偏远 何小时候被它折腾得很厉害 经常生病 跟我有类似的经历 何是后来被人启用的 它去害了郑大的他的两位师长 它起初喜刚 后来觉得李的名字不好听 还让他改了名字 它不仅是个刚的事 还是个掏的事 它喜欢掏沼气池 它喜欢往老师和领导人的身份上沾 尽管它连个身份证都没有 还管着中国人的档案 从大学生开始 它知道学生有文化 会给它找麻烦 我从西方回来以后 它们还拿跟李生恐吓我 人还在给H作代言
 
 它们在人那里说我的坏话 在这里把我当个好的东西 不然能成天围着我转 送潜意识给我 我这里有好多人的潜意识 它们去偷读的
 
@@ -872,6 +872,10 @@ Hawking question 很多年前孙子把爷爷杀了 很多年后 孙子以超光�
 它们每天都在侮辱人的生殖器官 用男性生殖器来进行意识强奸
 
 它们的意识光光是脏了还不够 还得变烂 因为它们还有功力 它们用代谢物害我的时候 我也要它们泡死在它们在天上的代谢物里 它们会用强力改变人的思维 这是我要化它们而不是它们代谢物的原因
+
+18.03.2023
+
+曲周已走 留在它们身边的是元芳 它们并不知道 还一直用曲要胁我
 
 _________________________________________________________________________________
 
