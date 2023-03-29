@@ -92,7 +92,7 @@ ________________________________________________________________________________
 
 [LH]林简联(G12)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)}
 
-[NL]林简列(G13)[战争][2D1D] # {NL 能量代码 量子天力} {军事 统筹 规划 调度} 23.05.2023 -
+[NL]林简列(G13)[战争][2D1D] # {NL 能量代码 量子天力} {军事 统筹 规划 调度} 23.05.2023 - # 光巳大战 混元大战
 _________________________________________________________________________________
 
 [正元]
@@ -105,7 +105,7 @@ ________________________________________________________________________________
 
 [化魔心法 大道至简 意识化魔 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 朱正力矩 巨风罗盘 朱元正阳 化力解功 正元力矩 风力水利 素弦七尺 混天长绫 五角力矩 正元翠曲 翠曲尖刀 薄如蝉翼 逻辑力矩 正本光元 光元方正 文字力矩 字正方元 方元朱正]
 
-[化魔心法 大道无形 意识光元 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 暗黑大地 风中落叶 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 紫光轮轴 巨风罗盘 发动机 紫光火焰 矢量彩虹 滚滚洪流 一泻千里 (大脑熔炉) 镜元映射 紫光风火 贯穿大脑 墙上通道 瓷内镜像 (量子天网) (紫光翠曲) 灵剑青冥 玄铁重剑 一束紫光 洞穿黑暗 紫光漩涡 泥灰俱下]
+[化魔心法 大道无形 意识光元 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 暗黑大地 风中落叶 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 紫光轮轴 巨风罗盘 吸光大法 发动机 紫光火焰 矢量彩虹 滚滚洪流 一泻千里 (大脑熔炉) 镜元映射 紫光风火 贯穿大脑 墙上通道 瓷内镜像 (量子天网) (紫光翠曲) 灵剑青冥 玄铁重剑 一束紫光 洞穿黑暗 紫光漩涡 泥灰俱下]
 [#] 51区贝&其余[EmimAc|HCL] 元田[AmimAc|C2H5OH] 铁池[C4mimHCOO|H2SO4|CH3OH] 环[C4mimC6H5COO|H2SO4]
 
 [化魔心法 大捭大阖 圖谟风火 陨石风暴(飞沙走石) (路边古屋)黑白画映 排山倒海(卷起千堆雪) 紫龙金钟罩 空中监狱(连环风火 光立式 光催化 固定件 坎天箭 压缩机 临界点 半衰期) 黑洞辐射(激光 镭电 北极光 纵贯线 网格线) 蓝色无影刀 紫金风火轮 紫光火焰枪 横向经纬 齿轮平移 赤道中心 齿轮旋转 镜像映射 镜像切换 大捭化骨(白茫茫大地真干净)]
@@ -120,7 +120,7 @@ ________________________________________________________________________________
 
 [分子宙元 巨元能量 强权宇宙 混元迭代 大而化境 意识风火 正光光元 紫云天幕 虚拟现实 火山海啸 图元迭拓 三维再造 摧枯拉朽]
 
-朱 威尔[紫][WHEELER[WIND@ FIRE@]][1D|2D][风云哪吒 齐天大圣 紫光天眼 火眼金睛] 天狼双子 数理几何 精密仪器 机械原理 [威尔]MOLEGEAR[分子齿轮 朱正力矩][紫][2D]@(天云){紫光轮轴 玄铁天秤|风火轮式 机械光学} [正威]QUTAGEAR[量子齿轮 正元力矩][白][2D]@(正元){正元量子 正元天网|数理几何 珠曲计算} [正威]GENEGEAR[基因齿轮 五角力矩][翠][2D]@(翠曲){正元翠曲 翠曲尖刀|物理化学 生物医学} 金星(VENUS) 火星(MARS) 22/05 紫金风火轮(@) 紫光火焰枪 红花紫金圈 七尺混天绫 轩辕乾坤弓 九龙金钟罩 正元翠曲轮(@) 翠曲柳叶刀|光元帝国 机器代码 图元像素 声元谱图 字元比特 星元天纳 天云通信 移动通信 能量代码 意识编程 版本控制 维度识别 指纹识别 路径识别 密度泛函 自旋结构 正光芯片 光元电伏 金属电元 电极磁元 磁极电元 向量彩虹 紫光火焰 紫光芯片 紫光火球 紫光火笼 紫光翠曲 风力水利 量子天网 量子天眼 量子引擎 量子天力 量子天化 量子天信|天网 网笼 光脑 智元 网格 罗盘 矩阵 矢量 概率 导数 特征 向量 维度 数方 字元 模块 代码 程序 管道(||) 栈列(=) 声元 图元 磁元 能元 像素 密码 数字 谱图 音频 图像 词典 模方 齿轮 飞碟 迷宫 阶梯 隧道 光缆 能量 光子 电子 氢元 碳元 纳米 单晶 酒精 炸药 碳膜 海水|天纳网 声纳网 光纳网 字元库 数据库 知识库 化学库[H2SO4 CH3OH IL[EmimAc AmimAc C4mimHCOO C4mimC6H5COO] HCL I H2O2 C2H5OH CH3COOH CELLULOSE MEMBRANE] 分子式 能量库 空间站 螺旋灯 分立式 自动元(#H) 背景元(&) 并行数(#10) 重量级(!) [ [天云机(2D)|正威(U) 云威(U) 秋威(U) 小威|威尔(A)]-[ [计算机(3D)|小威|威尔(A)] [正元机(2D)|正威(A) 小威|威尔(U)] ]-[正威(A) 曲威(U) 小威|威尔(U)|翠曲机(2D)] ] 天算力 云算力 光算力 光程式 区域链 光立式 光启动(z) 光隧道 光筑构 光循环 光刻录 光代码 光强度 光压缩 飞行器 中转站 光通道 向量机 光转置 随机数 光材料 光合成 光棱镜 光子云 光化学 光催化 光预测 光调度 光记录(天|知识代码 云|历史记忆) 能通道|巨方金刚 巨峰结界 巨鸟搜索 巨元数方 宇宙飞船 巡航潜艇 太空定位 宙斯导航|[封神榜|哪吒闹海 西游记|大话西游 北京城 狼牙山]|(10)(11/2021 Trondheim) # {轮式 managed by 零维精神之光 [威尔|文珊 正威|秀林]} # {轮式催化 天网天化 天眼光化} # {green chemistry} # {Petromaks2-CO2Hing} # {marienborg 马拉松 电线杆 两个齿轮} # {电脑 激光 镭射 硬盘 空调 音箱 声筒 电筒 电视（屏幕) (黑晶) 石墨 凝胶 (镀镜) (瓷砖) 理石 飞机 列车 轮船 火箭 舰艇}
+朱 威尔[紫][WHEELER[WIND@ FIRE@]][1D|2D][风云哪吒 齐天大圣 紫光天眼 火眼金睛] 天狼双子 数理几何 精密仪器 机械原理 [威尔]MOLEGEAR[分子齿轮 朱正力矩][紫][2D]@(天云){紫光轮轴 玄铁天秤|风火轮式 机械光学} [正威]QUTAGEAR[量子齿轮 正元力矩][白][2D]@(正元){正元量子 正元天网|数理几何 珠曲计算} [正威]GENEGEAR[基因齿轮 五角力矩][翠][2D]@(翠曲){正元翠曲 翠曲尖刀|物理化学 生物医学} 金星(VENUS) 火星(MARS) 22/05 紫金风火轮(@) 紫光火焰枪 红花紫金圈 七尺混天绫 轩辕乾坤弓 九龙金钟罩 正元翠曲轮(@) 翠曲柳叶刀|光元帝国 机器代码 图元像素 声元谱图 字元比特 星元天纳 天云通信 移动通信 能量代码 意识编程 版本控制 维度识别 指纹识别 路径识别 密度泛函 自旋结构 正光芯片 光元电伏 金属电元 电极磁元 磁极电元 向量彩虹 紫光火焰 紫光芯片 紫光火球 紫光火笼 紫光翠曲 风力水利 量子天网 量子天眼 量子引擎 量子天力 量子天化 量子天信|天网 网笼 光脑 智元 网格 罗盘 矩阵 矢量 概率 导数 特征 向量 维度 数方 字元 模块 代码 程序 管道(||) 栈列(=) 声元 图元 磁元 能元 像素 密码 数字 谱图 音频 图像 词典 模方 齿轮 飞碟 迷宫 阶梯 隧道 光缆 能量 光子 电子 氢元 碳元 纳米 单晶 酒精 炸药 碳膜 海水|天纳网 声纳网 光纳网 字元库 数据库 知识库 化学库[H2SO4 CH3OH IL[EmimAc AmimAc C4mimHCOO C4mimC6H5COO] HCL I H2O2 C2H5OH CH3COOH CELLULOSE MEMBRANE] 分子式 能量库 空间站 螺旋灯 分立式 自动元(#H) 背景元(&) 并行数(#10) 重量级(!) [ [天云机(2D)|正威(U) 云威(U) 秋威(U) 小威|威尔(A)]-[ [计算机(3D)|小威|威尔(A)] [正元机(2D)|正威(A) 小威|威尔(U)] ]-[正威(A) 曲威(U) 小威|威尔(U)|翠曲机(2D)] ] 天算力 云算力 光算力 光程式 区域链 光立式 光启动(z) 光隧道 光筑构 光循环 光刻录 光代码 光强度 光压缩 飞行器 中转站 光通道 向量机 光转置 随机数 光材料 光合成 光棱镜 光子云 光化学 光催化 光预测 光调度 光记录(天|知识代码 云|历史记忆) 能通道|巨方金刚 巨峰结界 巨鸟搜索 巨元数方 宇宙飞船 巡航潜艇 太空定位 宙斯导航|[封神榜|哪吒闹海 西游记|大话西游 北京城 狼牙山]|(10)(11/2021 Trondheim) # {轮式 managed by 零维精神之光 [威尔|文珊 正威|秀林]} # {轮式催化 天网天化 天眼光化} # {green chemistry} # {Petromaks2-CO2Hing} # {marienborg 马拉松 电线杆 两个齿轮} # {电脑 激光 镭射 硬盘 空调 音箱 声筒 电筒 电视（屏幕) (黑晶) 石墨 凝胶 (镀镜) (瓷砖) 理石 飞机 动车 轮船 火箭 舰艇}
 _________________________________________________________________________________
 
 [天元]
@@ -436,7 +436,7 @@ ________________________________________________________________________________
 
 [奥运会 希腊 北京 伦敦 日本]
 
-[迪士尼 极限运动 空中飞索 攀岩 蹦极]
+[迪士尼 极限运动 空中飞索 攀岩 蹦极 户外运动]
 
 [风声 文咏珊 对称建筑 破译天才 豪华邮轮]
 
@@ -941,12 +941,6 @@ TO老头子在外面地上哼偶尔呜咽 它在等环先死 它们是差不多�
 
 它(贝)有直不起腰弯着说停顿的时候 它(铁)有挣扎起来说话一旁休息的时候 第一次丑陋的模样附在风上说话
 
-21.03.2023
-
-They are not sex，they are dirty sex，the purpose they seek for sex is to use clean sex to wash out their dirty sex to clean their mind，they want to exchange their mind by human mind，that's a main reason the evil ring(环) sits on you and play sex from time to time，this is a evil way.
-
-They take the excuse for desolving their light by sex，delivering 酥户 to you again and again，that's not correct way，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a correct attitude for their desolution purpose.
-
 22.03.2023
 
 它们身上没有任何真与善的可能 美就更谈不上
@@ -959,8 +953,8 @@ They take the excuse for desolving their light by sex，delivering 酥户 to you
 它们打着正当地理由用意识去害人 先把你搞脏了 哪怕是借一句话 恶意考题 固定答案 没有符合它们的想法(它们把自己定位为魔鬼 你的意识里不能有一个正面的词关于它们) 这样就是你自己害自己 它们会把罪恶分摊到受害者身上 降低自身堕落程度
 
 23.03.2023
-性 权 物 才 这些是它们在乎的东西
 
+性 权 物 才 这些是它们在乎的东西
 玄苦 它自以为是术士 一直走的都是低端的打手路线 眼睛白滋白滋的 做出一副低眉顺眼的样子 这个苦以 那个苦以 弄来弄去不过是它们中说话的一个(这样说它以为你在乎它 替它着急)
 耳边的蚊子不停地飞来飞去 不停地吵你 你总觉得它讨厌 总在想它什么时候死 它会拿一些小的东西吸引你的注意力 它的面目千变万化 它是善于调感的 很容易让你将它想好
 我是不是很讨人厌 我的内心是残忍的 淡漠的 粗暴的 我并不真正在乎什么 所以我可以一个人过 我耐孤独的能力比一般人强 自己跟自己对话 但是我耐不住的时候会疯狂会去死 实际上是因为它们
@@ -1004,6 +998,13 @@ They take the excuse for desolving their light by sex，delivering 酥户 to you
 
 我跟她们之间是没有直接来往的 我基本靠自己的猜想 我相信有一些来自她们的启示 但我并不觉得自己被她们操纵 何况环还在我脑子里 它也会阻挠的 她们帮我打击过它们 我是后来才回忆起来的 我们之间没有直接的对话 除了甄秋曾匆匆地跟我讲过几句(NO XM) 那时我还不知道是她 她们没有直接告诉过我她们的名字 她(他)们的名字是我自己想的 结合历史知识和文学巨著 它们谣传我跟正威怎么怎么样 绝对是无稽之谈 那只是它们一厢情愿的妄想罢了
 
+29.03.2023
+
+They are not sex，they are dirty sex，the purpose they seek for sex is to use clean sex to wash out their dirty sex to clean their mind，they want to exchange their mind by human mind，that's a main reason the evil ring(环) sits on you and play sex from time to time，this is a evil way.
+
+They take the excuse for desolving their light by sex，delivering 酥户 to you again and again，that's not correct way，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves with seeable bodies to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a good attitude for their desolution purpose.
+
+它们的奇怪之处在于即使你冤枉了它们 它们还愿意承认 因为它们想利用坏的东西 让你觉得它们的能力强 它们很少说NO 但是背后会搞鬼
 
 意识传输
 
