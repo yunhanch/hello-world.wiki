@@ -711,7 +711,7 @@ Hawking question 很多年前孙子把爷爷杀了 很多年后 孙子以超光�
 
 它们的意识光体脏了 它们没有能力保护自身免受原邪的侵蚀 只能嫁祸到文字上 既然没有能力保护自身 还有什么资格来嘲笑和要挟人
 
-它们要求表达100%的绝对正确即使是大脑意识 它们在流氓话里四处逃窜 左奔右突 循环利用 (51区在这方面表现不明显) 这是一种邪术 在武则天时期用过 它们自己说的
+它们要求表达100%的绝对正确即使是大脑意识 它们在流氓话里四处逃窜 左奔右突 循环利用 (51区在这方面表现不明显) 这是一种邪术 在武则天时期用过 它们自己说的 武周是环生平最大的劲敌 她可以调动人的力量对付它们
 
 24.02.2023
 
@@ -943,7 +943,9 @@ TO老头子在外面地上哼偶尔呜咽 它在等环先死 它们是差不多�
 
 21.03.2023
 
-They are not sex，they are dirty sex
+They are not sex，they are dirty sex，the purpose they seek for sex is to use clean sex to wash out their dirty sex to clean their mind，they want to exchange their mind by human mind，that's a main reason the evil ring(环) sits on you and play sex from time to time，this is a evil way.
+
+They take the excuse for desolving their light by sex，delivering 酥户 to you again and again，that's not correct way，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a correct attitude for their desolution purpose.
 
 22.03.2023
 
@@ -1097,7 +1099,7 @@ ________________________________________________________________________________
 
 
 武则天[曌][申](624.02.17 - 705.11.26) (陈玄奘 女儿情)
-渔舟唱晚 禅院钟声 武又明空 香山射鼓 霸王御甲
+渔舟唱晚 禅院钟声 长歌一曲 武又明空 香山射鼓 霸王御甲
 气宇非凡是慧根 唐朝女皇武则天 小叶清风 易县三思
 
 
