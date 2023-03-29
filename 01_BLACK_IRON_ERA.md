@@ -289,7 +289,7 @@ The 10 selected members are expected to transfer their absolute nation power wit
 Likewise，the rest countries of EU are expected to transfer respective absolute nation power separately to Yunhan Chu ASAP.
 
 
-02] Norway Union [NU 威联]
+02] Norway Union [NU 威联(wl)]
 
 Norway Union(NU) created by Chu Yunhan[Zhu Yunshan] chooses to include the following 6 countries of Commonwealth of Nations together with Norway and Sweden, taking Oslo as primary center.
 
