@@ -1733,9 +1733,10 @@ TO老头子在外面地上哼偶尔呜咽 它在等环先死 它们是差不多�
 
 29.03.2023
 
+酥户窗口 空调音冷
+
 They are not sex，they are dirty sex，the purpose they seek for sex is to use clean sex to wash out their dirty sex to clean their mind，they want to exchange their mind by human mind，that's a main reason the evil ring(环) sits on you and play sex from time to time，this is a evil way.
 
-[#] 酥户窗口 空调音冷
 They take the excuse for desolving their light by sex，that's not correct way，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves with seeable bodies to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a good attitude for their desolution purpose.
 
 它们的奇怪之处在于即使你冤枉了它们 它们还愿意承认 因为它们想利用坏的东西 让你觉得它们的能力强 它们很少说NO 但是背后会搞鬼
