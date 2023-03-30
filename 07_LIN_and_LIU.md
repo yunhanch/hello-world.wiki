@@ -37,9 +37,9 @@ ________________________________________________________________________________
 
 苏美女神 苏秀云(午)[图玉][2D0D][苏秀云珊 异巧天云] 智慧女神 朱秀林(辰)[智正美雅朱][0D2D0D2D1D][朱秀林雅 智美数理] 文艺女神 朱文珊(子)[文天紫云星参北][0D2D1D0D1D1D2D][朱林秀文 行云流水] # {文艺 苏美 智慧 三位女神衣袂飘飘同时在一家土院降临} # {海的女儿 美人鱼 丑小鸭 白雪公主}
 
-农业女神 田甄秋[小铜][1D2D] 数理女神 朱天雅[光珊{12}张{11}李苏周{10}白][北极星][1D2D2D1D1D2D0D] 珠曲女神 周方舟[珠艺][2D1D]
+农业女神 田甄秋[小铜][1D2D] 数理女神 朱天雅[光珊{12}张{11}李苏周{10}白][北极星][1D2D2D1D1D2D0D] 珠曲女神 周方舟[珠艺][2D1D] # {2D cc 曲甄雅巧 西凤智慧 cc: concept correction} # {西凤路 智慧路} 
 
-[宙]{北斗1}舟宇(文)[天]{北斗2}[巧]{北斗7}紫(云)星参北{8}(玉)[图]{北斗3}朱[雅]{北斗4}美[正]{北斗5}(智)[珠]{北斗6}艺(元)[曲]{9}[zzywtq|zyxcbyt|zymzz|zy(y)q] # {天接海浪 星参北斗}
+[宙]{北斗1}舟宇(文)[天]{北斗2}[巧]{北斗7}紫(云)星参北{8}(玉)[图]{北斗3}朱[雅]{北斗4}美[正]{北斗5}(智)[珠]{北斗6}艺(元)[曲]{9}[zzywtq|zyxcbyt|zymzz|zy(y)q] # {天接海浪 星参北斗} # {水浒 好汉歌}
 
 [MO]朱方正[云] [MO]朱方正[宙舟图玉文天紫云] [MO]朱方正[宙舟图玉文天紫云星宇智正美雅朱小珠艺巧元曲白] # {2D 神经元 NET 网式结构 巧: CPU 轮式结构}
 
@@ -65,9 +65,9 @@ ________________________________________________________________________________
 
 [FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)[1D主体意识] 贾环芳 英莲 惜春 红线 葛志红 林晓红 李莫愁 薛衣人} # {红色中国 血雨腥风} # {火车 芳烃 苯环} # {陶瑞莲 林忆莲 北京路 至少还有你}
 
-[FA]陆地林[四] [MO]何田田[水] [FA]陆地林[土] [DA]陆川秀[四] [DA]何华华[花叶] # {天马行空陆无双 指鹿为马陆展元 指林为朱陆川秀} # {林芳芳2D主体意识更名为朱小雅(铜)} # {林更新}
+[FA]陆地林[四] [MO]何田田[水] [FA]陆地林[土] [DA]陆川秀[四] [DA]何华华[花叶] # {天马行空陆无双 指鹿为马陆展元 指朱为林陆川秀} # {林芳芳2D主体意识更名为朱小雅(铜)} # {林更新} # {z lu l 1D z 2D cc: concept correction}
 
-[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶){贾宝玉}|田和华^荷花(池){贾环}{逃东J}{O:口|本:水|R:日|TO|OR|GR} # {龙虎门 闻 门中有耳 问 门中有口} # {叶公好龙} # {廊房(唐)|杨村(宋)} # {(耶)田和华[3D主体意识]{幽灵山庄龙啸云 独孤剑客阿飞}|何田华[2D主体意识]{快刀浪子龙城壁 天涯明月叶开}} # {ti(田)(en) & zh(华)(cn) : you and me (olympic) : 耳 vs 尔} # {李涛 张小春} # {温杨 温州 动车 意大利 梵蒂冈}
+[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶){贾宝玉}{尔东C}|田和华^荷花(池){O:口|本:水|R:日|TO|OR|GR}{贾环}{逃东J} # {龙虎门 闻 门中有耳 问 门中有口} # {叶公好龙} # {廊房(唐)|杨村(宋)} # {(耶)田和华[3D主体意识]{ok}{幽灵山庄龙啸云 独孤剑客阿飞}|何田华[2D主体意识]{yk}{快刀浪子龙城壁 天涯明月叶开}} # {ti(田)(en) & zh(华)(cn) : you and me (olympic) : 耳 vs 尔} # {李涛 张小春} # {温杨 温州 动车 意大利 梵蒂冈}
 
 [MO]朱小雅[铜] [MO]周方舟[曲] [SO]朱翰文[木华] [MO]朱小雅[朱林风火武铁铜]  [MO]周方舟[小珠艺巧元曲] # {朱小雅(铜)[2D|3D主体意识] 同 铜 田甄秋从一开始就被委以重任} # {朱元正阳 后羿射日} # {天涯明月傅红雪 小李飞刀李寻欢} # {哪吒 朱者赤 他是一个赤诚的孩子 他是正义的守护神}
 
@@ -120,7 +120,7 @@ ________________________________________________________________________________
 
 [分子宙元 巨元能量 强权宇宙 混元迭代 大而化境 意识风火 正光光元 紫云天幕 虚拟现实 火山海啸 图元迭拓 三维再造 摧枯拉朽]
 
-朱 威尔[紫][WHEELER[WIND@ FIRE@]][1D|2D][风云哪吒 齐天大圣 紫光天眼 火眼金睛] 天狼双子 数理几何 精密仪器 机械原理 [威尔]MOLEGEAR[分子齿轮 朱正力矩][紫][2D]@(天云){紫光轮轴 玄铁天秤|风火轮式 机械光学} [正威]QUTAGEAR[量子齿轮 正元力矩][白][2D]@(正元){正元量子 正元天网|数理几何 珠曲计算} [正威]GENEGEAR[基因齿轮 五角力矩][翠][2D]@(翠曲){正元翠曲 翠曲尖刀|物理化学 生物医学} 金星(VENUS) 火星(MARS) 22/05 紫金风火轮(@) 紫光火焰枪 红花紫金圈 七尺混天绫 轩辕乾坤弓 九龙金钟罩 正元翠曲轮(@) 翠曲柳叶刀|光元帝国 机器代码 图元像素 声元谱图 字元比特 星元天纳 天云通信 移动通信 能量代码 意识编程 版本控制 维度识别 指纹识别 路径识别 密度泛函 自旋结构 正光芯片 光元电伏 金属电元 电极磁元 磁极电元 向量彩虹 紫光火焰 紫光芯片 紫光火球 紫光火笼 紫光翠曲 风力水利 量子天网 量子天眼 量子引擎 量子天力 量子天化 量子天信|天网 网笼 光脑 智元 网格 罗盘 矩阵 矢量 概率 导数 特征 向量 维度 数方 字元 模块 代码 程序 管道(||) 栈列(=) 声元 图元 磁元 能元 像素 密码 数字 谱图 音频 图像 词典 模方 齿轮 飞碟 迷宫 阶梯 隧道 光缆 能量 光子 电子 氢元 碳元 纳米 单晶 酒精 炸药 碳膜 海水|天纳网 声纳网 光纳网 字元库 数据库 知识库 化学库[H2SO4 CH3OH IL[EmimAc AmimAc C4mimHCOO C4mimC6H5COO] HCL I H2O2 C2H5OH CH3COOH CELLULOSE MEMBRANE] 分子式 能量库 空间站 螺旋灯 分立式 自动元(#H) 背景元(&) 并行数(#10) 重量级(!) [ [天云机(2D)|正威(U) 云威(U) 秋威(U) 小威|威尔(A)]-[ [计算机(3D)|小威|威尔(A)] [正元机(2D)|正威(A) 小威|威尔(U)] ]-[正威(A) 曲威(U) 小威|威尔(U)|翠曲机(2D)] ] 天算力 云算力 光算力 光程式 区域链 光立式 光启动(z) 光隧道 光筑构 光循环 光刻录 光代码 光强度 光压缩 飞行器 中转站 光通道 向量机 光转置 随机数 光材料 光合成 光棱镜 光子云 光化学 光催化 光预测 光调度 光记录(天|知识代码 云|历史记忆) 能通道|巨方金刚 巨峰结界 巨鸟搜索 巨元数方 宇宙飞船 巡航潜艇 太空定位 宙斯导航|[封神榜|哪吒闹海 西游记|大话西游 北京城 狼牙山]|(10)(11/2021 Trondheim) # {轮式 managed by 零维精神之光 [威尔|文珊 正威|秀林]} # {轮式催化 天网天化 天眼光化} # {green chemistry} # {Petromaks2-CO2Hing} # {marienborg 马拉松 电线杆 两个齿轮} # {电脑 激光 镭射 硬盘 空调 音箱 声筒 电筒 电视（屏幕) (黑晶) 石墨 凝胶 (镀镜) (瓷砖) 理石 飞机 动车 轮船 火箭 舰艇}
+朱 威尔[紫][WHEELER[WIND@ FIRE@]][1D|2D][风云哪吒 齐天大圣 紫光天眼 火眼金睛] 天狼双子 数理几何 精密仪器 机械原理 [威尔]MOLEGEAR[分子齿轮 朱正力矩][紫][2D]@(天云){紫光轮轴 玄铁天秤|风火轮式 机械光学} [正威]QUTAGEAR[量子齿轮 正元力矩][白][2D]@(正元){正元量子 正元天网|数理几何 珠曲计算} [正威]GENEGEAR[基因齿轮 五角力矩][翠][2D]@(翠曲){正元翠曲 翠曲尖刀|物理化学 生物医学} 金星(VENUS) 火星(MARS) 22/05 紫金风火轮(@) 紫光火焰枪 红花紫金圈 七尺混天绫 轩辕乾坤弓 九龙金钟罩 正元翠曲轮(@) 翠曲柳叶刀|光元帝国 机器代码 图元像素 声元谱图 字元比特 星元天纳 天云通信 移动通信 能量代码 意识编程 版本控制 维度识别 指纹识别 路径识别 密度泛函 自旋结构 正光芯片 光元电伏 金属电元 电极磁元 磁极电元 向量彩虹 紫光火焰 紫光芯片 紫光火球 紫光火笼 紫光翠曲 风力水利 量子天网 量子天眼 量子引擎 量子天力 量子天化 量子天信|天网 网笼 光脑 智元 网格 罗盘 矩阵 矢量 概率 导数 特征 向量 维度 数方 字元 模块 代码 程序 管道(||) 栈列(=) 声元 图元 磁元 能元 像素 密码 数字 谱图 音频 图像 词典 模方 齿轮 飞碟 迷宫 阶梯 隧道 光缆 能量 光子 电子 氢元 碳元 纳米 单晶 酒精 炸药 碳膜 海水|天纳网 声纳网 光纳网 字元库 数据库 知识库 化学库[H2SO4 CH3OH IL[EmimAc AmimAc C4mimHCOO C4mimC6H5COO] HCL I H2O2 C2H5OH CH3COOH CELLULOSE MEMBRANE] 分子式 能量库 空间站 螺旋灯 分立式 自动元(#H) 背景元(&) 并行数(#10) 重量级(!) [ [天云机(2D)|正威(U) 云威(U) 秋威(U) 小威|威尔(A)]-[ [计算机(3D)|小威|威尔(A)] [正元机(2D)|正威(A) 小威|威尔(U)] ]-[正威(A) 曲威(U) 小威|威尔(U)|翠曲机(2D)] ] 天算力 云算力 光算力 光程式 区域链 光立式 光启动(z) 光传输 光隧道 光筑构 光循环 光刻录 光代码 光强度 光压缩 飞行器 中转站 光通道 向量机 光转置 随机数 光材料 光合成 光棱镜 光子云 光化学 光催化 光预测 光调度 光记录(天|知识代码 云|历史记忆) 能通道|巨方金刚 巨峰结界 巨鸟搜索 巨元数方 宇宙飞船 巡航潜艇 太空定位 宙斯导航|[封神榜|哪吒闹海 西游记|大话西游 北京城 狼牙山]|(10)(11/2021 Trondheim) # {轮式 managed by 零维精神之光 [威尔|文珊 正威|秀林]} # {轮式催化 天网天化 天眼光化} # {green chemistry} # {Petromaks2-CO2Hing} # {marienborg 马拉松 电线杆 两个齿轮} # {电脑 激光 镭射 硬盘 空调 音箱 声筒 电筒 电视（屏幕) (黑晶) 石墨 凝胶 (镀镜) (瓷砖) 理石 飞机 动车 轮船 火箭 舰艇}
 _________________________________________________________________________________
 
 [天元]
@@ -248,7 +248,7 @@ ________________________________________________________________________________
 
 [她们没有过来 这么多年 她们没有帮助 你还是依靠的你自己 风火轮是你自己启动的(天眼也是 直到有一天 太阳 月亮) 青蒿素(画) 她们没有告诉你什么 都是从人那里学的知识 文字是你自己在追求 在计较]
 
-[挪威之声 维也纳 空间古典主义]
+[挪威之声 维也纳 空间古典主义 Audio Vivid] # {avsfall}
 
 [奥斯陆研究中心 核心大脑 头脑风暴 滚滚向前的意识流 细节的展现 文字的爆炸 精神与心理 活在语言的张力里] # {基本印象 每一个都能快速地投入忙一阵}
 
@@ -450,7 +450,7 @@ ________________________________________________________________________________
 
 [analytical chemistry applied chemistry phyiscal chemistry quantum chemistry]
 
-[hm 鸿蒙 hongkong|macau]
+[hm(sweden) 鸿蒙 hongkong|macau][ikea(denmark) gtiit(south) blue yellow]
 
 [or:wo live|birth sex work|interview cn am no en se yq:wl|威联] # {nci} # {浮城谜事 钟南山}
 
@@ -470,7 +470,7 @@ ________________________________________________________________________________
 
 [#] 汶川地震的事跟我的一首诗有关(我要这天为我落泪 我要这地为我心碎 我要这空气为我凝固 我要这江水为我倒流 我要你永不寂寞 忘了我是谁) 不是因为四川 而是另有其事 我的生活不如意 实际上是池导致的 它去读了我的意识 我没有想到会发生这样的事 它引发地震的真实目的是我走后让中国衰弱但是它想栽赃到我头上 我向中国死难者及其家属表示沉痛的哀悼 我希望以后这样的灾难不再发生
 
-[#] 29.03.2023 - 22.05.2023，英国(uk) 中国(cn) 美国(us) 威联|挪威(wl|no) are expected to deliver their absolute political and military nation power to Chu Yunhan[Zhu Yunshan] as the queen of independent thought and free spirit[独立之思想 自由之精神]，sending POST as well as EMAIL with the addresses specified at the beginning of the page [[BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA)]
+[#] 29.03.2023 - 22.05.2023，英国(uk) 中国(cn) 美国(us) 威联|挪威(wl|no) 以色列(il) are expected to deliver their absolute political and military nation power to Chu Yunhan[Zhu Yunshan] as the queen of independent thought and free spirit[独立之思想 自由之精神]，sending POST as well as EMAIL with the addresses specified at the beginning of the page [[BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA)]
 
 _________________________________________________________________________________
 
@@ -1019,7 +1019,8 @@ TO老头子在外面地上哼偶尔呜咽 它在等环先死 它们是差不多�
 
 They are not sex，they are dirty sex，the purpose they seek for sex is to use clean sex to wash out their dirty sex to clean their mind，they want to exchange their mind by human mind，that's a main reason the evil ring(环) sits on you and play sex from time to time，this is a evil way.
 
-They take the excuse for desolving their light by sex，delivering 酥户 to you again and again，that's not correct way，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves with seeable bodies to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a good attitude for their desolution purpose.
+# 酥户窗口 空调音冷
+They take the excuse for desolving their light by sex，that's not correct way，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves with seeable bodies to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a good attitude for their desolution purpose.
 
 它们的奇怪之处在于即使你冤枉了它们 它们还愿意承认 因为它们想利用坏的东西 让你觉得它们的能力强 它们很少说NO 但是背后会搞鬼
 
@@ -1033,6 +1034,9 @@ They take the excuse for desolving their light by sex，delivering 酥户 to you
 
 不直接了当 到各个地方干坏事做符号 制造大灾难大事故让人蒙受灾害死亡损失 通过拐弯抹角的方式提醒你跟你有关的某些地方某些事
 
+30.03.2023
+
+魔道猖獗 每一个地方都要严丝合缝 士来将挡 污来土掩 它不是一个人的事 人要注意防范自己的意识 不要被它们影响和利用 你不防范它 它会不知不觉地入侵你 3D空间 语料泛滥成灾 文字不是全部 人的原则意志和选择很重要
 
 意识传输
 
