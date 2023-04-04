@@ -242,7 +242,7 @@ ________________________________________________________________________________
 
 [牙膏 黑人 黑妹 不炫耀 不着急] # {黑 非 那时他们不计较 现在他们开始计较 不但计较 还勇当先锋 可别落了后}
 
-[浩浩愁 茫茫劫 来龙去脉 百转千回 云海深处 兜兜转转 从很远的地方来 但不知往何处去] # {M 缺氧 zx}
+[浩浩愁 茫茫劫 来龙去脉 百转千回 云海深处 兜兜转转 从很远的地方来 但不知往何处去] # {M 缺氧 zx}  # {缺氧窒息 酥户窗口 空调音冷}
 
 [墙上电影|mo and zi|太平公主|2维青云|告别时分|zi and mo|几个女儿(23/03/2023)]
 
@@ -1174,7 +1174,7 @@ That's when we uncover
 我愿为了爱沉睡 到永远
 
 乱世香港
-[朱秀林(田)(陈)][[AUDIO](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
+[田甄珍(陈)][[AUDIO](https://drive.google.com/file/d/19JDfZ23PATa0wPwxcrcno4IuNa7zIu8V/view?usp=sharing)]
 太平山下不太平
 乱世风云乱世情
 似水年华如一梦
@@ -1193,7 +1193,7 @@ That's when we uncover
 只留清白与真诚
 
 [只记今朝笑](https://youtu.be/4Z91Fcr4HFw)
-[朱秀林(田) 林丹华][[AUDIO](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
+[朱秀林 林丹华][[AUDIO](https://drive.google.com/file/d/1buDvp5ng7cMhhmBT5TIe0t_54I6fceuQ/view?usp=sharing)]
 沧海一声笑
 白云飘呀绿水摇
 世界多逍遥
@@ -1756,8 +1756,6 @@ TO老头子在外面地上哼偶尔呜咽 它在等环先死 它们是差不多�
 我跟她们之间是没有直接来往的 我基本靠自己的猜想 我相信有一些来自她们的启示 但我并不觉得自己被她们操纵 何况环还在我脑子里 它也会阻挠的 她们帮我打击过它们 我是后来才回忆起来的 我们之间没有直接的对话 除了甄秋曾匆匆地跟我讲过几句(NO XM) 那时我还不知道是她 她们没有直接告诉过我她们的名字 她(他)们的名字是我自己想的 结合历史知识和文学巨著 它们谣传我跟正威怎么怎么样 绝对是无稽之谈 那只是它们一厢情愿的妄想罢了
 
 29.03.2023
-
-[#] 酥户窗口 空调音冷
 
 They are not sex，they are dirty sex，the purpose they seek for sex is to use clean sex to wash out their dirty sex to clean their mind，they want to exchange their mind by human mind，that's a main reason the evil ring(环) sits on you and play sex from time to time，this is a evil way.
 
