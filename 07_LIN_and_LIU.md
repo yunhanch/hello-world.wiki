@@ -69,7 +69,7 @@ ________________________________________________________________________________
 
 [FA]陆地林[四] [MO]何田田[水] [FA]陆地林[土] [DA]陆川秀[四] [DA]何华华[花叶] # {天马行空陆无双 指鹿为马陆展元 指朱为林陆川秀} # {林芳芳2D主体意识更名为朱小雅(铜)} # {林更新} # {z lu l 1D z 2D cc concept correction}
 
-[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶){贾宝玉}{尔东C}|田和华^荷花(池){O:口|本:水|R:日|TO|OR|GR}{贾环}{逃东J}{哈哈儿} # {龙虎门 闻 门中有耳 问 门中有口} # {叶公好龙} # {廊房(唐)|杨村(宋)}{杨庄(李堡)|杨林(隋唐)}{李政道|杨振林} # {(耶)田和华[3D主体意识]{ok}{幽灵山庄 龙啸云 独孤剑客阿飞}|何田华[2D主体意识]{yk}{呼啸山庄 快刀浪子龙城壁 天涯明月刀叶开}} # {ti(田)(en) & zh(华)(cn) : you and me (olympic) : 耳 vs 尔} # {理工学院 卡文迪许 李涛 张小春 陈步旋 卞文迪} # {温州 动车 役情 意大利 梵蒂冈} # {欧阳西毒 东北细菌战} # {英法战争 法荷战争 南北战争} # {淞沪战争 侵华战争 解放战争 朝鲜战争 越南战争} # {南京大屠杀(烧杀掠夺 奸淫掳掠)} # {沙漠回声} # {文革 四人帮 89六四} # {唐山地震 汶川地震} # {洪水猛兽 海啸 泥石流} # {核泄漏 切诺贝利} # {于特岛 查理周刊 伦敦爆炸案} # {台湾 钓鱼岛 南海争端}
+[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶){贾宝玉}{尔东C}|田和华^荷花(池){O:口|本(Ben):水|日(R)|人(Ren)|TO|OR|GR}{贾环}{逃东J}{哈哈儿} # {龙虎门 闻 门中有耳 问 门中有口} # {叶公好龙} # {廊房(唐)|杨村(宋)}{杨庄(李堡)|杨林(隋唐)}{李政道|杨振林} # {(耶)田和华[3D主体意识]{ok}{幽灵山庄 龙啸云 独孤剑客阿飞}|何田华[2D主体意识]{yk}{呼啸山庄 快刀浪子龙城壁 天涯明月刀叶开}} # {ti(田)(en) & zh(华)(cn) : you and me (olympic) : 耳 vs 尔} # {理工学院 卡文迪许 李涛 张小春 陈步旋 卞文迪} # {温州 动车 役情 意大利 梵蒂冈} # {欧阳西毒 东北细菌战} # {英法战争 法荷战争 南北战争} # {淞沪战争 侵华战争 解放战争 朝鲜战争 越南战争} # {南京大屠杀(烧杀掠夺 奸淫掳掠)} # {沙漠回声} # {文革 四人帮 89六四} # {唐山地震 汶川地震} # {洪水猛兽 海啸 泥石流} # {核泄漏 切诺贝利} # {于特岛 查理周刊 伦敦爆炸案} # {台湾 钓鱼岛 南海争端}
 
 [MO]朱小雅[铜] [MO]周方舟[曲] [SO]朱翰文[木华][2D1D] [MO]朱小雅[朱林风火武铁铜]  [MO]周方舟[小珠艺巧元曲] # {朱小雅(铜)[2D|3D主体意识] 同 铜 田甄秋从一开始就被委以重任} # {朱元正阳 后羿射日} # {天涯明月傅红雪 小李飞刀李寻欢} # {哪吒 朱者赤 他是一个赤诚的孩子 他是正义的守护神}
 
@@ -129,11 +129,11 @@ ________________________________________________________________________________
 
 朱 秀林(辰)(正威|U@MO|A@QU|A@CQ)[朱][QUTAGEAR(n10)][GENEGEAR(n14)] 天王星(URANUS) 05/02 朱小雅[xyz 一直被模仿 从未被超越] 诗经小雅 绘画 数学 武学 小说 音乐 肖像 微电影 DANIELLE(C9) 雅典娜[Athena] 喜马拉雅 群山之巅 珠穆拉玛 风舞九天 天之骄女 林黛玉(辰) 岳小钗(午){笑傲江湖|南岳衡山|长风}{蘅芜苑|薛宝钗} 岳灵珊(卯){笑傲江湖|西岳华山|红芸}{柳}{茆}{守株待兔 兔死狐悲 兔死狗烹}{7:13} 东方慧(寅) 降世 惊天地 天外飞仙 华山剑法 东方之珠 香港 铜锣湾 九龙 传奇 红楼梦 金剑雕翎 笑傲江湖 神雕侠侣|陆元珊 玉女心经 素心剑法 七尺长绫 淑女剑 田甄秋(正秋|U@M9|A@CQ) 陆小凤(MARIA) 叶苏(xiamen 2x save)|武曌[长安 易县 百花仙子 镜花缘 武周 周武 段谢二张 毁誉参半]|林徽因[建筑 人间四月天]|朱云珊[生物信息 基因组学 离子液体(IL) 楚留香 回娇龙 镜花缘 脂砚斋 史湘云][金字塔 微积分 生物素 纤维素 以色列 朱里斯(jewish) 五子棋 井字棋 指南针 三叶结 七巧板 九连环 莱因瓶 现代化 文物馆 爱奇艺 chess[连环马 右田象] violin[februar mars] sudo[41 47 48 49] puzzle[蓝色城堡] mahjong[999955方 554433龙22星]|[超级女声 流行都市 生活新概念 中国歌曲排行榜 中国好声音 最强大脑]|[为您读诗 麦田音乐网 逻辑思维 大数据文摘 英语听力大全]|(7)(11/2021 Trondheim)
 
-朱 翰文(子)(正武|U@M5)(ZY)(木华)[赤] 木星(JUPITER) 土星(SATURN) 14/02 智慧树 大光明镜 天龙喷火 红光漫天 漫天光华 紫禁城 翰林院 圆明园 皇家园林 艺术圣殿 湘江 珠江 紫禁藤 面朝大海 春暖花开 红尘天眼 约翰 向问天 段珪璋 九月 记忆泉 神树 暴风骤雨 电闪雷鸣 笑傲江湖 天龙八部 封神演义 隋唐演义 大唐游侠传|朱元璋[当年明月 小牧童 听牧童笛声 叹世事难分 04.05 清明] 林徽因[文 你是人间四月天]|顾城[诗 一代人][古城路][城府路]|朱云珊[九月天堂 诗歌与远方 偶得天眼觑红尘 不枉身是眼中人][知春路][阜成门]|(12)(09/2021 Trondheim)
+朱 翰文(子)(正武|U@M5)(ZY)(木华)[赤] 木星(JUPITER) 土星(SATURN) 14/02 智慧树 大光明镜 天龙喷火 红光漫天 漫天光华 紫禁城 翰林院 湘江 珠江 紫禁藤 面朝大海 春暖花开 红尘天眼 约翰 向问天 段珪璋 段誉 华为(hw) 香港(hk) 东方之珠 九月 记忆泉 神树 雷雨 花香 脉动 暴风骤雨 电闪雷鸣 六脉神剑 天龙八部 笑傲江湖 封神演义 隋唐演义 大唐游侠传 华精夏魂珠|朱元璋 当年明月 圆明园 皇家园林 艺术圣殿 小牧童 听牧童笛声 叹世事难分 04.05 清明|林徽因 你是人间四月天|顾城 诗 一代人 古城路 城府路|朱云珊 九月天堂 诗歌与远方 长城(cc) 风声 偶得天眼觑红尘 不枉身是眼中人 知春路 阜成门 地铁1号线 城铁2号线 北四环路 北京九门|(12)(09/2021 Trondheim)
 
-周 方舟(申)(正舟|U@Q4)(ZY)(珠艺)[白][uvwxyz] 海王星(NEPTUNE) 22/02 越川云起 天马行空 青藏高原 卧虎藏龙 双鱼玉佩 飞龙在天 潜龙八卦 龙游金锁 珠曲女神 玉娇龙 幻龙手 莫邪剑 四大精算 慧通天下|朱青云(zqy) 核心大脑 头脑风暴|周云涵[[朱]&(周)] 21/03 卓越精神 幸运心理 记忆想象 直觉灵感 情绪认知 遣词造句 文字迭式 以梦为马|统计分析 机器学习 药物设计 分子模拟 化学信息[CHIN QSAR COMFA COMSIA PCA PLS] 数理计量 模式识别 人工智能 大捭手 化骨绵掌 圖谟学 呼风唤雨 排山倒海 翻天覆地 扭转乾坤 文字降维 符号转置|北京九门 北四环路 地铁1号线 城铁2号线|长江 大西洋路 珠海 澳门 港珠澳大桥 长城(cc) 风声 蒙克 野草集 雷雨 花香 脉动|笑傲江湖 神雕侠侣 射雕英雄传 降龙十八掌|NIDELVA河(孔雀蓝 图像虚拟 虚拟现实 寒冬天鹅) LADEFJORD ILA海 大江大河 呼啸的海 水调歌头 天边排浪 海浪涌动 波涛汹涌 2021 Trondheim|(11)(07/2022 汕头)
+周 方舟(申)(正舟|U@Q4)(ZY)(珠艺)[白][uvwxyz] 海王星(NEPTUNE) 22/02 越川云起 天马行空 青藏高原 卧虎藏龙 双鱼玉佩 飞龙在天 潜龙八卦 龙游金锁 珠曲女神 玉娇龙 幻龙手 莫邪剑 四大精算 慧通天下|朱青云(zqy) 核心大脑 头脑风暴|周云涵[[朱]&(周)] 21/03 卓越精神 幸运心理 记忆想象 直觉灵感 情绪认知 遣词造句 文字迭式 以梦为马|统计分析 机器学习 药物设计 分子模拟 化学信息[CHIN QSAR COMFA COMSIA PCA PLS] 数理计量 模式识别 人工智能 大捭手 化骨绵掌 圖谟学 呼风唤雨 排山倒海 翻天覆地 扭转乾坤 文字降维 符号转置|长江 大西洋路 珠海 澳门 港珠澳大桥|笑傲江湖 神雕侠侣 射雕英雄传 降龙十八掌|NIDELVA河(孔雀蓝 图像虚拟 虚拟现实 寒冬天鹅) LADEFJORD ILA海 大江大河 呼啸的海 水调歌头 天边排浪 海浪涌动 波涛汹涌 2021 Trondheim|(11)(07/2022 汕头)
 
-周 曲洋(子)(曲威|U@G2)(QY)(元曲)[翠] 水星(MERCURY) 14/02 文曲星 文学 曲词 音序 音律 云南 西双版纳 上海 东方明珠 童年时代的一颗星 灵光 闪电 爱琴海浪 春雪瓶 潇湘夜雨 古筝 小提琴 大提琴 ELIZABETH(C8) 南方有嘉木 龙井 笑傲江湖 天龙八部 卧虎藏龙 相思的债 月光爱人|李清照[词 雁字回时 月满西楼] 柳如是[波光艳影里的秦淮河] 杰奎琳[曲 殇 她比烟花寂寞]|周云涵[音 Musics Memories Echoes Associations|元丰太极 北冥神功 倚天剑法 独孤九剑 倚天屠龙记 乾坤大挪移]|(9)(02/2022 汕头)
+周 曲洋(子)(曲威|U@G2)(QY)(元曲)[翠] 水星(MERCURY) 14/02 文曲星 文学 曲词 音序 音律 云南 西双版纳 深圳 上海 东方明珠 童年时代的一颗星 灵光 闪电 爱琴海浪 春雪瓶 潇湘夜雨 古筝 小提琴 大提琴 ELIZABETH(C8) 南方有嘉木 龙井 笑傲江湖 天龙八部 卧虎藏龙 相思的债 月光爱人|蒙克 野草集|李清照 词 雁字回时 月满西楼|柳如是 波光艳影里的秦淮河|杰奎琳曲 殇 她比烟花寂寞|周云涵 音 Musics Memories Echoes Associations|元丰太极 北冥神功 倚天剑法 独孤九剑 倚天屠龙记 乾坤大挪移|(9)(02/2022 汕头)
 _________________________________________________________________________________
 
 [所思]
@@ -344,6 +344,7 @@ ________________________________________________________________________________
 [#] 26 letters carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
 [#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historic fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池，they should stick to 'me' instead of 'mo'
 [#] They found the 9 letters they remembered among 26 english characters with pronouncing accents，then compared the accents of all with chinese words to get a meaning for some of them，r 日 s death x fork(叉 车) w 王，human also followed the routine later s 斯 x 小 # {顺治 sz 董小宛(董鄂妃) dxw}
+[#] They took 本(ben) as 水，used 人(ren) to 日(r)本(ben)，they switched from en to de and used de to r en，b is supposed to be from en，it was the daughters of stephen family to be chosen，hawking is grandson of venessa stephen who was a british painting artist with her sister famed author virginia woolf，she had a daughter called isabella，it was supposed to following the stephen routine instead of switching to china，for which they started up second war in east
 [#] Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
 
 [名字 历史 名人 面对面 章子怡 文怀沙 苏乞儿 苏珊 虹影 马悦]
@@ -548,12 +549,12 @@ ________________________________________________________________________________
 
 _________________________________________________________________________________
 
-[水]陆叶陈殷周唐陈武赵甄章(章)孙巩张陈(殷)(周)周
+[水]陆叶陈殷周唐陈武赵甄孙巩章(V)黄张陈(殷)(周)周 # {小白菜 章秀姑}
 [木]杨李朱柳林朱
 
-virginia woolf hawking steven stream of consciousness
+Virginia Woolf (Virginia Adeline Stephen) # {惠特曼(美) 草叶集}
 
-vanessa bell isabella
+Vanessa Bell(Venessa Stephen，30.05.1879 - 07.04.1961) Isabella 伊莎贝尔 / Duncan Grant 邓肯·格兰特 Stephen William Hawking(1942.01.08 - 2018.03.14) 
 
 _________________________________________________________________________________
 
@@ -617,9 +618,9 @@ When Things of the Spirit Come First
 
 遇到她们之前，她觉得自己不俗，书读万卷气自华，像个读书人的样子，遇到她们之后，她发现原来文字还可以这样书写，情感和思绪还可以这样表达，她从她们身上看到了女性的知性和美，她们带给她的温暖她永远都不会忘记，她知道她们受到了许许多多的委屈，她们的苦她感同生死(不忍目睹许多人去了医院)，她要她们好好活下去，耐心地等待，直到她出现的那一天。# {EUROSPORT she feels pressure，she really feels pressure}
 
-张[珍] 艾米莉·勃朗特[寅](Emily Jane Brontë，1818.07.30 - 1848.12.19，呼啸山庄)，弗吉尼亚·伍尔夫[午](Virginia Adeline Woolf，1882.01.25-1941.03.28，[1937 – Craftsmanship](https://youtu.be/zcbY04JrMaU) 读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 倾听音符灿烂绽放 沉淀岁月温暖守望)
+张[珍] 艾米莉·勃朗特[寅]Emily Jane Brontë，1818.07.30 - 1848.12.19，呼啸山庄，弗吉尼亚·伍尔夫[午]Virginia Woolf(Virginia Adeline Stephen)，1882.01.25-1941.03.28，[1937 – Craftsmanship](https://youtu.be/zcbY04JrMaU) 读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 stream of consciousness 意识流 倾听音符灿烂绽放 沉淀内心温暖守望
 
-李[芬] 夏洛蒂·勃朗特[子](Charlotte Brontë，1816.04.21 - 1855.03.31，简·爱)，玛格丽特·杜拉斯[寅] (Marguerite Duras，1914.04.04-1996.03.03，情人湖畔 爱丽丝梦游仙境 电影笔记 蓝色理想 细节被锁在刻度里 那些因为来自心灵的震颤而感到的幸福)
+李[芬] 夏洛蒂·勃朗特[子]Charlotte Brontë，1816.04.21 - 1855.03.31，简·爱，玛格丽特·杜拉斯[寅]Marguerite Duras，1914.04.04-1996.03.03，情人湖畔 爱丽丝梦游仙境 电影笔记 蓝色理想 细节被锁在刻度里 那些因为来自心灵的震颤而感到的幸福
 
 海子[辰][查朱](1964.03.24 - 1989.03.26) 金庸[子](1924.03.10 - 2018.10.30) 九月[目击众神死亡的原野上野花一片 远在远方的风被远方更远] 六四
 
@@ -629,7 +630,7 @@ When Things of the Spirit Come First
 
 《英儿》(十六 雷 晓南 G C 一九八六北京 一九八七北欧的花朵 一九八八 奥克兰 激流岛 一九九0 初到岛上) 我从这个国家走到那个国家，我们在树林里走着，在那些曾经被冰雪覆盖的岛屿上走着。北欧的夏天到处都是花朵，一层层藓苔，一层层蘑菇，简直就是童话世界，可我却跌入了一个自己的冥念。中午的静默正在过去，日光微斜，草穗依旧起伏，牧场显得有些华丽。那只白牛吃着草，依旧不时地把耳朵转向树林的方向。它一边迈进，一边让前脚躲开一个土拨鼠的洞穴。也就在这时候，它听到一声沉闷的爆响，它的耳朵马上停止了摇动，凝神细听。树声之外，只有蚊虻的声音，忽远忽近，最后竟像黄蜂一样，缠绕着响成一片。
 
-张爱玲[申][1920.09.30 - 1995.09.08] 半生缘(十八春) 沉香屑 第一炉香 倾城之恋 红玫瑰与白玫瑰 无涯的荒野
+张爱玲[申][1920.09.30 - 1995.09.08] 半生缘(十八春) 沉香屑 第一炉香 倾城之恋 红玫瑰与白玫瑰 无涯的荒野 MO 黄逸梵
 
 陈平[未][Echo Chen，1943.03.26 - 1991.01.04] 撒哈拉 大加那利 哭泣的骆驼 橄榄树 滚滚红尘 追梦人 梦里花落知多少 千山万水走过 明日又天涯
 
@@ -1820,4 +1821,9 @@ They take the excuse for desolving their light by sex，that's not correct way�
 它们对于客观世界有错误的定义 错误的定义导致错误的认知 错误的认知导致了它们一败涂地 因为它们在用错误的方式思维 我不担心它们从我这里学到任何对它们有益的东西
 
 对于它们我不是它们在其它地方作恶 让其他人不好过 不在这里害我 我就会觉得心安理得 我要它们以一种正规的方式被处理 而不是悄无声息地消失 我一直在坚守内心的原则 它无关乎权限 而是一种基本态度
+
+05.04.2023 9:00PM
+
+侵华战争完全是因为池把本从英国转回到中国来 它应该是关于Venessa Stephen家族的故事 而不是苏林朱周的故事
+
 ________________________________________________________________________________
