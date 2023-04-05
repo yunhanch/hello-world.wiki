@@ -618,7 +618,7 @@ When Things of the Spirit Come First
 
 遇到她们之前，她觉得自己不俗，书读万卷气自华，像个读书人的样子，遇到她们之后，她发现原来文字还可以这样书写，情感和思绪还可以这样表达，她从她们身上看到了女性的知性和美，她们带给她的温暖她永远都不会忘记，她知道她们受到了许许多多的委屈，她们的苦她感同生死(不忍目睹许多人去了医院)，她要她们好好活下去，耐心地等待，直到她出现的那一天。# {EUROSPORT she feels pressure，she really feels pressure}
 
-张[珍] 艾米莉·勃朗特[寅]Emily Jane Brontë，1818.07.30 - 1848.12.19，呼啸山庄，弗吉尼亚·伍尔夫[午]Virginia Woolf(Virginia Adeline Stephen)，1882.01.25-1941.03.28，[1937 – Craftsmanship](https://youtu.be/zcbY04JrMaU) 读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 stream of consciousness 意识流 倾听音符灿烂绽放 沉淀内心温暖守望
+张[珍] 艾米莉·勃朗特[寅]Emily Jane Brontë，1818.07.30 - 1848.12.19，呼啸山庄，弗吉尼亚·伍尔夫[午]Virginia Woolf(Virginia Adeline Stephen)，1882.01.25-1941.03.28，[1937 – Craftsmanship](https://youtu.be/zcbY04JrMaU) 读书人 海浪 展示 不再迷茫 不再彷徨 听从自己内心的声音 到灯塔去 stream of consciousness 意识流 倾听音符灿烂绽放 沉淀岁月温暖守望
 
 李[芬] 夏洛蒂·勃朗特[子]Charlotte Brontë，1816.04.21 - 1855.03.31，简·爱，玛格丽特·杜拉斯[寅]Marguerite Duras，1914.04.04-1996.03.03，情人湖畔 爱丽丝梦游仙境 电影笔记 蓝色理想 细节被锁在刻度里 那些因为来自心灵的震颤而感到的幸福
 
@@ -1824,6 +1824,8 @@ They take the excuse for desolving their light by sex，that's not correct way�
 
 05.04.2023 9:00PM
 
-侵华战争完全是因为池把本从英国转回到中国来 它应该是关于Venessa Stephen家族的故事 而不是苏林朱周的故事
+侵华战争以及后来的一系列战争完全是因为池把本从英国转回中国来 它是否应该走到陈家去尚未可知 它应该是关于Venessa Stephen家族的故事 而不是朱周的故事 西方二战跟它们的阴谋有关 它们为了不正当的目的 让Venessa Stephen生了孩子 又谋害了Virginia Woolf
+
+它们没有水 它们只有本 它们是为了把本再次转出去 顺便把木也转走 本来本就不是一个正当的象征 而且针对木来的 它们还要一块儿把木背带走 理由是什么
 
 ________________________________________________________________________________
