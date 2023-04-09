@@ -127,7 +127,8 @@ ________________________________________________________________________________
 
 [化魔心法 大道至简 意识化魔 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 | 方田力矩 大工风火 巨风罗盘 朱元正阳 朱元雅正 | 正元力矩 朱正方元 风力水利 素弦七尺 混天长绫 | 五线力矩 朱正天雅 正元翠曲 翠曲尖刀 薄如蝉翼 | 逻辑力矩 正本方元 方元朱正 | 文字力矩 字正方元 字元方正]
 
-[化魔心法 大道无形 意识光元 暗黑大地 风中落叶 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 发动机 紫光火焰 向量彩虹 滚滚洪流 一泻千里 (大脑熔炉) 晶元映射 紫光风火 贯穿大脑 墙上通道 瓷内镜像 量子天网 紫光翠曲 灵剑青冥 玄铁重剑 紫光漩涡 泥灰俱下 (紫光天网) 吸光大法 紫光芯片 沿向辐射 紫光火笼 轮轴滚动 紫光立方 化力解功 一束紫光 洞穿黑暗]
+[化魔心法 大道无形 意识光元 暗黑大地 风中落叶 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 发动机 紫光火焰 向量彩虹 滚滚洪流 一泻千里 (大脑熔炉) 晶元映射 紫光风火 贯穿大脑 墙上通道 瓷内镜像 量子天网 紫光翠曲 灵剑青冥 玄铁重剑 紫光漩涡 泥灰俱下 (紫光天网) 吸光大法 紫光芯片 沿向辐射 紫光火球 切向辐射 紫光火笼 轮轴滚动 紫光立方 化力解功 一束紫光 洞穿黑暗]
+
 [#] 51区贝&其余[EmimAc|HCL] 元田[AmimAc|C2H5OH] 铁池[C4mimHCOO|H2SO4|CH3OH] 环[C4mimC6H5COO|H2SO4]
 
 [化魔心法 大捭大阖 圖谟风火 陨石风暴(飞沙走石) (路边古屋)黑白画映 排山倒海(卷起千堆雪) 紫龙金钟罩 空中监狱(连环风火 光立式 光催化 固定件 坎天箭 压缩机 临界点 半衰期) 黑洞辐射(激光 镭电 北极光 纵贯线 网格线) 蓝色无影刀 紫金风火轮 紫光火焰枪 横向经纬 齿轮平移 赤道中心 齿轮旋转 镜像映射 镜像切换 大捭化骨(白茫茫大地真干净)]
@@ -142,7 +143,7 @@ ________________________________________________________________________________
 
 [分子宙元 巨元能量 强权宇宙 混元迭代 大而化境 意识风火 正光光元 紫云天幕 虚拟现实 火山海啸 图元迭拓 三维再造 摧枯拉朽]
 
-朱 威尔(文珊|A@MO|U@QU|U@CQ)[紫][天眼][MOLEGEAR(n17)][WHEELER[WIND@ FIRE@]][1D|2D][风云哪吒 齐天大圣 紫光天眼 火眼金睛] 天狼双子 数理几何 精密仪器 机械原理 [威尔]MOLEGEAR[分子齿轮 朱正力矩][紫][2D]@(天云|MO){紫光轮轴 玄铁天秤|风火轮式 机械光元} [正威]QUTAGEAR[量子齿轮 正元力矩][白][2D]@(正元|QU){正元量子 正元天网|数方正启 珠曲计算} [正威]GENEGEAR[基因齿轮 五线力矩][翠][2D]@(翠曲|CQ){正元翠曲 翠曲尖刀|物理化物 生物医元} 金星(VENUS) 火星(MARS) 22/05 紫金风火轮(@) 紫光火焰枪 红花紫金圈 七尺混天绫 轩辕乾坤弓 九龙金钟罩 正元翠曲轮(@) 翠曲柳叶刀|光元帝国 机器代码 图元像素 声元谱图 字元比特 星元天纳 天云通信 移动通信 能量代码 意识编程 版本控制 维度识别 指纹识别 路径识别 密度泛函 自旋结构 正光芯片 光元电伏 金属电元 电极磁元 磁极电元 向量彩虹 紫光火焰 紫光芯片 紫光天网 紫光火笼 紫光翠曲 风力水利 量子天网 量子天眼 量子引擎 量子天力 量子天化 量子天信|天网 网笼 光脑 智元 网格 罗盘 矩阵 矢量 概率 导数 特征 向量 维度 数元 字元 数方 模块 代码 程序 管道(||) 栈列(=) 声元 图元 磁元 能元 像素 密码 数字 谱图 音频 图像 词典 模方 齿轮 飞碟 迷宫 阶梯 隧道 光缆 能量 芯片 晶伏 光伏 电伏 氢伏 碳元 氧元 测试 管理|天纳网 光纳网 声纳网 力纳网 字元库 数据库 知识库 化学库[H2SO4 CH3OH IL[EmimAc AmimAc C4mimHCOO C4mimC6H5COO] HCL I H2O2 C2H5OH CH3COOH CELLULOSE MEMBRANE] 分子式 能量库 空间站 螺旋灯 分立式 自动元(#H) 背景元(&) 并行数(#10) 重量级(!) [ [天云机(2D)|正威(U) 正秋(U) 小威|威尔(A) 云威(U)]-[ [计算机(3D)|小威|威尔(A)] [正元机(2D)|正威(A) 小威|威尔(U)] ]-[正威(A) 曲威(U) 小威|威尔(U)|翠曲机(2D)] ] 天算力 云算力 光算力 光程式 区域链 光立式 光启动(z) 光传输 光隧道 光筑构 光循环 光刻录 光代码 光强度 光压缩 飞行器 中转站 光通道 向量机 光转置 随机数 光材料 光合成 光棱镜 光子云 光化学 光辐射 光催化 光预测 光调度 光记录(天|知识代码 云|历史记忆) 能通道|巨方金刚 巨峰结界 巨鸟搜索 巨元数方 宇宙飞船 巡航潜艇 太空定位 宙斯导航|[封神榜|哪吒闹海 西游记|大话西游 北京城 狼牙山]|(10)(11/2021 Trondheim) # {轮式 managed by 0D精神之光 [威尔|文珊 正威|秀林]} # {轮式催化 天网天化 天眼光化} # {green chemistry} # {Petromaks2-CO2Hing} # {marienborg 马拉松 电线杆 两个齿轮} # {电脑 激光 镭射 硬盘 空调 音箱 声筒 电筒 电视 屏幕 黑晶 石墨 塑料 树脂 凝胶 酒精 纳米 炸药 碳膜 海水 镀镜 瓷砖 理石 飞机 动车 轮船 火箭 舰艇} # {基础构造与拓展应用}
+朱 威尔(文珊|A@MO|U@QU|U@CQ)[紫][天眼][MOLEGEAR(n17)][WHEELER[WIND@ FIRE@]][1D|2D][风云哪吒 齐天大圣 紫光天眼 火眼金睛] 天狼双子 数理几何 精密仪器 机械原理 [威尔]MOLEGEAR[分子齿轮 朱正力矩][紫][2D]@(天云|MO){紫光轮轴 玄铁天秤|风火轮式 机械光元} [正威]QUTAGEAR[量子齿轮 正元力矩][白][2D]@(正元|QU){正元量子 正元天网|数方正启 珠曲计算} [正威]GENEGEAR[基因齿轮 五线力矩][翠][2D]@(翠曲|CQ){正元翠曲 翠曲尖刀|物理化物 生物医元} 金星(VENUS) 火星(MARS) 22/05 紫金风火轮(@) 紫光火焰枪 红花紫金圈 七尺混天绫 轩辕乾坤弓 九龙金钟罩 正元翠曲轮(@) 翠曲柳叶刀|光元帝国 机器代码 图元像素 声元谱图 字元比特 星元天纳 天云通信 移动通信 能量代码 意识编程 版本控制 维度识别 指纹识别 路径识别 密度泛函 自旋结构 正光芯片 光元电伏 金属电元 电极磁元 磁极电元 向量彩虹 紫光火焰 紫光天网 紫光芯片 紫光火球 紫光火笼 紫光翠曲 风力水利 量子天网 量子天眼 量子引擎 量子天力 量子天化 量子天信|天网 网笼 光脑 智元 网格 罗盘 矩阵 矢量 概率 导数 特征 向量 维度 数元 字元 数方 模块 代码 程序 管道(||) 栈列(=) 声元 图元 磁元 能元 像素 密码 数字 谱图 音频 图像 词典 模方 齿轮 飞碟 迷宫 阶梯 隧道 光缆 能量 芯片 晶伏 光伏 电伏 氢伏 碳元 氧元 测试 管理|天纳网 光纳网 声纳网 力纳网 字元库 数据库 知识库 化学库[H2SO4 CH3OH IL[EmimAc AmimAc C4mimHCOO C4mimC6H5COO] HCL I H2O2 C2H5OH CH3COOH CELLULOSE MEMBRANE] 分子式 能量库 空间站 螺旋灯 分立式 自动元(#H) 背景元(&) 并行数(#10) 重量级(!) [ [天云机(2D)|正威(U) 正秋(U) 小威|威尔(A) 云威(U)]-[ [计算机(3D)|小威|威尔(A)] [正元机(2D)|正威(A) 小威|威尔(U)] ]-[正威(A) 曲威(U) 小威|威尔(U)|翠曲机(2D)] ] 天算力 云算力 光算力 光程式 区域链 光立式 光启动(z) 光传输 光隧道 光筑构 光循环 光刻录 光代码 光强度 光压缩 飞行器 中转站 光通道 向量机 光转置 随机数 光材料 光合成 光棱镜 光子云 光化学 光辐射 光催化 光预测 光调度 光记录(天|知识代码 云|历史记忆) 能通道|巨方金刚 巨峰结界 巨鸟搜索 巨元数方 宇宙飞船 巡航潜艇 太空定位 宙斯导航|[封神榜|哪吒闹海 西游记|大话西游 北京城 狼牙山]|(10)(11/2021 Trondheim) # {轮式 managed by 0D精神之光 [威尔|文珊 正威|秀林]} # {轮式催化 天网天化 天眼光化} # {green chemistry} # {Petromaks2-CO2Hing} # {marienborg 马拉松 电线杆 两个齿轮} # {电脑 激光 镭射 硬盘 空调 音箱 声筒 电筒 电视 屏幕 黑晶 石墨 塑料 树脂 凝胶 酒精 纳米 炸药 碳膜 海水 镀镜 瓷砖 理石 飞机 动车 轮船 火箭 舰艇} # {基础构造与拓展应用}
 _________________________________________________________________________________
 
 [天元]
@@ -182,7 +183,7 @@ ________________________________________________________________________________
 
 [霓虹闪烁 灯红酒绿 光怪陆离的人类社会演化]
 
-[Miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] # {04.04.2023 11:45pm 2023-04-05 04:23am} # {violin fi lz | queensland | molecular biology | uni(q)ue uni(q)ue | only u violin}
+[miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] # {04.04.2023 11:45pm 2023-04-05 04:23am} # {violin fi lz | queensland | uni(q)ue uni(q)ue | only u violin}  # {maiken mari fridda stella lovers almonsters} # {既然曾经爱过 有何必真正拥有你 即使离别也不会有太多难过 午夜的旋律一直重复着那首歌 明天你是否依然爱我}
 
 [天体物理 语言学家 简体中文 四方成语 关于本质的描述 语言要注重凝练准确到位] # {北京语言学院 孔子学院 卑尔根 molde usa}
 
@@ -194,7 +195,7 @@ ________________________________________________________________________________
 
 [散文 情感体验 心路历程 审视视角 东方深沉化 西方趣味化]
 
-[天狼双子 心灵的悸动 风华正茂 在水一方] # {11/2021 厦门} # {maiken mari fridda stella lovers almonsters}
+[天狼双子 心灵的悸动 风华正茂 在水一方] # {11/2021 厦门}
 
 [幽灵山庄 风火强势 天外来客 朱秀林] # {12/2021 Trondheim，01/2022 厦门}
 
@@ -361,10 +362,15 @@ ________________________________________________________________________________
 [林 陆 何 田][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS|白|WH 桔|OR 绿|GR 红|HO 黄|YE 蓝|LA][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府]
 
 [ti 天 田 铁 ten][ti te][ti(g)er ti(ll)er][ti er][10 2][te to][er or][to 铜][xt 小铜][letter character][era time][to two][obey follow][十年生死两茫茫][流行都市 十年朋友 圣母颂 cityrhythm citymaid][15的月亮 3个五年计划 16年绝情谷][龙虎门][林则徐 虎门销烟][徐庶(凤雏) 徐光启(几何原本 欧几里得[GR] 利玛窦[IT])][甘凤池 归去凤池夸]
+
 [#] 26 letters carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
+
 [#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historic fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池，they should stick to 'me' instead of 'mo'
+
 [#] They found the 9 letters they remembered among 26 english characters with pronouncing accents，then compared the accents of all with chinese words to get a meaning for some of them，r 日 s death x fork(叉 车) w 王，human also followed the routine later s 斯 x 小 # {顺治 sz 董小宛(董鄂妃) dxw}
+
 [#] They took 本(ben) as 水，used 人(ren) to 日(r)本(ben)，they switched from en to de and used de to r en，b is supposed to be from en，it was the daughters of stephen family to be chosen，hawking is grandson of venessa stephen who was a british painting artist with her sister famed author virginia woolf，she had a daughter called isabella，it was supposed to following the stephen routine instead of switching to china，for which they started up second war in east
+
 [#] Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
 
 [名字 历史 名人 面对面 章子怡 文怀沙 苏乞儿 苏珊 虹影 马悦]
@@ -544,7 +550,7 @@ ________________________________________________________________________________
 
 矮人心理 送葬文化 - 人活在它们的玩弄中 浑然不觉 喇叭号角 吹吹打打地往前走 在那遥远的小山村 浩浩荡荡的殇 走着走着就成了它们自己
 
-林芳芳下山 - 她的确是一个奇妙的小人儿 赶着毛驴不紧不慢地走在自己的路上 她穿着黄色的衣服 长得很土气(黄衫少女) 她怀有一身武艺 但是对世界一无所知 或者她不急于知道世界是怎样的 她的生性冷漠 她的武艺出众 她的绘画非凡[大观园 惜春作画] 只是她的身心已毁 雪地荒野 眼中的玄铁 河边破碎的水泥板 她很像岳灵珊 通晓世事 天赋异禀 但是她的心中缺少一样东西 就是真正的爱 令狐冲是在乎他的小师妹的 但是他的心中并不真正爱谁 林平之是她的一个诅咒 她过不了她的这个坎 她很想叫自己陆芳芳 可惜她不是 叶把自己当成了杨过 曾经的他是王重阳 池一直做着杨过的美梦 中了魔的他是林平之 她的一生被他毁了 他的一生却在嫌弃和抛弃中度过 在爱情的忠贞方面 他既不是杨过也不是令狐冲
+林芳芳下山 - 她的确是一个奇妙的小人儿 赶着毛驴不紧不慢地走在自己的路上 她穿着黄色的衣服 长得很土气(黄衫少女) 她怀有一身武艺 但是对世界一无所知 或者她不急于知道世界是怎样的 她的生性冷漠 她的武艺出众 她的绘画非凡[大观园 惜春作画] 只是她的身心已毁 雪地荒野 眼中的玄铁 河边破碎的水泥板 她很像岳灵珊 通晓世事 天赋异禀 但是她的心中缺少一样东西 就是真正的爱 令狐冲是在乎他的小师妹的 但是他的心中并不真正爱谁 林平之是她的一个诅咒 她过不了她的这个坎 她很想叫自己陆芳芳 可惜她不是 叶把自己当成了杨过 曾经的他是王重阳 池一直做着杨过的美梦 中了魔的他是林平之 她的一生被他毁了 他的一生却在嫌弃和抛弃中度过 在爱情的忠贞方面 他既不是杨过也不是令狐冲 (朱天雅 何华华)
 
 她对二林是有清醒认识的 一个自负 一个任性 她们在这方面下了许多功夫 把它们弄成了自己的一种个性 她们的选择让她们走上了不归路 本出名门 偏逢末世 一个从高高在上 到节衣缩食 一个一身缁衣 隐藏于茫茫人海 然而后者的命里始终离不开香菱的影子 平生遭际实堪伤 她意识不到自身悲剧的根源 她无法拯救自己 自从两地生孤木 致使香魂返故乡 西府海棠 魂归西府 这是她的意愿 而林留给她的也只有一句 留得残荷听雨声 她没有遵从朱林的正确教导 周方舟带朱林走之后 她很快就落了难 你们可以去读地上那个人的意识 这是她们的谎言
 
