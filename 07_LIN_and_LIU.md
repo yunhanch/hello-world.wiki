@@ -503,7 +503,7 @@ ________________________________________________________________________________
 
 [or:wo live|birth sex work|interview cn am no en se yq:wl|威联] # {nci} # {浮城谜事 钟南山}
 
-[1)TR(5)(ok) 2)AM(5)(lk:lin) 3)MI(5)(lk:li) 4)AM(1)][1)林黛玉(lz|林朱(l->z)|云南|yn [芙蓉|FR|法] ma[马|午|wu|龙马精神] and zi[子])^(gwas)(no) 2)薛宝钗(gz|贵州 mo til dan|sat 牡丹|MD|橙|major depression)^(cosmo)(no) 3)李元春^(jupyter|chemaxon)(no) 4)朱青云^(qy)] # {九月 一个叫木头 一个叫马尾} # {红学 奇葩说 林心如 张珊珊 水木汀 绿妖 叶倾城 那些离经叛道的女作家} # {fuma moba hunt-cloud huntmi allin kjartan}
+[1)TR(5)(ok) 2)AM(5)(lk:lin) 3)MI(5)(lk:li) 4)AM(1)][1)林黛玉(lz|林朱(l->z)|云南|yn [芙蓉|FR|法] ma[马|午|wu|龙马精神] and zi[子])^(gwas)(no) 2)薛宝钗(gz|贵州 mo til dan|sat 牡丹|MD|橙|major depression)^(cosmo)(no) 3)李元春^(jupyter|chemaxon)(no) 4)朱青云^(qy)] # {九月 一个叫木头 一个叫马尾} # {红学 奇葩说 南京大学 北京大学 林心如 张珊珊 水木汀 绿妖 叶倾城 张爱玲 琼瑶 那些离经叛道的女作家} # {fuma moba hunt-cloud huntmi allin kjartan}
 
 [tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
 
