@@ -505,7 +505,7 @@ ________________________________________________________________________________
 
 [tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
 
-[qy|yw|zz|zy|yc|mz|us blue president black woman] <- {mz/blue gm/green (zi) | gh/red mj/blue (ye)} # {02.04.2023} # {I always support right，but I am myself}
+[yw|qy:qz|zz|zy|yc|mz|us blue president black woman] <- {mz/blue gm/green (zi) | gh/red mj/blue (ye)} # {02.04.2023} # {I always support right，but I am myself}
 
 [zi(uk|en|ok) xi(cn) 澎湃(us) canon(ca|wl|no|en) snow] # {21.03.2023 孤勇者 春分 英语听力} # {28.03.2023 youtube colorful powerful wonderful} # {highlight family}
 
