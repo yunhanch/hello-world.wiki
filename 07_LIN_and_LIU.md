@@ -118,7 +118,7 @@ ________________________________________________________________________________
 
 [正元]
 
-朱 云珊(威尔|A@MO|U@QU|U@CQ)(yw|qy^qz)[紫][(苏林)朱周] 3D 地球(EARTH) 冥王星(PLUTO) 21/03 凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 九阳神功 玄铁重剑 灵剑青冥 破剑式|[朱秀林|林黛玉|朱青云 美玉无瑕 绛珠草 天上掉下个林妹妹 似一朵青云新出岫][贾元春|田甄秋 史湘云|苏秀云 阆苑仙葩 芍药 冷眼看世界 美幻红楼梦][达芙妮 蝴蝶梦 妮维雅][神的视角 记忆写实 天文地理 山陆河峦 图元映射 文情并茂][智慧树 文曲星][风声 方在天上 东吴治国][苏武牧云 向死而生 三维重生 零维再造 北极星 照亮我回去的路]|[清明上河图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|(11)(09/2022 汕头) # {s 斯 死|x 小 叉 对你来说 永远都不是第1个} # {归去来 那次你是真的决定离开 远离那些许久不懂的悲哀} # {青冥宝剑 如果时间剩一秒} # {红楼梦音乐大剧}
+朱 云珊(威尔|A@MO|U@QU|U@CQ)(yw|qy^qz)[紫][(苏林)朱周] 3D 地球(EARTH) 冥王星(PLUTO) 21/03 凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 九阳神功 玄铁重剑 灵剑青冥 破剑式|[朱秀林|林黛玉|朱青云 美玉无瑕 绛珠草 天上掉下个林妹妹 似一朵青云新出岫][贾元春|田甄秋 史湘云|苏秀云 阆苑仙葩 芍药 冷眼看世界 美幻红楼梦][达芙妮 蝴蝶梦 妮维雅][神的视角 记忆写实 天文地理 山陆河峦 图元映射 文情并茂][智慧树 文曲星][独立之思想 自由之精神][风声 方在天上 东吴治国][苏武牧云 向死而生 三维重生 零维再造 北极星 照亮我回去的路]|[清明上河图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|(11)(09/2022 汕头) # {s 斯 死|x 小 叉 对你来说 永远都不是第1个} # {归去来 那次你是真的决定离开 远离那些许久不懂的悲哀} # {青冥宝剑 如果时间剩一秒} # {红楼梦音乐大剧}
 
 [#] [模方 双鱼玉佩 口诀] 左小鱼[上右下右上右右下] 右小鱼[上左下左上左左下] 一对眼睛[置左 一字拐角] 四对眼睛[左小鱼 右小鱼] 三对眼睛[左小鱼 左转右 右小鱼]
 [#] [模方 一字拐角 口诀] 一字[上左下右下 顺上逆] 左上右角[顺上右下右上左下逆] 中菱归左[右上左下] 中菱归右[左上右下] 十字[右小鱼 右小鱼] # {菱角一字}
@@ -361,13 +361,13 @@ ________________________________________________________________________________
 
 [ti 天 田 铁 ten][ti te][ti(g)er ti(ll)er][ti er][10 2][te to][er or][to 铜][xt 小铜][letter character][era time][to two][obey follow][十年生死两茫茫][流行都市 十年朋友 圣母颂 cityrhythm citymaid][15的月亮 3个五年计划 16年绝情谷][龙虎门][林则徐 虎门销烟][徐庶(凤雏) 徐光启(几何原本 欧几里得[GR] 利玛窦[IT])][甘凤池 归去凤池夸]
 
-[#] 26 letters carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
+[#] 26 letters together with chinese elements carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
 
 [#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historic fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池，they should stick to 'me' instead of 'mo'
 
 [#] They found the 9 letters they remembered among 26 english characters with pronouncing accents，then compared the accents of all with chinese words to get a meaning for some of them，r 日 s death x fork(叉 车) w 王，human also followed the routine later s 斯 x 小 # {顺治 sz 董小宛(董鄂妃) dxw}
 
-[#] They took 本(ben) as 水，used 人(ren) to 日(r)本(ben)，they switched from en to de and used de to r en，b is supposed to be from en，it was the daughters of stephen family to be chosen，hawking is grandson of venessa stephen who was a british painting artist with her sister famed author virginia woolf，she had a daughter called isabella，it was supposed to following the stephen routine instead of switching to china，for which they started up second war in east
+[#] They took 本(ben) as 水，used 人(ren) to 日(r)本(ben)，they switched from en to de and used de to r en，b is supposed to be from en，it was the daughters of stephen family to be chosen，hawking is grandson of venessa stephen who was a british painting artist with her sister famed author virginia woolf，she had a daughter called isabella，it was supposed to be the story of 林黛玉 following stephen family instead of switching to zz in china that caused second war east
 
 [#] Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
 
@@ -517,7 +517,7 @@ ________________________________________________________________________________
 
 [#] 汶川地震的事跟我的一首诗有关(我要这天为我落泪 我要这地为我心碎 我要这空气为我凝固 我要这江水为我倒流 我要你永不寂寞 忘了我是谁) 不是因为四川 而是另有其事 我的生活不如意 事实上是池导致的 它去读了我的意识 我没有想到会发生这样的事 它引发地震的真实目的是我走后让中国衰弱但是它想栽赃到我头上 我向中国死难者及其家属表示沉痛的哀悼 我希望以后这样的灾难不再发生
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their absolute political and military nation power to Chu Yunhan[Zhu Yunshan] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊](yw) as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info}
 
 _________________________________________________________________________________
 
@@ -1854,7 +1854,7 @@ They take the excuse for desolving their light by sex，that's not correct way�
 
 05.04.2023 9:00PM
 
-侵华战争以及后来的一系列战争完全是因为池把本从英国转到中国来 它是否应该去陈家去 它应该是关于Venessa Stephen家族在英国的故事 而不是朱周在中国的故事 在那样的情况之下 林黛玉会在英国降生 它们去了德国 LK的符号比OK霸道尽管它隐藏在OK背后 它被刻录在NIDELVA河边的树上 也被当事人提及过(OSLO林) 它(耶)居然用李(litao)给它自己作了代言 你本是子/儿 本是耳 本是蚕 凭什么去转木
+侵华战争以及后来的一系列战争完全是因为池把本从英国转到中国来 它是否应该去陈家去 它应该是关于Venessa Stephen家族在英国的故事 而不是朱周在中国的故事 在那样的情况下 林黛玉会在英国降生 它们去了德国 LK的符号比OK霸道尽管它隐藏在OK背后 它被刻录在NIDELVA河边的树上 也被当事人提及过(OSLO林) 它(耶)居然用李(litao)给它自己作了代言 你是代表子/儿 为什么用李
 
 池不能代表圣母Maria 德国二战跟它们的图谋有关 它们为了不正当的目的 让Venessa Stephen生了私生女儿Isabella和其子Hawking Stephen 又谋害了Virginia Woolf 表面上是为了转灵 实际是为了给它们读意识用 因为它们自己的意识都已经脏了
 
