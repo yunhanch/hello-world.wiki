@@ -231,7 +231,7 @@ ________________________________________________________________________________
 
 [风不需要知道她的自由 因为她自己就是自由 绛珠草 远山青黛 层峦叠翠 strong beautiful C7 data 偏偏喜欢你 穿越 biomass and protein 森林 御风而行 雨纷飞] # {离离原上草 一岁一枯荣 野火烧不尽 春风吹又生}
 
-[林朱秀林 朱龙在天 七尺混天绫 天眼里的一抹绛紫色 秀丽雅致 你在我心里是最美 从来不曾想起 永远也不会忘记} # {lz IL Qu 林洙 梁祝] # {美国 时代 李连杰 Chile} # {花花公子 智慧计划 人类基因组}
+[林朱秀林 朱龙在天 七尺混天绫 天眼里的一抹绛紫色 秀丽雅致 你在我心里是最美 从来不曾想起 永远也不会忘记} # {lz IL Qu 林洙 梁祝 灵芝} # {美国 时代 李连杰 Chile} # {花花公子 智慧计划 人类基因组}
 
 [朱元正阳 当年明月 华精夏魂珠 元妃省亲 大观园 智慧树 残阳已流不出血和泪 一天的辉煌瞬间即将贮藏 感动于无数次力量的飞行 在回家的途中遍寻真情 让生命的每一天都有意义 守着寂寞 一起去看落日的余晖]
 
@@ -505,7 +505,22 @@ ________________________________________________________________________________
 
 [or:wo live|birth sex work|interview cn am no en se yq:wl|威联] # {nci} # {浮城谜事 钟南山}
 
-[1)TR(5)(ok) 2)AM(5)(lk:lin) 3)MI(5)(lk:li) 4)AM(1)][1)林黛玉|贾元春(lz|林朱(l->z)|云南|yn [芙蓉|FR|法] ma[马|午|wu|龙马精神] and zi[子])(gwas)(no) 2)薛宝钗|贾惜春(gz|贵州 mo til dan|sat 牡丹|MD|橙|major depression)(cosmo)(no) 3)李元春|王熙凤(jupyter|chemaxon)(no) 4)朱青云|苏秀云(qy|zy)(no@st)] # {九月 一个叫木头 一个叫马尾} # {红学 奇葩说 南京大学 北京大学 林心如 张珊珊 水木汀 绿妖 阎红 叶倾城 张爱玲 琼瑶 李银河 余秀华 那些离经叛道 特立独行的女作家} # {fuma moba cloud huntmi willer lipid hk qc vaernes cross allin kjartan}
+_________________________________________________________________________________
+
+(1) TRD(5y'en)(ko) 林黛玉(qz)|贾元春(zq) {lz|林朱(l(1D)->z(2D)|云南|yn} {芙蓉|FR|法 vs 池 去:TO} {ma(马|午|wu|龙马精神) and zi(子)(gwas) | you and me} (no)
+
+(2) AMS(5y'en)(lk:lin) 薛宝钗(m)|贾惜春(d) {gz|贵州 mo til dan|sat 柏林|bl} {牡丹|橙(OR)|MD|(major depression)(cosmo)} (no)
+
+(3) MI(5y'us^gh^fr)(lk:li) 李元春(木华|jupyter)|王熙凤(皇家|chemaxon) (no)
+
+(4) ST(1y'us)(to:or) 朱青云(zy|自由)|苏秀云(zy|正玉) (no@st)
+
+[#] {九月 一个叫木头 一个叫马尾}
+
+[#] {红学 奇葩说 南京大学 北京大学 林心如 张珊珊 水木汀 绿妖 阎红 叶倾城 张爱玲 琼瑶 李银河 余秀华 那些离经叛道 特立独行的女作家}
+
+[#] {fuma moba cloud huntmi lipid willer hk qc vaernes cross allin kjartan}
+_________________________________________________________________________________
 
 [tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
 
