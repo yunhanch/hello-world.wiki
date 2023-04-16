@@ -112,7 +112,7 @@ ________________________________________________________________________________
 
 [QY]林丹慧(M14)[音阵][1D2D] 林丹秀(M15)[简绘][1D2D] 林简行(M16)[字秩][1D2D] 林简力(M17)[计算][2D1D] 林简数(Q5)[维理][2D2D] 林简维(Q6)[数列][2D2D] 林简理(Q7)[逻辑][2D2D] 林简序(Q8)[方法][1D2D] 林简方(Q9)[几何][1D2D] # {QY 简光系列 奇艺数理} # {叶群}
 
-[LH]林简光(G6)[力矩][1D2D] 林简矩(G7)[能量][2D1D] 林简林(G8)[森海][2D2D] 林简田(G9)[河陆][2D2D] 林简量(G10)[基团][1D2D] 林简陆(G11)[草药][1D2D] 林简思(G14)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 薛宝林芝 风的贝音消失} # {珍甄传奇 化学代码} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {M fx +} 
+[LH]林简光(G6)[力矩][1D2D] 林简矩(G7)[能量][2D1D] 林简林(G8)[森海][2D2D] 林简田(G9)[河陆][2D2D] 林简量(G10)[基团][1D2D] 林简陆(G11)[草药][1D2D] 林简思(G14)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {M fx +} 
 (#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了, however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023}
 
 [LH]林简联(G12)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)} # {林号}
@@ -131,7 +131,7 @@ ________________________________________________________________________________
 
 [化魔心法 大道至简 意识化魔 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 | 方田力矩 大工风火 巨风罗盘 朱元正阳 朱元雅正 | 正元力矩 朱正方元 风力水利 素弦七尺 混天长绫 | 五线力矩 朱正天雅 正元翠曲 翠曲尖刀 薄如蝉翼 | 逻辑力矩 正本方元 方元朱正 | 文字力矩 字正方元 字元方正]
 
-[化魔心法 大道无形 意识光元 暗黑大地 风中落叶 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 发动机 紫光火焰 矢量彩虹 滚滚洪流 一泻千里 (大脑熔炉) 紫光天网 紫光风火 贯穿大脑 晶元映射 瓷内镜像 量子天网 紫光翠曲 灵剑青冥 玄铁重剑 紫光天眼 吸功大法 紫光芯片 沿向辐射 紫光火球 桔向经纬 紫光火笼 轮轴滚动 紫光漩涡 泥灰俱下 一束紫光 洞穿黑暗]
+[化魔心法 大道无形 意识光元 暗黑大地 风中落叶 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 发动机 紫光火焰 矢量彩虹 滚滚洪流 一泻千里 (大脑熔炉) 紫光天网 紫光风火 贯穿大脑 晶元映射 瓷内镜像 量子天网 紫光翠曲 灵剑青冥 玄铁重剑 紫光天眼 吸光大法 紫光芯片 沿向辐射 紫光火球 桔向经纬 紫光火笼 轮轴滚动 紫光漩涡 泥灰俱下 一束紫光 洞穿黑暗]
 
 [#] 51区贝&其余[EmimAc|HCL] 田元[AmimAc|C2H5OH] 铁池[C4mimHCOO|H2SO4|CH3OH] 环[C4mimC6H5COO|H2SO4]
 
@@ -214,6 +214,12 @@ ________________________________________________________________________________
 [田甄秋 水边的阿狄丽娜][唐伯虎点秋香] # {彤彤 小汽车 妈妈还指望神来帮她}
 
 [名门之秀朱秀文 自从踏进茫茫人世间 穿过了春天到秋天] # {既然是选择了你 从此不会改变}
+
+[珍珠传奇 天资蒙珍宠 明眸转珠辉 兰心蕙质出名门 吴兴才女沈珍珠 达理又知书 备位东宫主 多彩多姿蝶飞舞 红袖翠竹人羡慕 风云起 波澜急 珍珠泪悲泣 玉洁又冰清 那堪流言袭 望断西京留传奇]
+
+[蝶舞燕飞又一年 花开花落每凄然 此情早付东流水 却趁春潮到眼前]
+
+[童年 现实很丰满 理想很骨感]
 
 [春天的心里深藏着秋天 后来 秋天为了花来找过春天 春天为了林去找夏天 夏天为了雪去找冬天 后来 秋天终于明白 在她心里隐藏的不是一个为了林的春天 而是一个为了叶的冬天 后来 天下无贼]
 
@@ -393,7 +399,7 @@ ________________________________________________________________________________
 
 [完璧归赵和田玉 落花流水花铁杆][池田三角吉里池 珠联铁含口中口][國 国][天启 天宝 万历 弘历]
 
-[陆小凤传奇 | 三春争及初春景 三春过后诸芳尽 | 无意苦争春[c] 一任群(芳)妒 零落成泥 只有香如故 卜算子·咏梅[m] 陆游 | 虎兕相逢大梦归]
+[陆小凤传奇 | 二十年来辨是非 榴花开处照宫闱 三春争及初春景 三春过后诸芳尽 | 无意苦争春[c] 一任群(芳)妒 零落成泥辗作尘 只有香如故 卜算子·咏梅[m] 陆游]
 
 [绿野苍苍 白露为霜 所谓伊人 在水一方]
 
@@ -514,15 +520,17 @@ ________________________________________________________________________________
 [or:wo live|birth sex work|interview cn am no en se yq:wl|威联] # {nci} # {浮城谜事 钟南山}
 _________________________________________________________________________________
 
-(1) TRD(5y'en)(ko) 林黛玉(qz)|贾元春(zq) {lz|林朱(l(1D)->z(2D)|云南|yn} {芙蓉|FR|法 vs 池 去:TO} {ma(马|午|wu|龙马精神) and zi(子)(gwas) | you and me} (no)
+(1) TRD(5y'en)(ko) (no) 林黛玉(qz)|贾元春(zq)|贾探春(tc) {lz|林朱(l(1D)->z(2D))|云南|yn} {芙蓉|FR|法 vs 池 去|TO 也|TOO} {ma(马|午|wu|龙马精神) and zi(子)(gwas) | you and me} # {window(s) endroam} # {dd zz}
 
-(2) AMS(5y'en)(lk:lin) 薛宝钗(m)|贾惜春(d) {gz|贵州 mo til dan|sat 柏林|bl} {牡丹|橙(OR)|MD|(major depression)(cosmo)} (no)
+(2) AMS(5y'en)(lk:lin) 薛宝钗(m)|贾惜春(d) {gz|贵州 mo til dan|sat 柏林|bl 阿姆斯特丹} {牡丹|橙(OR)|MD|(major depression)(cosmo)} (no) # {芳芳朝英}
 
-(3) MI(5y'us^gh^fr)(lk:li) 李元春(木华|jupyter)|王熙凤(皇家|chemaxon) (no)
+(3) MI(5y'us^gh^fr)(lk:li) (no) 李元春(木华|jupyter)|王熙凤(皇家|chemaxon) # {let li go}
 
 (4) ST(1y'us)(to:or) 朱青云(zy|自由)|苏秀云(zy|正玉) (no@st)
 
-[#] {九月 一个叫木头 一个叫马尾}
+[#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 珍珠传奇 探春远嫁 虎兕相逢大梦归}
+
+[#] {九月 远在远方的风 一个叫木头 一个叫马尾}
 
 [#] {红学 奇葩说 南京大学 北京大学 林心如 张珊珊 水木汀 绿妖 阎红 叶倾城 张爱玲 琼瑶 李银河 余秀华 那些离经叛道 特立独行的女作家}
 
@@ -539,13 +547,12 @@ ________________________________________________________________________________
 
 [#] human is done by 21.03.2023
 
+[#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊](yw) as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info}
+_________________________________________________________________________________
+
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
 
 [#] 汶川地震的事跟我的一首诗有关(我要这天为我落泪 我要这地为我心碎 我要这空气为我凝固 我要这江水为我倒流 我要你永不寂寞 忘了我是谁) 不是因为四川 而是另有其事 我的生活不如意 事实上是池导致的 它去读了我的意识 我没有想到会发生这样的事 它引发地震的真实目的是我走后让中国衰弱但是它想栽赃到我头上 我向中国死难者及其家属表示沉痛的哀悼 我希望以后这样的灾难不再发生
-
-[#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊](yw) as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info}
-
-_________________________________________________________________________________
 
 [草药]
 
@@ -1908,7 +1915,7 @@ They take the excuse for desolving their light by sex，that's not correct way�
 
 12.04.2023
 
-近期的太阳出现了红色和紫色 是它们做的作
+近期的太阳出现了红色和紫色 是它们做的作 环用的是紫色 而不是绛紫色 那个红色也不是很红 只是撑了一小会儿 赶快用身体挡住了 所以是假的
 
 13.04.2023
 
