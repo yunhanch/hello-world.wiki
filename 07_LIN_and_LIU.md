@@ -520,13 +520,13 @@ ________________________________________________________________________________
 [or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山}
 _________________________________________________________________________________
 
-(1) TRD(5y'en)(ko:or) 林黛玉(qz)|贾元春(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 vs 池 去|TO 也|TOO} {you and me} {zz} {gwas} {canon} (no) # {window(s) endroam}
+(1) TRD(5y'en)(ko:or) 林黛玉(智)(qz)|贾元春(慧)(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 vs 池 去|TO 也|TOO} {you and me} {zz} {gwas} {canon} (no) # {window(s) endroam}
 
-(2) AMS(5y'en)(lk:lin) 薛宝钗(md) 林朝英 {gz|贵州 dz|德州 mo til dan|sat 柏林|BL 阿姆斯特丹} {牡丹|橙(OR)|MD|(major depression)} {snow} (no) # {cosmo unique fingerprint}
+(2) AMS(5y'en)(lk:lin) 薛宝钗(md) 林朝英(风) {gz|贵州 dz|德州 mo til dan|sat 柏林|BL 阿姆斯特丹} {牡丹|橙(OR)|MD|(major depression)} {snow} (no) # {cosmo unique fingerprint}
 
-(3) MI(5y'us^gh^fr)(lk:li) 李元春(木华|jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go}
+(3) MI(5y'us^gh^fr)(lk:li) 李元春(木|jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go}
 
-(4) CN(1y'us)(to)(gr) 贾探春(金)|王熙凤(西) {zy|自由 zy|正玉 wy|文艺} {珍珠传奇} (x) # {chemaxon molecular weight}
+(4) CN(1y'us)(to)(gr) 贾探春(金)|王熙凤(聪) {zy|自由 zy|正玉 wy|文艺} {珍珠传奇} (x) # {chemaxon molecular weight}
 
 [#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 虎兕相逢大梦归}
 
