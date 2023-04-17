@@ -520,13 +520,13 @@ ________________________________________________________________________________
 [or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山}
 _________________________________________________________________________________
 
-(1) TRD(5y'en)(ko) (no) 林黛玉(qz)|贾元春(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {芙蓉|FR|法 vs 池 去|TO 也|TOO} {ma(马|午|wu|龙马精神) and zi(子)(gwas) | you and me} # {zz} ## {window(s) endroam}
+(1) TRD(5y'en)(ko:or) 林黛玉(qz)|贾元春(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 vs 池 去|TO 也|TOO} {you and me} {zz} {gwas} {canon} (no) # {window(s) endroam}
 
-(2) AMS(5y'en)(lk:lin) 薛宝钗(md) {gz|贵州|dz|德州 mo til dan|sat 柏林|bl 阿姆斯特丹} {牡丹|橙(OR)|MD|(major depression)(cosmo)} # {芳芳朝英} (no)
+(2) AMS(5y'en)(lk:lin) 薛宝钗(md) 林朝英 {gz|贵州 dz|德州 mo til dan|sat 柏林|BL 阿姆斯特丹} {牡丹|橙(OR)|MD|(major depression)} {snow} (no) # {cosmo unique fingerprint}
 
-(3) MI(5y'us^gh^fr)(lk:li) 李元春(木华|jupyter) (no) # {新贵妃醉酒} ## {let li go}
+(3) MI(5y'us^gh^fr)(lk:li) 李元春(木华|jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go}
 
-(4) ST(1y'us)(to:or) 朱青云(zy|自由)|苏秀云(zy|正玉)|朱云珊(yw|文艺)|贾探春(tc|金)|王熙凤(chemaxon) # {珍珠传奇} (no@st)
+(4) CN(1y'us)(to)(gr) 贾探春(金)|王熙凤(西) {zy|自由 zy|正玉 wy|文艺} {珍珠传奇} (x) # {chemaxon molecular weight}
 
 [#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 虎兕相逢大梦归}
 
@@ -1929,6 +1929,6 @@ They take the excuse for desolving their light by sex，that's not correct way�
 
 16.04.2023
 
-性是它们用来颠倒是非黑白的一个手段 它们在性方面特别为人考虑 因为它们认为人有性人需要性 这样它们就有了利用的空间 然而它们的性停留在极低的肉欲档次 上升不到精神高度 人不需要它们为他们考虑 它们中了魔识 面临活(live)的问题 把活或者成了生(life) 借着或(OR)的名义去搞生(birth) 又借着生的名义去搞性(sex)
+性是它们用来颠倒是非黑白的一个手段 它们在性方面特别为人考虑 因为它们认为人有性人需要性 这样它们就有了利用的空间 然而它们的性停留在极低的肉欲档次 上升不到精神高度 人不需要它们为他们考虑 它们中了魔识 面临活(live)的问题 把活或者成了生(life) 借着或(OR)的名义去搞性(sex) 借着性(sex)的名义去搞生(birth) 又借着生(birth)的名义去搞绿(gr) 整个世界的秩序都被搞混 朝着熵增的方向发展
 
 ________________________________________________________________________________
