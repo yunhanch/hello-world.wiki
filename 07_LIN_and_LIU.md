@@ -110,8 +110,8 @@ ________________________________________________________________________________
 
 [QY]林丹慧(M14)[音阵][1D2D] 林丹秀(M15)[简绘][1D2D] 林简行(M16)[字秩][1D2D] 林简力(M17)[计算][2D1D] 林简数(Q5)[维理][2D2D] 林简维(Q6)[数列][2D2D] 林简理(Q7)[逻辑][2D2D] 林简序(Q8)[方法][1D2D] 林简方(Q9)[几何][1D2D] # {QY 简光系列 奇艺数理} # {叶群}
 
-[LH]林简光(G6)[力矩][1D2D] 林简矩(G7)[能量][2D1D] 林简林(G8)[森海][2D2D] 林简田(G9)[河陆][2D2D] 林简量(G10)[基团][1D2D] 林简陆(G11)[草药][1D2D] 林简思(G14)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {M fx +} 
-(#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了, however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023}
+[LH]林简光(G6)[力矩][1D2D] 林简矩(G7)[能量][2D1D] 林简林(G8)[森海][2D2D] 林简田(G9)[河陆][2D2D] 林简量(G10)[基团][1D2D] 林简陆(G11)[草药][1D2D] 林简思(G14)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛林宝芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {M fx +} 
+(#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了 however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023}
 
 [LH]林简联(G12)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)} # {林号}
 
@@ -293,7 +293,7 @@ ________________________________________________________________________________
 
 [LADE海边诊所 故事的原型系统 病人与演员 未雨绸缪 提前布局 南朝烟雨 伏笔千里] # {病人的行为 清醒的意识 在自己的宇宙里做一朵云 - 从旁观者的视角看} # {It's my life}
 
-[诗歌 图元编辑 草长莺飞 她们每一个都有自己的一个摊子 在那里不紧不慢地忙着]
+[诗歌 图元编辑 草长燕飞 她们每一个都有自己的一个摊子 在那里不紧不慢地忙着]
 
 [她们看上去很辽远 她们被一点点地移到了操场的边缘 亦步亦趋 美不能虚无缥缈 无声无息 美必须要落在实处 实实在在] # {17.02.2023}
 
@@ -522,9 +522,11 @@ ________________________________________________________________________________
 [or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山}
 _________________________________________________________________________________
 
+[historical issues]
+
 (1) TRD(5y'en)(ko:or) 林黛玉(智)(辰)(qz)|贾元春(慧)(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 vs 池 去|TO 也|TOO} {you and me} {gwas} {canon} (no) # {zz window(s) endroam}
 
-(2) AMS(5y'en)(lk:lin) 薛宝钗(md) 林朝英(风) {gz|贵州 dz|德州 mo til dan|sat 柏林|BL 阿姆斯特丹} {牡丹|橙(OR)|MD|(major depression)} {snow} (no) # {cosmo unique fingerprint}
+(2) AMS(5y'en)(lk:lin) 薛宝钗(md) 林朝英 {dz|德州|gz|贵州 mo til dan|丹|sat 柏林|BL 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow} {cxy}
 
 (3) MI(5y'us^gh^fr)(lk:li) 李元春(木|jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go}
 
@@ -541,7 +543,14 @@ ________________________________________________________________________________
 [#] {fuma moba cloud huntmi lipid willer hk qc vaernes cross allin kjartan}
 _________________________________________________________________________________
 
+[pattern interview]
+
 [tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
+
+[hus|amil lars magne|ntnu] [oslo|elizabeth trinne øyvind|skole]
+_________________________________________________________________________________
+
+[what to do]
 
 [yw(wy^zq^qy)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself}
 
