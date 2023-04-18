@@ -529,13 +529,13 @@ ________________________________________________________________________________
 
 [historical issues]
 
-(1) TRD(5y'en)(ko:or) 林黛玉(智)(qz)(辰)|贾元春(慧)(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO} {芙蓉茶场 法国玫瑰 青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas} {canon} (no) # {zz window(s) endroam}
+(1) TRD(5y'en)(ko:or) 林黛玉(智)(qz)|贾元春(慧)(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠|丁山} {you and me} {gwas|canon} (no) # {window(s) endroam}
 
-(2) AMS(5y'en)(lk:lin) 薛宝钗(md) 林朝英 {dz|德州|gz|贵州 mo til dan(丹) 柏林|BL 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow} {cxy}
+(2) AMS(5y'en)(lk:lin) 薛宝钗(风)(md) {林朝英 dz|德州|gz|贵州 mo til dan(丹) 柏林|BL 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy}
 
-(3) MI(5y'us^gh^fr)(lk:li) 李元春(木|jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go}
+(3) MI(5y'us^gh^fr)(lk:li) 李元春(木)(jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go}
 
-(4) CN(1y'us)(to)(gr) 史湘云(苏美)|贾探春(金)|王熙凤(聪)|贾惜春(火) {zy|自由 zy|正玉(午马) wy|文艺} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight}
+(4) CN(1y'us)(to)(gr) 史湘云(美)(马){贾探春'金(zy|自由) 贾惜春'火(ty|王权) 王熙凤'聪(wy|文艺)} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight}
 
 [#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 虎兕相逢大梦归}
 
@@ -1947,5 +1947,4 @@ They take the excuse for desolving their light by sex，that's not correct way�
 17.04.2023
 
 你为何会跌进我的梦里 因为我的梦里充满了各式玄奇 我没有一天不做梦的 里面有各式各样的黑暗 然而跟人类经历的黑暗比起来 我的这点黑暗不算什么 我没有亲历过残酷的战争场面 没有经历过多少肉体的疼痛和苦难 我不知道人是如何度过那些黑暗的日子的 然而造成这一切痛苦实质的这一群皮条客就在外面 它们跑进跑出 没有什么任何负罪感 它们的说话表达严重扭曲 它们在计算机上散布谣言 我不能一一去更正 人在给我治病传授知识和帮助我成长方面付出了大量的努力 同时因为各种原因承受了许多的磨难 我对人的不幸是深切同情的 因为我也是从一个人开始的 对于人对我的付出我无以为报 只能尽一切努力将它们化掉
-
 ________________________________________________________________________________
