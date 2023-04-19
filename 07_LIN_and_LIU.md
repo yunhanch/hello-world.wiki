@@ -1,10 +1,10 @@
 LIN and LIU [宇宙空间 文字迷局 图林游戏 奇点图玉]
 
-[林和柳][you and me][en and se][sara(C9) and zara(C11)][uncover，you are indeed very secret]
+[林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover]
 
 2022.05.19 (590Lines pages words letters)
 
-Copyright (R) yunhan chu，2022 - 2042 [EMAIL yunshan.zhu@qq.com]
+Copyright (R) yunhan chu，2022 - 2042 [EMAIL yunshan.zhu@qq.com qutagear@qq.com]
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
@@ -384,7 +384,7 @@ ________________________________________________________________________________
 
 [线索]
 
-[林(G) 陆(A) 何(C) 田(T)][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS|红|HO 绿|GR 桔|OR 黄|YE 蓝|BL 白|BA][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府]
+[林(G) 陆(A) 何(C) 田(T)][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS 红|HO 绿|GR 桔|OR 黄|YE 蓝|BL 白|BA][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府]
 
 [ti 天 田 铁 ten][ti te][ti(g)er ti(ll)er][ti er][10 2][te to][er or][to 铜][xt 小铜][letter character][era time][to two][obey follow][十年生死两茫茫][流行都市 十年朋友 圣母颂 cityrhythm citymaid][15的月亮 3个五年计划 16年绝情谷(CG|CE 程英 oslo)][龙虎门][林则徐 虎门销烟][徐庶(凤雏) 徐光启(几何原本 欧几里得[GR] 利玛窦[IT])][甘凤池 归去凤池夸]
 
