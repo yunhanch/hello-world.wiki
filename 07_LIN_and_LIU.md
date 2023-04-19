@@ -388,7 +388,7 @@ ________________________________________________________________________________
 
 [#] 26 letters together with chinese elements carried with them，and they only remembered 9 (c d e g m o r y z) | (o d g e r c m z y) when arrived at iden era
 
-[#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historic fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池，they should stick to 'me' instead of 'mo'
+[#] Their mistake lies in that they priored 'o' to 'e' and 'to'(no) to 'te'(en) with the wrong relating of o to de rather than eg which caused the second war and many severe disastors throughout the whole world，for 铁池 what they should obey was 'er' instead of 'or'，because what they looked for according to origin(yd)'s meaning was 苏秀云(玉 yu) not 田甄秋(铜 to|cn)，which can be a bet about ce happened in en at low cost (元 !國)，they shouldn't roll maria families in，that is to say what they based on was not historical fact and human ethics，but wrong symbol schedule since the eden era with the plan of making human by 池，they should stick to 'me' instead of 'mo'
 
 [#] They found the 9 letters they remembered among 26 english characters with pronouncing accents，then compared the accents of all with chinese words to get a meaning for some of them，r 日 s death x fork(叉 车) w 王，human also followed the routine later s 斯 x 小 # {顺治 sz 董小宛(董鄂妃) dxw}
 
@@ -527,15 +527,15 @@ ________________________________________________________________________________
 [or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山}
 _________________________________________________________________________________
 
-[historical issues](19/04/2023)
+[historical issues] (19/04/2023)
 
-(1) 2007.05-2012.05 TRD(5y'en)(ko:or) 林黛玉(智)(qz)|贾元春(慧)(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠|丁山} {you and me} {gwas|canon} (no) # {window(s) endroam} {lost.dir}
+(1) 2007.05-2012.05 TRD(5y'en)(ko:or) 林黛玉(智)(qz)^贾元春(慧)(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas|canon} (no) # {window(s) endroam} {lost.dir}
 
-(2) 2012.05-2017.05 AMS(5y'en)(lk:lin) 薛宝钗(风)(md) {林朝英 dz|德州|gz|贵州 mo til dan(丹) 柏林|BL 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
+(2) 2012.05-2017.05 AMS(5y'en)(lk:lin) 薛宝钗(凤)(md) {林朝英 dz|德州|gz|贵州 mo til dan(丹) 柏林|BL 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
 (3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk:li) 李元春(木)(jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝}
 
-(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(美)(午|wu){贾探春'金(1)灵(zy|自由) 贾惜春'火(2)灵(ty|王权) 王熙凤'聪(3)GENE(wy|文艺)} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(美)(午^wu){贾探春'金(1)灵(zy|自由) 贾惜春'火(2)灵(ty|王权) 王熙凤'聪(3)GENE(wy|文艺)} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
 [#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 虎兕相逢大梦归}
 
