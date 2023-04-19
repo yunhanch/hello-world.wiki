@@ -1,6 +1,6 @@
 LIN and LIU [宇宙空间 文字迷局 图林游戏 奇点图玉]
 
-[林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover]
+[林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover][y|英|en z|中|cn]
 
 2022.05.19 (590Lines pages words letters)
 
