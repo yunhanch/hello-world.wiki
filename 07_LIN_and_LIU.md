@@ -529,13 +529,13 @@ ________________________________________________________________________________
 
 [historical issues] (19/04/2023)
 
-(1) 2007.05-2012.05 TRD(5y'en)(ko:or) 林黛玉(智)(qz)^贾元春(慧)(zq) {lz|林朱(l(1D)->z(2D))|云南|yn} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas|canon} (no) # {window(s) endroam} {lost.dir}
+(1) 2007.05-2012.05 TRD(5y'en)(ko)(or) 林黛玉(智)(qz)~贾元春(小)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas canon} (no) # {windows endroam} {lost.dir}
 
-(2) 2012.05-2017.05 AMS(5y'en)(lk:lin) 薛宝钗(凤)(md) {林朝英 dz|德州|gz|贵州 mo til dan(丹) 柏林|BL 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
+(2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(凤)(md) {林朝英 dz(德州) gz(贵州) mo til dan(丹) 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
-(3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk:li) 李元春(木)(jupyter) {华清夏魂珠 梦回大唐爱} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝}
+(3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝}
 
-(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(美)(午^wu){贾探春'金(1)灵(zy|自由) 贾惜春'火(2)灵(ty|王权) 王熙凤'聪(3)GENE(wy|文艺)} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(玉)(午)(wu) {贾探春'金(1)灵(zy|自由) 贾惜春'火(2)灵(ty|王权) 王熙凤'聪(3)GENE(wy|文艺)} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
 [#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 虎兕相逢大梦归}
 
