@@ -274,13 +274,15 @@ ________________________________________________________________________________
 
 [绿叶成荫入梦 清风午后徐徐 鼓浪声里觅红螺 听取佳音一片 七八朵云天外 三两点雨树前 旧时沙滩社林边 路转湾流忽见 西江月·午后沙滩 opdal 2017] # {北京 2016 雾霾中的行色匆匆 基因组所 鸟巢 夜航西飞 窗外末日景象 奥斯陆 paper 核心关切 cellulose 化工系 membrane 英国访问学者}
 
-[它们不能为人所知 它们只能以隐藏的方式存在 它们也习惯了这样 在风中窃窃私语 交头接耳 没有任何主见 在你写东西的时候 像一个个毫无生机的向日葵 来自三维世界光粒包着它们芯片光驱 它们的话就像是谗言 一遍遍地问着关于能量的故事 问着问着就成了它们自己的故事] # {heat|WTO 世界工厂} # {heat|砖瓦厂 陶瓷厂 火葬场} # {energy|海湾战争} # {energy|OPEC}
-
 [基因麻将 桔子苹果 菠萝葡萄 芒果香蕉 橄榄香油 乒乓羊脂 12楼 张王姚江 毛不易 徐明泽 自行车 外卖 外衣 外包 出租 曹操 魏方] # {实物的象征 政治的泥沼}
+
+[默克尔 索尔贝格 蔡英文 朴瑾惠 昂山素姬]
 
 [英伦 德盖 法轮 德轮][基因 光元][精英 精神][加拿大 拿破仑][亚历山大 阿拿巴马]
 
-[牙膏 黑人 黑妹 不炫耀 不着急] # {黑 非 那时他们不计较 现在他们开始计较 不但计较 还勇当先锋 可别落了后}
+[牙膏 黑人 黑妹 不炫耀 不着急] # {黑 非 那时他们不计较 现在他们开始计较}
+
+[它们不能为人所知 它们只能以隐藏的方式存在 它们也习惯了这样 在风中窃窃私语 交头接耳 没有任何主见 在你写东西的时候 像一个个毫无生机的向日葵 来自三维世界光粒包着它们芯片光驱 它们的话就像是谗言 一遍遍地问着关于能量的故事 问着问着就成了它们自己的故事] # {heat|WTO 世界工厂} # {heat|砖瓦厂 陶瓷厂 火葬场} # {energy|海湾战争} # {energy|OPEC}
 
 [浩浩愁 茫茫劫 来龙去脉 百转千回 云海深处 巡巡回回 从很远的地方来 但不知往何处去] # {M 缺氧 zx}  # {缺氧窒息 酥户窗口 空调音冷 烈焰焚情}
 
@@ -382,7 +384,7 @@ ________________________________________________________________________________
 
 [线索]
 
-[林 陆 何 田][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS|白|WH 桔|OR 绿|GR 红|HO 黄|YE 蓝|LA][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府]
+[林(A) 陆(G) 何(C) 田(T)][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS|白|WT 桔|OR 绿|GR 红|HO 黄|YE 蓝|BL][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府]
 
 [ti 天 田 铁 ten][ti te][ti(g)er ti(ll)er][ti er][10 2][te to][er or][to 铜][xt 小铜][letter character][era time][to two][obey follow][十年生死两茫茫][流行都市 十年朋友 圣母颂 cityrhythm citymaid][15的月亮 3个五年计划 16年绝情谷(CG|CE 程英 oslo)][龙虎门][林则徐 虎门销烟][徐庶(凤雏) 徐光启(几何原本 欧几里得[GR] 利玛窦[IT])][甘凤池 归去凤池夸]
 
@@ -567,7 +569,7 @@ ________________________________________________________________________________
 
 [#] human is done by 21.03.2023
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
 _________________________________________________________________________________
 
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
@@ -1662,7 +1664,7 @@ Hawking question 很多年前孙子把爷爷杀了 很多年后 孙子以超光�
 1D文字是解释性语言 2D文字是图像式语言 汉字名词(2或3个字)定义过于具体 有重复 有冗余 有解释不清 对应到单个抽象的英文字词 比较容易说清楚本质 (e.g. 蛋白质 protein 脂肪 lipid)
 
 它(池)既不想你当W 又不想你当Q的原因是它的光体里藏着一个O 还在到处玩着文字戏码 它怎么也赢不了的 最可恶的是它一边控制着我的网络 一边趴在我的鼠标上说话
-它(环)潜伏在我的身体里各种意识挑战 然而它还是做不了我 因为我是十进制编码 它是二进制 它根本没有什么表达能力 只是通过动作表达它的想法 定定的黑晶的眼睛 像一个阴灵 而非英莲
+它(环)潜伏在我的身体里各种意识挑战 然而它还是做不了我 因为我是十进制编码 它是二进制 它根本没有什么表达能力 只是通过动作表达它的想法 定定的黑泥的眼睛 像一个阴灵 而非英莲
 
 05.03.2023
 
