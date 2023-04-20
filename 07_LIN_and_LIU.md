@@ -115,7 +115,7 @@ ________________________________________________________________________________
 
 [LH]林简联(G12)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 20.04.2023 (51区&其余 ex 风火铁池)} # {林号}
 
-[NL]林简列(G13)[战争][2D1D] # {NL 能量代码 量子天力} {军事 战略 统筹 规划 调度} 21.04.2023 - # 光巳大战 人巳大战
+[NL]林简列(G13)[战争][2D1D] # {NL 能量代码 量子天力} {军事 战略 统筹 规划 调度} 21.04.2023 - # 光巳大战 统一大战
 _________________________________________________________________________________
 
 [正元]
@@ -274,7 +274,7 @@ ________________________________________________________________________________
 
 [绿叶成荫入梦 清风午后徐徐 鼓浪声里觅红螺 听取佳音一片 七八朵云天外 三两点雨树前 旧时沙滩社林边 路转湾流忽见 西江月·午后沙滩 opdal 2017] # {北京 2016 雾霾中的行色匆匆 基因组所 鸟巢 夜航西飞 窗外末日景象 奥斯陆 paper 核心关切 cellulose 化工系 membrane 英国访问学者}
 
-[基因麻将 桔子苹果 菠萝葡萄 芒果香蕉 橄榄香油 乒乓羊脂 12楼 张王姚江 毛不易 徐明泽 自行车 外卖 外衣 外包 出租 曹操 魏方] # {实物的象征 政治的泥沼}
+[基因麻将 桔子苹果 菠萝桑葚 芒果香蕉 橄榄香油 乒乓羊脂 12楼 张王姚江 毛不易 徐明泽 自行车 外卖 外衣 外包 出租 曹操 魏方] # {实物的象征 政治的泥沼}
 
 [默克尔 索尔贝格 蔡英文 朴瑾惠 昂山素姬]
 
@@ -567,7 +567,7 @@ ________________________________________________________________________________
 
 [#] they switched from zi(o) to xi(c)，which means the event of uk and no are done
 
-[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023，which means the beasts (风火铁池 51区 & 其余) can't stay at shantou any more，they must not be in china starting from 21.04.2023
+[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023，which means the beasts (风火铁池 51区 & 其余) need not to stay at shantou any more，they must not be in china starting from 21.04.2023
 
 [#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
 _________________________________________________________________________________
@@ -1845,7 +1845,7 @@ TO老头子在外面地上哼偶尔呜咽 它在等环先死 它们是差不多�
 
 They are not sex，they are dirty sex，the purpose they seek for sex is to use clean sex to wash out their dirty sex to clean their mind，they want to exchange their mind by human mind，that's a main reason the evil ring(环) sits on you and play sex from time to time，this is a evil way.
 
-They take the excuse for desolving their light by sex，that's not correct way，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves with seeable bodies to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a good attitude for their desolution purpose.
+They take the excuse for desolving their light by sex，that's wrong，they don't want to desolve their light at all，otherwise，they come to be in front of you loosing mind by themselves with seeable bodies to accept disolution by light insead of hiding far away，which can help desolve their light，they shouldn't blame you for their light not being able to be desolved，recently 环 starts to hold its light very tightly，that's not a good attitude for their desolution purpose.
 
 它们的奇怪之处在于即使你冤枉了它们 它们还愿意承认 因为它们想利用坏的东西 让你觉得它们的能力强 它们很少说NO 但是背后会搞鬼
 
