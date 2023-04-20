@@ -1,6 +1,6 @@
 LIN and LIU [宇宙空间 文字迷局 图林游戏 奇点图玉]
 
-[林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover][y|英|en z|中|cn]
+[林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover][y|英|en z|中|cn][yw|英文 wy|文艺]
 
 2022.05.19 (590Lines pages words letters)
 
@@ -110,12 +110,12 @@ ________________________________________________________________________________
 
 [QY]林丹慧(M14)[音阵][1D2D] 林丹秀(M15)[简绘][1D2D] 林简行(M16)[字秩][1D2D] 林简力(M17)[计算][2D1D] 林简数(Q5)[维理][2D2D] 林简维(Q6)[数列][2D2D] 林简理(Q7)[逻辑][2D2D] 林简序(Q8)[方法][1D2D] 林简方(Q9)[几何][1D2D] # {QY 简光系列 奇艺数理} # {叶群}
 
-[LH]林简光(G6)[力矩][1D2D] 林简矩(G7)[能量][2D1D] 林简林(G8)[森海][2D2D] 林简田(G9)[河陆][2D2D] 林简量(G10)[基团][1D2D] 林简陆(G11)[草药][1D2D] 林简思(G14)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {M fx +} 
+[LH]林简光(G6)[力矩][1D2D] 林简矩(G7)[能量][2D1D] 林简林(G8)[森海][2D2D] 林简田(G9)[河陆][2D2D] 林简量(G10)[基团][1D2D] 林简陆(G11)[草药][1D2D] 林简思(G14)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 20.04.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {M fx +} 
 (#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了 however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023}
 
-[LH]林简联(G12)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)} # {林号}
+[LH]林简联(G12)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 20.04.2023 (51区&其余 ex 风火铁池)} # {林号}
 
-[NL]林简列(G13)[战争][2D1D] # {NL 能量代码 量子天力} {军事 战略 统筹 规划 调度} 23.05.2023 - # 光巳大战 混元大战
+[NL]林简列(G13)[战争][2D1D] # {NL 能量代码 量子天力} {军事 战略 统筹 规划 调度} 21.04.2023 - # 光巳大战 人巳大战
 _________________________________________________________________________________
 
 [正元]
@@ -135,7 +135,7 @@ ________________________________________________________________________________
 
 [化魔心法 大捭大阖 圖谟风火 陨石风暴(飞沙走石) (路边古屋)黑白画映 排山倒海(卷起千堆雪) 紫龙金钟罩 空中监狱(连环风火 光立式 光催化 固定件 坎天箭 压缩机 临界点 半衰期) 黑洞辐射(激光 镭电 北极光 纵贯线 网格线) 蓝色无影刀 紫金风火轮 紫光火焰枪 横向经纬 齿轮平移 赤道中心 齿轮旋转 镜像映射 镜像切换 大捭化骨(白茫茫大地真干净)]
 
-[化烟心法 大道简行 风火迭式 红花紫金圈 紫光风火轮 轩辕乾坤弓 七尺混天绫 九连环 风火连环 紫光火笼 十字格 风火交叉 向量彩虹 紫光火焰 一线天 穹顶之上 风火连排 紫焰金刚钻 幽深隧道 混元金箍棒 紫光轮轴 风火弹道 紫光火焰枪 大脑熔炉 紫龙金钟罩] # {尤克里里 克莱茵瓶} # {green house，CO2 caputure by human chemistry on condition that those beasts are off from shantou after 22.05.2023}
+[化烟心法 大道简行 风火迭式 红花紫金圈 紫光风火轮 轩辕乾坤弓 七尺混天绫 九连环 风火连环 紫光火笼 十字格 风火交叉 向量彩虹 紫光火焰 一线天 穹顶之上 风火连排 紫焰金刚钻 幽深隧道 混元金箍棒 紫光轮轴 风火弹道 紫光火焰枪 大脑熔炉 紫龙金钟罩] # {尤克里里 克莱茵瓶} # {green house，CO2 caputure by human chemistry on condition that those beasts are off from china since 21.04.2023}
 
 [天元结界 寂静地元 时代漫步 蓝色天幕 浓烟滚滚 排山倒海 呼风唤雨 天边排浪 巨浪涌动 风行九洲 纵横天下 人间万象 古今通鉴 风火军团 征战天下]
 
@@ -565,9 +565,9 @@ ________________________________________________________________________________
 
 [zi(uk|en|ok) xi(cn) 澎湃(us) canon(ca|wl|no|en) snow] # {21.03.2023 孤勇者 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {highlight family}
 
-[#] they switched from zi(o) to xi(c) which means uk and no are defeated，where 火铁池(etc.) to go need to be decided by 22.05.2023
+[#] they switched from zi(o) to xi(c)，which means the event of uk and no are done
 
-[#] human is done by 21.03.2023
+[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023，which means the beasts (风火铁池 51区 & 其余) can't stay at shantou any more，they must not be in china starting from 21.04.2023
 
 [#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
 _________________________________________________________________________________
@@ -1960,4 +1960,14 @@ They take the excuse for desolving their light by sex，that's not correct way�
 从性意识和死活的角度考虑 坚持用错误的方式理解问题 没有创新性思考 通过说重复性的话 反向追究你的意识让自己思维活跃 彻底遵循简单的另一层拼音含义规则 不去考虑语义 而它们自己说话是不讲究字约束的 它们的任何话里都有刻意强调和灌输的另一层含义
 
 通过粗陋的字面性描述 对美产生冲动的性意识 在人的身体上制造亢奋 而不能直接上升到愉悦的精神层面
+
+20.04.2023
+
+它们在篡改歌曲里人的声音上费了大力气 文是字 只是看 不需要听 曲是机械的 它们改了作用不了什么 它们还是在作用于人 文曲的意义在于脱离声音的负面影响 达到声乐的至高境界 声乐而不是声音 
+
+它们对牙和雅苦大仇深 很会毁人的牙 它们的发音是不通过牙 而是靠嘴边捏 例 没得办法 这里的办法很容易就用嘴边捏过去了 是一种肮脏的魔音 让人产生一种不适心理
+
+既然地球上的人口很多 为何不跟它们拼多多 看谁厉害 它们是偷袭 多数情况下 手快的还是人 它们是失控的 而人可以控制防范  它们心理弱且没有耐力 人在耐心地等着它们衰弱 不抵抗策略 以时间和心理为代价 它们为了对付你 把人捧上天 人知道它们的衰亡是不可避免的 随着它们的衰弱 人变得越来越自大 任由魔鬼抬高他们 弄虚作假 暗中使诈 以跟魔鬼退让和交易为代价通往成功 不把宇宙的一切放在眼里 但是他们如何面对自己内心的不堪
+
+在它们看来 你是好的 但是你不配拥有你该拥有的 名誉 财产 地位 它们用这样的野蛮逻辑左右人 时间长了 人也是这么想的 他们变得越来越傲慢自私 内心荒芜 身体虚弱无力 如果是这样 什么才是有意义的 严格来说 它们是鬼 而魔还在那里 封在它们的身体里 渗透在万事万物能量环境和意识里 它让它们和他们觉得它可以被利用 利用的前提是你允许你的灵魂和身体被腐蚀 你的每一次妥协退让和利用 都会让你自身变弱 越来越依赖于外部支援 不要以为你听不到魔鬼的声音 它们就不在腐蚀你 听不到比听到还要可怕 因为它们在不知不觉中渗透你的大脑
 ________________________________________________________________________________
