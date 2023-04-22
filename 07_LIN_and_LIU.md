@@ -1,6 +1,6 @@
 LIN and LIU [宇宙空间 文字迷局 图林游戏 奇点图玉]
 
-[林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover - I got you painted soul future][y|英|en z|中|cn][yw|英文 wy|文艺]
+[林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover - future，I got you painted soul][y|英|en z|中|cn][yw|英文 wy|文艺]
 
 2022.05.19 (590Lines pages words letters)
 
@@ -570,7 +570,7 @@ ________________________________________________________________________________
 
 [#] they shifted from zi(o) to xi(c)，which means the en(no) event is done
 
-[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023，which means the beasts (风火铁池 51区 & 其余) need not to stay at shantou any more starting from 21.04.2023 in connection with contract/agreement，and they must not be in china from 23.05.2023 on
+[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023，which means the beasts (风火铁池 51区 & 其余) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with contract/agreement
 
 [#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 威联|挪威(wl|no) 以色列(il) 加拿大(ca) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
 _________________________________________________________________________________
