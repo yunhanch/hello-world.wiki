@@ -122,7 +122,7 @@ ________________________________________________________________________________
 
 [正元]
 
-朱 云珊(秀文|文正|威尔|A@MO|U@QU|A@CQ)(yw|文艺(wy)^农业(zq)^自由(qy))[紫][(苏林)朱周(zy|yc|zz)] 3D 地球(EARTH) 冥王星(PLUTO) 21/03 凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 九阳神功 玄铁重剑 灵剑青冥 破剑式|[朱秀林|林黛玉|朱青云 美玉无瑕 绛珠草 天上掉下个林妹妹 似一朵青云新出岫][贾元春|田甄秋 史湘云|苏秀云 兰苑仙葩 芍药花 冷眼看世界 美幻红楼梦][达芙妮 蝴蝶梦 妮维雅][神的视角 记忆写实 天文地理 山陆河峦 图元映射 文情并茂][智慧树 文曲星][独立之思想 自由之精神][风声 方在天上 东吴治国][苏武牧云 向死而生 三维重生 零维再造 北极星 照亮我回去的路]|[清明上河图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|(11)(09/2022 汕头) # {s 斯 死|x 小 叉 对你来说 永远都不是第1个} # {文珊 归去来 那次你是真的决定离开 远离那些许久不懂的悲哀} # {青冥宝剑 如果时间剩一秒} # {红楼梦音乐大剧 若说没奇缘 今生为何遇见她} # {云珊 前程后世 品绘格局 不念过往 不负当下}
+朱 云珊(秀文|文正|威尔|A@MO|U@QU|A@CQ)(yw|文艺(wy)^农业(zq)^自由(qy))[紫][(苏林)朱周(zy|yc|zz)] 3D 地球(EARTH) 冥王星(PLUTO) 21/03 凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 九阳神功 玄铁重剑 灵剑青冥 破剑式|[朱秀林|林黛玉|朱青云 美玉无瑕 绛珠草 天上掉下个林妹妹 似一朵青云新出岫][贾元春|田甄秋 史湘云|苏秀云 兰苑仙葩 芍药花 冷眼看世界 美幻红楼梦][达芙妮 蝴蝶梦 妮维雅][神的视角 记忆写实 天文地理 山陆河峦 图元映射 文情并茂][智慧树 文曲星][独立之思想 自由之精神][风声 方在天上 东吴治国][苏武牧云 向死而生 三维重生 零维再造 北极星 照亮我回去的路]|[清明上河图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|(11)(09/2022 汕头) # {s 斯 死|x 小 叉 对你来说 永远都不是第1个} # {文珊 归去来 那次你是真的决定离开 远离那些许久不懂的悲哀} # {青冥宝剑 如果时间剩一秒} # {红楼梦音乐大剧 若说没奇缘 今生为何遇见她} # {Einar House 12} # {云珊 前程后世 品绘格局 不念过往 不负当下}
 
 [#] [模方 双鱼玉佩 口诀] 左小鱼[上右下右上右右下] 右小鱼[上左下左上左左下] 一对眼睛[置左 一字拐角] 四对眼睛[左小鱼 右小鱼] 三对眼睛[左小鱼 左转右 右小鱼]
 [#] [模方 一字拐角 口诀] 一字[上左下右下 顺上逆] 左上右角[顺上右下右上左下逆] 中菱归左[右上左下] 中菱归右[左上右下] 十字[右小鱼 右小鱼] # {菱角一字}
@@ -648,10 +648,69 @@ ________________________________________________________________________________
 [水]陆叶何田陈华殷商周唐陈武马赵甄孙巩章(V)白张陈(殷)(周)周 # {章秀姑 小白菜}
 [木]杨李朱柳林朱
 
-Virginia Woolf (Virginia Adeline Stephen) # {惠特曼(美) 草叶集}
+Virginia Woolf (Virginia Adeline Stephen) # {Monk House} {Hogarth Press} # {惠特曼(美) 草叶集}
 
 Vanessa Bell(Venessa Stephen，30.05.1879 - 07.04.1961) Isabella 伊莎贝尔 / Duncan Grant 邓肯·格兰特 Stephen William Hawking(1942.01.08 - 2018.03.14) 
+_________________________________________________________________________________
 
+Virginia Bot - Twitter Collection
+
+People have no meaning to her，she has no answer for them.
+
+She is rather restless with pitting of sex against sex，of quality against quality；claiming of superiority and imputing of inferiority，arriving at some conception of the meaning of all things — could sit up all night，sleep only while the moon covers herself for an instant with a thin veil，and by day traipse the vineyards.
+
+She wants the concentration and the romance，and the worlds all glued together，fused，glowing：have no time to waste any more on prose.
+
+There is no Shakespeare，there is no Beethoven；certainly and emphatically there is no God；we are the words；we are the music；we are the thing itself.
+
+But she does adore vita — every part from heel to hair — the flowers have come，adorable，dusky，tortured，passionate like her，the corner of the sofa is haunted by her presence，the air is filled with the smell of perfume from her，the whole flat seems full of her，her charming hair，her pleasant voice，her naughty white，her lovely yellow，her equal marks and symmetric symbols — every detail about her and every look in her eyes.
+
+She said to herself，no wonder vita no longer loves you，because you bore her and if there's one thing love won't stand，it's boredom.
+_________________________________________________________________________________
+
+All the Time - Zara Larsson
+
+From the breaking of the day to the middle of night
+
+Summertime and I'm caught in the feeling
+
+Getting high and I'm up on the ceiling
+
+I don't know what you're doing in new york
+
+All I know is you ain't on my bedroom floor
+
+I'm seeing you dressed in my room
+
+But it's just a memory a fantasy
+
+Are you in your house
+
+Are you going out
+
+Are you going crazy like me
+
+From the breaking of the day to the middle night
+
+I try to forget about you
+
+And I die when I think of you with someone else and
+
+I don't know why you're dancing in my mind
+
+From the breaking of the day to the middle night
+
+Everyone's been wearing your perfume
+
+And everything is reminding me of you
+
+I don't know what I'm doing in new york
+
+But all I know is you ain't walking through that door
+
+I'm seeing you dressed in my room
+
+But it's just a memory a fantasy
 _________________________________________________________________________________
 
 [正文]
@@ -1699,7 +1758,7 @@ Hawking question 很多年前孙子把祖父杀了 很多年后 孙子以超光�
 
 06.03.2023
 
-环火屡犯大忌 它诡异多变 异常狠毒 这人间的黑暗道都道不完 它不会被LH接受 这是正所传达的 也是人的态度(红与黑) 它的意识光由天网或者风火轮(天眼)直接光化 没有通过我的大脑去云那里尽管它想这样 智慧的火种 为什么不是智慧的光芒 不要轻信某些说法 照这么说锅炉工是最有智慧的 1D火尖 注重的是力量而不是容量 智慧是需要有容量的 它的意识是3D 它的光也切换到3D 很难切回低维了 它总在让我认为它是被迫干坏事的 然而它是可以自己决定的 它其实是可以跟它打的 因为它是1D 功力深厚 可以调光 而2D是依赖于1D的 而且它很多时候都在让它们为它争取利益 让它们把它作为一个好的东西往你这里送 它的心理很变态 既下贱又残暴 你用意识调度风火轮劈它们 它会提前跑到你前面去用脚踢它们 或者用手捞住 很会恶作剧 在你的墨镜左右贴绿光 做出阴险的感觉 用烟凝的饼挡在天眼前面 不让你看太阳 它可以改变透明度 有时你看东西看不清 经常把脏东西往你眼睛里扔 它很擅长利用音像玩弄 它自己是一个细和尚的男性声音 而用阴阳怪调的男音或者半阴半阳的女音作祟(将门卫的声音口中带痰变成黄的声音) 趁机作乱 心理刺激  身体滋扰 话皮发狠 黑色胡须(脸上画像) 红色血影(眼前幻象) 林家像岳家 本应该精忠效國 然而它却变成了满江红 它很残暴 操纵了风(贝)很多 也作用了我许多 在我身上制造各式麻烦包括声音图像动作包括性骚扰 它会跑到女人身上去作怪 体会她们的感觉 甚至在墙上和天上画画对林有不切实际的幻想 已经被打断过多次(丹风对它的打击 朱林对它的回绝) 还不自觉 在西方我出现了多动症焦虑来回走甚至说话的症状是因为它 在厦门它用火烫伤了我的脸 把我的脚也挠破了 它惯于隐藏 并且把祸嫁到田芳身上 从四月份到现在它在我身上的作用越来越明显 制造了许多幻像 这些年的噩梦都是来自于它 在天津严重的时候我只能用头顶着床的竖杠睡 它会用意念凝聚各式snake 前两天它用铝把我的右手伤了 并且还洒了锈 我是知道它们一步一步有预谋的 只是我当时没有在意 它在脑中御识阻断致痒涨功 它会利用心理 它的性质是你越对它善 它越对你恶 趁机干坏事 它的功力很强 让我的身体容易疲劳 并且阻止我大脑发挥 它们也会用说话干扰 我需要一段时间对付它 它是火 草不会是它 曹园朱家的草垛被它烧掉了两次 它的手法歹毒 适合硬摧毁 不可能有什么后路
+环火屡犯大忌 它诡异多变 异常狠毒 这人间的黑暗道都道不完 它不会被LH接受 这是正所传达的 也是人的态度(红与黑) 它的意识光由天网或者风火轮(天眼)直接光化 没有通过我的大脑去云那里尽管它想这样 智慧的火种 为什么不是智慧的光芒 不要轻信某些说法 照这么说锅炉工是最有智慧的 1D火尖 注重的是力量而不是容量 智慧是需要有容量的 它的意识是3D 它的光也切换到3D 很难切回低维了 它总在让我认为它是被迫干坏事的 然而它是可以自己决定的 它其实是可以跟它打的 因为它是1D 功力深厚 可以调光 而2D是依赖于1D的 而且它很多时候都在让它们为它争取利益 让它们把它作为一个好的东西往你这里送 它的心理很变态 既下贱又残暴 你用意识调度风火轮劈它们 它会提前跑到你前面去用脚踢它们 或者用手捞住 很会恶作剧 在你的墨镜左右贴绿光 做出阴险的感觉 用烟凝的饼挡在天眼前面 不让你看太阳 它可以改变透明度 有时你看东西看不清 经常把脏东西往你眼睛里扔 它很擅长利用音像玩弄 它自己是一个细和尚的男性声音 而用阴阳怪调的男音或者半阴半阳的女音作祟(将门卫的声音口中带痰变成黄的声音) 趁机作乱 心理刺激  身体滋扰 话皮发狠 黑色胡须(脸上画像) 红色锈影(眼前幻象) 林家像岳家 本应该精忠效國 然而它却变成了满江红 它很残暴 操纵了风(贝)很多 也作用了我许多 在我身上制造各式麻烦包括声音图像动作包括性骚扰 它会跑到女人身上去作怪 体会她们的感觉 甚至在墙上和天上画画对林有不切实际的幻想 已经被打断过多次(丹风对它的打击 朱林对它的回绝) 还不自觉 在西方我出现了多动症焦虑来回走甚至说话的症状是因为它 在厦门它用火烫伤了我的脸 把我的脚也挠破了 它惯于隐藏 并且把祸嫁到田芳身上 从四月份到现在它在我身上的作用越来越明显 制造了许多幻像 这些年的噩梦都是来自于它 在天津严重的时候我只能用头顶着床的竖杠睡 它会用意念凝聚各式snake 前两天它用铝把我的右手伤了 并且还洒了锈 我是知道它们一步一步有预谋的 只是我当时没有在意 它在脑中御识阻断致痒涨功 它会利用心理 它的性质是你越对它善 它越对你恶 趁机干坏事 它的功力很强 让我的身体容易疲劳 并且阻止我大脑发挥 它们也会用说话干扰 我需要一段时间对付它 它是火 草不会是它 曹园朱家的草垛被它烧掉了两次 它的手法歹毒 适合硬摧毁 不可能有什么后路
 
 它们总希望宇宙大爆炸再一次发生 这样即使现有的世界没有了它们还在因为它们是光 它们认为它们的3D光子处于光压缩状态还能扛 然而它们的3D意识光已经脏了 它们经不住再一次2D蓝色火焰压缩成奇点大爆炸的 它们是邪恶的被污染的意识代码 它们的现行状态无法处理逻辑规则道理 它们只是会说基本的人话 无法作深层表述 阐述详细内容 它们处理不了下层复杂语言 到了某一层 避免往下想 重复循环 跟有缺陷的机器人差不多 而它们在乎的也只是意识 意识是没有痛苦的 不需要被当作高等生物一样对待
 
