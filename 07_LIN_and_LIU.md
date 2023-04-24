@@ -75,7 +75,7 @@ ________________________________________________________________________________
 [FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)(1D主体意识)(环)(ranboo)(DJ^代J) 贾环芳 贾惜春 葛英莲 红英 红线 葛志红 林晓红 李莫愁 薛衣人 空空儿} {火车 芳烃 苯环} {致幻}
 [#] {纳粹 二战德国 波兰 奥斯维辛集中营} 
 [#] {梦驼铃 海棠血泪 红色中国 血雨腥风} {台独 疆独 藏独}
-[#] {蝗灾 猪瘟 疯牛 狂犬 黑死}
+[#] {蝗灾 猪瘟 疯牛 狂犬 黑死 蚊蝇 鼠疫} {大饥荒}
 [#] {池田盗火 普罗米修斯} {森林大火 粮仓 化工厂火灾} {交通事故 昆明火车站 温州动车}
 [#] {机械学院 铿锵玫瑰 陶瑞莲 林忆莲 夜太黑 伤痕 北京路 至少还有你}
 
@@ -83,16 +83,17 @@ ________________________________________________________________________________
 
 [FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)(尔)(2D主体意识){贾宝玉}{尔东C}|田和华^荷花(池)(耶)(耳)(JO|DO^代O)(3D主体意识){O:口|本(Ben):水|日(R)|人(Ren)|TO|OR|GR}{贾环}{逃东J}{哈哈儿}
 [#] {龙虎门 望闻问切 古文观止 闻 门中有耳 问 门中有口} 
-[#] {叶公好龙(lee)|吴刚伐木(litao)}
+[#] {叶公好龙(little)|吴刚伐木(litao)}
 [#] {杨村(宋)|廊房(唐) 杨庄(李堡)|杨林(隋唐) 李政道|杨振林}
 [#] {何田华{yk}(麦琪){呼啸山庄 快刀浪子龙城壁 天涯明月刀叶开}|田和华{ok}(汪波){幽灵山庄 龙啸云 独孤剑客阿飞}} # 尘埃落定
 [#] {ti(田)(en) & zh(华)(cn) you and me (olympic)} 
 [#] {理工学院 卡文迪许 李涛 张小春 陈步旋 卞文迪}
 [#] {武汉肺炎 温州 意大利 梵蒂冈}
-[#] {欧阳西毒 东北细菌战} {制冷} {IS}
-[#] {英法战争 法荷战争 南北战争} {海湾战争 巴以冲突} {OPEC石油} {巴基斯坦 朝鲜 核危机} {伊拉克战争 索马里海盗}
+[#] {欧阳西毒 东北细菌战} {制冷}
+[#] {英法战争 法荷战争 南北战争} {海湾战争 巴以冲突} {OPEC石油} {巴基斯坦 朝鲜 核危机}
+[#] {基地组织} {本拉登 萨达姆} {伊拉克战争 索马里海盗} {IS}
 [#] {淞沪战争 侵华战争 解放战争 朝鲜战争 越南战争 缅甸战争}
-[#] {南京大屠杀(烧杀掠夺 奸淫掳掠)} {文革 四人帮 89六四} {勿忘国耻}
+[#] {南京大屠杀(烧杀掠夺 奸淫掳掠)} {文化大革命 四人帮 89六四} {勿忘国耻}
 [#] {唐山地震 汶川地震} {洪水猛兽 冰山 雪崩 海啸 泥石流} {核泄漏 日本 乌克兰 切诺贝利}
 [#] {于特岛 查理周刊 伦敦爆炸案} {台湾 钓鱼岛 南海争端}
 [#] {江边的女儿 饥饿的女儿} {沙漠回声 勿忘我}
@@ -349,11 +350,11 @@ ________________________________________________________________________________
 
 [张志新 孙维世 夜读 太美][红与黑 罪与罚]
 
-[笑傲江湖 旧事重提 庭院深深 你的眼神 人间烟火 爱就爱了 陈琳 王菲 马云 赵薇 玫瑰红 外来妹 辣妹子 三文鱼 阿根廷 孤勇者 春分 雨蝶 独角戏 走天涯 你抽的烟 容易受伤的女人 最后的幸存者 我和我的祖国 惜别的海岸 风吹麦浪 凤飞飞 龙飘飘 问情 繁华过后成一梦 谁的眼泪在月光中凝聚成了霜 情长路更长] # {07.03.2023} # {程响 回响 隆回 回娇龙 李翊君 许茹芸 许美静 14.04.2023}
+[笑傲江湖 旧事重提 庭院深深 你的眼神 人间烟火 爱就爱了 陈琳 王菲 马云 赵薇 致青春 玫瑰红 外来妹 辣妹子 三文鱼 阿根廷 孤勇者 春分 雨蝶 独角戏 走天涯 你抽的烟 容易受伤的女人 最后的幸存者 我和我的祖国 惜别的海岸 风吹麦浪 凤飞飞 龙飘飘 问情 繁华过后成一梦 谁的眼泪在月光中凝聚成了霜 情长路更长] # {07.03.2023} # {程响 回响 隆回 回娇龙 李翊君 许茹芸 许美静 14.04.2023}
 
 [特种兵 士兵突击 我的团长我的团 战狼 索马里海盗] # {张译 吴京}
 
-[WestLife - My Love(coast to coast)，U2 - Cedarwood Road， No Matter What，One Direction - Ready to Run(four)][图灵 霍金 纳什 蒙克] # {chorus nidarosdomen}
+[WestLife - My Love(coast to coast)，U2 - Cedarwood Road， No Matter What(nmw)，One Direction - Ready to Run(four)][图灵 霍金 纳什 蒙克] # {chorus nidarosdomen}
 
 [24式简化太极拳 游龙金凤 游龙穗金 she is such a beautiful woman]
 
@@ -491,7 +492,7 @@ ________________________________________________________________________________
 
 [才自精明志自高 explore plate 后山]
 
-[风声澎湃 父老乡亲 六四天籁 柏林墙 奥林匹克 女高音] # {洪都拉斯}
+[风声澎湃 父老乡亲 六四天籁 柏林墙 奥林匹克 女高音] # {洪都拉斯} {宋祖英 张也}
 
 [灰姑娘 黑天鹅 白雪公主 黑点皇后]
 
@@ -548,7 +549,7 @@ ________________________________________________________________________________
 
 (2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(凤)(md) {林朝英 dz(德州) gz(贵州) mo til dan(丹) 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
-(3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝(LastEmperor)}
+(3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {nmw} {QC.末代皇帝|LastEmperor} {president France}
 
 (4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(玉)(午)(wu) {贾探春'金(1)灵(zy|自由) 贾惜春'火(2)灵(ty|王权) 王熙凤'聪(3)GENE(wy|文艺)} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
@@ -574,7 +575,7 @@ ________________________________________________________________________________
 
 [next to do]
 
-[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quality control，quantum chemistry}
+[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control}
 
 [zi(uk|en|ok) xi(cn) 澎湃(us) canon(ca|wl|no|en) snow] # {21.03.2023 孤勇者 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {highlight family}
 
@@ -582,7 +583,7 @@ ________________________________________________________________________________
 
 [#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023，which means the beasts (风火铁池 51区 & 其余) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with contract/agreement
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 英国(uk) 美国(us) 挪威(no) 以色列(il) 加拿大(ca) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 英国(uk) 挪威(no) 美国(us) 以色列(il) 加拿大(ca) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
 _________________________________________________________________________________
 
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
@@ -1460,7 +1461,7 @@ ________________________________________________________________________________
 [GR|WH:青蒿|大蒜 芹菜|豆腐 竹子|汤元 画 青蒿素 NOBEL 碎叶城 李白 李时珍 本草纲目 金庸 百度 茼蒿 风清扬 北极光|北极星 轻舟已过万重山] [FRUIT TEA]
 _________________________________________________________________________________
 
-[遗团 基原(JO) 基烟组 日记]
+[遗团 基原(JO) 特征魔 基烟组 日记]
 
 它们的功能光(6个分区)是3D空间能量代码经过光压缩后生成的光子组成的 它的解压缩需要通过量子天眼来实现 在相当长的一段时间内能保持原有维度(1D|2D|3D) 它们物理光子1D不容易污染 2D容易一些 污染主要是关于意识光
 它们到了3D空间意识切换到3D的同时其各区物理光子也通过中央处理器调用功力(光子天力)涨功拉伸到3D 它是一个能量分配的问题 在强度和计量之间取得平衡 1D|2D光强度高但是计量要小于3D光 它们不可能是3D意识长期驾驭1D|2D光体的情况 然而一旦它们切换到了3D就无法再切换回1D|2D 所以它们的整体结构是3D 它们用意识凝聚3D内光和外光 它是一种吸力 声音是有可能对它进行打击的 一旦把它们的意识打弱 它们凝不住光 它们的光体也就散了(它们说它们要看人会不会对它们进行有效打击 这是它们的原话)
@@ -2125,7 +2126,7 @@ They take the excuse for desolving their light by sex，that's wrong，they don'
 
 魔鬼躲藏在对你有利的想法里 伺机而动 当你开始采取行动时 它也开始了它的机会之旅 一路添加和植入它的诉求 即使一路披肩斩棘 也会遇见乱象丛生 所以一定要注意你思维的逻辑合理性 它们是高级意识魔 是它的分散式 注重意识表达和心理探测 它们会随时登记报告你的意识虽然未必来自于你 它们的学习能力停留在现有的能力 并不能从你这里学到什么 它们还逗留在汕头 它们承认他们给了我答复(它们说它们是魔鬼 它们的话不可信 它们需要去找他们问清楚 他们应该给它们明确指示)
 
-我不是一个害怕侮辱的人 我不太看重别人对我的看法 假如我不认同他们的观点 这样的事摊在谁的头上 都是一样的 我一直不觉得这些跟我有多少关系 他们从它们那里得到的都是不可靠的东西 也是不该知道的东西 涉及到人的隐私权 我的正派与否 干净与否我自己清楚 不需要人根据非法渠道得来的信息来评价 不知道他们为何在事先没有说明的情况下缺省地把这件事往我身上甩 1) 他们不确定我能否对付它们，这是他们的私心，还有一些难堪的要面对的事 2) 他们希望我能活到22.05.2023，向我兑现他们的政权诺言，至少中国(加拿大 澳大利亚 挪威)是这样的(圣姑.笑傲江湖 LastEmperor canon M fx + AOGER!!! nq)
+我不是一个害怕侮辱的人 我不太看重别人对我的看法 假如我不认同他们的观点 这样的事摊在谁的头上 都是一样的 我一直不觉得这些跟我有多少关系 他们从它们那里得到的都是不可靠的东西 也是不该知道的东西 涉及到人的隐私权 我的正派与否 干净与否我自己清楚 不需要人根据非法渠道得来的信息来评价 不知道他们为何在事先没有说明的情况下缺省地把这件事往我身上甩 1) 他们不确定我能否对付它们，这是他们的私心，还有一些难堪的要面对的事 2) 他们希望我能活到22.05.2023，向我兑现他们的政权诺言，至少中国(法国 挪威 加拿大 澳大利亚)是这样的(圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! nq)
 
 22.04.2023
 
