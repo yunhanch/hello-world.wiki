@@ -549,7 +549,7 @@ ________________________________________________________________________________
 
 (2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(凤)(md) {林朝英 dz(德州) gz(贵州) mo til dan(丹) 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
-(3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {nmw} {QC.末代皇帝|LastEmperor} {president France}
+(3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France}
 
 (4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(玉)(午)(wu) {贾探春'金(1)灵(zy|自由) 贾惜春'火(2)灵(ty|王权) 王熙凤'聪(3)GENE(wy|文艺)} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
