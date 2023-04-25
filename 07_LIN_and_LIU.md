@@ -678,7 +678,7 @@ She wants the concentration and the romance，and the worlds all glued together�
 
 There is no Shakespeare，there is no Beethoven；certainly and emphatically there is no God；we are the words；we are the music；we are the thing itself.
 
-But she does adore vita — every part from heel to hair — the flowers have come，adorable，dusky，tortured，passionate like her，the corner of the sofa is haunted by her presence，the air is filled with the smell of perfume from her，the whole flat seems full of her，her charming hair，her pleasant voice，her lovely white，her naughty yellow，her equal marks and symmetric symbols — every detail about her and every look in her eyes.
+But she does adore vita — every part from heel to hair — the flowers have come，adorable，dusky，tortured，passionate like her，the corner of the sofa is haunted by her presence，the air is filled with the smell of perfume from her，the whole flat seems full of her，her charming hair，her pleasant voice，her naughty white，her lovely yellow，her equal marks and symmetric symbols — every detail about her and every look in her eyes.
 
 She said to herself，no wonder vita no longer loves you，because you bore her and if there's one thing love won't stand，it's boredom.
 _________________________________________________________________________________
