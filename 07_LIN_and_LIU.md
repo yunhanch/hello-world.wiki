@@ -72,7 +72,7 @@ ________________________________________________________________________________
 
 [方|-启-][木|-华-][-朱-|林][风|-火-][-土-|四][花|叶|水][地|O池R][武|铁|铜|银|-金-] # {OR led to split of 田 into two}
 
-[FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)(1D主体意识)(环)(ranboo)(DJ^代J) 贾环芳 贾惜春 葛英莲 红英 红线 葛志红 林晓红 李莫愁 薛衣人 空空儿} {火车 芳烃 苯环} {致幻}
+[FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)(1D主体意识)(环)(ranboo)(DJ^代J) 贾环芳(sat) 贾惜春 葛英莲 红英 红线 葛志红 林晓红 李莫愁 薛衣人 空空儿} {火车 芳烃 苯环} {致幻}
 [#] {纳粹 二战德国 波兰 奥斯维辛集中营} 
 [#] {梦驼铃 海棠血泪 红色中国 血雨腥风} {台独 疆独 藏独}
 [#] {蝗灾 猪瘟 疯牛 狂犬 黑死 蚊蝇 鼠疫} {大饥荒}
@@ -555,11 +555,11 @@ ________________________________________________________________________________
 
 [#] 池(未)叶(子) is not at the side of ma(马)，cann't be transferred from this side，池 is lost OR from west，叶(zi) can be traced back from 朱(周) to 陈 to west
 
-(2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(风)(md) {林朝英 dz(德州) gz(贵州) mo til dan|丹|sat 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
+(2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(风)(md) {林朝英 dz(德州) gz(贵州) mo til sat 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
 (3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France}
 
-(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(玉)(午)(wu) {1)贾探春(su)'金灵'en(ty|王权) 2)贾惜春'火灵(dan)(yq|自由)~王熙凤'聪(yq)GENE(tc|天才)} {mo(su) and zi(sat) 奇点图玉 | 天才计划 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(玉)(午)(wu) {1)贾探春'金灵'en(ty|王权) 2)贾惜春'火灵(yq|自由)~王熙凤'聪(yq)GENE(tc|天才)} {1) 奇点图玉 mo(su) and zi(sat) | 2) 天才计划 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
 [#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 虎兕相逢大梦归}
 
