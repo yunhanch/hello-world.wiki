@@ -553,7 +553,7 @@ ________________________________________________________________________________
 
 (1) 2007.05-2012.05 TRD(5y'en)(ko)(or) 林黛玉(智)(qz)~贾元春(小)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas canon} {lost.dir} (no) # {windows.endroam}
 
-[#] 池叶 is not at the side of ma，cann't be transferred from this side，池 is lost OR from west，叶(zi) can be traced back to 陈 to west
+[#] 池(未)叶(子) is not at the side of ma(马)，cann't be transferred from this side，池 is lost OR from west，叶(zi) can be traced back from 朱(周) to 陈 to west
 
 (2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(凤)(md) {林朝英 dz(德州) gz(贵州) mo til dan(丹) 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
