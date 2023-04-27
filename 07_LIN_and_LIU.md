@@ -81,19 +81,20 @@ ________________________________________________________________________________
 
 [FA]陆地林[四] [MO]何田田[水] [FA]陆地林[土] [DA]陆川秀[四] [DA]何华华[花叶] # {天马行空陆无双 指鹿为马陆展元 指朱为林陆川秀} # {林更新 林芳芳2D主体意识更名为朱小雅(铜)} # {z lu l 1D z 2D cc concept correction}
 
-[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)(尔)(2D主体意识){贾宝玉}{尔东C}|田和华^荷花(池)(耶)(耳)(JO|DO^代O)(3D主体意识){O:口|本(Ben):水|日(R)|人(Ren)|TO|OR|GR}{贾环}{逃东J}{哈哈儿}
+[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)(尔)(2D主体意识){贾宝玉}{尔东C}|田和华^荷花(池)(耶)(耳)(JO|DO^代O)(3D主体意识){O~口|R~日|本(ben)~水|人(ren)|TO|OR|GR}{贾环}{逃东J}{哈哈儿}
 [#] {龙虎门 望闻问切 古文观止 闻 门中有耳 问 门中有口} 
 [#] {叶公好龙(little)|吴刚伐木(litao)}
 [#] {杨村(宋)|廊房(唐) 杨庄(李堡)|杨林(隋唐) 李政道|杨振林}
 [#] {何田华{yk}(洪七公)(麦琪){呼啸山庄 快刀浪子龙城壁 天涯明月刀叶开}|田和华{ok}(黄药师)(汪波){幽灵山庄 龙啸云 独孤剑客阿飞}} # 尘埃落定
 [#] {ti(田)(en) & zh(华)(cn) you and me (olympic)} 
 [#] {理工学院 卡文迪许 李涛 张小春 陈步旋 卞文迪}
-[#] {武汉肺炎 温州 意大利 梵蒂冈} {制冷}
-[#] {欧阳西毒 东北细菌战}
+[#] {武汉肺炎 呼吸机 温州 意大利 梵蒂冈}
+[#] {欧阳西毒 东北细菌战} {磁电声冷}
 [#] {鸦片战争 八国联军 火烧圆明园}
 [#] {英法战争 法荷战争 南北战争}
+[#] {911 世贸大厦 五角大楼}
 [#] {海湾战争 巴以冲突} {OPEC石油} {巴基斯坦 朝鲜 核危机}
-[#] {基地组织} {本拉登 萨达姆} {伊拉克战争 索马里海盗} {IS}
+[#] {恐怖分子 基地组织} {本拉登 萨达姆} {伊拉克战争 索马里海盗} {白色恐怖} {IS}
 [#] {侵华战争 解放战争 朝鲜战争 越南战争 缅甸战争}
 [#] {淞沪战役 南京大屠杀(烧杀掠夺 奸淫掳掠)} {文化大革命 四人帮 89六四} {勿忘国耻}
 [#] {唐山地震 汶川地震} {洪水猛兽 冰山 雪崩 海啸 泥石流} {核泄漏 日本 乌克兰 切诺贝利}
@@ -338,21 +339,21 @@ ________________________________________________________________________________
 
 [榕树下 计算机 网易][NTNU EDUROAM MEMBRANE 开放式校园]
 
-[桃花源记 宁波天一 证悟本质 陈省身][浅浅黄花 怅望西风 海灯传奇 李腊梅]
-
-[张志新 孙维世 夜读 太美][红与黑 罪与罚]
+[桃花源记 宁波天一 证悟本质 陈省身][浅浅黄花 怅望西风 海灯传奇 李腊梅][张志新 孙维世 夜读 太美]
 
 [笑傲江湖 旧事重提 庭院深深 你的眼神 人间烟火 爱就爱了 陈琳 王菲 马云 赵薇 致青春 玫瑰红 外来妹 辣妹子 三文鱼 阿根廷 孤勇者 春分 雨蝶 独角戏 走天涯 你抽的烟 容易受伤的女人 最后的幸存者 我和我的祖国 惜别的海岸 风吹麦浪 凤飞飞 龙飘飘 问情 繁华过后成一梦 谁的眼泪在月光中凝聚成了霜 情长路更长] # {07.03.2023} # {程响 回响 隆回 回娇龙 李翊君 许茹芸 许美静 14.04.2023}
 
 [特种兵 士兵突击 我的团长我的团 战狼 索马里海盗] # {张译 吴京}
 
-[WestLife - My Love(coast to coast)，U2 - Cedarwood Road， No Matter What(nmw)，One Direction - Ready to Run(four)][图灵 霍金 纳什 蒙克] # {chorus nidarosdomen}
+[WestLife - My Love(coast to coast)，U2 - Cedarwood Road， No Matter What(nmw)，One Direction - Ready to Run(four)][图灵 霍金 纳什 蒙克] # {chorus nidarosdomen，地球大合唱(earth chorus)}
 
 [24式简化太极拳 游龙金凤 游龙穗金 she is such a beautiful woman]
 
 [故乡 粉红色的回忆 曾经最美 衣裙漫飞 风姿千万种] # {许巍 志琴 贺~}
 
 [遇见 遇见你最美丽的意外 总有一天我的谜底会揭开] # {梁咏琪 孙燕姿}
+
+[贝瓦儿歌 未名杨柳 兰花亭 让我们荡起双桨 军港之夜 万能和弦 我到人间一趟]
 
 [每逢清明，家家摊杨柳摊饼。杨柳摊饼的味道早已模糊不清，绿盈盈的杨柳低垂在河面的景象却是令人难忘。四月里，春风拂面，细雨纷飞，踏青的人不多，上坟的人不少。近处，绿油油的田野里，黄白纸屑在火光中渐渐化为灰烬；远处，喧哗的公路上，机动车人影呼啸而过，扬起一坯坯尘土。人生的哲学就在这些动静之间。无论多么喧哗，最终都会归于沉寂。]
 
@@ -488,9 +489,9 @@ ________________________________________________________________________________
 
 [好风凭借力 送我上青云][动力 动量 容量][唯有牡丹真国色]
 
-[火焰山 铁扇公主 西门庆 厚黑学 黄莺儿 红孩儿 龙小云]
+[火焰山 铁扇公主 西门庆 厚黑学 黄莺儿 红孩儿 龙小云][红与黑 罪与罚]
 
-[lupin 黄衫少女 杨不悔 红衣少女 葛衣情][杨绛 叶嘉莹]
+[鲁冰花 喀秋莎 黄衫少女 杨不悔 红衣少女 葛衣情][杨绛 叶嘉莹]
 
 [山中高士 西门吹雪][风雅之士][发如雪][有白髪][金簪雪里埋][白雪的痕迹][snow snow snow]
 
@@ -542,24 +543,35 @@ ________________________________________________________________________________
 
 [analytical chemistry applied chemistry phyiscal chemistry quantum chemistry]
 
-[hm(se) 鸿蒙 hongkong|macau 华|木] # {hema}
+[hm(se) 鸿蒙 hongkong|macau 华|木 havard|mit] # {hema}
 
 [ikea(dk) gtiit(south) blue yellow]
 
 [or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山}
 _________________________________________________________________________________
 
+[pattern interview]
+
+[tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
+
+[hus|amil lars magne|ntnu] [oslo|elizabeth trinne øyvind|skole]
+
+[mz 麦周 武进 se ca]
+_________________________________________________________________________________
+
 [historical issues] (19/04/2023)
 
-(1) 2007.05-2012.05 TRD(5y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas canon} {lost.dir} (no) # {windows.endroam}
+(1) 2007.05-2012.05 TRD(5y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas canon} {lost.dir} (no) # {windows.endroam}
 
-[#] 池(未)叶(子) is not at the side of ma(马)，cann't be transferred from this side，池 is lost OR from west，叶(zi) can be traced back from 朱(周) to 陈 to west
+[#] 池(未)叶(子) is not at the side of ma(马)，cann't be transferred from this side，池 is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west
 
 (2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(马)(md) {林芳芳(风) 林朝英 dz(德州) gz(贵州) mo til sat 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
 (3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France}
 
-(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(马)(wu) {1)贾探春'金灵'en(ty|王权) 2)贾惜春'火灵(yq|自由)~王熙凤'聪(yq)GENE(tc|天才)} {1) 奇点图玉 mo and zi | 2) 天才计划 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(马)(wu) {1)贾探春'金灵'en(ty|王权) 2)贾惜春'火灵(yq|自由)~王熙凤'聪(yq)GENE(tc|天才)} {1) LG图玉 mo and zi | 2) 林芳芳(火) 天才计划 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+
+[#] zi is lost sat of west on 火 which must be back first
 
 [#] {潇湘妃子 竹影筛筛 有凤来仪 元妃省亲 虎兕相逢大梦归}
 
@@ -574,22 +586,13 @@ ________________________________________________________________________________
 [#] {Don't Blame (Diviners/Nostalg1a)，Where Does My Heart Beat Now (Nothi - Celine Dion)，Falling Into You (Celine Dion)}
 _________________________________________________________________________________
 
-[pattern interview]
-
-[tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
-
-[hus|amil lars magne|ntnu] [oslo|elizabeth trinne øyvind|skole]
-_________________________________________________________________________________
-
 [next to do]
 
-[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control}
+[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control} # {zc ld}
 
-[zi(uk|en|ok) xi(cn) 澎湃(us) canon(ca|no|en) snow] # {21.03.2023 孤勇者 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {highlight family}
+[佳能(canon ca|no|en) 澎湃(cn|us) ] # {21.03.2023 孤勇者 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {highlight family} # {孙尚香 索菲亚 AI byQ} 
 
-[#] they shifted from zi(o) to xi(c)，which means the en(no) event is done
-
-[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023，which means the beasts (风火铁池 51区 & 其余) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with contract/agreement
+[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (风火铁池 51区 & 其余) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with their so-called contract/agreement
 
 [#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 英国(uk) 挪威(no) 美国(us) 以色列(il) 加拿大(ca) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
 _________________________________________________________________________________
