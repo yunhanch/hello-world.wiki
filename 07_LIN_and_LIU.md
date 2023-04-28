@@ -8,8 +8,8 @@ Copyright (R) yunhan chu，2022 - 2042 [EMAIL yunshan.zhu@qq.com qutagear@qq.com
 
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
-[文天紫云 自由的火种 苏美文艺 九五方正 一剪梅 只此一生 王者天下]
 [朱周 天上朱正雅 地上朱云珊][Independence is more important - vita]
+[文天紫云 自由的火种 苏美文艺 九五方正 文云白智美 一剪梅 只此一生 王者天下]
 [YOU ARE YOURSELF，TO IDENTIFY YOURSELF，TO FIGURE OUT YOURSELF]
 [从我到你的距离是宙元到奇点的距离][天意不可违 当拥有时 请珍惜]
 _________________________________________________________________________________
@@ -355,6 +355,8 @@ ________________________________________________________________________________
 
 [贝瓦儿歌 未名杨柳 兰花亭 让我们荡起双桨 军港之夜 万能和弦 我到人间一趟]
 
+[#] {Human had a lot of literature & art creation，deny you equals to deny themselves，文艺 是激情的来源 文艺是不可以被欺骗的 他们的不幸 他们的苦难 如果没有真情实感 他们写不出那样的作品}
+
 [每逢清明，家家摊杨柳摊饼。杨柳摊饼的味道早已模糊不清，绿盈盈的杨柳低垂在河面的景象却是令人难忘。四月里，春风拂面，细雨纷飞，踏青的人不多，上坟的人不少。近处，绿油油的田野里，黄白纸屑在火光中渐渐化为灰烬；远处，喧哗的公路上，机动车人影呼啸而过，扬起一坯坯尘土。人生的哲学就在这些动静之间。无论多么喧哗，最终都会归于沉寂。]
 
 [江南，点水而过，东风吹着绵密的伤 野径，雨，模糊了渐行渐远的脚印 一些细碎的浅绿，湿润了遥远的荒芜 旧楼，只比昨日更瘦]
@@ -561,15 +563,15 @@ ________________________________________________________________________________
 
 [historical issues] (19/04/2023)
 
-(1) 2007.05-2012.05 TRD(5y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas canon} {lost.dir} (no) # {windows.endroam}
+(1) 2007.05-2012.05 TRD(5y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {gwas canon} {lost.dir} (no) # {windows.endroam}
 
 [#] 池(未)叶(子) is not at the side of ma(马)，cann't be transferred from this side，池 is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west
 
-(2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(马)(md) {林芳芳(风) 林朝英 dz(德州) gz(贵州) mo til sat 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
+(2) 2012.05-2017.05 AMS(5y'en)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英 dz(德州) gz(贵州) mo til sat 柏林(BL) 阿姆斯特丹} {牡丹|MD|(major depression)} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
 
 (3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France}
 
-(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(马)(wu) {1)贾探春'金灵'en(ty|王权) 2)贾惜春'火灵(yq|自由)~王熙凤'聪(yq)GENE(tc|天才)} {1) LG图玉 mo and zi | 2) 林芳芳(火) 天才计划 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(马)(wu) {1)贾探春'金灵'en(ty|王权) 2)贾惜春'火灵(yq|自由)~王熙凤'聪(yq)GENE(tc|天才)} {1)国家计划 林格图玉 mo and zi | 2) 林芳芳(火) 天才计划 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
 [#] zi is lost sat of west on 火 which must be back first
 
