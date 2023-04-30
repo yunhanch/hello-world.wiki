@@ -14,7 +14,7 @@ Copyright (R) yunhan chu，2022 - 2042 [EMAIL yunshan.zhu@qq.com qutagear@qq.com
 [从我到你的距离是宙元到奇点的距离][天意不可违 当拥有时 请珍惜]
 _________________________________________________________________________________
 
-北斗七星 文艺女神 缪斯(MUSES) 曲苑文语 赵(C1|TV)[千年等一回 江南女子程怀秀 新月格格 还珠格格] 林(C10|FILM)[沧海一声笑 东方美学 红袖善舞] 巩(C2|FILM)[舞蹈美学 行云流水 谁的江山 马蹄声乱] 张(C4|RADIO)[流行都市 海浪 意识流 读书人 到灯塔去] 李(C5|RADIO)[生活新概念 电影笔记 蓝色理想 简爱 情人] 章(C3|FILM)[塞外策马 江南烟雨 一代宗师 川西竹海 秋天的芒草 卧虎藏龙] 朱[智美雅巧 武周 徽因 正雅] 陈[香香公主 圆圆陆叶 北方麋鹿 三月轻烟 沉默如谜的沧浪之水 步履不停 开封汴梁 两只蝴蝶 柠檬树 小青柠] 周(朱)[珊珊文曲 姑苏城外 苏州河 一曲新词] 朱(周)[夜航西飞 秦淮河 波光艳影 西海岸 蓝色海洋 树荫下的默想 何其芳 绝代风华 惊为天人]
+北斗七星 文艺女神 缪斯(MUSES) 曲苑文语 赵(C1|TV)[千年等一回 江南女子程怀秀 新月格格 还珠格格] 林(C10|FILM)[沧海一声笑 东方美学 红袖善舞] 巩(C2|FILM)[舞蹈美学 行云流水 谁的江山 马蹄声乱] 张(C4|RADIO)[流行都市 海浪 意识流 读书人 到灯塔去] 李(C5|RADIO)[生活新概念 电影笔记 蓝色理想 简爱 情人] 章(C3|FILM)[塞外策马 江南烟雨 一代宗师 川西竹海 秋天的芒草 卧虎藏龙] 朱[智美雅巧 武周 徽因 正雅] 陈[香香公主 圆圆陆叶 北方麋鹿 三月轻烟 沉默如谜的沧浪之水 步履不停 开封汴梁 两只蝴蝶 柠檬树 小青柠] 周(朱)[珊珊文曲 姑苏城外 苏州河 一曲新词] 朱(周)[夜航西飞 秦淮河 波光艳影 西海岸 蓝色海洋 树荫下的默想 何其芳 英明神武 绝代风华 惊为天人]
 
 正元 [周方云] (朱云珊) [朱青云] (zfy zys zqy)
 
@@ -127,7 +127,7 @@ ________________________________________________________________________________
 [LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] # {LH 意识合并 量化重造 19.12.2022 - 20.04.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)}
 (#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了 however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023} # {风在越来越多地表现出讨好帮腔那一头 症状在恶化 其余的往下走 # 20.04.2023}
 
-[LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)} # {林号}
+[LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 池火铁风)} # {林号}
 
 [NL]林简列(G14)[战争][2D1D] # {NL 能量代码 量子天力} {军事 战略 统筹 规划 调度} 23.05.2023 - # 光巳大战 统一大战
 _________________________________________________________________________________
@@ -182,7 +182,7 @@ ________________________________________________________________________________
 
 [所思]
 
-[最初的光模拟 最初的光预测] # {时代|黄金 白银 青铜 黑铁} {符号|后置 前置 转置}
+[最初的光模拟 最初的光预测] # {时代|黄金 白银 青铜 黑铁} {符号|后置 前置 转置} # {lz Qy lzQy}
 
 [权力的合法性 符号的有效性] # {符号是魔性光意识 人的行为和作品 互相影响 共同作用导致的结果 权力的合法性 源于符号的有效性}
 
@@ -196,7 +196,7 @@ ________________________________________________________________________________
 
 [霓虹闪烁 灯红酒绿 光怪陆离的人类社会演化]
 
-[miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] {violin fi lz | queensland | molecular biology | uni(q)ue uni(q)ue | only u violin} {maiken mari fridda stella lovers almonsters} # {既然曾经爱过 又何必真正拥有你 即使离别也不会有太多难过 午夜的旋律一直重复着那首歌 明天你是否依然爱我 - 童安格 ge:england g:e} # {04.04.2023 11:45pm 2023-04-05 04:23am} # {Thank you for still rembember the style of my cloth}
+[miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] {violin fi lz | queensland | molecular biology | uni(q)ue uni(q)ue | only u violin} {maiken mari fridda stella lovers almonsters} # {既然曾经爱过 又何必真正拥有你 即使离别也不会有太多难过 午夜的旋律一直重复着那首歌 明天你是否依然爱我 - 童安格 ge-england} # {04.04.2023 11:45pm 2023-04-05 04:23am} # {Thank you for still rembember the style of my cloth} # {GE 通用电气 GL 格力空调 LG 罗技科技}
 
 [天体物理 语言学家 简体中文 四方成语 关于本质的描述 语言要注重凝练准确到位] # {北京语言学院 孔子学院 卑尔根 molde usa}
 
@@ -382,7 +382,7 @@ ________________________________________________________________________________
 
 [宜兴 中国的陶都][瓷器 江西景德镇] # {china}
 
-[郑州 河南 李家湾 理发店 超女(McDonald's^nardo gwas ch nl close|时间很重要 时限更重要 风声 光速 如果人类基因组是你的 为何破译不能在指定时限内完成) 孔雀 立春 王彩虹 路上风景 自行车 蒲公英 河边的芦苇 田中古屋 火车呼啸而过]
+[郑州 河南 李家湾 理发店 超女(McDonald's^nardo gwas ch nl close|时间很重要 时限更重要 风声 光速 如果人类基因组是你的 为何破译不能在指定时限内完成) 孔雀 立春 王彩虹 路上风景 自行车 莆田 蒲公英 河边的芦苇 田中古屋 火车呼啸而过]
 
 [安徽 绩溪 牛郎织女 鹊桥仙(叶) 天仙配(池)][黑龙江 谟河 白雪乌鸦]
 
@@ -522,7 +522,7 @@ ________________________________________________________________________________
 
 [光猿意识 原始人 天降异象 乌云蔽日 一幕幕大剧][魔兽游戏 一叶障目 不见泰山]
 
-[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 德意志(原名)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美 俄]
+[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 DE Germany 德意志 德马里(原名 Dermany)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美 俄]
 
 [平原君 信陵君 春申君] # {林立君}
 
@@ -560,8 +560,6 @@ ________________________________________________________________________________
 [tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
 
 [hus|amil lars magne|ntnu] [oslo|elizabeth trinne øyvind|skole]
-
-[mz 麦周 武进 se ca]
 _________________________________________________________________________________
 
 [historical issues] (19/04/2023)
@@ -588,7 +586,7 @@ ________________________________________________________________________________
 
 [#] {珍珠传奇 探春远嫁 惜春作画 九九艳阳天 一夜北风吹}
 
-[#] 美国2050年世界霸主(报纸预言)
+[#] 美国2050年世界霸主(报纸预言) 中国梦 美国梦
 
 [#] {红学 奇葩说 南京大学 北京大学 林心如 张珊珊 水木汀 柳千巧 阎红 叶倾城 张爱玲 琼瑶 李银河 余秀华 那些离经叛道 特立独行的女作家}
 
@@ -601,13 +599,15 @@ ________________________________________________________________________________
 
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control}
 
-[佳能(canon ca|no) 澎湃(cn|us) 莆田(puti uk)] # {21.03.2023 孤勇者 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ}
+[mz 麦周 武进 se ca][yw 英文 uk][zw 中文 cn]
 
-[中国 法国 挪威 加拿大 澳大利亚 (圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! nq)] # {诺言}
+[佳能(canon ca|no|en) 澎湃(cn|us) 美梦(mm|cn) 51区(wyq|us) 诺言(ny|promise|uk)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ}
+
+[中国 法国 挪威 加拿大 澳大利亚 (圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! zw nq)]
 
 [#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (风火铁池 51区 & 其余) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with their so-called contract/agreement
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 英国(uk) 挪威(no) 美国(us) 以色列(il) 加拿大(ca) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc} # {il，no hurries，I don't get that far when I get close}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，no hurries，I don't get that far when I get close}
 _________________________________________________________________________________
 
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
