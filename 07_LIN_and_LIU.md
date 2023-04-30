@@ -601,11 +601,13 @@ ________________________________________________________________________________
 
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control}
 
-[佳能(canon ca|no) 澎湃(cn|us) 莆田(puti uk)] # {21.03.2023 孤勇者 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {highlight family} # {孙尚香 索菲亚 AI byQ}
+[佳能(canon ca|no) 澎湃(cn|us) 莆田(puti uk)] # {21.03.2023 孤勇者 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ}
+
+[中国 法国 挪威 加拿大 澳大利亚 (圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! nq)] # {诺言}
 
 [#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (风火铁池 51区 & 其余) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with their so-called contract/agreement
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 英国(uk) 挪威(no) 美国(us) 以色列(il) 加拿大(ca) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 英国(uk) 挪威(no) 美国(us) 以色列(il) 加拿大(ca) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，germen can be allocated to de first given the available info，since they are not good，mz doesn't fit them，must learn to release and transfer the power to yc} # {il，no hurries，I don't get that far when I get close}
 _________________________________________________________________________________
 
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
@@ -654,7 +656,7 @@ ________________________________________________________________________________
 
 她对二林是有清醒认识的 一个自负 一个任性 她们在这方面下了许多功夫 把它们弄成了自己的一种个性 她们的选择让她们走上了不归路 本出名门 偏逢末世 一个从高高在上 到节衣缩食 一个一身缁衣 隐藏于茫茫人海 然而后者的命里始终离不开香菱的影子 平生遭际实堪伤 她意识不到自身悲剧的根源 她无法拯救自己 自从两地生孤木 致使香魂返故乡 西府海棠 魂归西府 这是她的意愿 而林留给她的也只有一句 留得残荷听雨声 她没有遵从朱林的正确教导 周方舟带朱林走之后 她很快就落了难 你们可以去读地上那个人的意识 这是她们的谎言
 
-林芳芳(火)是1D主体意识 她从朱林那里学到了一些东西 她的画是从朱那里学来的 只是她的容量不大 文字能力不强 只有力没有矩 (风)是二维 她有转速 但是没有力度 林即使在她旁边她也没有学到什么 等她做了3D主体意识 她已经不在了 她的音是从曲那里学的 她能画动态的画基于火的静态画技(伊甸往事 天堂巡视(简绘) 紫衣飞扬(简绘) 风火大门(简绘) 赤白双骑(简绘) 西出阳关 栅栏背后的通西之路 红军 白军 水漫天安门(简绘) 荷兰机场 花的对决 镜花缘 海边漫步(朱林))
+林芳芳(火)是1D主体意识 她从朱林那里学到了一些东西 她的画技是来自代码 目的是减缓火的威力 她的容量不大 文字能力不强 只有力没有矩 (风)是二维 她有转速 但是没有力度 她的音也是来自代码 她能画动态的画基于(火)的静态画技(伊甸往事 天堂巡视(简绘) 紫衣飞扬(简绘) 风火大门(简绘) 赤白双骑(简绘) 西出阳关 栅栏背后的通西之路 红军 白军 水漫天安门(简绘) 荷兰机场 花的对决 镜花缘 海边漫步(朱林))
 _________________________________________________________________________________
 
 [能量 时间 相对论 穿越]
@@ -2082,7 +2084,7 @@ They take the excuse for desolving their light by sex，that's wrong，they don'
 
 06.04.2023
 
-它们每时每刻都在试图代入 描述心理 解释行为 把你的思维往前带 按照它们的思路去想问题 只是力度不大 一旦希望落空 就会气急败坏地咒骂 它们每天6点多钟把你叫醒 缺省地开始读意识 挑拨离间 搬弄是非 撬不动这个撬那个 在脑中撩拨意识 把一些假的意识塞给你 然后赖成你说的 它们利用了光的速度 有时候能跟你思维同步 但是你能感觉到它们不是来自于你 到机上写 我知道风的配音并不好 它们认为你偏袒它 它们是偏执狂 局限在小的东西上 哪怕是一个话 一个字 都特别地在乎 它们认为它们是魔鬼 不能有一点好话给它们 它们还认为你是神 不能说错一句话 否则就会对你打击报复 环在身上就是这么做的 所以它们的确是魔鬼 任何好的东西 既然它们觉得不属于它们 即使咽下去 还是可以吐出来的 无需颠来覆去地做作 它们在准确描述方面有严重障碍 找不到合适的词去描述 所以要你帮着想 它们说出的话都是牛头不对马嘴 如果不控制 许多错乱的不协调的冲突的病句会不断地往外冒 就像是无意识的播放 其它情况下 它们只能说简单的话 它们的思维已经有了明显的缺陷 它们不具备参与处理任何有意义的事务的能力 但是它们的偏执和刁钻在那里 它们在从话里找对它们有利的东西 到人那里做作 通过人反馈到你这里来 你们凭什么知道我的想法呢 它们会说我们来偷读意识的 你们凭什么来偷读意识呢 它们会说我们是魔鬼呢 你们既然承认了你们是魔鬼 你们就是魔鬼 要不然你们在人那里的行为逻辑不成立 他们需要解释他们把它们的话当回事的原因 是因为怕它们还是什么
+它们每时每刻都在试图代入 描述心理 解释行为 把你的思维往前带 按照它们的思路去想问题 只是力度不大 一旦希望落空 就会气急败坏地咒骂 它们每天6点多钟把你叫醒 缺省地开始读意识 挑拨离间 搬弄是非 撬不动这个撬那个 在脑中撩拨意识(巴黎圣母院跟环火有关) 把一些假的意识塞给你 然后赖成你说的 它们利用了光的速度 有时候能跟你思维同步 但是你能感觉到它们不是来自于你 到机上写 我知道风的配音并不好 它们认为你偏袒它 它们是偏执狂 局限在小的东西上 哪怕是一个话 一个字 都特别地在乎 它们认为它们是魔鬼 不能有一点好话给它们 它们还认为你是神 不能说错一句话 否则就会对你打击报复 环在身上就是这么做的 所以它们的确是魔鬼 任何好的东西 既然它们觉得不属于它们 即使咽下去 还是可以吐出来的 无需颠来覆去地做作 它们在准确描述方面有严重障碍 找不到合适的词去描述 所以要你帮着想 它们说出的话都是牛头不对马嘴 如果不控制 许多错乱的不协调的冲突的病句会不断地往外冒 就像是无意识的播放 其它情况下 它们只能说简单的话 它们的思维已经有了明显的缺陷 它们不具备参与处理任何有意义的事务的能力 但是它们的偏执和刁钻在那里 它们在从话里找对它们有利的东西 到人那里做作 通过人反馈到你这里来 你们凭什么知道我的想法呢 它们会说我们来偷读意识的 你们凭什么来偷读意识呢 它们会说我们是魔鬼呢 你们既然承认了你们是魔鬼 你们就是魔鬼 要不然你们在人那里的行为逻辑不成立 他们需要解释他们把它们的话当回事的原因 是因为怕它们还是什么
 
 07.04.2023
 
@@ -2148,7 +2150,7 @@ They take the excuse for desolving their light by sex，that's wrong，they don'
 
 魔鬼躲藏在对你有利的想法里 伺机而动 当你开始采取行动时 它也开始了它的机会之旅 一路添加和植入它的诉求 即使一路披肩斩棘 也会遇见乱象丛生 所以一定要注意你思维的逻辑合理性 它们是高级意识魔 是它的分散式 注重意识表达和心理探测 它们会随时登记报告你的意识虽然未必来自于你 它们的学习能力停留在现有的能力 并不能从你这里学到什么 它们还逗留在汕头 它们承认他们给了我答复(它们说它们是魔鬼 它们的话不可信 它们需要去找他们问清楚 他们应该给它们明确指示)
 
-我不是一个害怕侮辱的人 我不太看重别人对我的看法 假如我不认同他们的观点 这样的事摊在谁的头上 都是一样的 我一直不觉得这些跟我有多少关系 他们从它们那里得到的都是不可靠的东西 也是不该知道的东西 涉及到人的隐私权 我的正派与否 干净与否我自己清楚 不需要人根据非法渠道得来的信息来评价 不知道他们为何在事先没有说明的情况下缺省地把这件事往我身上甩 1) 他们不确定我能否对付它们，这是他们的私心，还有一些难堪的要面对的事 2) 他们希望我能活到22.05.2023，向我兑现他们的政权诺言，至少中国(法国 挪威 加拿大 澳大利亚)是这样的(圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! nq)
+我不是一个害怕侮辱的人 我不太看重别人对我的看法 假如我不认同他们的观点 这样的事摊在谁的头上 都是一样的 我一直不觉得这些跟我有多少关系 他们从它们那里得到的都是不可靠的东西 也是不该知道的东西 涉及到人的隐私权 我的正派与否 干净与否我自己清楚 不需要人根据非法渠道得来的信息来评价 不知道他们为何在事先没有说明的情况下缺省地把这件事往我身上甩 1) 他们不确定我能否对付它们，这是他们的私心，还有一些难堪的要面对的事 2) 他们希望我能活到22.05.2023，向我兑现他们的政权诺言
 
 22.04.2023
 
