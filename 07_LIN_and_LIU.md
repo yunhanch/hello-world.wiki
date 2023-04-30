@@ -196,7 +196,7 @@ ________________________________________________________________________________
 
 [霓虹闪烁 灯红酒绿 光怪陆离的人类社会演化]
 
-[miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] {violin fi lz | queensland | molecular biology | uni(q)ue uni(q)ue | only u violin} {maiken mari fridda stella lovers almonsters} # {既然曾经爱过 又何必真正拥有你 即使离别也不会有太多难过 午夜的旋律一直重复着那首歌 明天你是否依然爱我 - 童安格 ge-england} # {04.04.2023 11:45pm 2023-04-05 04:23am} # {Thank you for still rembember the style of my cloth} # {GE 通用电气 GL 格力空调 LG 罗技科技}
+[miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] {violin fi lz | queensland | molecular biology | uni(q)ue uni(q)ue | only u violin} {maiken mari fridda stella lovers almonsters} # {既然曾经爱过 又何必真正拥有你 即使离别也不会有太多难过 午夜的旋律一直重复着那首歌 明天你是否依然爱我 - 童安格(tag~bq|gtoa)(tw|ca) GE~England} # {04.04.2023 11:45pm 2023-04-05 04:23am} # {Thank you for you still rembember the style of my cloth} # {GE 通用电气 GL 格力空调 LG 罗技科技}
 
 [天体物理 语言学家 简体中文 四方成语 关于本质的描述 语言要注重凝练准确到位] # {北京语言学院 孔子学院 卑尔根 molde usa}
 
@@ -599,7 +599,7 @@ ________________________________________________________________________________
 
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control}
 
-[mz 麦周 武进 se ca][yw 英文 uk][zw 中文 cn]
+[mz 麦周 武进 se ca][yw 英文 uk][zw 中文 cn][wz - willer(威|w) lipid(脂|z)] # {脂砚斋}
 
 [佳能(canon ca|no|en) 澎湃(cn|us) 美梦(mm|cn) 51区(wyq|us) 诺言(ny|promise|uk)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ}
 
