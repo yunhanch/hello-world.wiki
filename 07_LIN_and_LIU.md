@@ -171,7 +171,7 @@ ________________________________________________________________________________
 
 [天元]
 
-朱 秀林(辰)(正威)(zz|qz)[朱][QUTAGEAR(n10)] 天王星(URANUS) 05/02 朱小雅|朱正雅[xyz 一直被模仿 从未被超越] 诗经小雅 绘画 数学 武学 小说 音乐 肖像 微电影 DANIELLE(C6) 雅典娜[Athena] 东方智慧 西方科学 喜马拉雅 群山之巅 珠穆拉玛 风舞九天 天之骄女 林黛玉(辰) 岳小钗(午){笑傲江湖|南岳衡山(长风)}{蘅芜苑|薛宝钗} 岳灵珊(卯){笑傲江湖|西岳华山}{聊斋|红线}{柳}{茆}{守株待兔 兔死狐悲 兔死狗烹}{7:13} 东方慧(寅) 降世 惊天地 天外飞仙 华山剑法 东方之珠 香港 铜锣湾 九龙 传奇 红楼梦 金剑雕翎 笑傲江湖 神雕侠侣|陆元珊 玉女心经 素心剑法 七尺长绫 淑女剑 田甄秋 陆小凤(MARIA) 叶苏(xiamen 2x save)|武曌[长安 易县 百花仙子 镜花缘 武周 周武 段谢二张 毁誉参半]|林徽因[建筑 人间四月天]|杰奎琳[光影·殇]|朱云珊[生物信息 基因组学 离子液体(IL) 楚留香 回娇龙 镜花缘 脂砚斋 史湘云][金字塔 微积分 生物素 纤维素 以色列 朱里斯 雅法 五子棋 井字棋 指南针 三叶结 七巧板 九连环 莱因瓶 现代化 文物馆 天际线 爱奇艺 chess[连环马 右田象] violin[februar mars] sudo[41 47 48 49] puzzle[蓝色城堡] mahjong[999955方 554433龙22星][超级女声 中国歌曲排行榜 中国好声音 最强大脑 非诚勿扰][为您读诗 麦田音乐网 逻辑思维 大数据文摘 英语听力大全]|(7)(11/2021 Trondheim)
+朱 秀林(辰)(正威)(zz|qz)[朱][QUTAGEAR(n10)] 天王星(URANUS) 05/02 朱小雅|朱正雅[xyz 一直被模仿 从未被超越] 诗经小雅 绘画 数学 武学 小说 音乐 肖像 微电影 DANIELLE(C6) 雅典娜[Athena] 东方智慧 西方科学 喜马拉雅 群山之巅 珠穆拉玛 风舞九天 天之骄女 林黛玉(辰) 岳小钗(午){笑傲江湖|南岳衡山(长风)}{蘅芜苑|薛宝钗} 岳灵珊(卯){笑傲江湖|西岳华山}{聊斋|红线}{柳}{茆}{守株待兔 兔死狐悲 兔死狗烹}{7:13} 东方慧(寅) 降世 惊天地 天外飞仙 华山剑法 东方之珠 香港 铜锣湾 九龙 传奇 红楼梦 金剑雕翎 笑傲江湖 神雕侠侣|陆元珊 玉女心经 素心剑法 七尺长绫 淑女剑 田甄秋 陆小凤(MARIA) 叶苏(xiamen 2x save)|武曌[长安 易县 百花仙子 镜花缘 武周 周武 段谢二张 毁誉参半]|林徽因[建筑 人间四月天]|杰奎琳[光影·殇]|朱云珊[生物信息 基因组学 离子液体(IL) 楚留香 回娇龙 镜花缘 脂砚斋 史湘云][金字塔 微积分 生物素 纤维素 以色列 朱里斯 雅法 五子棋 井字棋 指南针 三叶结 七巧板 九连环 莱因瓶 现代化 文物馆 天际线 爱奇艺 chess[连环马 右田象] violin[februar mars] sudo[41 47 48 49] puzzle[蓝色城堡] mahjong[999955方 554433龙22星][超级女声 中国歌曲排行榜 中国好声音 最强大脑 非诚勿扰][为您读诗 麦田音乐网 逻辑思维 大数据文摘 英语听力大全][娇歌6·9 jac jav Nail CLIPPERS]|(7)(11/2021 Trondheim)
 
 朱 翰文(子)(正武|U@M5)(ZW)(木华)[赤] 木星(JUPITER) 土星(SATURN) 14/02 智慧树 大光明镜 天龙喷火 红光漫天 漫天光华 紫禁城 翰林院 湘江 珠江 紫禁藤 面朝大海 春暖花开 红尘天眼 约翰 向问天 段珪璋 段誉 华为(hw) 香港(hk) 东方之珠 九月 记忆泉 神树 雷雨 花香 脉动 暴风骤雨 电闪雷鸣 六脉神剑 天龙八部 笑傲江湖 封神演义 隋唐演义 大唐游侠传 华精夏魂珠|朱元璋 当年明月 草莽英雄 马上革履 圆明园 皇家园林 艺术圣殿 清明(04.05) 小牧童 听牧童笛声 叹世事难分|林徽因 你是人间四月天|顾城 诗 一代人 古城路 城府路|朱云珊 九月天堂 诗歌与远方 长城(cc) 风声 偶得天眼觑红尘 不枉身是眼中人 知春路 阜成门 北四环路 北京九门 地列1号线 城区2号线|(12)(09/2021 Trondheim)
 
@@ -196,13 +196,13 @@ ________________________________________________________________________________
 
 [霓虹闪烁 灯红酒绿 光怪陆离的人类社会演化]
 
-[miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] {violin fi lz | queensland | molecular biology | uni(q)ue uni(q)ue | only u violin} {maiken mari fridda stella lovers almonsters} # {既然曾经爱过 又何必真正拥有你 即使离别也不会有太多难过 午夜的旋律一直重复着那首歌 明天你是否依然爱我 - 童安格(tag bq|gtoa)(tw|ca) GE~England} # {04.04.2023 11:45pm 2023-04-05 04:23am} # {Thank you for you still rembember the style of my cloth} # {GE 通用电气 GL 格力空调 LG 罗技科技}
+[miracle - all the girls I loved 前程往事 如梦似幻 太多的回不去 今宵多珍重] {violin fi lz | queensland | molecular biology | uni(q)ue uni(q)ue | only u violin} {maiken mari fridda stella lovers almonsters} # {既然曾经爱过 又何必真正拥有你 即使离别也不会有太多的难过 午夜的旋律一直重复着那首歌 明天你是否依然爱我 - 童安格(tag)(tw|ca)} # {04.04.2023 11:45pm 2023-04-05 04:23am} # {Thank you for you still rembember the style of my cloth}
 
 [天体物理 语言学家 简体中文 四方成语 关于本质的描述 语言要注重凝练准确到位] # {北京语言学院 孔子学院 卑尔根 molde usa}
 
 [文言文 拼音 白话文 语义] # {辜鸿铭(澳门) 胡适}
 
-[English，it's not about grammar，it's about vocabulary and sense of grammar]
+[English，it's not about grammar，it's about vocabulary and sense of grammar] # {英语史}
 
 [translate iciba google baidu] # {老翻译家 麦田音乐网 外刊中译 中曲外翻} # {温帆 李想} # {吻别 一路上有你 三生三世 十里桃花 Thank you 云海情歌}
 
@@ -410,7 +410,7 @@ ________________________________________________________________________________
 
 [线索]
 
-[林(G) 陆(A) 何(C) 田(T)][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS 红|HO 绿|GR 桔|OR 黄|YE 蓝|BL 白|BA][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府]
+[林(G) 陆(A) 何(C) 田(T)][江南可采莲 莲叶何田田 鱼戏莲叶间 东 西 南 北][RUBIKS 红|HO 绿|GR 桔|OR 黄|YE 蓝|BL 白|BA][三春][元春(铜)|迎春(铁) 探春(金) 惜春(火)][51区][林[LI][李]陆[LU]何[HO]田[TI|10|TEN]][黄[YE]叶[YE]村]|[红楼梦 神雕侠侣 江南·汉乐府] # {GL 格力空调 LG 罗技科技}
 
 [ti 天 田 铁 ten][ti te][ti(g)er ti(ll)er][ti er][10 2][te to][er or][to 铜][xt 小铜][letter character][era time][to two][obey follow][十年生死两茫茫][流行都市 十年朋友 圣母颂 cityrhythm citymaid][15的月亮 3个五年计划 16年绝情谷(CG|CE 程英 oslo)][龙虎门][林则徐 虎门销烟][徐庶(凤雏) 徐光启(几何原本 欧几里得[GR] 利玛窦[IT])][甘凤池 归去凤池夸]
 
@@ -522,7 +522,7 @@ ________________________________________________________________________________
 
 [光猿意识 原始人 天降异象 乌云蔽日 一幕幕大剧][魔兽游戏 一叶障目 不见泰山]
 
-[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 DE Germany 德意志 德门里(原名 Dermany)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美 俄] # {德胜门}
+[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 DE Germany 德意志 德门里(原名 Dermany)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美 俄] # {德胜门} # {GE 通用电气公司 General Electric Company}
 
 [平原君 信陵君 春申君] # {林立君}
 
@@ -548,7 +548,7 @@ ________________________________________________________________________________
 
 [analytical chemistry applied chemistry phyiscal chemistry quantum chemistry]
 
-[hm(se) 鸿蒙 hongkong|macau 华|木 havard|mit] # {hema}
+[hm(se) 鸿蒙 hongkong|macau 华|木 havard|mit] # {hema} # {hammer mobile}
 
 [ikea(dk) gtiit(south) blue yellow]
 
@@ -588,9 +588,9 @@ ________________________________________________________________________________
 
 [#] 美国2050年世界霸主(报纸预言) 中国梦 美国梦
 
-[#] {红学 奇葩说 南京大学 北京大学 林心如 张珊珊 水木汀 柳千巧 阎红 叶倾城 张爱玲 琼瑶 李银河 余秀华 那些离经叛道 特立独行的女作家}
+[#] {红学 奇葩说 南京大学 北京大学 林心如 张珊珊 水木汀 柳千巧 阎红 叶倾城 琼瑶 张爱玲 李银河 余秀华 那些离经叛道 特立独行的女作家}
 
-[#] {fuma moba cloud huntmi lipid willer hk qc vaernes cross allin kjartan}
+[#] {fuma moba cloud huntmi lipid willer qc hk vaernes cross allin kjartan}
 
 [#] {Don't Blame (Diviners/Nostalg1a)，Where Does My Heart Beat Now (Nothi - Celine Dion)，Falling Into You (Celine Dion)}
 _________________________________________________________________________________
@@ -601,7 +601,7 @@ ________________________________________________________________________________
 
 [mz 麦周 武进 se ca][yw 英文 uk][zw 中文 cn][wz - willer(威|w) lipid(脂|z)] # {脂砚斋}
 
-[佳能(canon ca|no|en) 澎湃(cn|us) 美梦(mm|cn) 51区(wyq|us) 诺言(ny|promise|uk)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ}
+[佳能(canon ca|no|en) 澎湃(cn|us) 美梦(mm|cn) 51区(wyq|us) 诺言(ny|promise|uk)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ} # {西场医院 中美史克}
 
 [中国 法国 挪威 加拿大 澳大利亚 (圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! zw nq)]
 
