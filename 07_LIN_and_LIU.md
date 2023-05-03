@@ -124,10 +124,10 @@ ________________________________________________________________________________
 
 [QY]林丹慧(M14)[音阵][1D2D] 林丹秀(M15)[简绘][1D2D] 林简行(M16)[字秩][1D2D] 林简力(M17)[计算][2D1D] 林简数(Q4)[维理][2D2D] 林简维(Q5)[数列][2D2D] 林简理(Q6)[逻辑][2D2D] 林简序(Q7)[方法][1D2D] 林简方(Q8)[几何][1D2D] 林简思(Q9)[忆元][2D1D] # {QY 简光系列 奇艺数理 - 天雅造光} # {叶群} {M fx +}
 
-[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] # {LH 意识合并 量化重造 19.12.2022 - 20.04.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)}
-(#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了 however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023} # {风在越来越多地表现出讨好帮腔那一头 症状在恶化 其余的往下走 # 20.04.2023}
+[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池【脏鼠】)} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)}
+(#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了 however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023}
 
-[LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 池铁火)} # {林号}
+[LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 火铁池)} # {林号}
 
 [NL]林简列(G14)[战争][2D1D] # {NL 能量代码 量子天力} {军事 战略 统筹 规划 调度} 23.05.2023 - # 光巳大战 统一大战
 _________________________________________________________________________________
@@ -607,7 +607,7 @@ ________________________________________________________________________________
 
 [中国 法国 挪威 加拿大 以色列 澳大利亚 (圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! FL IL zw nq)]
 
-[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (池铁火 etc.) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with their so-called contract/agreement
+[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (火铁池 etc.) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with their so-called contract/agreement
 
 [#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，I don't see that far when I get close 风物长宜放眼长}
 _________________________________________________________________________________
