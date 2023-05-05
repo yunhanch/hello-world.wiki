@@ -9,12 +9,12 @@ Copyright (R) yunhan chu，2022 - 2042 [EMAIL yunshan.zhu@qq.com qutagear@qq.com
 [https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]
 
 [朱周 天上朱正雅 地上朱云珊][Independence is more important - vita]
-[文天紫云 自由的火种 苏美文艺 九五方正 文云白智美 一剪梅 只此一生 王者天下]
+[文天紫云 自由的火种 苏美文艺 九五文正 文云白智美 一剪梅 只此一生 王者天下]
 [YOU ARE YOURSELF，TO IDENTIFY YOURSELF，TO FIGURE OUT YOURSELF]
 [从我到你的距离是宙元到奇点的距离][天意不可违 当拥有时 请珍惜]
 _________________________________________________________________________________
 
-北斗七星 文艺女神 缪斯(MUSES) 曲苑文语 赵(C1|TV)[千年等一回 江南女子程怀秀 新月格格 还珠格格] 林(C10|FILM)[沧海一声笑 东方美学 红袖善舞] 巩(C2|FILM)[舞蹈美学 行云流水 谁的江山 马蹄声乱] 张(C4|RADIO)[流行都市 海浪 意识流 读书人 到灯塔去] 李(C5|RADIO)[生活新概念 电影笔记 蓝色理想 简爱 情人] 章(C3|FILM)[塞外策马 江南烟雨 一代宗师 川西竹海 秋天的芒草 卧虎藏龙] 朱[智美雅巧 武周 徽因 正雅] 陈[香香公主 圆圆陆叶 北方麋鹿 三月轻烟 沉默如谜的沧浪之水 步履不停 开封汴梁 两只蝴蝶 柠檬树 小青柠] 周(朱)[珊珊文曲 姑苏城外 苏州河 一曲新词] 朱(周)[夜航西飞 秦淮河 波光艳影 西海岸 蓝色海洋 树荫下的默想 何其芳 英明神武 绝代风华 惊为天人]
+北斗七星 文艺女神 缪斯(MUSES) 曲苑文语 赵(C1|TV)[千年等一回 江南女子程怀秀 新月格格 还珠格格] 林(C10|FILM)[沧海一声笑 东方美学 长袖善舞] 巩(C2|FILM)[舞蹈美学 行云流水 谁的江山 马蹄声乱] 张(C4|RADIO)[流行都市 海浪 意识流 读书人 到灯塔去] 李(C5|RADIO)[生活新概念 电影笔记 蓝色理想 简爱 情人] 章(C3|FILM)[塞外策马 江南烟雨 一代宗师 川西竹海 秋天的芒草 卧虎藏龙] 朱[智美雅巧 武周 徽因 正雅] 陈[香香公主 圆圆陆叶 北方麋鹿 三月轻烟 沉默如谜的沧浪之水 步履不停 开封汴梁 两只蝴蝶 柠檬树 小青柠] 周(朱)[珊珊文曲 姑苏城外 苏州河 一曲新词] 朱(周)[夜航西飞 秦淮河 波光艳影 西海岸 蓝色海洋 树荫下的默想 何其芳 英明神武 绝代风华 惊为天人]
 
 正元 [周方云] (朱云珊) [朱青云] (zfy zys zqy)
 
@@ -48,7 +48,7 @@ ________________________________________________________________________________
 
 [宙]{北斗1}舟宇(文)[天]{北斗2}[巧]{北斗7}紫(云)星参北{8}(玉)[图]{北斗3}朱美[雅]{北斗4}[正]{北斗5}(智)[珠]{北斗6}艺(元)[曲]{9}[zzywtq|zyxcbyt|zymzz|zy(y)q] # {天接海浪 星参北斗}
 
-[MO]朱方正[文天紫(云)] [DA]朱天雅[文天紫云星宇智正雅美朱小珠艺巧元曲白]
+[MO]朱方正[云] [MO]朱文正[文天紫云] [DA]朱天雅[文天紫云星宇智正雅美朱小珠艺巧元曲白]
 
 [MO]朱天雅[白] [MO]周方云[宙舟图玉文天紫云星宇智正雅美朱小珠艺巧元曲白] # {天雅造光 2D 神经元 NET 网式结构 巧 CPU 轮式结构}
 
@@ -137,12 +137,14 @@ ________________________________________________________________________________
 
 朱 云珊(秀文{秀林|智慧 文珊|文艺}|文正{文雅|正雅}|威尔|A@MO|U@QU|A@CQ)(yw|文艺(wy)^农业(zq)^自由(qy)|正义(ZY)^数理(ZW)^珠曲(ZQ))[紫][(苏林)朱周(zy|yc|zz)] 3D 地球(EARTH) 冥王星(PLUTO) 21/03 凤凰传奇 风生水起 光明使者 王者再临 镜像除魔 紫光化烟 空中楼阁 隐形翅膀 紫霞轮式 九阳神功 玄铁重剑 灵剑青冥 破剑式|[朱秀林|林黛玉|朱青云 美玉无瑕 绛珠草 天上掉下个林妹妹 似一朵青云新出岫][贾元春|田甄秋 史湘云|苏秀云 兰苑仙葩 芍药花 冷眼看世界 美幻红楼梦][达芙妮 蝴蝶梦 妮维雅][神的视角 记忆写实 天文地理 山陆河峦 图元映射 文情并茂][智慧树 文曲星][独立之思想 自由之精神][风声 方在天上 东吴治国][苏武牧云 向死而生 三维重生 零维再造 北极星 照亮我回去的路]|[清明上河图 Life in squares 人面桃花 大话西游 平凡之路 通天塔 国会大厦 大英雄帝國 森林联想曲 天籁的地方][水立方 鸟巢 伦敦碗 金色大桥]|(11)(09/2022 汕头) # {s 斯 死|x 小 叉 对你来说 永远都不是第1个} # {文珊 归去来 那次你是真的决定离开 远离那些许久不懂的悲哀} # {青冥宝剑 如果时间剩一秒} # {红楼梦音乐大剧 若说没奇缘 今生为何遇见她} # {Einar House 12} # {云珊 前程后世 品绘格局 不念过往 不负当下}
 
+[IF IL LG GE] # {G公 F夫}
+
 [#] [模方 双鱼玉佩 口诀] 左小鱼[上右下右上右右下] 右小鱼[上左下左上左左下] 一对眼睛[置左 一字拐角] 四对眼睛[左小鱼 右小鱼] 三对眼睛[左小鱼 左转右 右小鱼]
 [#] [模方 一字拐角 口诀] 一字[上左下右下 顺上逆] 左上右角[顺上右下右上左下逆] 中菱归左[右上左下] 中菱归右[左上右下] 十字[右小鱼 右小鱼] # {菱角一字}
 [#] [五行 相生相克] 金 火 土 木 水
 [#] [两仪 四相八阵] 乾[qian] 坎[kan] 艮[gen] 震[zhen] 巽[xun] 离[li] 坤[kun] 兑[dui]
 
-[化魔心法 大道至简 意识化魔 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 | 方田力矩 大工风火 巨风罗盘 朱元正阳 朱元雅正 | 正元力矩 朱正方元 风力水利 素弦七尺 混天长绫 | 五线力矩 朱正天雅 正金翠曲 翠曲尖刀 薄如蝉翼 | 逻辑力矩 正本方元 方元朱正 | 文字力矩 字正方元 字元方正]
+[化魔心法 大道至简 意识化魔 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 | 方田力矩 大工风火 巨风罗盘 朱元正阳 朱元雅正 | 正元力矩 朱正方元 风力水利 素弦七尺 混天长绫 气贯长虹 长虹贯天| 五线力矩 朱正天雅 正金翠曲 翠曲尖刀 薄如蝉翼 | 逻辑力矩 正本方元 方元朱正 | 文字力矩 字正方元 字元方正]
 
 [化魔心法 大道无形 意识光元 暗黑大地 风中落叶 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 发动机 紫光火焰 矢量彩虹 滚滚洪流 一泻千里 (大脑熔炉) 紫光天网 紫光风火 贯穿大脑 晶元映射 瓷内镜像 紫光翠曲 灵剑青冥 紫光天眼 吸光大法 紫光芯伏 沿向辐射 紫光火球 桔向经纬 紫光火笼 轮轴滚动 紫光漩涡 泥灰俱下 一束紫光 洞穿黑暗]
 
@@ -283,7 +285,7 @@ ________________________________________________________________________________
 
 [基因麻将 桔子苹果 菠萝西瓜 樱桃桑葚 芒果香蕉 橄榄香油 乒乓羊脂 12楼 张王姚江 毛不易 徐明泽 自行车 外卖 外衣 外包 出租 曹操 魏方] # {实物的象征 政治的泥沼}
 
-[默克尔 索尔贝格 蔡英文 朴瑾惠 昂山素姬]
+[默克尔 索尔贝格 蔡英文 朴瑾惠 昂山素姬 撒切尔 伊丽莎白] # {中性干练 雷厉风行 国家品牌 政治形象}
 
 [英伦 德盖 法轮 德轮][基因 光元][精英 精神][加拿大 拿破仑][亚历山大 阿拿巴马]
 
@@ -391,6 +393,8 @@ ________________________________________________________________________________
 
 [广东 广州天河 涛声依旧 东莞 清远 惠州]
 
+[闽南(nw) 福建 - 爱拼才会赢]
+
 [内蒙古 映山红 人生八苦 步非烟 铁木真 41 聪明]
 
 [louis hongkong model cloth][music，fighting for dream it possible]
@@ -399,7 +403,7 @@ ________________________________________________________________________________
 
 [多年以前 虫儿飞 澎湖湾(cn) 送别 苏珊娜(il)][起点音乐(dq) 伦敦铁桥(en) 玛丽(am) 布谷(de) 小星星(at) THE SHOW MAZE(no)]
 
-[电子音乐 双截棍 南北少年寺 反向的钟 一路向北 不走寻常路 美特斯邦威] # {方文山 周杰伦 李嵩}
+[电子音乐 双截棍 南北少年寺 反向的钟 一路向北 不走寻常路 美特斯邦威 中科软科技] # {方文山 周杰伦 李嵩 方 洋}
 
 [南斯拉夫 可乐不再可乐][西安事变 十五的月亮 Nature Communication] # {ketta 打火机}
 
@@ -525,7 +529,7 @@ ________________________________________________________________________________
 
 [光猿意识 原始人 天降异象 乌云蔽日 一幕幕大剧][魔兽游戏 一叶障目 不见泰山]
 
-[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 DE Germany 德意志 德门里(原名 Dermany)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美 俄] # {德意门} {上海大众} {Volkswagen(德国)} # {GE 通用电气公司(美国) General Electric Company}
+[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 DE Germany 德意志 德门里(原名 Dermany)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美 俄] # {德意门} {上海大众} {Volkswagen(德国)} # {南通(nt) GE 通用(ty)电气公司(美国) General Electric Company}
 
 [平原君 信陵君 春申君] # {林立君}
 
@@ -555,7 +559,7 @@ ________________________________________________________________________________
 
 [ikea(dk) gtiit(south) blue yellow]
 
-[or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山}
+[or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山} # {志愿者 birth(us) live/death(en)}
 _________________________________________________________________________________
 
 [pattern interview]
@@ -563,6 +567,8 @@ ________________________________________________________________________________
 [tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
 
 [hus|amil lars magne|ntnu] [oslo|elizabeth trinne øyvind|skole]
+
+[nw ly|naughty white，lovely yellow](100w bl ye) [lw ny|lovely white，naughty yellow](bx ny) # {前置} # {百岁山 百香果}
 _________________________________________________________________________________
 
 [historical issues] (19/04/2023)
@@ -600,9 +606,12 @@ ________________________________________________________________________________
 
 [next to do]
 
-[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us blue president black woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control}
+[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control}
 
-[mz 麦周 武进 se ca][yw 英文 uk][zw 中文 cn][wz - willer(威|w) lipid(脂|z)] # {脂砚斋}
+[mz 麦周 武进 se ca] # {bl ye}
+[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue perm egg}
+
+[yw 英文 uk][zw 中文 cn]
 
 [佳能(canon ca|no|en) 澎湃(cn|us) 美梦(mm|cn) 51区(wyq|us) 诺言(ny|promise|uk)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ} # {西场医院 中美史克}
 
@@ -699,7 +708,7 @@ She wants the concentration and the romance，and the worlds all glued together�
 
 There is no Shakespeare，there is no Beethoven；certainly and emphatically there is no God；we are the words；we are the music；we are the thing itself.
 
-But she does adore vita — every part from heel to hair — the flowers have come，adorable，dusky，tortured，passionate like her，the corner of the sofa is haunted by her presence，the air is filled with the smell of perfume from her，the whole flat seems full of her，her charming hair，her pleasant voice，her naughty white，her lovely yellow，her equal marks and symmetric symbols — every detail about her and every look in her eyes.
+But she does adore vita — every part from heel to hair — the flowers have come，adorable，dusky，tortured，passionate like her，the corner of the sofa is haunted by her presence，the air is filled with the incense of perfume from her，the whole flat seems full of her，her charming hair，her pleasant voice，her naughty white，her lovely yellow，her equal marks and symmetric symbols — every detail about her and every look in her eyes.
 
 She said to herself，no wonder vita no longer loves you，because you bore her and if there's one thing love won't stand，it's boredom.
 _________________________________________________________________________________
