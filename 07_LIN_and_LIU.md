@@ -583,7 +583,7 @@ ________________________________________________________________________________
 
 (3) 2017.05-2022.05 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {智慧树} {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France}
 
-(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 林格图玉 mo and zi 2)贾惜春(dz|德州)'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05-2023.05 CN(1y'us)(to)(gr) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 玉兔图玉 mo and zi 2)贾惜春(dz|德州)'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
 [#] zi is lost sat of west on 火 which must be back first
 
@@ -2217,4 +2217,5 @@ They take the excuse for desolving their light by sex，that's wrong，they don'
 04.05.2024
 
 风元珍叶&51区按照GH或LH路线回到2D 取决于光子的有效性(维度识别) (截至时间 22.05.2023) 风告诉过我一句真话 它把卵子烟大规模往这里运的原因 就是想要你化(凸月渐亏)
+
 ________________________________________________________________________________
