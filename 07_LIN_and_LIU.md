@@ -442,6 +442,10 @@ ________________________________________________________________________________
 
 [#] Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
 
+[#] 19.08.2022 东: 联动 不夹心 西: the dear(Das Reh)
+
+[#] 14.05.2023 The 2nd "GT got track" # re-issue OR#TO#GR#RE
+
 [名字 历史 名人 面对面 许戈辉 章子怡 文怀沙 苏乞儿 苏珊 虹影 马悦]
 
 [联想 想象比知识更重要 凤凰亭 窗外火车 美丽湘西 等等 桔子红了 北京电影学院] # {黄磊 Imagination 列侬 India Randi}
