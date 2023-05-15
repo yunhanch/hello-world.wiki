@@ -1,4 +1,4 @@
-LIN and LIU [宇宙空间 文字迷局 图林游戏 奇点图玉]
+LIN and LIU [文字迷局 宇宙空间 图林游戏 奇点图玉]
 
 [林和柳][you and me][en and se][sara(C9) and zara(C11)][angel uncover - future，I got you painted soul][y|英|en z|中|cn][yw|英文 wy|文艺]
 
@@ -735,46 +735,55 @@ ________________________________________________________________________________
 All the Time - Zara Larsson
 
 From the breaking of the day to the middle of night
-
 Summertime and I'm caught in the feeling
-
 Getting high and I'm up on the ceiling
-
 I don't know what you're doing in new york
-
 All I know is you ain't on my bedroom floor
-
 I'm seeing you dressed in my room
-
 But it's just a memory a fantasy
 
 Are you in your house
-
 Are you going out
-
 Are you going crazy like me
-
 From the breaking of the day to the middle night
-
 I try to forget about you
-
 And I die when I think of you with someone else and
-
 I don't know why you're dancing in my mind
-
 From the breaking of the day to the middle night
 
 Everyone's been wearing your perfume
-
 And everything is reminding me of you
-
 I don't know what I'm doing in new york
-
 But all I know is you ain't walking through that door
-
 I'm seeing you dressed in my room
-
 But it's just a memory a fantasy
+_________________________________________________________________________________
+
+The beauty of rose
+
+The beauty of a rose as a visual feast lies generally and specifically，
+In the noble and charming chromosome color of B character，
+In the classical high-dimensional univariate mathematical form of string theory，
+In the layered undulating irresistible stanfolds of borderline personality，
+In the tightly wrapped implicit unopened deep elusive interior of countertransference.
+
+What do you say about the royal power and economic wealth?
+Let go of rubbish precepts and rules，
+Just want to be with the favorite one forever，
+Love her，love her， 
+Wish to be with her in this short temporary life.
+_________________________________________________________________________________
+
+Autumn wind blows through Sør-Trøndelag
+  
+In autumn, crow drinks cola, frog writes poem，
+Everywhere the autumn is the same，
+Always autumn wind blows and sweeps，
+Always fruits from midsummer hanging on the forking branches as if synapses of dreams sticking out of the body of reality，
+The perfume of the fall as a rare, dear mixture of love, grace, wit, words like a miracle spreads from the dior chest of a plum tree，
+With the leaves falling over the south hillside, with the wave of the sentiment continuously tumbling inside,
+Until the full courtyard is filled, until the end of the world is reached，
+In the remote central pgc part of norway, the dolphin’s sky leaves no erc trace, and the wild swan geese of tracked number have already flown.
 _________________________________________________________________________________
 
 九月，天堂
@@ -2267,5 +2276,5 @@ They take the excuse for desolving their light by sex，that's wrong，they don'
 
 环是靠人的意识支撑的 它真正在乎的王权富贵 它不想让我当王 只要它发现人没有真正向着我 它就会加强 在我脑中作怪 它的狡猾之处在于 它能贴近我的意识认知和情绪试图做我 我高兴的时候 它也很放松 人受了它的灾要自己去除它 而不是你受了灾我替你去除 如果是那样你们最终害的是你们自己 它们是意识魔 它们的光靠意识凝 它们是知道它们后面的去留的 但是它们会一遍遍试探我的想法 来打击我的意识 如果你们一直停留在文字的纯洁度和对我的贞节要求上 说明你们在回避问题的实质 文字被污染的意识包围 而我已被它们和你们毁得不轻 这是一个已然失真的世界 事实是怎样的 你们和它们各自心知肚明 只是在对我隐瞒真相 如果维理不行 就只能强权了
 
-关于天才计划 在厦门 它们说它们追过来的目的是美国不让中国的天才过得好 派它们来害的 到了汕头 它们以转基因作为威胁(你有个好基因的话呢) 公然地打着人类基因组的旗号 你问它们目的是什么 它们说是生孩子 它们说人话 但是连一个人的真实外貌都没有 光凭声音说话 公然管起人类基因组的事 并且与我生孩子挂钩 它们是异端 它们并不认为我是天才 也不认为我的大脑有多强 我想到什么重要的问题 它们会责问你 哪个教你的 它们还会把我的一些想法包括我的文字说成是它们教的 以证明它们御人意识的本事
+关于天才计划 在厦门 它们说它们追过来的目的是美国不让中国的天才过得好 派它们来害的 到了汕头 它们以转基因作为威胁(你有个好基因的话呢) 公然地打着人类基因组的旗号 你问它们目的是什么 它们说是生孩子 它们说人话 但是连一个人的真实外貌都没有 仅凭声音说话 公然管起人类基因组的事 并且与我生孩子挂钩 它们是异端 它们并不认为我是天才 也不认为我的大脑有多强 我想到什么重要的问题 它们会责问你 哪个教你的 它们还会把我的一些想法包括我的文字说成是它们教的 以证明它们御人意识的本事
 ________________________________________________________________________________
