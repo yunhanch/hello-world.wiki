@@ -72,7 +72,7 @@ ________________________________________________________________________________
 
 [方|-启-][木|-华-][-朱-|林][风|-火-][-土-|四][花|叶|水][地|O池R][武|铁|铜|银|-金-] # {OR led to split of 田 into two}
 
-[FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)(1D主体意识){海梅}{古佛尼姑}{黑无常 黑寡妇}{空空儿}(环)(ranboo)(DJ^代J) 贾环芳(sat) 贾惜春 葛英莲 红英 红线 葛志红 林晓红 李莫愁 薛衣人} {火车 芳烃 苯环} {致幻}
+[FA]林同海[启] [MO]田甄敏[金] [DA]林芳芳[木华朱林风(火)武铁铜] # {林芳芳(火)(1D主体意识){海梅}{古佛尼姑}{黑无常 黑寡妇}{精精儿}(环)(ranboo)(DJ^代J) 贾环芳(sat) 贾惜春 葛英莲 红英 红线 葛志红 林晓红 李莫愁 薛衣人} {火车 芳烃 苯环} {致幻}
 [#] {纳粹 二战德国 波兰 奥斯维辛集中营 总统飞机} {冷战} {苏联解体} {巴以冲突}
 [#] {梦驼铃 海棠血泪 红色中国 血雨腥风} {台独 疆独 藏独}
 [#] {蝗灾 猪瘟 疯牛 狂犬 黑死 蚊蝇 鼠疫 蝙蝠} {大饥荒}
@@ -81,7 +81,7 @@ ________________________________________________________________________________
 
 [FA]陆地林[四] [MO]何田田[水] [FA]陆地林[土] [DA]陆川秀[四] [DA]何华华[花叶] # {天马行空陆无双 指鹿为马陆展元 指朱为林陆川秀} # {林更新 林芳芳2D主体意识更名为朱小雅(铜)} # {z lu l 1D z 2D cc concept correction}
 
-[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)(尔)(2D主体意识){贾宝玉}{尔东C}|田和华^荷花(池)(耶)(耳)(JO|DO^代O)(3D主体意识){贾环}{O口|R日|本(ben)水|人(ren)|TO|OR|GR}{逃东J}{贾志雄 贾荣贵}{哈哈儿 精精儿}{绿毛怪 黑蜈蚣}
+[FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)(尔)(2D主体意识){贾宝玉}{尔东C}|田和华^荷花(池)(耶)(耳)(JO|DO^代O)(3D主体意识){贾环}{O口|R日|本(ben)水|人(ren)|TO|OR|GR}{逃东J}{贾志雄 贾荣贵}{哈哈儿 空空儿}{绿毛怪 黑蜈蚣}
 [#] {龙虎门 望闻问切 古文观止 闻 门中有耳 问 门中有口} 
 [#] {叶公好龙(little)|吴刚伐木(litao)}
 [#] {杨村(宋)|廊房(唐) 杨庄(李堡)|杨林(隋唐) 李政道|杨振林}
@@ -98,7 +98,7 @@ ________________________________________________________________________________
 [#] {恐怖分子 基地组织} {本拉登 萨达姆} {伊拉克战争 索马里海盗} {白色恐怖} {IS}
 [#] {侵华战争 解放战争 朝鲜战争 越南战争 缅甸战争}
 [#] {淞沪战役 南京大屠杀(烧杀掠夺 奸淫掳掠)} {文化大革命 四人帮 89六四} {勿忘国耻}
-[#] {唐山地震 汶川地震} {洪水猛兽 冰山 雪崩 海啸 泥石流} {核泄漏 日本 乌克兰 切诺贝利}
+[#] {唐山地震 汶川地震} {洪水猛兽 冰山 雪崩 海啸 泥石流} {核泄漏 日本 乌克兰 切诺贝利} {文字狱}
 [#] {于特岛 查理周刊 伦敦爆炸案} {台湾 钓鱼岛 南海争端}
 [#] {天才的陨落与大师的离世} {影视明星}
 [#] {环境恶化} {人才移植} {贪污腐败} {色情行业}
@@ -220,6 +220,8 @@ ________________________________________________________________________________
 
 [西场中学 平淡无奇又充满回忆的小镇 我们曾在这里相知相识 又各奔天涯 只有经历了那许多人世的沧桑 才发现当初那个出发的地方弥足可贵 故都的秋 诗经 snow，yesterday once more 英语 语文 生物 地理 任贤齐 贾樟柯 站台 木心 昏黄的灯光 高楼上传来的渺茫的歌声 那时候很慢 一生只够爱一个人 城西 穿过丹凤桥 风中有朵雨做的云 一切恍如隔世 又仿佛发生在昨天]
 
+[西场医院 中美史克 不死鸟 荆棘鸟 绝地苍狼 英明神武]
+
 [天狼双子 心灵的悸动 风华正茂 在水一方] # {11/2022 厦门}
 
 [幽灵山庄 紫光风火 风火强势 天外来客 朱秀林] # {12/2021 Trondheim，01/2022 厦门} # {lz IL Qu 量子 林洙 梁祝 灵芝 离子} # {我曾用心爱着你 无数次在梦中与你相遇 - 潘美辰} {当我想你的时候 我的心在颤抖 - 韦唯}
@@ -228,7 +230,7 @@ ________________________________________________________________________________
 
 [两个女儿 苏秀云 朱小雅 一个年轻美丽 知书达礼 一个庄重大方 品行高雅 她所做的一切都是为了救她的姐姐苏秀云]
 
-[朱青云 诸葛亮 精工设计 木牛流马 天工巧匠 神机妙算 原来真有才华这回事] # {三国演义}
+[朱青云 诸葛亮 精工设计 木牛流马 天工巧匠 神机妙算 原来真有才华这回事] # {罗贯中 三国演义}
 
 [田甄珍 田螺姑娘 紫光火焰 她是宽容的 她是理解的 她是天真的] # {黄金时代 金字塔尖}
 
@@ -236,13 +238,15 @@ ________________________________________________________________________________
 
 [蝶舞燕飞又一年 花开花落每凄然 此情早付东流水 却趁春潮到眼前][你不说 我也不说 我们之间有一条小河静静地流过 - 汪国真诗选]
 
-[名门之秀朱秀文 自从踏进茫茫人世间 穿过了春天到秋天] # {既然是选择了你 从此不会改变 - 公关小姐}
+[大河向东流 天上的星星参北斗] # {水浒传 好汉歌}
+
+[名门之秀朱秀文 自从踏进茫茫人世间 穿过了春天到秋天] # {少年壮志不言愁} # {既然是选择了你 从此不会改变 - 公关小姐}
 
 [珍珠传奇 天资蒙珍宠 明眸转珠辉 兰心慧质出名门 吴兴才女沈珍珠 达礼又知书 备位东宫主 多彩多姿蝶飞舞 红袖翠竹人羡慕 风云起 波澜急 珍珠泪悲泣 玉洁又冰清 那堪流言袭 望断西京留传奇] # {夜明珠 沈月辉 史兰芽 孟姜女} # {广储门 史可法}
 
 [雾里探花 探春远嫁 才自精明志自高 生于末世运偏消 清明涕泣江边望 千里东风一梦遥] # {王菲 传奇 想你时你在心田}
 
-[童年 理想很骨感 现实很遗憾]
+[童年 理想很骨感 现实很善感]
 
 [春天的心里深藏着秋天 后来 秋天为了花来找过春天 春天为了林去找夏天 夏天为了雪去找冬天 后来 秋天终于明白 在她心里隐藏的不是一个为了林的春天 而是一个为了叶的冬天 后来 天下无盗 花开四海]
 
@@ -364,7 +368,7 @@ ________________________________________________________________________________
 
 [故乡 粉红色的回忆 曾经最美 衣裙漫飞 风姿千万种] # {许巍 志琴 贺~}
 
-[焦点访谈 读库 南通 武汉 逻辑思维 22 66 看见 穹顶之下 柳叶刀] # {张立宪 张宏文} # {为了孩子}
+[焦点访谈 读库 南通 武汉 逻辑思维 22 66 看见 穹顶之下 柳叶刀] # {张立宪 张宏文}
 
 [贝瓦儿歌 未名杨柳 兰花亭 让我们荡起双桨 军港之夜 万能和弦 我到人间一趟]
 
@@ -540,7 +544,7 @@ ________________________________________________________________________________
 
 [光猿意识 原始人 天降异象 乌云蔽日 一幕幕大剧][魔兽游戏 一叶障目 不见泰山]
 
-[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 DE Germany 德意志 德门里(原名 Dermany)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美] # {德意门} {上海大众} {Volkswagen(德国)} # {南通(nt) GE 通用(ty)电气公司(美国) General Electric Company}
+[法荷战争 三国 荷兰 比利时 卢森堡 法兰克福][德国 DE Germany 德意志(捷门里)][英法战争(南北战争) 南方种植园 乱世佳人 春潮 林肯 北美 法加][國 中 英 法 美] # {德意门} {上海大众} {Volkswagen(德国)} # {南通(nt) GE 通用(ty)电气公司(美国) General Electric Company}
 
 [平原君 信陵君 春申君] # {林立君}
 
@@ -548,7 +552,7 @@ ________________________________________________________________________________
 
 [两面针 泰坦尼克号 晴雯 雅文 田琦 可卿 晴雯歌 风中有朵雨做的云 beause you loved me - celine dion kate windsor titanic my heart will go on] # {做针可以 你要直才行呢}
 
-[天地六合 好一朵茉莉花 以色列 东方树叶 凉凉三生三世入梦 又见树下一盏风存 蓝色生死恋 旗帜在风中飘扬]
+[天地六合 好一朵茉莉花 以色列 东方树叶 凉凉三生三世入梦 又见树下一盏风存 蓝色生死恋 旗帜在风中飘扬] # {I don't see that far when I get close 风物长宜放眼长}
 
 [新加坡 泸溪河 植树造林][奥运之树 遍植中华]
 
@@ -585,7 +589,7 @@ ________________________________________________________________________________
 
 [hus|amil lars magne|ntnu] [oslo|elizabeth trinne øyvind|skole]
 
-[ly nw|lovely yellow，naughty white](100w bl ye) [lw ny|lovely white，naughty yellow](bx ny) # {前置} # {百岁山 百香果} # {lovely ly yellow ow}
+[ly nw|lovely yellow，naughty white]{lz nc} [lw(wz) ny|lovely white，naughty yellow]{bx|北星 ny|南月} # {前置 转置} # {lane 100w b(l) ye} # {北行} # {百岁山 百香果} # {lovely ly yellow wo}
 
 [hallo floor witch lane pipeline][door auto lock close human][life ikke fun til deg][woman blond pink black]
 _________________________________________________________________________________
@@ -626,27 +630,25 @@ ________________________________________________________________________________
 
 [#] {Don't Blame (Diviners/Nostalg1a)，Where Does My Heart Beat Now (Nothi - Celine Dion)，Falling Into You (Celine Dion)}
 _________________________________________________________________________________
-[#] 19.08.2022 东: 联动 不夹心 西: the dear(Das Reh)
-
-[#] 14.05.2023 The 2nd "GT got track" # re-issue OR#TO#GR#RE
-_________________________________________________________________________________
 
 [next to do]
 
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green (zi) | gh|red mj|blue (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry，quality control} # {black berry，black mobile}
 
 [mz 麦周 武进 se ca] # {bl ye}
-[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue perm egg}
+[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue} # {perm egg} # {是你 是你 梦见的就是你 - 清迈(qm)} # {build}
 
 [yw 英文 uk][zw 中文 cn]
 
-[佳能(canon ca|no|en) 澎湃(cn|us) 美梦(mm|cn) 51区(wyq|us) 诺言(ny|promise|uk)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 荆棘鸟 不死鸟 英明神武 AI byQ} # {西场医院 中美史克}
+[佳能(canon ca|no|en) 澎湃(cn|us) 美梦(us|cn) 51区(wyq|us) KEY(uk) 诺言(ny|promise)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ}
 
 [中国 法国 挪威 加拿大 以色列 澳大利亚 (圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! FL IL zw nq)]
 
 [#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (火铁池 etc.) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with their so-called contract/agreement
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，I don't see that far when I get close 风物长宜放眼长}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，朱里斯}
+
+[#] as the issue is important related to the security of universe and the relevant data is stored in the databases of remote service websites，the network service providers have the right to access the data and share the info to the political top of the countries all over the world，it's impossible that they don't get the news
 _________________________________________________________________________________
 
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
@@ -929,7 +931,7 @@ When Things of the Spirit Come First
 一身诗意千寻瀑 万古人间四月天
 
 顾城[申](1956.09.24 - 1993.10.08)[朱林] 新西兰 激流岛(1988) 谢烨(1958.07.04 - 1993.10.08) 李英(1964 - 2014) 黑夜给了我黑色的眼睛 我却用它寻找光明
-上海顾家 宜兴顾家 曾巩巩顾 顾工 谢琳城建 顾城别恋(甄) 顾巧珍 顾维钧 南通狼山 蘑菇木耳 cityrhythm citymaid
+上海顾家 宜兴顾家 曾巩巩顾 顾工 谢琳城建 顾城别恋(甄) 顾巧珍 顾维钧 顾晓梦 南通狼山 蘑菇木耳 cityrhythm citymaid 为了孩子
 
 海子(查海生)[辰][查朱](1964.03.24 - 1989.03.26) 九月[目击众神死亡的原野上野花一片 远在远方的风被远方更远]
 六四 山海关 卧轨自杀 顾巧珍 查可欣 朱玫 查良镛(金庸)(父)[子](1924.03.10 - 2018.10.30) 穆旦(md) 徐志摩|陆小曼|陈赓
@@ -1563,6 +1565,10 @@ ________________________________________________________________________________
 信息传输
 
 光传输信息 从汕头到江苏 多结点中转 300km/s 手机屏幕 蓝色烟圈
+_________________________________________________________________________________
+[#] 19.08.2022 东: 联动 不夹心 西: the dear(Das Reh)
+
+[#] 14.05.2023 The 2nd "GT got track" # re-issue OR#TO#GR#RE
 _________________________________________________________________________________
 
 1D光的强度高 功力主要来自高能光体本身 力量靠自身能量带动 2D光功力来自外能转功 这是它们能抗魔的原因 用功力抵挡 1D光靠自身供能能耗大易衰竭 2D光靠吸外部能量做功(建筑 机械 车辆)结构磨损厉害 何况它们还到了3D 它们的意识光在腐蚀 它们的光子有一个保质期
