@@ -67,7 +67,7 @@ ________________________________________________________________________________
 [#] {2G 林陆何田} # {3G 林芳芳}
 [#] {光线原理 数元方启 金字塔尖 圆顶教堂}
 [#] {ZW|TY|QY 光化修复 天元回归 甄秋方元方华翰文(主体意识)[汕]正阳(3)|华为|HW 武(五)周(申)曲(主体意识)[uc][汕]不周山|光通道(申|五)|墙上电影(申)|答案(曲|2D)}
-[#] {GH 意识合并 光化重组 before 19.12.2022 风(四)土(主体意识)[uc][厦]紫光风火(门)(lz)四(主体意识)[lz][汕]天马行空(34) 51区珍叶(主体意识)[uc][汕]天网 抽屉 TV遥控器} # {19.12.2022 - 19.04.2022 继续光化 维度识别 意识合并 凤五元(曲)&51区珍叶}
+[#] {GH 意识合并 光化重组 before 19.12.2022 风(四)土(主体意识)[uc][厦]紫光风火(门)(lz)四(主体意识)[lz][汕]天马行空(34) 51区珍叶(主体意识)[uc][汕]天网 抽屉 TV遥控器} # {19.12.2022 - 20.04.2022 继续光化 维度识别 意识合并 凤五元(曲)&51区珍叶}
 [#] {00 池[厦]紫光风火(门)[汕]紫光风火(抽屉) 铁[汕]紫光风火(抽屉) 火[汕]紫光风火(TV遥控器)朱元正阳(镭射)大脑熔炉}
 
 [方|-启-][木|-华-][-朱-|林][风|-火-][-土-|四][花|叶|水][地|O池R][武|铁|铜|银|-金-] # {OR led to split of 田 into two}
@@ -126,10 +126,10 @@ ________________________________________________________________________________
 
 [QY]林丹慧(M14)[音阵][1D2D] 林丹秀(M15)[简绘][1D2D] 林简行(M16)[字秩][1D2D] 林简力(M17)[计算][2D1D] 林简数(Q4)[维理][2D2D] 林简维(Q5)[数列][2D2D] 林简理(Q6)[逻辑][2D2D] 林简序(Q7)[方法][1D2D] 林简方(Q8)[几何][1D2D] 林简思(Q9)[忆元][2D1D] # {QY 简光系列 奇艺数理 - 天雅造光} # {叶群} {M fx +}
 
-[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池(脏鼠))} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {3 idiots}
+[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] # {LH 意识合并 量化重造 19.12.2022 - 20.05.2023 (51区&其余 ex 火铁池(脏鼠))} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {3 idiots}
 (#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了 however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023}
 
-[LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)} # {林号}
+[LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 20.05.2023 (51区&其余 ex 风火铁池)} # {林号}
 
 [NL]林简列(G14)[战争][2D1D] # {NL 能量代码 量子天力} {军事 战略 统筹 规划 调度} 23.05.2023 - # 光巳大战 统一大战
 _________________________________________________________________________________
@@ -151,7 +151,7 @@ ________________________________________________________________________________
 
 [化魔心法 大捭大阖 圖谟风火 陨石风暴(飞沙走石) (路边古屋)黑白画映 排山倒海(卷起千堆雪) 紫龙金钟罩 空中监狱(连环风火 光立式 光催化 固定件 坎天箭 压缩机 临界点 半衰期) 黑洞辐射(激光 镭电 北极光 纵贯线 网格线) 蓝色无影刀 紫金风火轮 紫光火尖枪 横向经纬 齿轮平移 赤道中心 齿轮旋转 镜像映射 镜像切换 大捭化骨(白茫茫大地真干净)]
 
-[化烟心法 大道简行 风火迭式 红花紫金圈 紫光风火轮 轩辕乾坤弓 七尺混天绫 九连环 风火连环 紫光火笼 十字格 风火交叉 向量彩虹 紫光火焰 一线天 穹顶之上 风火连排 紫焰金刚钻 幽深隧道 混元金箍棒 紫光轮轴 风火弹道 紫光火尖枪 大脑熔炉 紫龙金钟罩] # {尤克里里 克莱茵瓶} # {green house，CO2 caputure by human chemistry on condition that those beasts are off from china after 22.05.2023}
+[化烟心法 大道简行 风火迭式 红花紫金圈 紫光风火轮 轩辕乾坤弓 七尺混天绫 九连环 风火连环 紫光火笼 十字格 风火交叉 向量彩虹 紫光火焰 一线天 穹顶之上 风火连排 紫焰金刚钻 幽深隧道 混元金箍棒 紫光轮轴 风火弹道 紫光火尖枪 大脑熔炉 紫龙金钟罩] # {尤克里里 克莱茵瓶} # {green house，CO2 caputure by human chemistry on condition that those beasts are off from china after 20.05.2023}
 
 [天元结界 寂静地元 时代漫步 蓝色天幕 浓烟滚滚 排山倒海 呼风唤雨 天边排浪 巨浪涌动 风行九洲 纵横天下 人间万象 古今通鉴 风火军团 征战天下]
 
@@ -644,9 +644,9 @@ ________________________________________________________________________________
 
 [中国 法国 挪威 加拿大 以色列 澳大利亚 (圣姑.笑傲江湖 president LastEmperor canon M fx + AOGER!!! FL IL zw nq)]
 
-[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (火铁池 etc.) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 23.05.2023 on in connection with their so-called contract/agreement
+[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means those beasts (火铁池 etc.) need not to stay at shantou any more starting from 21.04.2023，and they must not be in china from 21.05.2023 on in connection with their so-called contract/agreement
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，朱里斯}
+[#] 29.03.2023 - 20.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 21.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，朱里斯}
 
 [#] as the issue is important related to the security of universe and the relevant data is stored in the databases of remote service websites，the network service providers have the right to access the data and share the info to the political top of the countries all over the world，it's impossible that they don't get the news
 _________________________________________________________________________________
@@ -2216,7 +2216,7 @@ They take the excuse for desolving their light by sex，that's wrong，they don'
 
 魔鬼躲藏在对你有利的想法里 伺机而动 当你开始采取行动时 它也开始了它的机会之旅 一路添加和植入它的诉求 即使一路披肩斩棘 也会遇见乱象丛生 所以一定要注意你思维的逻辑合理性 它们是高级意识魔 是它的分散式 注重意识表达和心理探测 它们会随时登记报告你的意识虽然未必来自于你 它们的学习能力停留在现有的能力 并不能从你这里学到什么 它们还逗留在汕头 它们承认他们给了我答复(它们说它们是魔鬼 它们的话不可信 它们需要去找他们问清楚 他们应该给它们明确指示)
 
-我不是一个害怕侮辱的人 我不太看重别人对我的看法 假如我不认同他们的观点 这样的事摊在谁的头上 都是一样的 我一直不觉得这些跟我有多少关系 他们从它们那里得到的都是不可靠的东西 也是不该知道的东西 涉及到人的隐私权 我的正派与否 干净与否我自己清楚 不需要人根据非法渠道得来的信息来评价 不知道他们为何在事先没有说明的情况下缺省地把这件事往我身上甩 1) 他们不确定我能否对付它们，这是他们的私心，还有一些难堪的要面对的事 2) 他们希望我能活到22.05.2023，向我兑现他们的政权诺言
+我不是一个害怕侮辱的人 我不太看重别人对我的看法 假如我不认同他们的观点 这样的事摊在谁的头上 都是一样的 我一直不觉得这些跟我有多少关系 他们从它们那里得到的都是不可靠的东西 也是不该知道的东西 涉及到人的隐私权 我的正派与否 干净与否我自己清楚 不需要人根据非法渠道得来的信息来评价 不知道他们为何在事先没有说明的情况下缺省地把这件事往我身上甩 1) 他们不确定我能否对付它们，这是他们的私心，还有一些难堪的要面对的事 2) 他们希望我能活到20.05.2023，向我兑现他们的政权诺言
 
 22.04.2023
 
