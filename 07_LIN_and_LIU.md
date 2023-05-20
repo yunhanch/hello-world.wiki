@@ -604,9 +604,9 @@ ________________________________________________________________________________
 
 [#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
 
-(2) 2017.05.21-2022.05.20 AMS(5y'us^gh^fr)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英 gz(贵州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来} # left 2016 already，what did the drama mean afterwards，why didn't entend contract since promised
+(2) 2017.05.21-2022.05.20 AMS(5y'us^gh^fr)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英 gz(贵州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来} # left 2016 already，what did the drama mean afterwards，why didn't entend contract since it's promised
 
-(3) 2017.05.21-2022.05.20 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {智慧树} {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France} # left 2016 already，what did the drama mean afterwards
+(3) 2017.05.21-2022.05.20 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {智慧树} {华精夏魂珠 梦回大唐爱} {jupyter} {germany} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France} # left 2016 already，what did the drama mean afterwards
 
 (4) 2022.05.21-2023.05.20 CN(1y'us)(to)(gl) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春(dz|德州)'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
@@ -657,7 +657,7 @@ ________________________________________________________________________________
 
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
 
-[#] 汶川地震的事跟我的一首诗有关(我要这天为我落泪 我要这地为我心碎 我要这空气为我凝固 我要这江水为我倒流 我要你永不寂寞 忘了我是谁) 不是因为四川 而是另有其事 我的生活不如意 事实上是池导致的 它去读了我的意识 我没有想到会发生这样的事 它引发地震的真实目的是我走后报复中国但是它想栽赃到我头上 我向中国死难者及其家属表示沉痛的哀悼 我希望以后这样的灾难不再发生
+[#] 汶川地震的事似乎跟我的一首诗有关(我要这天为我落泪 我要这地为我心碎 我要这空气为我凝固 我要这江水为我倒流 我要你永不寂寞 忘了我是谁) 不是因为四川 而是另有其事 我的生活不如意 事实上是池导致的 它去读了我的意识 我没有想到会发生这样的事 它引发地震的真实目的是我走后报复中国但是它想栽赃到我头上 我向中国死难者及其家属表示沉痛的哀悼 我希望以后这样的灾难不再发生
 
 [#] 它搞地震早就有了苗头 我在江苏的一天晚上它让地动了一下(高中毕业) 后来从北京去西方之前 它又让地动了一下(sinosoft) 它搞地震的原因 1)恐吓中国及世界 2)栽赃嫁祸于我(只是如果是因为我的意识造成的地震 为什么不是当时发生 而要等到6年以后 所以它是一个借口 这也是不要让它们读我意识的原因) 3)不让中国人善待我
 
