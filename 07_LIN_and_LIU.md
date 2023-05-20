@@ -600,13 +600,13 @@ ________________________________________________________________________________
 
 [historical issues] [2007.05.21-2023.05.20] (19/04/2023)
 
-(1) 2007.05.21-2012.05.20 TRD(5y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {lost.dir} (no) # {windows.endroam}
+(1) 2007.05.21-2017.05.20 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {lost.dir} (no) # {windows.endroam}
 
 [#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
 
-(2) 2012.05.21-2017.05.20 AMS(5y'en)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英 gz(贵州) mo til dz 柏林(BL) 阿姆斯特丹} {牡丹|MD|橙|major depression} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来}
+(2) 2017.05.21-2022.05.20 AMS(5y'us^gh^fr)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英 gz(贵州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来} # left 2016 already，what did the drama mean afterwards，why didn't entend contract since promised
 
-(3) 2017.05.21-2022.05.20 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {智慧树} {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France}
+(3) 2017.05.21-2022.05.20 MI(5y'us^gh^fr)(lk)(li) 李元春(木)(mh) {智慧树} {华清夏魂珠 梦回大唐爱} {jupyter} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France} # left 2016 already，what did the drama mean afterwards
 
 (4) 2022.05.21-2023.05.20 CN(1y'us)(to)(gl) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春(dz|德州)'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
