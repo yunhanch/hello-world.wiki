@@ -61,7 +61,7 @@ ________________________________________________________________________________
 [MO]林方华 [SO]武方元(正元|U@Q2)(ZY)[林丰田奇][2D1D2D1D] [DA]林方华[大工慧风秀火] # {从未见过一个人像你这样把宇宙的事放在心上 - 林方华 07/2022} # {方元 他去挪威看过彤彤一次 ILA海 波涛澎湃的沙滩 天使之城 艺海拾贝 我是你永远的孩子 11/2021}
 
 [FA]林方同 [林|LG|方启木华朱林风火][2D1D|2D1D|1D2D|2D|1D][林同海(正启|U@M4)(午)(GH)(1D|2D主体意识)|朱翰文(文雅|正武)(子)|朱秀林(正雅|正威)|林凤娇(凤五)(U@M5)|林秋风(四凤|U@Q10)(午)(GH)|林芳芳(卯)][金|金赤|朱|黄|丹] [陆|LT|土四][1D|2D][陆地林(展元|U@M6)(辰)(GH)(1D主体意识)|陆川秀(一木|U@Q3)(辰)(GH)][金|白] [何|HC|花叶水][2D|2D|2D][何华华(无缺|U@G6)(丑)(GH)|何田华(田叶|U@G2)(子)(GH)|何田田(小鱼|U@M7)(丑)(GH)(2D主体意识)][兰|白|白] [田|TA|地池武铁铜银金][2D|2D|2D|2D|2D|2D|1D][田叶政(田卫|U@Q1)(亥)(GH)(2D主体意识)|田和华(未)|田甄月(凸月|U@M10)(申)(TY)|田甄秋(青雅|正秋|U@M9|A@CQ)(zq)(寅)[GENEGEAR(n14)]|田甄珠(戌){戊戌变法}|田甄敏(田小|U@G5)(酉)(GH)(2D主体意识)|田甄珍(田元|U@M8)(辰)(GH)(1D主体意识)][金|银|白|青|蓝|白|黄] # {智能元 1D INT 整式结构 2D CPU 轮式结构}
-[#] LG LA HC TT | TT thh'ci tzz'ti tzq'to | thh(or) tzq(odd)
+[#] LG LT HC TA | TT thh'ci tzz'ti tzq'to | thh(or) tzq(odd)
 [#] {1G 林方同 方启造光 从卯至寅 历时12年 奇点能量导数大爆炸[3D(origin|原点(iron|铁|tie)) 3D(ring|球环(火)|qh(thickness=0))->3D(cube|立体|lt)->0D(odd|奇点(光)|jd)->1D(line|直线|zx)->2D(square|正方|zf)->3D(cube|立方|lf) center(中心):earth(地球)] # {2D是火世界 到了0D就变成了光 但是物理光是承受不了0D的 所以会发生爆炸 其形式为0D点->1D线->2D正->3D方 由此产生光世界 维度空间 几何坐标 之后向能量世界转 3D光(方)->3D能(元)} # {奇点大爆炸是林方同单独所为 跟子代无关}
 [#] {1D-line(2-half mind core 2x5 mind axeses 2x6 light lines) 2D-pie(2-layer mind core 2x6 mind axeses 2x6 light sectors) 6 light lines|sections: 质元(element) 功力(energy|light heat sound -> strength 光子天力) 技能(skill 光子通信) 专业(business) 知识(knowledge) 回忆(memory)] 启|华火土金 火：1D丹 2D蓝 3D黄}
 [#] {2G 林陆何田} # {3G 林芳芳}
@@ -600,20 +600,21 @@ ________________________________________________________________________________
 
 [historical issues] [2007.05.21-2023.05.20] (19/04/2023)
 
-(1) 2007.05.21-2017.05.20 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {lost.dir} (no) # {windows.endroam}
+(1) 2007.05.21-2017.05.20 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {lost.dir} # (no) # {windows.endroam}
 
 [#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
 
-(2) 2017.05.21-2022.05.20 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英 gz(贵州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来} # left 2016 already，what did the drama mean afterwards，why didn't entend contract since it's promised
+(2) 2017.05.21-2022.05.20 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英 gz(贵州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} # (no) # {snow|雪 燕|cxy} {梅艳芳.似是故人来} # left 2016 already，what did the drama mean afterwards，why didn't entend contract since it's promised
 
 [#] 2K Family Run，5K Men's Run，5K Women's Run，10K Men's Run，10K Women's Run
-[#] Don't beat yourself up，don't need to run so fast，Sometimes we come last，but we did our best # hang on selves
 
-(3) 2017.05.21-2022.05.20 MI(5y'us^gh)(lk)(li) 李元春(木)(mh) {智慧树} {华精夏魂珠 梦回大唐爱} {jupyter} {germany} {lipid willer} (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France} # left 2016 already，what did the drama mean afterwards
+[#] Don't beat yourself up，don't need to run so fast，Sometimes we come last，but we did our best # hang on ownselves
+
+(3) 2017.05.21-2022.05.20 MI(5y'us^gh)(G)(lk)(li) 李元春(木)(mh) {智慧树} {华精夏魂珠 梦回大唐爱} {jupyter} {lipid willer} # (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France} # left 2016 already，what did the drama mean afterwards
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me # obviously de er ikke included
 
-(4) 2022.05.21-2023.05.20 CN(1y'us)(to)(gl) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春(dz|德州)'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05.21-2023.05.20 CN(1y'us)(re-issue) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春(dz|德州)'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} # (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
 
 [#] zi is lost sat of west on 火 which must be back first
 
