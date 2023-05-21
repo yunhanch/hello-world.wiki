@@ -630,7 +630,7 @@ ________________________________________________________________________________
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me # obviously de er ikke included
 
-(4) 2022.05-2023.05 CN(1y'us)(re-issue) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} # (x) # {windows.endroam}
+(4) 2022.05-2023.05 CN(1y'us)(re-issue) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} # (x) # {windows.endroam} {det er nok}
 
 [#] chemaxon molecular weight
 
