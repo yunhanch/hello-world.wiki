@@ -604,22 +604,35 @@ ________________________________________________________________________________
 
 [historical issues] [2007.05.23-2023.05.22] (19/04/2023)
 
-(1) 2007.05-2017.05 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {olive echo} {lost.dir} # (no) # {windows.endroam}
+(1) 2007.05-2017.05 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {olive echo} {lost.dir} # (no) # {圣姑.笑傲江湖}
 
 [#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
 
 [#] Try Everything，that means they agreed that they had failed，they gave up，they gave in，they lost in their many fights endly
 
-(2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风|火) 林朝英|甄英莲(gz贵州|dz德州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} # (no) # {snow雪 燕cxy} {梅艳芳.似是故人来} # left 2016 already，what did the drama mean afterwards，why didn't entend contract since it's promised # 奥斯陆 我的母亲林 # 撒哈拉 沙漠回声 # 西班牙 摩洛哥 # 荷西
+(2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风|火) 林朝英|甄英莲(gz贵州|dz德州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} # (no) # {梅艳芳.似是故人来}
+
+[#] snow雪 燕cxy
+
+[#] left 2016 already，what did the drama mean afterwards，why didn't entend contract since it's promised # 奥斯陆 我的母亲林 # 撒哈拉 沙漠回声 # 西班牙 摩洛哥 # 荷西
 
 [#] 2K Family Run，5K Men's Run，5K Women's Run，10K Men's Run，10K Women's Run
+
 [#] Don't beat yourself up，don't need to run so fast，sometimes we come last，but we did our best # hang on ownselves
 
-(3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 李元春(木)(mh) {智慧树} {华精夏魂珠 梦回大唐爱} {jupyter} {lipid willer} # (no) # {liftover let li go} {QC.末代皇帝|LastEmperor} {president France} # left 2016 already # 香港回归
+(3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 李元春(木)(mh) {智慧树} {华精夏魂珠 梦回大唐爱} {jupyter} # (no) # {QC.末代皇帝 LastEmperor}
+
+[#] lw liftover let li go
+
+[#] president France
+
+[#] left 2016 already # 香港回归
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me # obviously de er ikke included
 
-(4) 2022.05-2023.05 CN(1y'us)(re-issue) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} # (x) # {chemaxon molecular weight} {圣姑.笑傲江湖}
+(4) 2022.05-2023.05 CN(1y'us)(re-issue) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} # (x) # {windows.endroam}
+
+[#] chemaxon molecular weight
 
 [#] zi is lost sat of west on 火 which must be back first
 
