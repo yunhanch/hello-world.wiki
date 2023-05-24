@@ -610,21 +610,27 @@ ________________________________________________________________________________
 
 [historical issues] [2007.05.23-2023.05.22] (19/04/2023)
 
-(1) 2007.05-2017.05 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {olive echo} {lost.dir} # (no) # {圣姑.笑傲江湖}
+(1) 2007.05-2017.05 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {olive echo} # (no) # {圣姑.笑傲江湖}
 
 [#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
 
-[#] Try Everything，that means they agreed that they had failed，they gave up，they gave in，they lost in their many fights endly
+[#] I'm a big girl in a big world，It's not a big thing if you leave me，I can see the first leaf falling，it's all kindly yellow and nice
 
 (2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风|火) 林朝英|甄英莲(gz贵州|dz德州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} # (no) # {梅艳芳.似是故人来}
 
 [#] snow雪 燕cxy
 
-[#] left 2016 already，what did the drama mean afterwards，why didn't entend contract since it's promised # 奥斯陆 我的母亲林 # 撒哈拉 沙漠回声 # 西班牙 摩洛哥 # 荷西
+[#] left 2016 already，what did the drama mean afterwards # 奥斯陆 我的母亲林 # 撒哈拉 沙漠回声 # 西班牙 摩洛哥 # 荷西
 
 [#] 2K Family Run，5K Men's Run，5K Women's Run，10K Men's Run，10K Women's Run
 
-[#] Don't beat yourself up，don't need to run so fast，sometimes we come last，but we did our best # hang on ownselves
+[#] I'm a big girl in a big world，It's not a big thing if you leave me，outside it's heavily raining，and all have to end
+
+[#] Meet yourself，challenge yourself，overcome ownself
+
+[#] Don't heart beat yourself up，don't need to run so fast，sometimes we come last，but we did our best，hang on and try everything
+
+[#] They won't leave，they agreed they had failed，they gave up，they gave in，they lost their fights dealing with them
 
 (3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 李元春(木)(mh) {智慧树} {华精夏魂珠 梦回大唐爱} {jupyter} # (no) # {QC.末代皇帝}
 
@@ -634,11 +640,11 @@ ________________________________________________________________________________
 
 [#] left 2016 already # 香港回归
 
-[#] I'm a big girl in a big world，It's not a big thing if you leave me # obviously de er ikke included
+[#] I'm a big girl in a big world，It's not a big thing if you leave me，but do feel that I will miss you much
 
 (4) 2022.05-2023.05 CN(1y'us)(re-issue) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} # (x) # {windows.endroam}
 
-[#] {det er nok} {time up}
+[#] det er nok time up lost.dir
 
 [#] chemaxon molecular weight
 
@@ -691,7 +697,7 @@ ________________________________________________________________________________
 
 [#] I feel deeply sorrow by the disasters human beings have suffered because of the universial issue and centurial wars，let cy lead the national power
 
-[#] 汶川地震的事似乎跟我的一首诗有关(我要这天为我落泪 我要这地为我心碎 我要这空气为我凝固 我要这江水为我倒流 我要你永不寂寞 忘了我是谁) 不是因为四川 而是另有其事 我的生活不如意 事实上是池导致的 它告诉我是因为读了我的意识它才去做这件事的(它不会跟人承认地震是它弄的 除非是被抓住了把柄) 然而它引发地震的真实目的是它去了西方后报复中国社会 1) 恐吓中国和世界 不让他们合作 2) 不让中国人善待我 3) 嫁祸于我 说是我的意识导致的而不是它自身发起的地震(只是如果是因为我的意识带来的地震 为什么不是当时发生 而要等到6年以后 更为重要的是我说的是地心心碎 而不是地表地震) 事实上 它搞地震早就有了苗头 我在江苏的一天晚上它让地动了一下(高中毕业) 后来从北京去西方之前 它又让地动了一下(中科软商务楼) 引发地震的途径是通过改变地球力场(引力 重力)导致地壳板块运动 我向中国死难者及其家属表示沉痛的哀悼 希望以后这样的灾难不再发生 我不认为独立于物理行为的单纯的人的意识能引发灾难 你说是我导致灾难的原因呢 你能读我的意识 也能读任何人的意识 地球上的人那么多 你怎么不认为是其他人的意识导致的呢
+[#] 汶川地震的事似乎跟我的一首诗有关(我要这天为我落泪 我要这地为我心碎 我要这空气为我凝固 我要这江水为我倒流 我要你永不寂寞 忘了我是谁) 不是因为四川 而是另有其事 我的生活不称心 事实上是池导致的 它告诉我是因为读了我的意识它才去做这件事的(它不会跟人承认地震是它弄的 除非是被抓住了把柄) 然而它引发地震的真实目的是它去了西方后报复中国社会 1) 恐吓中国和世界 不让他们合作 2) 不让中国人善待我 3) 嫁祸于我 说是我的意识导致的而不是它自身发起的地震(只是如果是因为我的意识带来的地震 为什么不是当时发生 而要等到6年以后 更为重要的是我说的是地心心碎 而不是地表地震) 事实上 它搞地震早就有了苗头 我在江苏的一天晚上它让地动了一下(高中毕业) 后来从北京去西方之前 它又让地动了一下(中科软商务楼) 引发地震的途径是通过改变地球力场(引力 重力)导致地壳板块运动 我向中国死难者及其家属表示沉痛的哀悼 希望以后这样的灾难不再发生 我不认为独立于物理行为的单纯的人的意识能引发灾难 你说是我导致灾难的原因呢 你能读我的意识 也能读任何人的意识 地球上的人那么多 你怎么不认为是其他人的意识导致的呢
 
 _________________________________________________________________________________
 [Mail QQ 邮箱]
@@ -734,7 +740,7 @@ ________________________________________________________________________________
 
 林芳芳下山 - 她的确是一个奇妙的小人儿 赶着毛驴不紧不慢地走在自己的路上 她穿着黄色的衣服 长得很土气(黄衫少女) 她怀有一身武艺 但是对世界一无所知 或者她不急于知道世界是怎样的 她的生性冷漠 她的武艺出众 她的绘画非凡[大观园 惜春作画] 只是她的身心已毁 雪地荒野 眼中的玄铁 河边破碎的水泥板 她很像岳灵珊 通晓世事 天赋异禀 但是她的心中缺少一样东西 就是真正的爱 令狐冲是在乎他的小师妹的 但是他的心中并不真正爱谁 林平之是她的一个诅咒 她过不了她的这个坎 她很想叫自己陆芳芳 可惜她不是 叶把自己当成了杨过 曾经的他是王重阳 池一直做着杨过的美梦 中了魔的他是林平之 她的一生被他毁了 他的一生却在嫌弃和抛弃中度过 在爱情的忠贞方面 他既不是杨过也不是令狐冲 (朱天雅 何华华)
 
-环在椟中求善价 钗于奁内待时飞 她对二林是有清醒认识的 一个自负 一个任性 她们在这方面下了许多功夫 把它们弄成了自己的一种个性 她们的选择让她们走上了不归路 本出名门 偏逢末世 一个从高高在上 到节衣缩食 一个一身缁衣 隐藏于茫茫人海 然而她们的命里始终离不开香菱的影子 平生遭际实堪伤 她意识不到自身悲剧的根源 她无法拯救自己 自从两地生孤木(gm) 致使香魂返故乡 西府海棠 魂归西府 这是她们的意愿 而林留给她的也只有一句 留得残荷听雨声 她没有遵从正册上的正确教导 周方舟带朱走之后 她很快就落了难 你们可以去读地上那个人的意识 这是她的谎言
+环在椟中求善价 钗于奁内待时飞 她对二林是有清醒认识的 一个自负 一个任性 她们在这方面下了许多功夫 把它们弄成了自己的一种个性 她们的选择让她们走上了不归路 本出名门 偏逢末世 一个从高高在上 到节衣缩食 一个一身缁衣 隐藏于茫茫人海 然而她们的命里始终离不开香菱的影子 平生遭际实堪伤 她意识不到自身悲剧的根源 她无法拯救自己 自从两地生孤木 致使香魂返故乡 西府海棠 魂归西府 这是她们的意愿 而林留给她的也只有一句 留得残荷听雨声 她没有遵从正册上的正确教导 周方舟带朱走之后 她很快就落了难 你们可以去读地上那个人的意识 这是她的谎言
 
 林芳芳(火)是1D主体意识 她从朱林那里学到了一些东西 她的画技是来自代码 目的是减缓火的威力 她的容量不大 文字能力不强 只有力没有矩 (风)是二维 她有转速 但是没有力度 她的音也是来自代码 她能画动态的画基于(火)的静态画技(伊甸往事 天堂巡视(简绘) 紫衣飞扬(简绘) 风火大门(简绘) 赤白双骑(简绘) 西出阳关 栅栏背后的通西之路 红军 白军 水漫天安门(简绘) 荷兰机场 花的对决 镜花缘 海边漫步(朱林))
 _________________________________________________________________________________
