@@ -4,7 +4,7 @@ LIN and LIU [文字迷局 宇宙空间 图林游戏 奇点图玉]
 
 2022.05.19 (590Lines pages words letters)
 
-Copyright (R) yunhan chu，2022 - 2042 [EMAIL yunshan.zhu@qq.com qutagear@qq.com] # my mailbox，not yours
+Copyright (R) yunhan chu，2022 - 2042 [MY EMAIL yunshan.zhu@qq.com qutagear@qq.com]
 
 [[https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU]](https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU)
 [[One women's cross manifest]](https://drive.google.com/file/d/15b7rLQThnFzIl0vkkId-TJUgMSOxVy7P/view?usp=drive_link)
