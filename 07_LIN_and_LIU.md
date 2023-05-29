@@ -636,13 +636,15 @@ ________________________________________________________________________________
 
 [historical issues] [2007.05.23-2023.05.22] (19/04/2023)
 
-(1) 2007.05-2017.05 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子)} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {olive echo} # (no) # {圣姑.笑傲江湖}
+(1) 2007.05-2017.05 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子) 张盈盈} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {olive echo} # (no) # {圣姑.笑傲江湖}
 
 [#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me，I can see the first leaf falling，it's all kindly yellow and nice - bbw em
 
-(2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风|火) 林朝英|甄英莲(gz贵州|dz德州) mo til dz 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|MD|橙|major depression} {cosmo} {sand} # (no) # {梅艳芳.似是故人来}
+(2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英(gz贵州)|甄英莲(dz德州)'贾惜春 林芳芳(火) 天才计划'GENE(tc天才) 王熙凤(聪) 自由世界 宇宙秘密 人类基因} mo and zi 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|橙|MD|major depression} {cosmo} {sand} # (no) # {梅艳芳.似是故人来}
+
+[#] zi is lost sat of west on 火 which must be back first
 
 [#] snow雪 燕cxy
 
@@ -668,15 +670,13 @@ ________________________________________________________________________________
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me，but do feel that I will miss you much - bbw
 
-(4) 2022.05-2023.05 CN(1y'us)(re-issue) 史湘云(马)(wu) {1)贾探春'金灵en(ty|王权) 国家计划 卯兔图玉 mo and zi 2)贾惜春'火灵(yq|自由)~王熙凤(聪)'GENE(tc|天才) 天才计划 林芳芳(火) 宇宙秘密 自由世界 人类基因} {吴兴才女 珍珠传奇} # (x) # {windows.endroam}
-
-[#] det er nok time up lost.dir
+(4) 2022.05-2023.05 CN(1-1.5y'us) 史湘云(马)(wu) {贾探春'(tc王权) 国家计划 卯兔图玉(ty) 吴兴才女 沈珍珠} LOST.DIR # (x) # LACK.DIR
 
 [#] chemaxon molecular weight
 
-[#] traffic uber fire alarm elevator mirror oven pizza ice frozen
+[#] windows.endroam time up det er nok
 
-[#] zi is lost sat of west on 火 which must be back first
+[#] traffic uber door fire alarm elevator mirror oven pizza ice frozen
 
 [#] 中国这么大一个国家为什么出不了天才(genius)? – 钱学森
 
