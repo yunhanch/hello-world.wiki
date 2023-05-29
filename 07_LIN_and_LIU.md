@@ -660,9 +660,9 @@ ________________________________________________________________________________
 
 [#] They won't leave，they agreed they had failed，they gave up，they gave in，they lost their fights dealing with them
 
-(3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 李元春(木)(mh) {智慧树} {华精夏魂珠 梦回大唐爱} {jupyter} # (no) # {QC.末代皇帝}
+(3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 李元春(木)(mh) {智慧树 华精夏魂珠 梦回大唐爱} {jupyter} # (no) # {QC.末代皇帝}
 
-[#] lw liftover let li go
+[#] lipid willer liftover let li go
 
 [#] LastEmperor president France
 
