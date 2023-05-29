@@ -642,7 +642,7 @@ ________________________________________________________________________________
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me，I can see the first leaf falling，it's all kindly yellow and nice - bbw em
 
-(2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英(gz贵州)|甄英莲(dz德州)'贾惜春 林芳芳(火) 天才计划'GENE(tc天才) 王熙凤(聪) 自由世界 宇宙秘密 人类基因} mo and zi 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|橙|MD|major depression} {cosmo} {sand} # (no) # {梅艳芳.似是故人来}
+(2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英(gz贵州)|甄英莲(dz德州)'贾惜春 林芳芳(火) 天才计划'GENE(tc天才) 王熙凤 西凤智慧 宇宙秘密 人类基因} mo and zi 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|橙|MD|major depression} {cosmo} {sand} # (no) # {梅艳芳.似是故人来}
 
 [#] zi is lost sat of west on 火 which must be back first
 
@@ -660,7 +660,7 @@ ________________________________________________________________________________
 
 [#] They won't leave，they agreed they had failed，they gave up，they gave in，they lost their fights dealing with them
 
-(3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 李元春(木)(mh) {智慧树 华精夏魂珠 梦回大唐爱} {jupyter} # (no) # {QC.末代皇帝}
+(3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 智慧树(木)(mh) {李元春 决策树 华为慧聪 华精夏魂珠 梦回大唐爱} {jupyter} # (no) # {QC.末代皇帝}
 
 [#] lipid willer liftover let li go
 
