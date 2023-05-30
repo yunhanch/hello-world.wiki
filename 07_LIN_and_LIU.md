@@ -89,7 +89,7 @@ ________________________________________________________________________________
 [FA]田叶政[地] [MO]何华华[花] [SO]何叶华[叶|O池R] # {何田华^和田(叶)(尔)(2D主体意识){贾宝玉}{尔东C}|田和华^荷花(池)(耶)(耳)(JO|DO^代O)(3D主体意识){贾环}{O口|R日|本(ben)水|人(ren)|TO|OR|GR}{逃东J}{贾志雄 贾荣贵}{哈哈儿 空空儿}{绿毛怪 黑蜈蚣}
 [#] {何|荷}
 [#] {龙虎门 望闻问切 古文观止 闻 门中有耳 问 门中有口}
-[#] {叶公好龙(little)|吴刚伐木(litao)}
+[#] {叶公好龙(little)|吴刚伐木(litao)} {玄武门之变 靖难之变}
 [#] {杨村(宋)|廊房(唐) 杨庄(李堡)|杨林(隋唐) 李政道|杨振林}
 [#] {何田华{yk}(洪七公)(麦琪){呼啸山庄 快刀浪子龙城壁 天涯明月刀叶开}|田和华{ok}(黄药师)(汪波){幽灵山庄 龙啸云 独孤剑客阿飞}} # 尘埃落定
 [#] {ti(田)(en) & zh(华)(cn) you and me (olympic)}
@@ -132,7 +132,7 @@ ________________________________________________________________________________
 
 [QY]林丹慧(M14)[音阵][1D2D] 林丹秀(M15)[简绘][1D2D] 林简行(M16)[字秩][1D2D] 林简力(M17)[计算][2D1D] 林简数(Q4)[维理][2D2D] 林简维(Q5)[数列][2D2D] 林简理(Q6)[逻辑][2D2D] 林简序(Q7)[方法][1D2D] 林简方(Q8)[几何][1D2D] # {QY 简光系列 奇艺数理 - 天雅造光} # {叶群} {M fx +}
 
-[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] 林简思(Q9)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池(脏鼠))} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {ability(能力 风能) !stability(定力 火力)} # {3 idiots}
+[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] 林简思(Q9)[忆元] [2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池(脏鼠))} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {朱元忆元} # {ability(能力 风能) !stability(定力 火力)} # {3 idiots}
 (#) {火(非主体) 林同海曾多次提及过他的女儿林芳芳 她的意识去了也就去了 however latest update: refused though with reference 理由: the deadline is expired，it's only possible to 力矩 before 01.01.2023} # {河边猪草 水花生 绿色菱角} # {绛 vs 降} # {她的1/10(mind cores/code chains)随武走了 她的香魂不必经由她的父亲引渡}
 
 [LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)} # {林号}
@@ -185,11 +185,11 @@ ________________________________________________________________________________
 
 朱 秀林(辰)(正威|正雅)(zz|qz)[朱][QUTAGEAR(n11)] 天王星(URANUS) 05/02 朱小雅|朱正雅[xyz|zyz 一直被模仿 从未被超越] 诗经小雅 绘画 数学 武学 小说 音乐 肖像 微电影 DANIELLE(C6) 雅典娜[Athena] 东方智慧 西方科学 喜马拉雅 群山之巅 珠穆拉玛 凤舞九天 天之骄女 林黛玉(辰) 岳小钗(午){笑傲江湖|南岳衡山(长风)}{蘅芜苑|薛宝钗} 岳灵珊(卯){笑傲江湖|西岳华山}{聊斋|红线}{柳}{茆}{守株待兔 兔死狐悲 兔死狗烹}{7:13} 东方慧(寅) 降世 惊天地 天外飞仙 华山剑法 东方之珠 香港 铜锣湾 九龙 传奇 红楼梦 金剑雕翎 笑傲江湖 神雕侠侣|陆元珊 玉女心经 素心剑法 七尺长绫 淑女剑 田甄秋 陆小凤(MARIA) 叶苏(xiamen 2x save)|武曌[长安 易县 百花仙子 镜花缘 武周 周武 段谢二张 赞誉参半]|林徽因[建筑美学 宾夕法尼亚 人间四月天]|朱云珊[生物信息 基因组学 离子液体(IL) 楚留香 回娇龙 镜花缘 脂砚斋 史湘云 月光爱人][金字塔 微积分 生物素 纤维素 以色列 朱里斯 雅法 五子棋 井字棋 指南针 三叶结 七巧板 九连环 莱因瓶 现代化 文物馆 天际线 爱奇艺][chess[连环马 右田象] violin[februar mars] sudo[41 47 48 49] puzzle[蓝色城堡] mahjong[999955方 554433龙22星]][超级女声 中国歌曲排行榜 中国好声音 最强大脑][为您读诗 麦田音乐网 逻辑思维 大数据文摘 英语百草园 英语听力大全][娇歌6·9 jac jav Nail CLIPPERS][j 基 dj 登基 2024][小朱美雅玉 x zmy y]|(7)(11/2021 Trondheim)
 
-朱 翰文(子)(正武|U@Q11)(ZW)(木华)[赤] 木星(JUPITER) 土星(SATURN) 14/02 智慧树 大光明镜 天龙喷火 红光漫天 漫天光华 紫禁城 翰林院 湘江 珠江 紫禁藤 面朝大海 春暖花开 红尘天眼 约翰 向问天 段珪璋 段誉 香港(hk) 东方之珠 九月 记忆泉 神树 雷雨 花香 脉动 暴风骤雨 电闪雷鸣 霹雳闪电 六脉神剑 天龙八部 笑傲江湖 封神演义 隋唐演义 大唐游侠传 华精夏魂珠|朱元璋 当年明月 草莽英雄 马上革履 圆明园 皇家园林 艺术圣殿 清明(04.05) 小牧童 听牧童笛声 叹世事难分|林徽因 你是人间四月天|顾城 诗 一代人 古城路 城府路|朱云珊 九月天堂 诗歌与远方 长城(cc) 风声 偶得天眼觑红尘 不枉身是眼中人 知春路 阜成门 北四环路 北京九门 地列1号线 城区2号线|(12)(09/2021 Trondheim)
+朱 翰文(子)(正武|U@Q11)(ZW)(木华)[赤] 木星(JUPITER) 土星(SATURN) 14/02 智慧树 大光明镜 天龙喷火 红光漫天 漫天光华 紫禁城 翰林院 湘江 珠江 紫禁藤 面朝大海 春暖花开 红尘天眼 约翰 向问天 段珪璋 段誉 香港(hk) 东方之珠 九月 记忆泉 神树 雷雨 花香 脉动 暴风骤雨 电闪雷鸣 霹雳闪电 北冥神功 六脉神剑 天龙八部 笑傲江湖 封神演义 隋唐演义 大唐游侠传 华精夏魂珠|朱元璋 当年明月 草莽英雄 马上革履 圆明园 皇家园林 艺术圣殿 清明(04.05) 小牧童 听牧童笛声 叹世事难分|林徽因 你是人间四月天|顾城 诗 一代人 古城路 城府路|朱云珊 九月天堂 诗歌与远方 长城(cc) 风声 偶得天眼觑红尘 不枉身是眼中人 知春路 阜成门 北四环路 北京九门 地列1号线 城区2号线|(12)(09/2021 Trondheim)
 
-周 方舟(申)(正舟|U@G3|A@QU)(ZQ)(珠艺)[白][uvwxyz] 海王星(NEPTUNE) 22/02 越川云起 天马行空 青藏高原 卧虎藏龙 双鱼玉佩 飞龙翔天 乾坤八阵 龙游金锁 珠曲女神 玉娇龙 幻龙手 莫邪剑 四大精算 慧通天下|朱青云 核心大脑 头脑风暴|周云涵[[朱]&(周)] 21/03 卓越精神 幸运心理 记忆想象 直觉灵感 情绪认知 遣词造句 文字迭式 以梦为马|统计分析 机器学习 药物设计 分子模拟 化学信息 数理计量 模式识别 人工智能 大捭手 化骨绵掌 圖谟学 呼风唤雨 排山倒海 翻天覆地 扭转乾坤 文字降维 符号转置|长江 大西洋路 珠海 澳门 港珠澳大桥|笑傲江湖 神雕侠侣 射雕英雄传(yxz) 降龙十八掌|NIDELVA河(孔雀蓝 图像虚拟 虚拟现实 寒冬天鹅) LADEFJORD ILA海 大江大河 呼啸的海 水调歌头 天边排浪 海浪涌动 波涛汹涌 2021 Trondheim|(11)(07/2022 汕头)
+周 方舟(申)(正舟|U@G3|A@QU)(ZQ)(珠艺)[白][uvwxyz] 海王星(NEPTUNE) 22/02 越川云起 天马行空 青藏高原 卧虎藏龙 双鱼玉佩 飞龙翔天 乾坤八阵 龙游金锁 珠曲女神 玉娇龙 幻龙手 莫邪剑 四大精算 慧通天下|朱青云 核心大脑 头脑风暴|周云涵[[朱]&(周)] 21/03 卓越精神 幸运心理 记忆想象 直觉灵感 情绪认知 遣词造句 文字迭式 以梦为马|统计分析 机器学习 药物设计 分子模拟 化学信息 数理计量 模式识别 人工智能 大捭手 化骨绵掌 圖谟学 呼风唤雨 排山倒海 翻天覆地 扭转乾坤 文字降维 符号转置|长江 大西洋路 珠海 澳门 港珠澳大桥 海防公路|笑傲江湖 神雕侠侣 射雕英雄传(yxz) 降龙十八掌|NIDELVA河(孔雀蓝 图像虚拟 虚拟现实 寒冬天鹅) LADEFJORD ILA海 大江大河 呼啸的海 水调歌头 天边排浪 海浪涌动 波涛汹涌 2021 Trondheim|(11)(07/2022 汕头)
 
-周 曲洋(子)(曲威|U@G4)(QY)(元曲)[翠] 水星(MERCURY) 14/02 文曲星 文学 曲词 音序 音律 云南 西双版纳 英国 美国 深圳 上海 东方明珠 童年时代的一颗星 灵光 闪电 爱琴海浪 春雪瓶 潇湘夜雨 古筝 小提琴 大提琴 ELIZABETH(C8) 南方有嘉木 龙井 笑傲江湖 天龙八部 卧虎藏龙 相思的债|蒙克 野草集|李清照 词 雁字回时 月满西楼|柳如是 波光艳影里的秦淮河|杰奎琳 光影·殇 她比烟花寂寞|周云涵 音 Musics Memories Echoes Associations|三丰太极 北冥神功 独孤九剑 倚天屠龙记 乾坤大挪移|(9)(02/2022 汕头)
+周 曲洋(子)(曲威|U@G4)(QY)(元曲)[翠] 水星(MERCURY) 14/02 文曲星 文学 曲词 音序 音律 云南 西双版纳 英国 美国 深圳 上海 东方明珠 童年时代的一颗星 灵光 闪电 爱琴海浪 春雪瓶 潇湘夜雨 古筝 小提琴 大提琴 ELIZABETH(C8) 南方有嘉木 龙井 笑傲江湖 天龙八部 卧虎藏龙 相思的债|蒙克 野草集|李清照 词 雁字回时 月满西楼|柳如是 波光艳影里的秦淮河|杰奎琳 光影·殇 她比烟花寂寞|周云涵 音 Musics Memories Echoes Associations|三丰太极 独孤九剑 倚天屠龙记 乾坤大挪移|(9)(02/2022 汕头)
 _________________________________________________________________________________
 
 [所思]
@@ -638,11 +638,21 @@ ________________________________________________________________________________
 
 (1) 2007.05-2017.05 TRD(10y'en)(ko)(or) 林黛玉(林)(qz)~贾元春(朱)(zq) {lz(林朱) l(1D)->z(2D) yn(云南)} {智慧计划 奇点图玉 ma(马|午|wu|龙马精神) and zi(子) 张盈盈} {芙蓉|FR|法 去|GO 芙蓉绿茶 苏美玫瑰} {宜兴青铜山 乾隆铜钱 青梅玫皇酒 勒罗斯铜矿} {川埠 丁山} {you and me} {intelligence manufacture vw} {gwas canon} {olive echo} # (no) # {圣姑.笑傲江湖}
 
+[#] the total 10 year was mainly commited in trondheim，norway，goodbye to HUNT at 12.2016 can be viewed as to the end of the event，should not be more continued things that influenced the life of concerned person
+
+[#] human behavior must be clearly explained without clear statement from start to the end
+
 [#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me，I can see the first leaf falling，it's all kindly yellow and nice - bbw em
 
 (2) 2017.05-2022.05 AMS(5y'us^gh)(F)(lk)(lin) 薛宝钗(马)(md) {宝贝计划 林芳芳(风) 林朝英(gz贵州)|甄英莲(dz德州)'贾惜春 林芳芳(火) 天才计划'GENE(tc天才) 王熙凤 西凤智慧 宇宙秘密 人类基因} mo and zi 柏林(BL) 阿姆斯特丹 norwegian woods，friday forest} {牡丹|橙|MD|major depression} {cosmo} {sand} # (no) # {梅艳芳.似是故人来}
+
+[#] the legality of contract/agreement must be stated，the last 0.5 year was spread to ~1.5 year conducted in shantou，china
+
+[#] can be viewed as to the end 12.2016，as the event was merged with the first since the persons involved were the same
+
+[#] human behavior must be clearly explained without clear statement from start to the end
 
 [#] zi is lost sat of west on 火 which must be back first
 
@@ -662,19 +672,25 @@ ________________________________________________________________________________
 
 (3) 2017.05-2022.05 MI(5y'us^gh)(G)(lk)(li) 智慧树(木)(mh) {李元春 决策树 林翰文聪 华精夏魂珠 梦回大唐爱} {jupyter} # (no) # {QC.末代皇帝}
 
+[#] the legality of contract/agreement must be stated，the last 0.5 year was spread to ~1.5 year conducted in shantou，china
+
+[#] human behavior must be clearly explained without clear statement from start to the end
+
 [#] lipid willer liftover let li go
 
 [#] LastEmperor president France
 
-[#] left 2016 already # 香港回归
+[#] left 2016 already # 香港回归 1997
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me，but do feel that I will miss you much - bbw
 
-(4) 2022.05-2023.05 CN(1-1.5y'us) 史湘云(马)(wu) {贾探春'(tc王权) 国家计划 卯兔图玉(ty) 吴兴才女 沈珍珠} LOST.DIR # (x) # LACK.DIR
+(4) 2022.05-2023.05 CN(1y'us) 史湘云(马)(wu) {贾探春'(tc王权) 国家计划 卯兔图玉(ty) 吴兴才女 沈珍珠} LOST.DIR # (x) # LACK.DIR
 
-[#] chemaxon molecular weight
+[#] it's an illegal contract/agreement 1) 2022.05-2023.05，they entered in house 0.5 year earlier with voice since 2021.12 at trondheim，and attacked almost 24 hours every day，totally 1.5 years，through trondheim，amsterdam，xianmen and shantou，2) 2023.05- (~0.5y)
 
 [#] windows.endroam time up det er nok
+
+[#] chemaxon molecular weight
 
 [#] traffic uber door fire alarm elevator mirror oven pizza ice frozen
 
@@ -687,6 +703,8 @@ ________________________________________________________________________________
 [#] {九月 远在远方的风 一个叫木头 一个叫马尾}
 
 [#] {珍珠传奇 探春远嫁 惜春作画 九九艳阳天 一夜北风吹}
+
+[#] {李嘉诚 长江集团 英国电力 塑料花 年轻人} {蔡英文 民向共和 艰难时刻 海峡两岸 台湾致辞}
 
 [#] 美国2050年世界霸主(报纸预言) 中国梦 美国梦
 
@@ -997,8 +1015,8 @@ When Things of the Spirit Come First
 朱 朱元璋 朱茵 朱玫 朱哲琴 朱亚文
 周 周武王 周瑜 周树人 周杰伦 周华健 周星驰 周慧敏 周迅 周冬雨 周芷若
 
-改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱松山 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳|大明眼镜(英伦) 林徽因|安徽|海安|林洙|林诗音 朱司令|周总理(客来上海 海上来客 江南一叶) 小周(3)(李煜 胡兰成 金庸) 小猪佩琦|{Porgutal Italy Greece Spain} 小鸡快跑 tre bukkene bruse 圆明园 朱允文 8371终身不进紫禁城
-    2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶 快刀浪子 龙城壁 叶一郎 天涯明月刀 傅红雪 叶开 叶公好龙 傅立叶 叶剑英(十大元帅 白马) 叶嘉莹
+改姓 1) 朱 -> 储 紫禁藤 家庙 仲储两家不能做官 朱松山 朱|珠|洙 李家湾 横路|东港 根龙水珍|大明连芳|大明眼镜(英伦) 林徽因|安徽|海安|林洙|林诗音 朱司令|周总理(客来上海 海上来客 江南一叶) 小周(3)(李煜 胡兰成 金庸) 汪汪巡逻队(PAW Patrol) 小猪佩奇(Peppa Pig){porgutal italy greece spain} 小鸡快跑 tre bukkene bruse 圆明园 朱元璋 朱允文(标) 8371终身不进紫禁城
+    2) 叶 -> 仲 七仙女 叶丹琴 朱丽叶 快刀浪子 龙城壁 叶一郎 天涯明月刀 傅红雪 叶开 叶公好龙 傅立叶 叶剑英(十大元帅 白马)
 
 林徽因[辰](1904.06.10 - 1955.04.01(03.21) (子 gc|顾城|朱城|zc) (林洙|l->z) (林觉民 陈意映 与妻书 黄花岗72烈士 映照居 朱松山)
 你是天真 庄严 你是一树一树的花开 你是爱 是暖 是希望 你是人间四月天 (回娇龙，01/04 fools day 21/03) (霍金的生日是伽利略的去世日)
@@ -2026,3 +2044,4 @@ A2] 东部 是一部跌宕起伏的贞观长歌
 49] 自由女神 历史的天空 春风沉醉的夜晚 明朝那些事 千江有水千江月
 
 50] 东部 是一首辽远苍茫的诗
+_________________________________________________________________________________
