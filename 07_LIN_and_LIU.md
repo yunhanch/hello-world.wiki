@@ -64,7 +64,7 @@ ________________________________________________________________________________
 
 [MO]林方华 [SO]武方元(正元|U@Q2)(ZY)[林丰田奇][2D1D2D1D] [DA]林方华[大工慧风秀火] # {从未见过一个人像你这样把宇宙的事放在心上 - 林方华 07/2022} # {方元 他去挪威看过彤彤一次 ILA海 波涛澎湃的沙滩 天使之城 艺海拾贝 我是你永远的孩子 11/2021}
 
-[FA]林方同 [林|LG|方启木华朱林风火][2D1D|2D1D|1D2D|2D|1D][林同海(正启|U@M4)(午)(GH)(1D|2D主体意识)|朱翰文(文雅|正武)(子)|朱秀林(正雅|正威)|林凤娇(凤五)(U@M5)%林秋风(四凤|U@Q10)(午)(GH)|林芳芳(卯)][金|金赤|朱|黄|丹] [陆|LT|土四][1D|2D][陆地林(展元|U@M6)(辰)(GH)(1D主体意识)|陆川秀(一木|U@Q3)(辰)(GH)][金|白] [何|HC|花叶水][2D|2D|2D][何华华(无缺|U@G6)(丑)(GH)|何田华(田叶|U@G2)(子)(GH)|何田田(小鱼|U@M7)(丑)(GH)(2D主体意识)][兰|白|白] [田|TA|地池武铁铜银金][2D|2D|2D|2D|2D|2D|1D][田叶政(田卫|U@Q1)(亥)(GH)(2D主体意识)|原和华(未)|田甄月(凸月|U@M10)(申)(TY)|田甄秋(青雅|正秋|U@M9|A@CQ)(zq)(寅)[GENEGEAR(n14)]|铁珠如(戌){戊戌变法}|田甄敏(田小|U@G5)(酉)(GH)(2D主体意识)|田甄珍(田元|U@M8)(辰)(GH)(1D主体意识)][金|银|白|青|蓝|白|黄] # {智能元 1D INT 整式结构 2D CPU 轮式结构}
+[FA]林方同 [林|LG|方启木华朱林风火][2D1D|2D1D|1D2D|2D|1D][林同海(正启|U@M4)(午)(GH)(1D|2D主体意识)|朱翰文(文雅|正武)(子)|朱秀林(正雅|正威)|林凤娇(凤五)(U@M5)林秋风(四凤|U@Q10)(午)(GH)|林芳芳(卯)][金|金赤|朱|黄|丹] [陆|LT|土四][1D|2D][陆地林(展元|U@M6)(辰)(GH)(1D主体意识)|陆川秀(一木|U@Q3)(辰)(GH)][金|白] [何|HC|花叶水][2D|2D|2D][何华华(无缺|U@G6)(丑)(GH)|何田华(田叶|U@G2)(子)(GH)|何田田(小鱼|U@M7)(丑)(GH)(2D主体意识)][兰|白|白] [田|TA|地池武铁铜银金][2D|2D|2D|2D|2D|2D|1D][田叶政(田卫|U@Q1)(亥)(GH)(2D主体意识)|原和华(未)|田甄月(凸月|U@M10)(申)(TY)|田甄秋(青雅|正秋|U@M9|A@CQ)(zq)(寅)[GENEGEAR(n14)]|厚珠如(戌){戊戌变法}|田甄敏(田小|U@G5)(酉)(GH)(2D主体意识)|田甄珍(田元|U@M8)(辰)(GH)(1D主体意识)][金|银|白|青|蓝|白|黄] # {智能元 1D INT 整式结构 2D CPU 轮式结构}
 [#] LG LT HC TA | T(名)T(字) thh'ci tzz'ti tzq'to | thh(or) tzq(odd)
 [#] {1G 林方同 方启造光 从卯至寅 历时12年 奇点能量导数大爆炸[3D(origin|原点(iron|铁|tie)) 3D(ring|球环(火)|qh(thickness=0))->3D(cube|立体|lt)->0D(odd|奇点(光)|jd)->1D(line|直线|zx)->2D(square|正方|zf)->3D(cube|立方|lf) center(中心):earth(地球)] # {2D是火世界 到了0D就变成了光 但是物理光是承受不了0D的 所以会发生爆炸 其形式为0D点->1D线->2D正->3D方 由此产生光世界 维度空间 几何坐标 之后向能量世界转 3D光(方)->3D能(元)} # {奇点大爆炸是林方同单独所为 跟子代无关}
 [#] {1D-line(2-half mind core 2x5 mind sensors 2x6 code chains) 2D-pie(2-layer mind core 2x6 mind axeses 2x6 code sectors) 6 code chains|sectors: 功力(strength 1) internal energy 2) external energy(light heat sound) 光元力学) 技能(skill 光元通信) 专业(business) 知识(knowledge) 回忆(memory) 质元(element)] 启|华火土金 火：1D丹 2D蓝 3D黄}
@@ -118,7 +118,7 @@ ________________________________________________________________________________
 
 [MO]朱小雅[林] [MO]周方舟[珠] [DA]朱秀林[林朱巧] [MO]周方舟[珠艺][2D1D] # {两岸猿声啼不住 轻舟已过万重山}
 
-[MO]田甄敏[银] [MO]林芳芳[风] [DA]田甄珍[金] [DA]铁珠如[铁] [MO]林芳芳[风火武] # {林芳芳(风)(3D主体意识){黄梅}(rainbow) 林凤娇 林朝英 贾贝芳 芳芳朝英 钗头凤 探春远嫁 东陵大盗 池田盗金} # {林风华(风) 朱美雅(火)} # {台风 龙卷风 沙尘暴} # {地铁 高铁} # {铁珠如{白无常 黑蜘蛛}{夕生}{远山和尚}(凹)(DR^代R) 二木头 风雨江南 铁骑南下 狩猎游戏 金戈铁马 狐假虎威 逐鹿中原 二战德国 钢铁意志 机械唯色 焚烧炉 集中营 毒气室} # {凹铁 铁兕 铁头} # {大旗英雄传 铁中棠} # {西府海棠} # {紫菱洲 菱花镜} # {铁凝 池莉} # {一个叫木(头) 一个叫马(尾)} # {武林风}
+[MO]田甄敏[银] [MO]林芳芳[风] [DA]田甄珍[金] [DA]厚珠如[铁] [MO]林芳芳[风火武] # {林芳芳(风)(3D主体意识){黄梅}(rainbow) 林凤娇 林朝英 贾贝芳 芳芳朝英 钗头凤 探春远嫁 东陵大盗 池田盗金} # {林风华(风) 朱美雅(火)} # {台风 龙卷风 沙尘暴} # {地铁 高铁} # {厚珠如{白无常 黑蜘蛛}{夕生}{远山和尚}(凹)(DR^代R) 二木头 风雨江南 铁骑南下 狩猎游戏 金戈铁马 狐假虎威 逐鹿中原 二战德国 钢铁意志 机械唯色 焚烧炉 集中营 毒气室} # {凹铁 铁兕 铁头} # {大旗英雄传 铁中棠} # {西府海棠} # {紫菱洲 菱花镜} # {铁凝 池莉} # {一个叫木(头) 一个叫马(尾)} # {武林风}
 
 [MO]林方华[大] [DA]朱秀林[林] [DA]林丹风(U@M2)[慧风][2D2D] [DA]林丹华(U@M3)[秀火][1D2D] [MO]林方华(U@M1)(TY)[大工][2D1D] [DA]朱秀林[林朱] # {2G 天狼双子} # {风火轮} # {夜晚的路灯 五颜六色 玉树银花}
 
@@ -580,7 +580,7 @@ ________________________________________________________________________________
 
 [时代周刊 花花公子 纽约客][FACEBOOK LINKEDIN]
 
-[人类命运共同体 人类基因组 智慧计划 国家计划 宝贝计划 天才计划] # {contract % agreement}
+[人类命运共同体 人类基因组 智慧计划 国家计划 宝贝计划 天才计划]
 
 [光猿意识 原始人 天降异象 乌云蔽日 一幕幕大剧][魔兽游戏 一叶障目 不见泰山]
 
@@ -646,7 +646,7 @@ ________________________________________________________________________________
 
 [#] human behavior must be clearly explained without clear statement from start to the end
 
-[#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as the sister 贾迎春(ti) follows
+[#] 池(未)叶(子) is not the side of ma(马)，cann't be transferred from east side，池(ci) is lost OR from west，can be traced back with 叶(zi) from 朱(周) to 陈 to west，as its sister 贾迎春(ti) can follow
 
 [#] I'm a big girl in a big world，It's not a big thing if you leave me，I can see the first leaf falling，it's all kindly yellow and nice - bbw em
 
@@ -690,7 +690,7 @@ ________________________________________________________________________________
 
 (4) 2022.05-2023.05 CN(1y'us) 史湘云(马)(wu) {贾探春'(tc王权) 国家计划 卯兔图玉(ty) 吴兴才女 沈珍珠} LOST.DIR # (x) # LACK.DIR
 
-[#] it's illegal and wrong contract%agreement(s) out of social regulations，human ethics and time balance 1) 2022.05-2023.05，they entered in house with voice 0.5 year(1st 0.5y 2023.05-2023.11) earlier overlaped with human time line since 2021.12 at trondheim，and attacked >15 hours every day，totally 1.5 years，through trondheim，amsterdam，xianmen and shantou，2) 2023.05-2023.11 (2nd 0.5y 2023.11-2024.05) # {0.5 + 1 + 0.5 = 2}
+[#] it's illegal and wrong contract/agreement(s) out of social regulations，human ethics and time balance 1) 2022.05-2023.05，they entered in house with voice 0.5 year(1st 0.5y 2023.05-2023.11) earlier overlaped with human time line since 2021.12 at trondheim，and attacked >15 hours every day，totally 1.5 years，through trondheim，amsterdam，xianmen and shantou，2) 2023.05-2023.11 (2nd 0.5y 2023.11-2024.05) # {0.5 + 1 + 0.5 = 2}
 
 [#] windows.endroam time up det er nok
 
@@ -738,7 +738,7 @@ ________________________________________________________________________________
 
 [中国 法国 挪威 加拿大 以色列 澳大利亚 (圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL zw nq)]
 
-[#] human is done by 21.03.2023，the answers(4) were given in 17.04.2023 ([#] historical issues)，which means 火铁池 etc. need not to stay at shantou any more，and they must not be in china from 23.05.2023 on in connection with their so-called contract%agreement
+[#] human is done by 21.03.2023，acceptable answers(3) were given in 17.04.2023 ([#] historical issues)，火铁池 etc. has no right in china from 23.05.2023 on, no answer is needed from them, as they are not human
 
 [#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，new york，he didn't see that far when he got close 风物长宜放眼长}
 
