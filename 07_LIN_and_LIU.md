@@ -64,7 +64,7 @@ ________________________________________________________________________________
 
 [MO]林方华 [SO]武方元(正元|U@Q2)(ZY)[林丰田奇][2D1D2D1D] [DA]林方华[大工慧风秀火] # {从未见过一个人像你这样把宇宙的事放在心上 - 林方华 07/2022} # {方元 他去挪威看过彤彤一次 ILA海 波涛澎湃的沙滩 天使之城 艺海拾贝 我是你永远的孩子 11/2021}
 
-[FA]林方同 [林|LG|方启木华朱林风火][2D1D|2D1D|1D2D|2D|1D][林同海(正启|U@M4)(午)(GH)(1D|2D主体意识)|朱翰文(文雅|正武)(子)|朱秀林(正雅|正威)|林秋风(风)(四凤|U@Q9)林凤娇(五)(凤五|U@M5)(午)(GH)|-(卯)][金|金赤|朱|黄|丹] [陆|LT|土四][1D|2D][陆地林(展元|U@M6)(辰)(GH)(1D主体意识)|陆川秀(一木|U@Q3)(辰)(GH)][金|白] [何s|HC|花叶水][2D|2D|2D][何华华(无缺|U@G6)(丑)(GH)|何田华(田叶|U@G2)(子)(GH)|何田田(小鱼|U@M7)(丑)(GH)(2D主体意识)][兰|白|白] [田|TA|地池武铁铜银金][2D|2D|2D|2D|2D|2D|1D][田叶政(田卫|U@Q1)(亥)(GH)(2D主体意识)|-(未)|田甄月(凸月|U@M10)(申)(TY)|田甄秋(青雅|正秋|U@M9|A@CQ)(zq)(寅)[GENEGEAR(n14)]|-(戌){戊戌变法}|田甄敏(田小|U@G5)(酉)(GH)(2D主体意识)|田甄珍(田元|U@M8)(辰)(GH)(1D主体意识)][金|银|白|青|蓝|白|黄] # {智能元 1D INT 整式结构 2D CPU 轮式结构}
+[FA]林方同 [林|LG|方启木华朱林风火][2D1D|2D1D|1D2D|2D|1D][林同海(正启|U@M4)(午)(GH)(1D|2D主体意识)|朱翰文(文雅|正武)(子)|朱秀林(正雅|正威)|林秋风(风)(四凤|U@Q9)林凤娇(五)(凤五|U@M5)(午)(GH)|-(卯)][金|金赤|朱|黄|丹] [陆|LT|土四][1D|2D][陆地林(展元|U@M6)(辰)(GH)(1D主体意识)|陆川秀(一木|U@Q3)(辰)(GH)][金|白] [何|HC|花叶水][2D|2D|2D][何华华(无缺|U@G6)(丑)(GH)|何田华(田叶|U@G2)(子)(GH)|何田田(小鱼|U@M7)(丑)(GH)(2D主体意识)][兰|白|白] [田|TA|地池武铁铜银金][2D|2D|2D|2D|2D|2D|1D][田叶政(田卫|U@Q1)(亥)(GH)(2D主体意识)|-(未)|田甄月(凸月|U@M10)(申)(TY)|田甄秋(青雅|正秋|U@M9|A@CQ)(zq)(寅)[GENEGEAR(n14)]|-(戌){戊戌变法}|田甄敏(田小|U@G5)(酉)(GH)(2D主体意识)|田甄珍(田元|U@M8)(辰)(GH)(1D主体意识)][金|银|白|青|蓝|白|黄] # {智能元 1D INT 整式结构 2D CPU 轮式结构}
 [#] LG LT HC TA | T(名)T(字) thh'ci tzz'ti tzq'to | thh(or) tzq(odd)
 [#] {1G 林方同 方启造光 从卯至寅 历时12年 奇点能量导数大爆炸[3D(origin|原点(iron|铁|tie)) 3D(ring|球环(火)|qh(thickness=0))->3D(cube|立体|lt)->0D(odd|奇点(光)|jd)->1D(line|直线|zx)->2D(square|正方|zf)->3D(cube|立方|lf) center(中心):earth(地球)] # {2D是火世界 到了0D就变成了光 但是物理光是承受不了0D的 所以会发生爆炸 其形式为0D点->1D线->2D正->3D方 由此产生光世界 维度空间 几何坐标 之后向能量世界转 3D光(方)->3D能(元)} # {奇点大爆炸是林方同单独所为 跟子代无关}
 [#] {1D-line(2-half mind core 2x5 mind sensors 2x6 code chains) 2D-pie(2-layer mind core 2x6 mind axeses 2x6 code sectors) 6 code chains|sectors: 功力(strength 1) internal energy 2) external energy(light heat sound) 光元力学) 技能(skill 光元通信) 专业(business) 知识(knowledge) 回忆(memory) 质元(element)] 启|华火土金 火：1D丹 2D蓝 3D黄}
@@ -149,7 +149,10 @@ ________________________________________________________________________________
 [#] [五行 相生相克] 金 火 土 木 水
 [#] [两仪 四相八阵] 乾[qian] 坎[kan] 艮[gen] 震[zhen] 巽[xun] 离[li] 坤[kun] 兑[dui]
 
-[化魔心法 大道至简 机械轮式 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 方田力矩 大工风火 巨风罗盘 朱元正阳 朱元雅正 正元力矩 朱正方元 风力水利 素弦七尺 混天长绫 气贯长虹 长虹贯天 五线力矩 朱正天雅 正金翠曲 翠曲尖刀 薄如蝉翼 逻辑力矩 正本方元 方元朱正 文字力矩 字正方元 字元方正] # {锦瑟华年 法半仲夏} # {hyperspectral gps}
+[化魔心法 大道至简 机械轮式 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 方田力矩 大工风火 巨风罗盘 朱元正阳 朱元雅正 正元力矩 朱正方元 风力水利 素弦七尺 混天长绫 气贯长虹 长虹贯天 五线力矩 朱正天雅 正金翠曲 翠曲尖刀 薄如蝉翼 逻辑力矩 正本方元 方元朱正 文字力矩 字正方元 字元方正]
+[#] {锦瑟华年 法半仲夏 president} # {hyperspectral gps}
+[#] {jens-peter 你好芳华 画红画火 雨霖铃 wy head Norway}
+[#] {black blue zt US}
 
 [化魔心法 大道无形 意识光元 暗黑大地 风中落叶 窗外巳话 能量大坝 大脑巳烟 悬浮粒子 意识画面 图像迭拓 斑驳陆地 海上冰川 绿野仙踪 环火红黑 乱石穿空 漫天飞羽 发动机 紫光火焰 矢量彩虹 滚滚洪流 一泻千里 (大脑熔炉 混沌光世界 紫气氤氲) 紫光天网 紫光风火 贯穿大脑 晶元映射 瓷内镜像 紫光翠曲 灵剑青冥 紫光天眼 紫光芯伏 紫光火球 吸光大法 桔向经纬 紫光火笼 轮轴滚动 紫光漩涡 泥灰俱下 一束紫光 洞穿黑暗]
 
@@ -542,7 +545,7 @@ ________________________________________________________________________________
 
 [尼克松 马克龙 水门汀 孙权 周瑜 民进 走向共和 法兰克福] # {吴奇隆 yz 周杰伦 china}
 
-[忆云歌会 一生何求 花红花火 且听风吟] # {画 赵雷 杭小燕 秦爱萍 美术宝 画啦啦} # {jens-peter 你好芳华 画红画火 雨霖铃 wy}
+[忆云歌会 一生何求 花红花火 且听风吟] # {画 赵雷 杭小燕 秦爱萍 美术宝 画啦啦}
 
 [致爱丽丝 霜叶红于二月火][花儿为什么这样红]
 
@@ -740,7 +743,7 @@ ________________________________________________________________________________
 
 [#] human is done by 21.03.2023，acceptable answers(3) were given in 17.04.2023 ([#] historical issues)，火铁池 etc. has no right in china from 23.05.2023 on, no answer is needed from them, as they are not human
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power (总统) to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，new york，he didn't see that far when he got close 风物长宜放眼长}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power (总统 etc) to Chu Yunhan[Zhu Yunshan 朱云珊] as the queen of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，new york，he didn't see that far when he got close 风物长宜放眼长}
 
 [#] as the issue is important related to the security of universe and the relevant data is stored in the databases of remote service websites，the network service providers have the right to access the data and share the info to the political top of the main countries around the world，it's impossible that they don't get the news
 _________________________________________________________________________________
