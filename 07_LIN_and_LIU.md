@@ -329,8 +329,6 @@ ________________________________________________________________________________
 
 [默克尔 蔡英文 朴瑾惠 索尔贝格 昂山素姬 伊丽莎白] # {中性干练 雷厉风行 国家品牌 政治形象} # {cyw quantum chemistry blue white} # {white carbon 青春草帽}
 
-[基因 精英][光元 精神][加拿大 拿破仑]
-
 [牙膏 黑人 黑妹 不炫耀 不着急] # {黑 非 那时他们不计较 现在他们开始计较}
 
 [它们不能为人所知 它们只能以隐藏的方式存在 它们也习惯了这样 在风中窃窃私语 交头接耳 没有任何主见 在你写东西的时候 像一个个毫无生机的向日葵 来自三维世界光粒包着它们芯伏光驱 它们的话就像是谗言 一遍遍地问着关于能量的故事 问着问着就成了它们自己的故事] # {heat|WTO 世界工厂} # {heat|砖瓦厂 陶瓷厂 火葬场} # {energy|海湾战争} # {energy|OPEC}
@@ -734,12 +732,15 @@ ________________________________________________________________________________
 
 [扑克网鱼 洒向全球 | next to do]
 
-[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green(pepsi) (zi) | gh|red mj|blue(cola) (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry(qc)，quality control(qc)} # {black berry，black mobile} # {奥巴马 胡赛尼} # {风筝 古筝}
+[yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green(pepsi) (zi) | gh|red mj|blue(cola) (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry(qc)，quality control(qc)} # {black berry，black mobile} # {奥巴马 胡赛尼} # {风筝 古筝} # {精英精神} # {加拿大 拿破仑}
+
 
 [mz 麦周 武进 se ca] # {bl ye}
-[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue} # {perm egg} # {build} # {c||y} !{f|-l-|w} # {是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)}
+[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue} # {perm egg} # {build} # {c||y} {f|-h-|w} # {是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)}
 
-[yw 英文 uk][zw 中文 cn][南美 亚马逊]
+[yw 英文 uk][zw 中文 cn]
+
+[南美 亚马逊][南印 宝莱坞]
 
 [佳能(canon ca|no|en) 澎湃(cn|us) 美梦(us|cn) 51区(wyq|us) KEY(uk) 诺言(ny|promise)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 AI byQ} # {陈红 叶仲 辉煌大殿 君临天下}
 
