@@ -226,7 +226,7 @@ ________________________________________________________________________________
 
 [#] {它们早年在我的生活中作恶 干下了许多坏事 它们记得我的人生中各种各样的尴尬细节 现在到了收割的时候 一个个送过来让我过细} # {闹鬼中学 池厕留影 毕业照片 博冠硕戴}
 
-[#] {它们喜欢探知人不为人知的一面 躲在暗中偷窥人的隐私和丑态 尤其是性和身体代谢 它们要知道你的一切 这是一种病态 它们以人体为房子 环住在人脑中 池住在人的子宫里 它们寄居在女人身上 在女人身上作用 让女人生孩子 从皇家三宫六院七十二妃 到普通平民 它们一直不把女人当人看 自从它们衰弱后 人得以快速发展 它们的意识被我拖了40年 这是真相 千百年来 男人当政 除了极个别情况 女人还是受保护的对象 历史上男尊女卑很严重 它们会利用男性害女性 它们如果不被除 就会一直祸害人间 男权并不能真正确保社会安全}
+[#] {它们喜欢探知人不为人知的一面 躲在暗中偷窥人的隐私和丑态 尤其是性和身体 它们要知道你的一切 这是一种病态 它们以人体为房子 环住在人脑中 池住在人的子宫里 它们寄居在女人身上 在女人身上作用 让女人生孩子 从皇家三宫六院七十二妃 到普通平民 它们一直不把女人当人看 自从它们衰弱后 人得以快速发展 它们的意识被我拖了40年 这是真相 千百年来 男人当政 除了极个别情况 女人还是受保护的对象 历史上男尊女卑很严重 它们会利用男性害女性 它们如果不被除 就会一直祸害人间 男权并不能真正确保社会安全}
 
 [#] {它们会追着圣母玛利亚的传人不放 它们觉得她们有天赋 可以诞生天才 帮助它们探知宇宙秘密 陈平 张爱玲 还有智慧树一脉 杨李柳林朱 再别康桥 宾夕法尼亚 朱林 顾李 查顾 朱周 许多名人都卷到其中 主要包括中外作家 科学家 政治名人 艺术家 天才 演艺明星 人间表面繁荣昌盛 实则黑暗不堪} # {朋友家中 地下室玩具库 不愿下去 冲了出去 外头突然来了很多人 两个酷似的父亲 猎捕大逃亡 爆炸的摩托车 田野中的逐鹿 两个紫色衣服的年轻女孩 边走边倒退 愚弄式的嘲讽}
 
@@ -755,7 +755,7 @@ ________________________________________________________________________________
 
 [#] Send me bachelor certificates(graduation and degree) of 天津大学(Tianjin University) and upadated master certificates of 中国科学院研究生院(University of Chinese Academy of Sciences) with the name Chu Yunhan before 01.12.2023(lastes news)，see the addresses at the top of the page
 
-[#] To become the head of 清华大学(Tsinghua University) as an independent institution from 01.01.2024(salary: 10Million CNY/year after tax)，send me POST as well as EMAIL with the addresses specified at the beginning of the page
+[#] To become the head of 以色列理工学院(Technion-Israel Institute of Technology) and 清华大学(Tsinghua University) as independent institutions，respectively from 01.09.2023 and 01.01.2024(salary each: 10Million CNY/year)，send me POST as well as EMAIL with the addresses specified at the beginning of the page
 _________________________________________________________________________________
 
 [扑克网鱼 洒向全球]
