@@ -755,7 +755,7 @@ ________________________________________________________________________________
 
 [#] Send me bachelor certificates(graduation and degree) of 天津大学(Tianjin University) and upadated master certificates of 中国科学院研究生院(University of Chinese Academy of Sciences) with the name Chu Yunhan before 01.12.2023(lastes news)，see the addresses at the top of the page
 
-[#] To become the head of 以色列理工学院(Technion-Israel Institute of Technology) and 清华大学(Tsinghua University) as independent institutions，respectively from 01.09.2023 and 01.01.2024(salary each: 10Million CNY/year)，send me POST as well as EMAIL with the addresses specified at the beginning of the page
+[#] To become the head of 以色列理工学院(Technion-Israel Institute of Technology) and 清华大学(Tsinghua University) as independent institutions，respectively from 01.09.2023 and 01.01.2024(salary each: 10Million CNY/year on 0 tax)，send me POST as well as EMAIL with the addresses specified at the beginning of the page
 _________________________________________________________________________________
 
 [扑克网鱼 洒向全球]
@@ -763,7 +763,7 @@ ________________________________________________________________________________
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green(pepsi) (zi) | gh|red mj|blue(cola) (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry(qc)，quality control(qc)} # {black berry，black mobile} # {奥巴马 胡赛尼} # {风筝 古筝} # {精英精神} # {加拿大 拿破仑}
 
 [mz 麦周 武进 se ca] # {bl ye}
-[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue} # {perm egg} # {build} # {c||y} {f|-h-|w} # {是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)}
+[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue} # {perm egg} # {build} # {c||y} !{f|-h-|w} # {是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)}
 
 [yw 英文 en][zw 中文 cn]
 
@@ -775,7 +775,7 @@ ________________________________________________________________________________
 
 [#] human is done by 21.03.2023，acceptable answers(3) were given in 17.04.2023 ([#] historical issues)，火铁池 etc. has no right in china from 23.05.2023 on，no answer is needed from them，as they are not human
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power (总统 etc) to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of 天元帝国 of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，new york，he didn't see that far when he got close 风物长宜放眼长}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power (总统 etc) to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of 朱元帝国 of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，new york，he didn't see that far when he got close 风物长宜放眼长}
 
 [#] as the issue is important related to the security of universe and the relevant data is stored in the databases of remote service websites，the network service providers have the right to access the data and share the info to the political top of the main countries around the world，it's impossible that they don't get the news
 _________________________________________________________________________________
