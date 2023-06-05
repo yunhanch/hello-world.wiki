@@ -7,14 +7,12 @@ LIN and LIU [文字迷局 宇宙空间 图林游戏 奇点图玉]
 Copyright (R) yunhan chu，2022 - 2044 [MY EMAIL yunshan.zhu@qq.com qutagear@qq.com]
 _________________________________________________________________________________
 
-[[https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA)]
-
 [ADDRESS 1] Chu Yunhan[Zhu Yunshan]，BW501，South Campus，Guangdong Technion-Israel Institute of Technology(GTIIT)，Jinping District，Shantou，Guangdong，515063，China [广东省汕头市金平区广东以色列理工学院南校区BW501，515063，中国]
 
 [ADDRESS 2] Prof. HE Xuezhong (FWD: Chu Yunhan[Zhu Yunshan])，Guangdong Technion-Israel Institute of Technology(GTIIT)，241 Daxue Road，Jinping District，Shantou，Guangdong Province，515063，China [广东省汕头市金平区大学路241号广东以色列理工学院(北校区)，515063，中国]
 
 [[https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU](https://github.com/yunhanch/hello-world/wiki/07_LIN_and_LIU)]
-[[One women's cross manifest](https://drive.google.com/file/d/15b7rLQThnFzIl0vkkId-TJUgMSOxVy7P/view?usp=drive_link)]
+[[One women's cross manifest](https://drive.google.com/file/d/15b7rLQThnFzIl0vkkId-TJUgMSOxVy7P/view?usp=drive_link)][[BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA)]
 _________________________________________________________________________________
 
 [朱周 朱小雅(xyz) 天上朱正雅(zzy) 地上朱云珊(zys)] # {sxy wxy}
@@ -58,7 +56,7 @@ ________________________________________________________________________________
 
 农业女神 田甄秋(正秋|zq)[小铜][1D2D] 数理女神 朱天雅(正白|ZW)[光珊{12}张{11}李苏周{10}白][北极星][1D2D2D1D1D2D0D] 珠曲女神 周方舟(正舟|ZQ)[珠艺][2D1D] # {2D cc 曲甄田雅 西凤智慧 cc concept correction 二维概念 正启文曲} # {西凤路 智慧路 智源路} # {四大栅栏 概念校正 曲五申丑 百鸟朝凤} # {memory key|正启四(4)凤 风武周曲 曲(Q)Z(正|五)(文|秋)田T(敏|政|珍|叶)Y(小元) 丑丑(田华)(2D) 申申(武周)(1D)} # {左手指月 百鸟归巢} # {大栅栏 王府井} # {2D circle 曲五申丑4五田凸#正}
 
-[宙]{1}舟[巧]{2}星宇(文)[天]{3}紫(云)参[北](玉)[图]{4}月[南]朱美[雅]{5}[正]{6}(智)[珠]{7}艺[元]{8}[曲]{9}[zzqxywtzycbytynzmyzzzyyq] # {北元九星阵 自由迭式 天接海浪 星参北元}
+[宙]{1}舟[巧]{2}星宇(文)[天]{3}紫(云)参北(玉)[图]{4}月南朱美[雅]{5}[正]{6}(智)[珠]{7}艺[元]{8}[曲]{9}[zzqxywtzycbytynzmyzzzyyq] # {北元九星阵 自由迭式 天接海浪 星参北元}
 
 [MO]朱方正[云] [MO]朱文正[(文)天紫云] [MO]朱天雅[文天紫云星宇智正雅美朱小珠艺巧元曲(白)] # {宇宙云 包罗万象}
 
