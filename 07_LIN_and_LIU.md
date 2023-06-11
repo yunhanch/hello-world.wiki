@@ -165,9 +165,9 @@ ________________________________________________________________________________
 
 [#] {锦瑟华年 法半仲夏 15.07.2023 <president> (中)(法) 01.01.2024} # {hyperspectral gps}
 
-[#] {jens-petter 你好芳华 画红画火 雨霖铃 (宋)柳永 wy head Norway 01.01.2024}
+[#] {jens-peter 你好芳华 画红画火 雨霖铃 (宋)柳永 wy，head Norway 01.01.2024}
 
-[#] {oslo-center 你好 many 超元内涵 意莱莉芝士 pizza 荷兰 ntnu 博士论文 十周年纪念版 化学化工 正交搭配 maria mexico east longhua rd. shanghal supervisor Norway 01.01.2024}
+[#] {oslo-center 你好 many 超元内涵 意莱莉芝士 pizza 荷兰 ntnu 博士论文 十周年纪念版 化学化工 正交搭配 maria mexico east longhua rd. shanghal，supervisor Norway 01.01.2024}
 
 [#] {blue womon black <master> US} # {2024 老杭 2025 hl 政治生涯 杰出贡献 CN US} # {翰林院(中) 51区(美) BW501(美) key(英) 01.01.2024}
 
