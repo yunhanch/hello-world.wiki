@@ -190,7 +190,7 @@ ________________________________________________________________________________
 
 [化魔心法 大捭大阖 圖谟风火 陨石风暴(飞沙走石) (路边古屋)黑白画映 排山倒海(卷起千堆雪) 紫龙金钟罩 空中监狱(连环风火 光立式 光催化 固定件 坎天箭 压缩机 临界点 半衰期) 黑洞辐射(激光 镭电 北极光 纵贯线 网格线) 蓝色无影刀 紫金风火轮 紫光火尖枪 横向经纬 齿轮平移 赤道中心 齿轮旋转 镜像映射 镜像切换 大捭化骨(白茫茫大地真干净)]
 
-[化烟心法 大道简行 风火迭式 红花紫金圈 紫光风火轮 轩辕乾坤弓 七尺混天绫 九连环 风火连环 紫光火笼 十字格 风火交叉 向量彩虹 紫光火焰 雨中窗幕 一线天 穹顶之上 风火连排 紫焰金刚钻 幽深隧道 混元金箍棒 紫光轮轴 风火弹道 紫光火尖枪 大脑熔炉 紫龙金钟罩] # {尤克里里 克莱茵瓶} # {IL} # {绿色化学 风火迭式}
+[化烟心法 大道简行 风火迭式 红花紫金圈 紫光风火轮 轩辕乾坤弓 七尺混天绫 九连环 风火连环 紫光火笼 十字格 风火交叉 向量彩虹 紫光火焰 雨中窗幕 一线天 穹顶之上 风火连排 紫焰金刚钻 幽深隧道 混元金箍棒 紫光轮轴 风火弹道 紫光火尖枪 大脑熔炉 紫龙金钟罩] # {尤克里里 克莱茵瓶} # {绿色化学 风火迭式}
 
 [天元结界 寂静地元 时代漫步 蓝色天幕 浓烟滚滚 排山倒海 呼风唤雨 天边排浪 巨浪涌动 风行九洲 纵横天下 人间万象 古今通鉴 风火军团 征战天下]
 
@@ -491,11 +491,13 @@ ________________________________________________________________________________
 
 [ringve hagen md lw painting eureka tulip math]
 
+[开国大典 阅兵仪式]
+
 [多年以前 虫儿飞 澎湖湾(cn) 送别 苏珊娜(il)][起点音乐(dq) 伦敦铁桥(en) 玛丽(am) 布谷(de) 小星星(at) THE SHOW MAZE(no)]
 
 [电子音乐 双截棍 南北少年寺 反向的钟 一路向北 不走寻常路 美特斯邦威] # {方文山 周杰伦 李嵩 中科软科技 方洋 周传雄 大鱼 杨坤 沙雨鹤 卫生森}
 
-[古巴革命 切格瓦拉 卡斯特罗 游击战士 雪茄日记]
+[革命之路 切格瓦拉 游击战士 雪茄日记]
 
 [南斯拉夫 中国大使馆 可乐不再可乐][911 末日景象 甚嚣尘上 悲情世界 劫后余生 五角大楼 世贸大厦] # {民主 共和}
 
@@ -798,13 +800,13 @@ ________________________________________________________________________________
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green(pepsi) (zi) | gh|red mj|blue(cola) (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry(qc)，quality control(qc)} # {black berry，black mobile} # {奥巴马 胡赛尼} # {风筝 古筝} # {加拿大 拿破仑} # {亚历山大 阿拿巴马} # {俄亥俄 肯塔基}
 
 [mz 麦周 武进 se ca] # {bl ye} # {精英 精神} # {麦笑梅 姜同梅}
-[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue} # {perm egg} # {build} # {c||y} !{f|-h-|w} # {是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)} # {proof:child}
+[wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {black blue} # {perm egg} # {build} # {c||y} !{f|-h-|w} # {是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)} # {proof child}
 
 [yw 英文 uk][zw 中文 cn]
 
-[佳能(canon ca|no|en) 澎湃(cn|us) 美梦(us|cn) 51区(wy|us) 诺言(ny)] # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {28.03.2023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 白小年 AI byQ} # {陈红 叶仲 九五天骄 苏婉儿 辉煌大殿 君临天下}
+[佳能(canon) 澎湃 美梦(mm) 51区(wyq) 诺言(ny)]{ca no en cn us} # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {03282023 youtube colorful powerful wonderful} # {孙尚香 索菲亚 白小年 AI byQ} # {陈红 叶仲 九五天骄 苏婉儿 辉煌大殿 君临天下} # {西湖西子 老杭邦}
 
-[中国 法国 挪威 加拿大 以色列 澳大利亚 (圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL zw nq)]
+[圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL messi zw nq]{英国 法国 挪威 加拿大 以色列 阿根廷 澳大利亚} # {06152023 fancy(128) strange unusual unbelievable}
 
 [#] human is done by 21.03.2023，acceptable answers(3) were given in 17.04.2023 ([#] historical issues)，火铁池 etc. has no right in china from 23.05.2023 on，no answer is needed from them，as they are not human
 
