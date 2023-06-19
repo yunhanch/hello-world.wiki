@@ -90,7 +90,7 @@ ________________________________________________________________________________
 [#] {2001.09.11 911 世贸大厦 五角大楼} {珍珠港} {美国总统} {中情局} {总统遇刺案 林肯 肯尼迪} {巴以冲突 枪林弹雨} # {2001-2016 15y service update} # {逃跑计划 south-america india} # {language and memory，mood and cognition，reaction time，etc}
 [#] {梦驼铃 海棠血泪 红色中国 血雨腥风} {台独 藏独 疆独}
 [#] {蚊蝇 蝙蝠 蜈蚣} {黑无常 黑寡妇} {阴舌} {剥皮} # {春节红包}
-[#] {短裤 裤裆 钱头} {撩发 咬脚 骚气}
+[#] {短裤 裤裆 钱头} {撩发 咬脚}
 [#] {致幻 幻听 脑梗 失忆} {阑尾炎 王 陆} {食道肠胃肝癌 焦 谢 郭 仲 王 圣 英}
 [#] {池田盗火} {森林大火 粮仓 化工厂火灾} {交通事故 昆明火车站 温州动车}
 [#] {机械学院 铿锵玫瑰 陶瑞莲 林忆莲 夜太黑 伤痕 北京路 至少还有你}
@@ -706,7 +706,7 @@ ________________________________________________________________________________
 
 [pattern interview | 多元向量 特征迭拓]
 
-[zq(足球) fx(sinosoft+) zx(草书) fc(sintef tieto) w(xz)，zyhw(朱元翰文 皇家紫禁城)，ntnu ce blue lh hl]
+[zq(足球) fx(sinosoft+) zx(草书) fc(sintef tieto) w(xz)，zyhw(朱元翰文 皇家紫禁城)，ntnu ce blue lh hl] # {足球蜻蜓 蜻蜓之后 蜻蜓之机} # {守门员(smy) 右后卫(yhw)}
 
 [tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
 
