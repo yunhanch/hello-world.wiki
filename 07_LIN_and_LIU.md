@@ -185,7 +185,7 @@ ________________________________________________________________________________
 
 [#] {jens-peter 你好芳华 画红画火 雨霖铃 (宋)柳永 wy ce ntnu，head Norway 01.01.2024}
 
-[#] {oslo-center 你好 many 超元内涵 意莱莉芝士 pizza 荷兰 ntnu 博士论文 十周年纪念版 化学化工 正交搭配 maria mexico east longhua rd. shanghal，supervisor Norway 01.01.2024}
+[#] {oslo-center 你好 many 超元内涵 意莱莉 thank you pizza 荷兰 ntnu 博士论文 十周年纪念版 化学化工 正交搭配 maria mexico east longhua rd. shanghal，supervisor Norway 01.01.2024}
 
 [#] {blue womon black master(总统) US} # {2024 老杭(lh) CN 2025 黑利(hl) US} # {翰林院(hly)(中) 51区(wyq)(美) BW501(美) key(英) 01.01.2024} # {政治宏图 杰出贡献}
 
@@ -682,7 +682,7 @@ ________________________________________________________________________________
 
 [一无所有 一块红布][PICC CCTV] # {胜牌青芥 2x3 万事胜意} # {宣武区 王云}
 
-[南美 亚马逊 北美 断背山]
+[尊宝比萨 瑜伽冥想 新奥尔良 意式经典 田园蔬菜 水果什锦 苏丹芝士 巴西韩式 夏威夷金沙 墨西哥风情] # {champion pizza 和风照 土培根 安格斯 蟹海黄 金榴莲 高海捞}
 
 [魔岩三杰 晓松奇谈 唐朝 黑豹 张楚 何勇 窦唯 郑钧 许巍 朴树 汪峰] # {天津广播电台} # {大康(澳)}
 
@@ -816,10 +816,10 @@ ________________________________________________________________________________
 
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green(pepsi) (zi) | gh|red mj|blue(cola) (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry(qc)，quality control(qc)} # {black berry，black mobile} # {奥巴马 胡赛尼} # {风筝 古筝} # {加拿大 拿破仑} # {亚历山大 阿拿巴马} # {俄亥俄 肯塔基}
 
-[mz 麦周 武进 se ca] # {bl ye} # {精英 精神} # {麦笑梅 姜同梅}
+[mz 麦周 武进 se ca] # {bl ye} # {精英 精神} # {mxm jtm}
 [wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {blue black} # {perm egg} # {c||y}(lipid) !{f|-h-|w}(hong) # {build proof child 是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)}
 
-[yw 英文 en][zw 中文 cn]
+[yw 英文 en][zw 中文 cn][南美 亚马逊 北美 好莱坞]
 
 [佳能(canon) 澎湃 美梦(mm) 51区(wyq) 诺言(ny)]{ca no en cn us} # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {孙尚香 索菲亚 白小年 AI byQ} # {陈红 叶仲 九五天骄 苏婉儿 辉煌大殿 君临天下} # {西湖西子 老杭邦 红叶陈} # {03282023 youtube colorful powerful wonderful}
 
