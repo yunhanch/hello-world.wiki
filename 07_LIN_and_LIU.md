@@ -182,11 +182,11 @@ ________________________________________________________________________________
 
 [化魔心法 大道至简 机械轮式 意识斗争 文字利剑 意识能量 意识瓦解 空中牙签 原点奇点 方田力矩 大工风火 巨风罗盘 朱元正阳 朱元雅正 正元力矩 朱正方元 风力水利 素弦七尺 混天长绫 气贯长虹 长虹贯天 五线力矩 朱正天雅 正元翠曲 翠曲尖刀 薄如蝉翼 逻辑力矩 正本方元 方元朱正 文字力矩 字正方元 字元方正]
 
-[#] {锦瑟华年 法半仲夏 15.07.2023 president (中)(法) 01.01.2024} # {hyperspectral gps} # {特种兵 粉刷匠 滚轮术 statoil paint store hell}
+[#] {锦瑟华年 法半仲夏 15.07.2023 president (中)(法) 01.01.2024} # {hyperspectral gps} # {特种兵 粉刷匠 滚轮术 statoil paint sound gun store hell}
 
-[#] {jens leter 你好芳华 画红画火 雨霖铃 (宋)柳永 wy ce ntnu，head Norway 01.01.2024}
+[#] {jens peter spider 你好芳华 画红画火 雨霖铃 (宋)柳永 wy ce ntnu，head Norway 01.01.2024}
 
-[#] {oslo nardo 你好many 神秘逻辑 超元内涵 意莱莉 thank you 荷兰博士论文 ntnu pizza 十周年纪念版 化学化工 正交搭配 mexico maria east longhua rd. shanghal，supervisor Norway 01.01.2024}
+[#] {oslo nardo center 你好many 神秘逻辑 超元内涵 意莱莉 thank you 荷兰博士论文 ntnu pizza 十周年纪念版 化学化工 正交搭配 mexico maria east longhua rd. shanghal，supervisor Norway 01.01.2024}
 
 [#] {blue womon black master(总统) US} # {2024 老杭(lh) CN 2025 黑利(hl) US} # {翰林院(hly)(中) 51区(wyq)(美) BW501(美) key(英) 01.01.2024} # {政治宏图 杰出贡献}
 
