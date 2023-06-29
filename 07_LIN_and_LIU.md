@@ -184,9 +184,9 @@ ________________________________________________________________________________
 
 [#] {锦瑟华年 法半仲夏 15.07.2023 president (中)(法) 01.01.2024} # {hyperspectral gps} # {特种兵 粉刷匠 滚轮术 statoil paint store hell}
 
-[#] {jens-peter 你好芳华 画红画火 雨霖铃 (宋)柳永 wy ce ntnu，head Norway 01.01.2024}
+[#] {jens leter 你好芳华 画红画火 雨霖铃 (宋)柳永 wy ce ntnu，head Norway 01.01.2024}
 
-[#] {oslo-center 你好 many 超导内涵 神秘逻辑 意莱莉 thank you pizza 荷兰博士论文 ntnu 十周年纪念版 化学化工 正交搭配 maria mexico east longhua rd. shanghal，supervisor Norway 01.01.2024}
+[#] {oslo nardo 你好many 神秘逻辑 超元内涵 意莱莉 thank you 荷兰博士论文 ntnu pizza 十周年纪念版 化学化工 正交搭配 mexico maria east longhua rd. shanghal，supervisor Norway 01.01.2024}
 
 [#] {blue womon black master(总统) US} # {2024 老杭(lh) CN 2025 黑利(hl) US} # {翰林院(hly)(中) 51区(wyq)(美) BW501(美) key(英) 01.01.2024} # {政治宏图 杰出贡献}
 
