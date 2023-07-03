@@ -72,12 +72,12 @@ ________________________________________________________________________________
 
 [MO]林方华[大] [MO]朱方正[林] [DA]林丹风(U@M2)[风][2D] [DA]林丹华(U@M3)[火][1D] [MO]林方华(U@M1)(TY)[大工][2D1D] # {2G 天狼双子 慧风秀火} # {风火轮} # {夜晚的路灯 五颜六色 玉树银花}
 
-[#] {奇点能量导数大爆炸[3D(origin|原点(iron|铁|tie)) 2D(ring球(火)|q(thickness=0))->2D(circle元|y)(大风)->1D(line线|x)(工火)->0D(odd奇点(光)(工火)|jd)->1D(line|直线|zx)->2D(square|正方|zf)->3D(cube|立方|lf) center(中心):earth(地球)] # {2D是火世界 到了0D就变成了光 但是物理光是承受不了0D的 所以会发生爆炸 其形式为0D点->1D线->2D正->3D方 由此产生光世界 维度空间 几何坐标 之后向能量世界转 3D光(方)->3D能(元)} # {奇点大爆炸是林方同 林方华和天狼双子共同所为 双方分别负责切线分割和高能压缩 之后双方分开 分别去了地球和土星 林方华她们一家先进入3D 光是高能物质 可以从低维向高维膨胀做功}
+[#] {奇点能量导数大爆炸[3D(origin|原点(iron|铁|tie)) 2D(ring球(火)|q(thickness=0))(大风)->2D(circle元|y)(工火)->1D(line线|x)(工火)->0D(odd奇点(光)|jd)->1D(line|直线|zx)->2D(square|正方|zf)->3D(cube|立方|lf) center(中心):earth(地球)] # {2D是火世界 到了0D就变成了光 但是物理光是承受不了0D的 所以会发生爆炸 其形式为0D点->1D线->2D正->3D方 由此产生光世界 维度空间 几何坐标 之后向能量世界转 3D光(方)->3D能(元)} # {奇点大爆炸是林方同 林方华和天狼双子共同所为 双方分别负责切线分割(启|华火土金)和高能压缩(大风工火) 之后双方分开 分别去了地球和土星 林方华她们一家先进入3D 光是高能物质 可以从低维向高维膨胀做功}
 
 [FA]林方同 [林|LG|方启木华朱林风火fqmhzlfh][2D1D|2D1D|1D2D|2D|1D][林同海(正启|U@M4)(午)(GH)(1D|2D主体意识)|朱翰文(文雅|正武)(子)|朱秀林(正雅|正威)|林秋风(风)(四凤|U@Q9)林凤娇(五)(凤五|U@M5)(午)(GH)|-(卯)][金|金赤|朱|黄|丹] [陆|LT|土四ts][1D|2D][陆地林(展元|U@M6)(辰)(GH)(1D主体意识)|陆川秀(一木|U@Q3)(辰)(GH)][金|白] [何|HC|花叶水hys][2D|2D|2D][何华华(无缺|U@G6)(丑)(GH)|何田华(田叶|U@G2)(子)(GH)|何田田(小鱼|U@M7)(丑)(GH)(2D主体意识)][兰|白|白] [田|TA|地池武铁铜银金dcwttyj][2D|2D|2D|2D|2D|2D|1D][田叶政(田卫|U@Q1)(亥)(GH)(2D主体意识)|-(未)|田甄月(凸月|U@M10)(申)(TY)|田甄秋(青雅|正秋|U@M9|A@CQ)(zq)(寅)[GENEGEAR(n14)]|-(戌){戊戌变法}|田甄敏(田小|U@G5)(酉)(GH)(2D主体意识)|田甄珍(田元|U@M8)(辰)(GH)(1D主体意识)][金|银|白|青|蓝|白|黄] # {智能元 1D INT 整式结构 2D CPU 轮式结构}
 [#] LG LT HC TA | T(名)T(字) thh'ci tzz'ti tzq'to | thh(or) tzq(odd)
 [#] {1G 林方同 方启造光 从卯至寅 历时12年}
-[#] {1D-line(2-half mind core 2x5 mind sensors 2x6 code chains) 2D-pie(2-layer mind core 2x6 mind axeses 2x6 code sectors) 6 code chains|sectors: 功力(strength 1) internal energy 2) external energy(light heat sound) 光元力学) 技能(skill 光元通信) 专业(business) 知识(knowledge) 回忆(memory) 质元(element)] 启|华火土金hhtj 火：1D丹 2D蓝 3D黄}
+[#] {1D-line(2-half mind core 2x5 mind sensors 2x6 code chains) 2D-cirle(2-layer mind core 2x6 mind axeses 2x6 code sectors) 6 code chains|sectors: 功力(strength 1) internal energy 2) external energy(light heat sound) 光元力学) 技能(skill 光元通信) 专业(business) 知识(knowledge) 回忆(memory) 质元(element) 火：1D丹 2D蓝 3D黄}
 [#] {2G 林陆何田} # {3G 林芳芳}
 [#] {光线原理 数元方启 金字塔尖 圆顶教堂}
 [#] {ZW|TY|QY 光化修复 天元回归 正秋方元方华翰文(主体意识)[汕]正阳(3)|华为|HW 武(五)周(申)曲(主体意识)[uc][汕]光通道(申|五)|墙上电影(申)|答案(曲|2D cirlce)}
