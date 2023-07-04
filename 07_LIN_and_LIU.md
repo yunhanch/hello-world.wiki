@@ -544,7 +544,7 @@ ________________________________________________________________________________
 
 [#] Their current problem of them lies in that on one side they know which letters (l o d g h) are benefical to them in the word world on the lack of biological bodies while on the other side they prefered those letters being defeated by letters (z y c m) from anther side to clean their dirty mind due to evil infection
 
-[#] It‘s supposed to be originally an event between england and scoland，now it runs across east and west，rolling in the whole world
+[#] It's supposed to be originally an event between england and scoland，but now it runs across east to west，rolling in the whole world
 
 [#] From the understanding of modern chinese，character(性格) is more biased to be associated with 字母(zm) than letter(信) which is more neutrual
 
@@ -825,7 +825,7 @@ ________________________________________________________________________________
 
 [yw 英文 en][zw 中文 cn][南美 亚马逊 北美 好莱坞]
 
-[佳能(canon) 美梦(mm) xp 澎湃 51区(wyq) 诺言(ny)]{ca no en cn us} # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {孙尚香 索菲亚 白小年 AI byQ} # {比尔盖茨 华谊兄弟} # {朱陈 叶仲 九五天骄 苏婉儿 辉煌大殿 君临天下} # {西湖西子 苏杭里 林天叶} # {03282023 youtube colorful powerful wonderful}
+[佳能(canon) 美梦(mm) 习彭(xp) 澎湃 51区 诺言(ny)]{ca no en cn us} # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {孙尚香 索菲亚 白小年 AI byQ} # {比尔盖茨 华谊兄弟} # {朱陈 叶仲 九五天骄 苏婉儿 辉煌大殿 君临天下} # {西湖西子 苏杭里 林天叶} # {03282023 youtube colorful powerful wonderful}
 
 [圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL messi zw nq]{英国 法国 挪威 加拿大 以色列 阿根廷 澳大利亚} # {06152023 fancy(128) strange unusual unbelievable}
 
