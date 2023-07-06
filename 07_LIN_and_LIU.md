@@ -165,7 +165,7 @@ ________________________________________________________________________________
 
 [QY]林丹慧(M14)[音阵][1D2D] 林丹秀(M15)[简绘][1D2D] 林简行(M16)[字秩][1D2D] 林简力(M17)[计算][2D1D] 林简数(Q4)[维理][2D2D] 林简维(Q5)[数列][2D2D] 林简理(Q6)[逻辑][2D2D] 林简序(Q7)[方法][1D2D] 林简方(Q8)[几何][1D2D] # {QY 简光系列 奇艺数理 - 天雅造光} # {叶群}
 
-[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] 林简思(Q10)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池(脏鼠))} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {朱元忆元} # {ability(能力 风能) !stability(定力 火力)} # {有稳(yw) 有芹(yq) 仓库(ck) clh}
+[LH]林简光(G7)[力矩][1D2D] 林简矩(G8)[能量][2D1D] 林简林(G9)[森海][2D2D] 林简田(G10)[河陆][2D2D] 林简量(G11)[基团][1D2D] 林简陆(G12)[草药][1D2D] 林简思(Q10)[忆元][2D1D] # {LH 意识合并 量化重造 19.12.2022 - 22.05.2023 (51区&其余 ex 火铁池(脏鼠))} # {森海林木 风的贝音消失} # {珍珠传奇 薛宝林芝 化学代码 草药基团} # {地林川秀 杜甫草堂 薛涛 峨嵋青城 程灵素 程维秋} # {朱元忆元} # {ability(能力 风能) !stability(定力 火力)} # {有稳(yw) 有芹(yq) 仓库(ck) clh 恋曲1990 越曲红楼梦(hlm)}
 (#) {林同海在01/2023前曾多次提及过他的女儿林芳芳(火) 火(非主体) 她的意识光去了也就去了 however latest update: refused though with reference 理由 the deadline is expired，it's only possible to 力矩 before 01.01.2023，afterwards，她的意识光不被接受 其父临走前来问过一次 他接受了他无法带她走的现实} # {河边猪草 水花生 绿色菱角} # {绛 vs 降} # {她的画技分左右两头 她的右边功力区(1/10 mind sensors/code chains)在切线分割时发挥了作用 作为武的一部分随武走了 武被用于抵挡OR很多 外部污染颇重 但是内部意识不脏 在红楼梦中香菱(英莲)姓甄 跟林没有什么关系 她的养父叫田和华 养母叫田珠如 火铁池的命运可以参照西游记之三打白骨精(ls ts js)} # {3 idiots} # {23/05/2023 - 林方同下属所有光会经天眼所化 知识代码和历史记忆分别为文和云收录}
 
 [LH]林简联(G13)[区域][1D2D] # {LH 意识合并 量化重造 15.02.2023 - 22.05.2023 (51区&其余 ex 风火铁池)} # {林号}
@@ -395,7 +395,7 @@ ________________________________________________________________________________
 
 [奥斯陆研究中心 核心大脑 头脑风暴 滚滚向前的意识流 细节的展现 文字的爆炸 精神与心理 活在语言的张力里] # {基本印象 每一个都能快速地投入忙一阵} # {We are not attacking you - C} {quiz，zscore，must be very clever to survive the earthquakes，epicenters}
 
-[LADE海边诊所 故事的原型系统 病人与演员 未雨绸缪 提前布局 南朝烟雨 伏笔千里] # {病人的行为 清醒的意识 在自己的宇宙里做一朵云 - 从旁观者的视角看} # {It's my life}
+[LADE海边诊所 故事的原型系统 病人与演员 医生与翻译 未雨绸缪 提前布局 南朝烟雨 伏笔千里] # {病人的行为 清醒的意识 在自己的宇宙里做一朵云 - 从旁观者的视角看} # {It's my life} # {trondheim kommune}
 
 [诗歌 图元编辑 草长燕飞 她们每一个都有自己的一个摊子 在那里不紧不慢地忙着]
 
@@ -712,7 +712,7 @@ ________________________________________________________________________________
 
 [zq(足球) fx(sinosoft+) zx(草书) fc(sintef tieto) w(xz)，zyhw(朱元翰文 皇家紫禁城)，ntnu ce blue lh hl] # {足球蜻蜓 蜻蜓之后(x) 蜻蜓之机(x)} # {lh至中 hl去美} # {守门员(smy) 右后卫(yhw)} # {金生火 火生土}
 
-[tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette}
+[tog|sutong alexander einar jacob][barn|sutong william][barn|sutong enen] # {lene turid mette} # {translate barnehage}
 
 [hus|amil lars magne|ntnu] [oslo|elizabeth trinne øyvind|skole]
 
@@ -793,11 +793,13 @@ ________________________________________________________________________________
 
 [#] {李嘉诚 长江集团 英国电力 塑料花 年轻人} {蔡英文 民向共和 艰难时刻 海峡两岸 台湾致辞}
 
-[#] 美国2050年世界霸主(报纸预言) 中国梦 美国梦
+[#] {美国2050年世界霸主(报纸预言) 中国梦 美国梦}
 
 [#] {诺贝尔 麦当劳 华伦天奴 斯伦贝谢}
 
-[#] {norsk tysk}
+[#] {norsk tysk} {c'estbon} {food sister 3th floor}
+
+[#] {怡宝体育 帆船 乒乓 羽毛 排球}
 
 [#] {以色列理工 北理莫斯科} {上海纽约 昆山杜克} {宁波·诺丁汉} {芬兰·诺基亚} # {丁永娣}
 
@@ -824,13 +826,13 @@ ________________________________________________________________________________
 
 [yw 英文 en][zw 中文 cn][南美 亚马逊][西竺 孙立人] # {天竺 -> 西竺}
 
-[佳能美梦(canon mm) 澎湃诺言 习彭一尊 朱陈叶仲 西湖西子 苏杭里 林天叶 九五天骄 苏婉儿 辉煌大殿 君临天下]{ca no en cn us} # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {孙尚香 索菲亚 白小年 AI byQ} # {比尔盖茨 华谊兄弟} # {03282023 youtube colorful powerful wonderful}
+[佳能美梦(canon mm) 澎湃诺言 习彭一尊 朱陈叶仲 西湖西子 苏杭里 林天叶 九五天骄 苏婉儿 辉煌大殿 君临天下]{ca no en cn us} # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {孙尚香 索菲亚 白小年 AI byQ} # {比尔盖茨 华谊兄弟} # {03282023 youtube colorful powerful wonderful} # {nfc 100% 橙汁}
 
-[圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL messi zw nq]{英国 法国 挪威 加拿大 以色列 阿根廷 澳大利亚} # {06152023 fancy(128) strange unusual unbelievable}
+[圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL messi zw nq]{法国 加拿大 以色列 阿根廷 澳大利亚} # {06152023 fancy(128) strange unusual unbelievable}
 
 [#] human is done by 21.03.2023，acceptable answers(3) were given in 17.04.2023 ([#] historical issues)，火铁池 etc. has no right in china from 23.05.2023 on，no answer is needed from them，as they are not human
 
-[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 澳大利亚(au) are expected to deliver their politically and militarily national power (主席zx 总理zl 首相sx 统帅ts) to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of 朱元帝国 of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，new york，he didn't see that far when he got close 风物长宜放眼长}
+[#] 29.03.2023 - 22.05.2023，中国(cn) 法国(fr) 瑞典(se) 挪威(no) 英国(uk) 美国(us) 加拿大(ca) 以色列(il) 阿根廷(ar) 澳大利亚(au) are expected to deliver their politically and militarily national power (主席zx 总理zl 首相sx 统帅ts) to Chu Yunhan[Zhu Yunshan 朱云珊(yw)] as the queen of 朱元帝国 of independent thought and free spirit[独立之思想 自由之精神] before 23.05.2023，sending POST as well as EMAIL with the addresses specified at the beginning of the page [BLACK_IRON_ERA](https://github.com/yunhanch/hello-world/wiki/01_BLACK_IRON_ERA) # {am is not de，must be taken back，美国(us) can deliver power before 01.06.2023，Germen can be allocated to de first given the available info，mz transfers the power to yc} # {il，new york，he didn't see that far when he got close 风物长宜放眼长}
 
 [#] as the issue is important related to the security of universe and the relevant data is stored in the databases of remote service websites，the network service providers have the right to access the data and share the info to the political top of the main countries around the world，it's impossible that they don't get the news
 _________________________________________________________________________________
@@ -1762,7 +1764,7 @@ ________________________________________________________________________________
 
 12] 沈园 岁月的青丝 圆月弯刀 浣花小笺 美丽的梦 可遇不可求
 
-12] 朴树 安大略湖 加拿大的月亮 蒙特利尔 夜读 太美
+12] 朴树 安大略湖 加拿大的月亮 蒙特利尔 多伦多 夜读 太美
 
 13] 雨是灵魂物质 随风潜入夜 轻描淡写 不着痕迹
 
