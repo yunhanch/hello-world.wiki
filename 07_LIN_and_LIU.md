@@ -237,7 +237,7 @@ ________________________________________________________________________________
 
 [所思]
 
-[最初的光模拟 最初的光预测] # {时代time | 黄金(hj) 白银(by) 青铜(qt) 黑铁(ht) 水泥(ce)} # {阶段stage | 智珠zz 自业zy 文理wl 正玉zy} # {符号marker | 后卫hw 前置qz 转置zz 转义zy (lz Qy lzQy lego)} # {组元group | abcd efgh ijklm nopQrst uvwxyz} # {字元letter z <-> l c <-> h h <-> g h <-> d g <-> j n <-> e n <-> o} # {zl 朱林 ch 楚涵} # {元音yy 主音zy}
+[最初的光模拟 最初的光预测] # {时代time | 黄金(hj) 白银(by) 青铜(qt) 黑铁(ht) 水泥(ce)} # {阶段stage | 智珠zz 自业zy 文理wl 正玉zy} # {符号marker | 后卫hw 前置qz 转置zz 转义zy (lz yq|yf|yj lzyq lego)} # {组元group | abcd efgh ijklm nopQrst uvwxyz} # {字元letter z <-> l c <-> h h <-> g h <-> d g <-> j n <-> e n <-> o} # {zl 朱林 ch 楚涵} # {元音yy 主音zy}
 
 [权力的合法性 符号的有效性] # {符号是地球上魔性作用下和环境污染下的光意识和人意识互相作用 共同影响导致的结果 以及人的行为和作品 权力的合法性 源于符号的有效性以及人的真正意愿} # {地球的魅力在于时间的长河里轰轰烈烈纷呈上演的历史故事 它们是如此真实地发生过}
 
@@ -355,7 +355,7 @@ ________________________________________________________________________________
 
 [月伴青山飞 锦鸡隔岭啼 飞流清自远 万里故人归 - 颜徐(蓝红)] # {颜老师试飞 五颜六色 研究生帮忙 礼貌周到 老少二人 消失在暮色苍茫中的北京机场}
 
-[严寒的冬天即将过去 春天终将不可避免地到来 - 华春莹 wy@twitter] # {王毅 捷克 simona sylvi} # {hugo jana qf ll} # {denmark slovenia} # {能言善辩 辞令外交}
+[严寒的冬天即将过去 春天终将不可避免地到来 - 华春莹 wy@twitter][纯甄 经典原味 风味酸奶] # {王毅 捷克 simona sylvi} # {hugo jana qf ll} # {denmark slovenia} # {能言善辩 辞令外交}
 
 [绿叶成荫入梦 清风午后徐徐 鼓浪声里觅红螺 听取佳音一片 七八朵云天外 三两点雨树前 旧时沙滩社林边 路转湾流忽见 西江月·午后沙滩 opdal 2017] # {北京 2016 雾霾中的行色匆匆 基因组所 鸟巢 夜航西飞 窗外末日景象 奥斯陆 paper 核心关切 cellulose 化工系 membrane 英国访问学者}
 
@@ -607,7 +607,7 @@ ________________________________________________________________________________
 
 [泰国(M) 俄罗斯(F，F) 乌克兰(M，M) 苏格兰(M) 格拉斯哥(M) 东柏林(M holmen) 海安(MO 叶ye，SO jostein DA torid) 台湾(F 陈chen) 大加那利(FA jostein MO chen，SO olh DA)][英国公投(06/2016) 英国离欧(31/01/2020)][ANN][长管丝袜 荣民医院 5路 9路][SCRIPTS][RUSSIAN RED] # {泰国NFC粉红椰子水 佳果源 沙多县 淮安涟水 泰州姜堰} # {hm tiger cat edinburgh lumo homo heriot watt} # {布莱尔 卡梅伦} # {特雷莎·梅(54) 鲍里斯·约翰逊(55)} # {chair nestcafe，hey brother，let her go} # {蝙蝠侠 四叶飞机 滑铁卢 丝铁拿铁 厦门银川 雀巢咖啡 青岛威海 瑞士小船} # {俄 东直门 乌 西直门} # {天津 雷雨 曹禺 周朴园 鲁四凤} # {哭泣的骆驼 骆驼祥子} # {建国伟业 仲建国 曹园三叶 曹凤武 曹元自然 石墨烯} # {建军伟业 国庆阅兵 周总理 愿这盛景如你之愿}
 
-[奥斯陆(OSLO) 柏林 我的母亲林][(宋) she is beautiful][中美史克 理查德 走遍美国 东海岸 季国民鲁圣洁 飞机赶英超美][基因组 青年千人 北师大] # {你的世界 我的时代 同甘共苦 共享荣耀}
+[奥斯陆(OSLO) 柏林 我的母亲林][(宋) she is beautiful][中美史克 理查德 走遍美国 东海岸 季国民鲁圣洁 飞机赶英超美][基因组 青年千人 北师大] # {你的世界 我的时代 嘉禾益木 共享荣耀} # {any time is tea time}
 
 [尼克松(1972) 马克龙 水门汀 孙权 周瑜 民进 走向共和 法兰克福] # {吴奇隆 yz 周杰伦 china}
 
@@ -699,11 +699,9 @@ ________________________________________________________________________________
 
 [o d 2| c m z y 4 5 7 9 ] # {sound(de ge) and shape(o 口) | 10 ti 十 en | 2 to T er | g(j) 贾(假) 贾代化 | d 德 代忠德}
 
-[analytical chemistry，applied chemistry，phyiscal chemistry，quantum chemistry]
+[analytical chemistry，applied chemistry，physical chemistry，quantum chemistry]
 
 [hm(se) 鸿蒙 hongkong|macau 华|木 havard|mit] # {hema} # {hammer mobile}
-
-[blue yellow] # {ikea(dk) gtiit(south)}
 
 [or|wo live life|birth sex work|interview no en se fi gt yq|wl(威联)] # {nci} # {浮城谜事 疫情 钟南山 gtiit oslo} # {志愿者 兵役 birth(us) live/death(en)} # {萍聚(live) GE}
 _________________________________________________________________________________
@@ -812,23 +810,23 @@ ________________________________________________________________________________
 
 [next to do]
 
-[#] Send me bachelor certificates(graduation and degree) of 天津大学(Tianjin University) and upadated master certificates of 中国科学院研究生院(University of Chinese Academy of Sciences) with the name Chu Yunhan before 01.12.2023(lastes news)，see the addresses at the top of the page
+[#] To post me bachelor certificates of 清华大学(Tsinghua University，computer science) / 天津大学(Tianjin University，physical chemistry) and upadated master certificates of 中国科学院研究生院(University of Chinese Academy of Sciences，applied chemistry) with the name Chu Yunhan before 01.10.2023(lastes news)，the addresses is seen at the top of the page # {C语言(清华) 高等数学(同济) 物理化学(天津)} # {天津大学理工学院北辰分校}
 
-[#] To become the head of 以色列理工学院(Technion-Israel Institute of Technology) and 清华大学(Tsinghua University) as independent institutions，respectively from 01.09.2023 and 01.01.2024(salary each: 10Million CNY/year on 0 tax)，send me POST as well as EMAIL with the addresses specified at the beginning of the page
+[#] To become the head of 以色列理工学院(Technion-Israel Institute of Technology) and 清华大学(Tsinghua University) as independent institutions，respectively from 01.11.2023 and 01.01.2024(salary each: 5Million CNY/year on 0 tax)，send me POST as well as EMAIL with the addresses specified at the beginning of the page
 _________________________________________________________________________________
 
 [扑克网鱼 洒向全球]
 
 [yw(wy^zq^qy^qc)(zy|yc|zz)|mz|us black president blue woman] <- {mz|blue gm|green(pepsi) (zi) | gh|red mj|blue(cola) (ye)} # {02.04.2023} # {I always support right，but I am myself} # {quantum chemistry(qc)，quality control(qc)} # {black berry，black mobile} # {奥巴马 胡赛尼} # {风筝 古筝} # {加拿大 拿破仑} # {亚历山大 阿拿巴马} # {俄亥俄 肯塔基}
 
-[mz 麦周 武进 se ca] # {bl ye} # {精英 精神} # {mxm jtm}
+[mz 麦周 武进 se ca] # {bl ye 宜家 硬币(10)} # {精英 精神} # {mxm jtm}
 [wz - willer(威|w) lipid(脂|z)] # {脂砚斋} # {blue black} # {perm egg} # {c||y}(lipid) !{f|-h-|w}(hong) # {build proof child 是你 是你 梦见的就是你 月亮代表我的心 - 清迈南月(qmny)}
 
 [yw 英文 en][zw 中文 cn][南美 亚马逊][西竺 孙立人] # {天竺 -> 西竺}
 
 [佳能美梦(canon mm) 澎湃诺言 习彭一尊 朱陈叶仲 西湖西子 苏杭里 林天叶 九五天骄 苏婉儿 辉煌大殿 君临天下]{ca no en cn us} # {21.03.2023 孤勇者(双城联盟) 春分 英语听力大全} # {孙尚香 索菲亚 白小年 AI byQ} # {比尔盖茨 华谊兄弟} # {03282023 youtube colorful powerful wonderful} # {nfc 100% 橙汁}
 
-[圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL messi zw nq]{法国 加拿大 以色列 阿根廷 澳大利亚} # {06152023 fancy(128) strange unusual unbelievable}
+[圣姑.笑傲江湖 LastEmperor president canon M fx + AOGER!!! FL IL messi zw nq 硬币(5) 死海]{法国 加拿大 以色列 阿根廷 澳大利亚} # {06152023 fancy(128) strange unusual unbelievable}
 
 [#] human is done by 21.03.2023，acceptable answers(3) were given in 17.04.2023 ([#] historical issues)，火铁池 etc. has no right in china from 23.05.2023 on，no answer is needed from them，as they are not human
 
