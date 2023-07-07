@@ -915,7 +915,7 @@ ________________________________________________________________________________
 
 Virginia Woolf(Virginia Adeline Stephen) Stephen William Hawking(1942.01.08 - 2018.03.14) # {VW} {Monk House} {Hogarth Press} # {惠特曼(美) 草叶集}
 
-Vanessa Bell(Venessa Stephen，30.05.1879 - 07.04.1961) Isabella 伊莎贝尔 / Duncan Grant 邓肯·格兰特 Sarah Brightman(1960.08.14 - ) # {West Virginia}
+Vanessa Bell(Venessa Stephen，30.05.1879 - 07.04.1961) Isabella 伊莎贝尔 / Duncan Grant 邓肯·格兰特 Sarah Brightman(1960.08.14 - ) # {West Virginia 许巍 charlotte 夏洛蒂·勃兰特 像风一样自由}
 _________________________________________________________________________________
 
 Virginia Bot - Twitter Collection
