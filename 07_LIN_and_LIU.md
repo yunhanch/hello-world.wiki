@@ -244,7 +244,7 @@ ________________________________________________________________________________
 
 [所思]
 
-[最初的光模拟 最初的光预测] # {时代time | 黄金(hj) 白银(by) 青铜(qt) 黑铁(ht) 水泥(ce)} # {阶段stage | 智珠zz 自业zy 文理wl 正玉zy} # {符号symbol | 基点jd 后卫hw 前置qz 转置zz 转义zy (dj lz Qy lzQy lego'go:Q)} # {组元group | abcd efgh ijklm nopQrst uvwxyz} # {字元letter | m <> b m <> z z <-> l c <-> h h <> g h <> d d <> j n <> e n <> o e <> i t <> r | zl 朱林 ch 楚涵} # {音元sound | 元音yy 主音zy} # {名称noun | 专用 yQ Qy 专属 fy ky wy yw yf yk}
+[最初的光模拟 最初的光预测] # {时代time | 黄金(hj) 白银(by) 青铜(qt) 黑铁(ht) 水泥(ce)} # {阶段stage | 智珠zz 自业zy 文理wl 正玉zy} # {符号symbol | 基点jd 后卫hw 前置qz 转置zz 转义zy (dj lz Qy lzQy lego'go:Q)} # {组元group | abcd efgh ijklm nopQrst uvwxyz} # {字元letter | m <> b m <> z l <-> z c <-> h h <> g h <> d d <> j n <> e n <> o i <> e r <> t | zl 朱林 ch 楚涵} # {音元sound | 元音yy 主音zy} # {名称noun | 专用 yQ Qy 专属 fy ky wy yw yf yk}
 
 [权力的合法性 符号的有效性] # {符号是地球上魔性作用下和环境污染下的光意识和人意识互相作用 共同影响导致的结果 以及人的行为和作品 权力的合法性 源于符号的有效性以及人的真正意愿} # {地球的魅力在于时间的长河里轰轰烈烈纷呈上演的历史故事 它们是如此真实地发生过}
 
