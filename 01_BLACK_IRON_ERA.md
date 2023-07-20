@@ -152,7 +152,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 53] SPOTIFY [de cn(u takes shopify，I take spotify)] 古月照今尘 天籁所在的地方
 
-54] Megatropolis，heavy metal never dies，big hero 6 - immortals(i am mo，r ta list)[youtube]，take five
+54] Megatropolis，heavy metal never dies，hero war，big hero 6 - immortals[youtube]，take five
 
 55] Caledonia-MTYYW，Iona，6979-20-Years-The-Civil-Wars-MTYYW
 
@@ -272,9 +272,9 @@ Each state tries its best to expel the SNAKE and HOOK force out of its domain.
 
 E]] MILITARY CHESS [四联王牌]
 
-全球人脸作下列迁移调整
+全球人口作下列迁移调整
 
-欧洲的犹太人去法国 全球的巳刁去英国 北美洲的犹太人和中国人可原地留守 全世界所有不支持Chu Yunhan[Zhu Yunshan]为王的去英国 英国其余的居民去原所属地或者爱尔兰
+欧洲的犹太人去法国 北美洲的犹太人和中国人可原地留守 全世界所有不支持Chu Yunhan[Zhu Yunshan]为王的去英国 英国其余的居民去原所属地或者爱尔兰
 
 01] West Union [WU 西联]
 
@@ -423,259 +423,259 @@ G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi]
 甘肃[兰州 读者 花儿 敦煌]
 新疆[乌鲁木齐 罗布泊 喀什 克拉玛依] 西藏[拉萨 喜马拉雅] 青海[西宁 盐湖所 青海湖]
 
-摩洛哥          卡萨布兰卡
-西班牙          马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
-意大利      罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
-葡萄牙          里斯本
-希腊          雅典 爱琴海[美的沉思] 克基拉岛
-捷克          布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
-阿联酋          迪拜 阿莱因
-卡塔尔          多哈 沃克拉
-乌克兰      基辅 車诺比
-俄罗斯      莫斯科 西伯利亚
-罗马尼亚  布加勒斯特 雅西[星光灿烂]
-孟加拉          巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
-柬埔寨          金边 吴哥窟 红树林
-印度          新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
-伊朗          德黑兰 库姆 伊斯法罕 布什尔 胡齐斯坦
-缅甸              仰光省 克钦邦 掸邦
-越南              胡志明市(西贡) 湄公河
-泰国              曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
-日本              东京 京都 广岛 长崎 山口 北海道 富士山
-韩国              首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style，小苹果]
-新加坡      新加坡河 莱佛士坊 马六甲海峡
-马来西亚       吉隆坡 马六甲 槟城 布城 纳闽
-印度尼西亚   雅加达 爪哇岛[java] 巴厘岛[bayes]
-哥伦比亚       亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 [加勒比海]
-玻利维亚       科恰班巴 拉巴斯 奥鲁罗 潘多 波托西
-阿根廷      布宜诺斯艾利斯 科尔多瓦 门多萨 圣菲(罗萨里奥 圣菲)
-古巴              湾京 圣地亚哥 卡马圭 奥尔金 [加勒比海]
-巴西              圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
-秘鲁              伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
-智利              瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
-澳大利亚   悉尼 墨尔本 昆士兰 西澳
-新西兰           威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
-爱尔兰       都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
-英国          伦敦 约克郡 爱丁堡 斯卡布罗
-法国          巴黎[bayes] 普罗旺斯 大溪地
-波兰              华沙(Warszawa) 波兹南(Poznań)
-荷兰          阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 [加勒比海 阿鲁巴 库拉索]
-德国          柏林[tieto cup] 科隆
-瑞士              苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
-奥地利          维也纳[斯蒂芬·茨威格]
-土耳其          伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
-比利时      布鲁塞尔 安特卫普 根特
-丹麦          哥本哈根 欧登塞
-挪威          奥斯陆，卑尔根，Stavanger，Kristiansand，Vestland，Molde，Kristiansund，Lofoten，特隆赫姆
-瑞典          斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
-芬兰              赫尔辛基 玛丽港(Åland)
-冰岛              雷克雅未克 科帕沃于尔 哈布纳菲厄泽 阿克雷里
-埃及              亚历山大 艾斯尤特 开罗 明亚 红海
-苏丹              苏丹港 卡萨拉
-南非          开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
-沙特阿拉伯    利雅得 麦加 麦地那
-以色列       特拉维夫 雅法 海法 霍隆 耶路撒冷
-加拿大       多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
-墨西哥           杜兰戈州 [玛雅 奇琴伊察 帕伦克 乌斯马尔 亚斯奇兰] 加勒比海
-危地马拉        阿蒂特兰湖 蒂卡尔[玛雅]
-洪都拉斯        科潘[玛雅]
-马尔代夫    26个环礁(~1192珊瑚礁岛)
-坦桑尼亚        达累斯萨拉姆 塔波拉 阿鲁沙 多多马
+摩洛哥		卡萨布兰卡
+西班牙		马德里 大加那利岛 瓦伦西亚 巴塞罗那[bayes]
+意大利		罗马 弗洛伦萨 威尼斯 西西里岛 梵蒂冈
+葡萄牙		里斯本
+希腊		雅典 爱琴海[美的沉思] 克基拉岛
+捷克		布拉格[cup membrane skoda(斯柯达)] 比尔森 奥洛穆茨
+阿联酋		迪拜 阿莱因
+卡塔尔		多哈 沃克拉
+乌克兰		基辅 車诺比
+俄罗斯		莫斯科 西伯利亚
+罗马尼亚		布加勒斯特 雅西[星光灿烂]
+孟加拉		巴里萨尔[bayes] 吉大港 达卡 库尔纳 锡尔赫特
+柬埔寨		金边 吴哥窟 红树林
+印度		新德里 米佐拉姆邦 锡金邦[天竺 雅利安 泰戈尔] 孟买(bollywood)
+伊朗		德黑兰 库姆 伊斯法罕 布什尔 胡齐斯坦
+缅甸		仰光省 克钦邦 掸邦
+越南		胡志明市(西贡) 湄公河
+泰国		曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
+日本		东京 京都 广岛 长崎 山口 北海道 富士山
+韩国		首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style，小苹果]
+新加坡		新加坡河 莱佛士坊 马六甲海峡
+马来西亚		吉隆坡 马六甲 槟城 布城 纳闽
+印度尼西亚	雅加达 爪哇岛[java] 巴厘岛[bayes]
+哥伦比亚		亚马孙 安提奥基亚 大西洋省 卡尔达斯 卡克塔 [加勒比海]
+玻利维亚		科恰班巴 拉巴斯 奥鲁罗 潘多 波托西
+阿根廷		布宜诺斯艾利斯 科尔多瓦 门多萨 圣菲(罗萨里奥 圣菲)
+古巴		湾京 圣地亚哥 卡马圭 奥尔金 [加勒比海]
+巴西		圣保罗 玛瑙斯 巴西利亚 坎皮纳斯 里约热内卢 阿雷格里港
+秘鲁		伊卡 利马 胡宁 帕斯卡 瓦努科 乌卡亚利
+智利		瓦尔帕莱索 圣地亚哥 马乌莱 纽布莱 比奥比奥 麦哲伦-智利南极
+澳大利亚		悉尼 墨尔本 昆士兰 西澳
+新西兰		威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
+爱尔兰		都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
+英国		伦敦 约克郡 爱丁堡 斯卡布罗
+法国		巴黎[bayes] 普罗旺斯 大溪地
+波兰		华沙(Warszawa) 波兹南(Poznań)
+荷兰		阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 [加勒比海 阿鲁巴 库拉索]
+德国		柏林[tieto cup] 科隆
+瑞士		苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
+奥地利		维也纳[斯蒂芬·茨威格]
+土耳其		伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
+比利时		布鲁塞尔 安特卫普 根特
+丹麦		哥本哈根 欧登塞
+挪威		奥斯陆，卑尔根，Stavanger，Kristiansand，Vestland，Molde，Kristiansund，Lofoten，特隆赫姆
+瑞典		斯德哥尔摩 哥德堡 乌普萨拉 林雪平 延雪平 吕勒奥(Luleå) 于默奥(Umeå)
+芬兰		赫尔辛基 玛丽港(Åland)
+冰岛		雷克雅未克 科帕沃于尔 哈布纳菲厄泽 阿克雷里
+埃及		亚历山大 艾斯尤特 开罗 明亚 红海
+苏丹		苏丹港 卡萨拉
+南非		开普敦 西开普 东开普 夸祖鲁-纳塔尔 自由邦 豪顿 林波波
+沙特阿拉伯	利雅得 麦加 麦地那
+以色列		特拉维夫 雅法 海法 霍隆 耶路撒冷
+加拿大		多伦多(toronto) 温哥华 蒙特利尔 阿尔伯特 安大略
+墨西哥		杜兰戈州 [玛雅 奇琴伊察 帕伦克 乌斯马尔 亚斯奇兰] 加勒比海
+危地马拉		阿蒂特兰湖 蒂卡尔[玛雅]
+洪都拉斯		科潘[玛雅]
+马尔代夫		26个环礁(~1192珊瑚礁岛)
+坦桑尼亚		达累斯萨拉姆 塔波拉 阿鲁沙 多多马
 _________________________________________________________________________________
-国际域名缩写        国家或地区                        英文名                                        电话代码
-AD                安道尔共和国                        Andorra                                        376
-AE                阿拉伯联合酋长国                United Arab Emirates                        971
-AF                阿富汗                                Afghanistan                                93
-AG                安提瓜和巴布达                        Antigua and Barbuda                        1268
-AI                安圭拉岛                        Anguilla                                        1264
-AL                阿尔巴尼亚                        Albania                                        355
-AM                亚美尼亚                        Armenia                                374
-NAN                阿森松                                Ascension                                247
-AO                安哥拉                                Angola                                        244
-AR                阿根廷                                Argentina                                54
-AT                奥地利                                Austria                                        43
-AU                澳大利亚                        Australia                                61
-AZ                阿塞拜疆                        Azerbaijan                                994
-BB                巴巴多斯                        Barbados                                1246
-BD                孟加拉国                        Bangladesh                                880
-BE                比利时                                Belgium                                32
-BF                布基纳法索                        Burkina-faso                                226
-BG                保加利亚                        Bulgaria                                359
-BH                巴林                                Bahrain                                        973
-BI                布隆迪                                Burundi                                        257
-BJ                贝宁                                Benin                                        229
-BL                巴勒斯坦                        Palestine                                970
-BM                百慕大群岛                        Bermuda Islands                        1441
-BN                文莱                                Brunei                                        673
-BO                玻利维亚                        Bolivia                                        591
-BR                巴西                                Brazil                                        55
-BS                巴哈马                                Bahamas                                1242
-BW                博茨瓦纳                        Botswana                                267
-BY                白俄罗斯                        Belarus                                        375
-BZ                伯利兹                                Belize                                        501
-CA                加拿大                                Canada                                        1
-NAN                开曼群岛                        Cayman Islands                                1345
-CF                中非共和国                        Central African Republic                        236
-CG                刚果                                Congo                                        242
-CH                瑞士                                Switzerland                                41
-CK                库克群岛                        Cook Is.                                682
-CL                智利                                Chile                                        56
-CM                喀麦隆                                Cameroon                                237
-CN                中国                                China                                        86
-CO                哥伦比亚                        Colombia                                57
-CR                哥斯达黎加                        Costa Rica                                506
-CU                古巴                                Cuba                                        53
-CY                塞浦路斯                        Cyprus                                        357
-CZ                捷克                                The Czech Republic                                420
-DE                德国                                Germany                                49
-DJ                吉布提                                Djibouti                                        253
-DK                丹麦                                Denmark                                45
-DO                多米尼加共和国                        Dominican Republic                        1890
-DZ                阿尔及利亚                        Algeria                                        213
-EC                厄瓜多尔                        Ecuador                                593
-EE                爱沙尼亚                        Estonia                                        372
-EG                埃及                                Egypt                                        20
-ES                西班牙                                Spain                                        34
-ET                埃塞俄比亚                        Ethiopia                                251
-FI                芬兰                                Finland                                        358
-FJ                斐济                                Fiji                                        679
-FR                法国                                France                                        33
-GA                加蓬                                Gabon                                        241
-GB                英国                                United Kingdom                                44
-GD                格林纳达                        Grenada                                1809
-GE                格鲁吉亚                        Georgia                                        995
-GF                法属圭亚那                        French Guiana                                594
-GH                加纳                                Ghana                                        233
-GI                直布罗陀                        Gibraltar                                350
-GM                冈比亚                                Gambia                                        220
-GN                几内亚                                Guinea                                        224
-GR                希腊                                Greece                                        30
-GT                危地马拉                        Guatemala                                502
-GU                关岛                                Guam                                        1671
-GY                圭亚那                                Guyana                                        592
-HK                中国香港特别行政区                Hongkong                                852
-HN                洪都拉斯                        Honduras                                504
-HR                克罗地亚                            Croatia              385
-HT                海地                                Haiti                                        509
-HU                匈牙利                                Hungary                                36
-ID                印度尼西亚                        Indonesia                                62
-IE                爱尔兰                                Ireland                                        353
-IL                以色列                                Israel                                        972
-IN                印度                                India                                        91
-IQ                伊拉克                                Iraq                                        964
-IR                伊朗                                Iran                                        98
-IS                冰岛                                Iceland                                        354
-IT                意大利                                Italy                                        39
-NAN                科特迪瓦                        Ivory Coast                                225
-JM                牙买加                                Jamaica                                1876
-JO                约旦                                Jordan                                        962
-JP                日本                                Japan                                        81
-KE                肯尼亚                                Kenya                                        254
-KG                吉尔吉斯坦                        Kyrgyzstan                                331
-KH                柬埔寨                                Kampuchea                                855
-KP                朝鲜                                North Korea                                850
-KR                韩国                                Korea                                        82
-KT                科特迪瓦共和国                        Republic of Ivory Coast                        225
-KW                科威特                                Kuwait                                        965
-KZ                哈萨克斯坦                        Kazakhstan                                327
-LA                老挝                                Laos                                        856
-LB                黎巴嫩                                Lebanon                                961
-LC                圣卢西亚                        St.Lucia                                1758
-LI                列支敦士登                        Liechtenstein                                423
-LK                斯里兰卡                        Sri Lanka                                94
-LR                利比里亚                        Liberia                                        231
-LS                莱索托                                Lesotho                                        266
-LT                立陶宛                                Lithuania                                370
-LU                卢森堡                                Luxembourg                                352
-LV                拉脱维亚                        Latvia                                        371
-LY                利比亚                                Libya                                        218
-MA                摩洛哥                                Morocco                                212
-MC                摩纳哥                                Monaco                                        377
-MD                摩尔多瓦                        Moldova                                373
-MG                马达加斯加                        Madagascar                                261
-ML                马里                                Mali                                        223
-MM                缅甸                                Burma                                        95
-MN                蒙古                                Mongolia                                976
-MO                中国澳门特别行政区                Macau                                        853
-MS                蒙特塞拉特岛                        Montserrat Island                        1664
-MT                马耳他                                Malta                                        356
-NAN                马里亚那群岛                        Mariana Islands                                1670
-NAN                马提尼克                        Martinique                                596
-MU                毛里求斯                        Mauritius                                230
-MV                马尔代夫                        Maldives                                960
-MW                马拉维                                Malawi                                        265
-MX                墨西哥                                Mexico                                        52
-MY                马来西亚                        Malaysia                                60
-MZ                莫桑比克                        Mozambique                                258
-NA                纳米比亚                        Namibia                                264
-NE                尼日尔                                Niger                                        977
-NG                尼日利亚                        Nigeria                                        234
-NI                尼加拉瓜                        Nicaragua                                505
-NL                荷兰                                The Kingdom of the Netherlands                31
-NO                挪威                                Norway                                        47
-NP                尼泊尔                                Nepal                                        977
-NAN                荷属安的列斯                        Netherlands Antilles                        599
-NR                瑙鲁                                Nauru                                        674
-NZ                新西兰                                New Zealand                                64
-OM                阿曼                                Oman                                        968
-PA                巴拿马                                Panama                                507
-PE                秘鲁                                Peru                                        51
-PF                法属玻利尼西亚                        French Polynesia                        689
-PG                巴布亚新几内亚                        Papua New Guinea                        675
-PH                菲律宾                                Philippines                                63
-PK                巴基斯坦                        Pakistan                                92
-PL                波兰                                Poland                                        48
-PR                波多黎各                        Puerto Rico                                1787
-PT                葡萄牙                                Portugal                                351
-PY                巴拉圭                                Paraguay                                595
-QA                卡塔尔                                Qatar                                        974
-NAN                留尼旺                                Reunion                                262
-RO                罗马尼亚                        Romania                                40
-RU                俄罗斯                                Russia                                        7
-SA                沙特阿拉伯                        Saudi Arabia                                966
-SB                所罗门群岛                        Solomon Is                                677
-SC                塞舌尔                                Seychelles                                248
-SD                苏丹                                Sudan                                        249
-SE                瑞典                                Sweden                                46
-SG                新加坡                                Singapore                                65
-SI                斯洛文尼亚                        Slovenia                                386
-SK                斯洛伐克                        Slovakia                                421
-SL                塞拉利昂                        Sierra Leone                                232
-SM                圣马力诺                        San Marino                                378
-NAN                东萨摩亚(美)                        Samoa Eastern                                684
-NAN                西萨摩亚                        San Marino                                685
-SN                塞内加尔                        Senegal                                221
-SO                索马里                                Somali                                        252
-SR                苏里南                                Suriname                                597
-ST                圣多美和普林西比                Sao Tome and Principe                        239
-SV                萨尔瓦多                        EI Salvador                                503
-SY                叙利亚                                Syria                                        963
-SZ                斯威士兰                        Swaziland                                268
-TD                乍得                                Chad                                        235
-TG                多哥                                Togo                                        228
-TH                泰国                                Thailand                                66
-TJ                塔吉克斯坦                        Tajikistan                                992
-TM                土库曼斯坦                        Turkmenistan                                993
-TN                突尼斯                                Tunisia                                        216
-TO                汤加                                Tonga                                        676
-TR                土耳其                                Turkey                                        90
-TT                特立尼达和多巴哥                Trinidad and Tobago                        1809
-TW                中国台湾省                        Taiwan                                        886
-TZ                坦桑尼亚                        Tanzania                                255
-UA                乌克兰                                Ukraine                                        380
-UG                乌干达                                Uganda                                        256
-US                美国                                United States of America                1
-UY                乌拉圭                                Uruguay                                598
-UZ                乌兹别克斯坦                        Uzbekistan                                233
-VC                圣文森特岛                        Saint Vincent                                1784
-VE                委内瑞拉                        Venezuela                                58
-VN                越南                                Vietnam                                84
-YE                也门                                Yemen                                        967
-YU                南斯拉夫                        Yugoslavia                                381
-ZA                南非                                South Africa                                27
-ZM                赞比亚                                Zambia                                        260
-ZR                扎伊尔                                Zaire                                        243
-ZW                津巴布韦                        Zimbabwe                                263
+国际域名缩写	国家或地区			英文名				区位码		备注
+AD		安道尔共和国			Andorra				376
+AE		阿拉伯联合酋长国			United Arab Emirates		971
+AF		阿富汗				Afghanistan			93
+AG		安提瓜和巴布达		        Antigua and Barbuda		1268
+AI		安圭拉岛				Anguilla			1264
+AL		阿尔巴尼亚			Albania				355
+AM		亚美尼亚				Armenia				374
+NAN		阿森松				Ascension			247
+AO		安哥拉				Angola				244
+AR		阿根廷				Argentina			54
+AT		奥地利				Austria				43
+AU		澳大利亚				Australia			61
+AZ		阿塞拜疆				Azerbaijan			994
+BB		巴巴多斯				Barbados			1246
+BD		孟加拉国				Bangladesh			880
+BE		比利时				Belgium				32
+BF		布基纳法索			Burkina-faso			226
+BG		保加利亚				Bulgaria			359
+BH		巴林				Bahrain				973
+BI		布隆迪				Burundi				257
+BJ		贝宁				Benin				229
+BL		巴勒斯坦				Palestine			970
+BM		百慕大群岛			Bermuda Islands			1441
+BN		文莱				Brunei				673
+BO		玻利维亚				Bolivia				591
+BR		巴西				Brazil				55
+BS		巴哈马				Bahamas				1242
+BW		博茨瓦纳				Botswana			267
+BY		白俄罗斯				Belarus				375
+BZ		伯利兹				Belize				501
+CA		加拿大				Canada				1
+NAN		开曼群岛				Cayman Islands			1345
+CF		中非共和国			Central African Republic	236
+CG		刚果				Congo				242
+CH		瑞士				Switzerland			41
+CK		库克群岛				Cook Is.			682
+CL		智利				Chile				56
+CM		喀麦隆				Cameroon			237
+CN		中国				China				86
+CO		哥伦比亚				Colombia			57
+CR		哥斯达黎加			Costa Rica			506
+CU		古巴				Cuba				53
+CY		塞浦路斯				Cyprus				357
+CZ		捷克				The Czech Republic		420
+DE		德国				Germany				49
+DJ		吉布提				Djibouti			253
+DK		丹麦				Denmark				45
+DO		多米尼加共和国			Dominican Republic		1890
+DZ		阿尔及利亚			Algeria				213
+EC		厄瓜多尔				Ecuador				593
+EE		爱沙尼亚				Estonia				372
+EG		埃及				Egypt				20
+ES		西班牙				Spain				34
+ET		埃塞俄比亚			Ethiopia			251
+FI		芬兰				Finland				358
+FJ		斐济				Fiji				679
+FR		法国				France				33
+GA		加蓬				Gabon				241
+GB		英国				United Kingdom			44
+GD		格林纳达				Grenada				1809
+GE		格鲁吉亚				Georgia				995
+GF		法属圭亚那			French Guiana			594
+GH		加纳				Ghana				233
+GI		直布罗陀				Gibraltar			350
+GM		冈比亚				Gambia				220
+GN		几内亚				Guinea				224
+GR		希腊				Greece				30
+GT		危地马拉				Guatemala			502
+GU		关岛				Guam				1671
+GY		圭亚那				Guyana				592
+HK		中国香港特别行政区		Hongkong			852
+HN		洪都拉斯				Honduras			504
+HR		克罗地亚		  		Croatia      			385
+HT		海地				Haiti				509
+HU		匈牙利				Hungary				36
+ID		印度尼西亚			Indonesia			62
+IE		爱尔兰				Ireland				353
+IL		以色列				Israel				972
+IN		印度(天竺)			India				91		[西印]南印(西竺)
+IQ		伊拉克				Iraq				964
+IR		伊朗				Iran				98
+IS		冰岛				Iceland				354
+IT		意大利				Italy				39
+NAN		科特迪瓦				Ivory Coast			225
+JM		牙买加				Jamaica				1876
+JO		约旦				Jordan				962
+JP		日本				Japan				81
+KE		肯尼亚				Kenya				254
+KG		吉尔吉斯坦			Kyrgyzstan			331
+KH		柬埔寨				Kampuchea			855
+KP		朝鲜				North Korea			850
+KR		韩国				Korea				82
+KT		科特迪瓦共和国			Republic of Ivory Coast		225
+KW		科威特				Kuwait				965
+KZ		哈萨克斯坦			Kazakhstan			327
+LA		老挝				Laos				856
+LB		黎巴嫩				Lebanon				961
+LC		圣卢西亚				St.Lucia			1758
+LI		列支敦士登			Liechtenstein			423
+LK		斯里兰卡				Sri Lanka			94
+LR		利比里亚				Liberia				231
+LS		莱索托				Lesotho				266
+LT		立陶宛				Lithuania			370
+LU		卢森堡				Luxembourg			352
+LV		拉脱维亚				Latvia				371
+LY		利比亚				Libya				218
+MA		摩洛哥				Morocco				212
+MC		摩纳哥				Monaco				377
+MD		摩尔多瓦				Moldova				373
+MG		马达加斯加			Madagascar			261
+ML		马里				Mali				223
+MM		缅甸				Burma				95
+MN		蒙古				Mongolia			976
+MO		中国澳门特别行政区		Macau				853
+MS		蒙特塞拉特岛			Montserrat Island		1664
+MT		马耳他				Malta				356
+NAN		马里亚那群岛			Mariana Islands			1670
+NAN		马提尼克				Martinique			596
+MU		毛里求斯				Mauritius			230
+MV		马尔代夫				Maldives			960
+MW		马拉维				Malawi				265
+MX		墨西哥				Mexico				52
+MY		马来西亚				Malaysia			60
+MZ		莫桑比克				Mozambique			258
+NA		纳米比亚				Namibia				264
+NE		尼日尔				Niger				977
+NG		尼日利亚				Nigeria				234
+NI		尼加拉瓜				Nicaragua			505
+NL		荷兰				The Kingdom of the Netherlands	31
+NO		挪威				Norway				47
+NP		尼泊尔				Nepal				977
+NAN		荷属安的列斯			Netherlands Antilles		599
+NR		瑙鲁				Nauru				674
+NZ		新西兰				New Zealand			64
+OM		阿曼				Oman				968
+PA		巴拿马				Panama				507
+PE		秘鲁				Peru				51
+PF		法属玻利尼西亚			French Polynesia		689
+PG		巴布亚新几内亚			Papua New Guinea		675
+PH		菲律宾				Philippines			63
+PK		巴基斯坦(诺基斯坦)		Pakistan			92		[西印]北印
+PL		波兰				Poland				48
+PR		波多黎各				Puerto Rico			1787
+PT		葡萄牙				Portugal			351
+PY		巴拉圭				Paraguay			595
+QA		卡塔尔				Qatar				974
+NAN		留尼旺				Reunion				262
+RO		罗马尼亚				Romania				40
+RU		俄罗斯				Russia				7
+SA		沙特阿拉伯			Saudi Arabia			966
+SB		所罗门群岛			Solomon Is			677
+SC		塞舌尔				Seychelles			248
+SD		苏丹				Sudan				249
+SE		瑞典				Sweden				46
+SG		新加坡				Singapore			65
+SI		斯洛文尼亚			Slovenia			386
+SK		斯洛伐克				Slovakia			421
+SL		塞拉利昂				Sierra Leone			232
+SM		圣马力诺				San Marino			378
+NAN		东萨摩亚(美)			Samoa Eastern			684
+NAN		西萨摩亚				San Marino			685
+SN		塞内加尔				Senegal				221
+SO		索马里				Somali				252
+SR		苏里南				Suriname			597
+ST		圣多美和普林西比			Sao Tome and Principe		239
+SV		萨尔瓦多				EI Salvador			503
+SY		叙利亚				Syria				963
+SZ		斯威士兰				Swaziland			268
+TD		乍得				Chad				235
+TG		多哥				Togo				228
+TH		泰国				Thailand			66
+TJ		塔吉克斯坦			Tajikistan			992
+TM		土库曼斯坦			Turkmenistan			993
+TN		突尼斯				Tunisia				216
+TO		汤加				Tonga				676
+TR		土耳其				Turkey				90
+TT		特立尼达和多巴哥			Trinidad and Tobago		1809
+TW		中国台湾省			Taiwan				886
+TZ		坦桑尼亚				Tanzania			255
+UA		乌克兰				Ukraine				380
+UG		乌干达				Uganda				256
+US		美国				United States of America	1
+UY		乌拉圭				Uruguay				598
+UZ		乌兹别克斯坦			Uzbekistan			233
+VC		圣文森特岛			Saint Vincent			1784
+VE		委内瑞拉				Venezuela			58
+VN		越南				Vietnam				84
+YE		也门				Yemen				967
+YU		南斯拉夫				Yugoslavia			381
+ZA		南非				South Africa			27
+ZM		赞比亚				Zambia				260
+ZR		扎伊尔				Zaire				243
+ZW		津巴布韦				Zimbabwe			263
 _________________________________________________________________________________
   
 
