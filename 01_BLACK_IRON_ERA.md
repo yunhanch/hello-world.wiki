@@ -25,7 +25,7 @@ ________________________________________________________________________________
 
 FROM EAST TO WEST，FROM COAST TO COAST，COOP MEGA[库本美格] 彼此不相欠 方能彼此相忘
 
-巨元能量 强权宇宙 尊严与寿命 三维空间 黑客帝国 易初白莲盛世开 愿这盛景如我所愿
+巨元能量 强权宇宙 尊严与寿命 三维空间 黑客帝國 易初白莲盛世开 愿这盛景如我所愿
 
 
 Z]] STORIES AND COMPREHENSION
@@ -52,7 +52,7 @@ A]] HISTORY CULTURE NATIONALITY CHARACTER
 
 03] [你还没有来 思念就已经发亮 我有一个蒲公英的梦 在时光的背后隐藏] [身是菩提树 心是明镜台 时常勤拂拭 勿使惹尘埃]
 
-04] 太平天国 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰[长歌一曲] 中南海保镖
+04] 太平天國 雍正王朝 笑傲江湖 人间四月天 神探狄仁杰[长歌一曲] 中南海保镖
 
 05] 镜花缘 引子 红楼梦 序曲 猫和老鼠[cat and mouse]
 
@@ -274,7 +274,7 @@ E]] MILITARY CHESS [四联王牌]
 
 全球人口作下列迁移调整
 
-欧洲的犹太人去法国 北美洲的犹太人和中国人可原地留守 全世界所有不支持Chu Yunhan[Zhu Yunshan]为王的去英国 英国其余的居民去原所属地或者爱尔兰
+欧洲的犹太人去法国 北美洲的犹太人和中国人可原地留守 全世界所有不支持Chu Yunhan[Zhu Yunshan]为王的去英國 英國其余的居民去原所属地或者爱尔兰
 
 01] West Union [WU 西联]
 
@@ -440,9 +440,9 @@ G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi]
 伊朗		德黑兰 库姆 伊斯法罕 布什尔 胡齐斯坦
 缅甸		仰光省 克钦邦 掸邦
 越南		胡志明市(西贡) 湄公河
-泰国		曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
+泰國		曼谷[telenor] 清迈 普吉岛 芭堤雅 皮皮岛
 日本		东京 京都 广岛 长崎 山口 北海道 富士山
-韩国		首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style，小苹果]
+韩國		首尔[青瓦台 朴 金 宋 神曲:gangnam(江南) style，小苹果]
 新加坡		新加坡河 莱佛士坊 马六甲海峡
 马来西亚		吉隆坡 马六甲 槟城 布城 纳闽
 印度尼西亚	雅加达 爪哇岛[java] 巴厘岛[bayes]
@@ -456,11 +456,11 @@ G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi]
 澳大利亚		悉尼 墨尔本 昆士兰 西澳
 新西兰		威灵顿 北地 奥克兰 吉斯伯恩 塔拉纳奇 西岸 坎特伯雷 激流岛
 爱尔兰		都柏林 科克 戈尔韦 利默里克 布瑞 纳文 卡洛
-英国		伦敦 约克郡 爱丁堡 斯卡布罗
+英國		伦敦 约克郡 爱丁堡 斯卡布罗
 法国		巴黎[bayes] 普罗旺斯 大溪地
 波兰		华沙(Warszawa) 波兹南(Poznań)
 荷兰		阿姆斯特丹 鹿特丹 莱顿 海牙 埃因霍温 [加勒比海 阿鲁巴 库拉索]
-德国		柏林[tieto cup] 科隆
+德國		柏林[tieto cup] 科隆
 瑞士		苏黎世 日内瓦 洛桑 比尔 伯恩[浪琴]
 奥地利		维也纳[斯蒂芬·茨威格]
 土耳其		伊斯坦布尔(拜占庭 君士坦丁堡) 伊兹密尔 阿达纳 科尼亚 埃斯基谢斯尔
@@ -483,8 +483,8 @@ G 广东[Guangdong] 福建[Fujian] 广西[Guangxi] 江西[Jiangxi]
 坦桑尼亚		达累斯萨拉姆 塔波拉 阿鲁沙 多多马
 _________________________________________________________________________________
 国际域名缩写	国家或地区			英文名				区位码		备注
-AD		安道尔共和国			Andorra				376
-AE		阿拉伯联合酋长国			United Arab Emirates		971
+AD		安道尔共和國			Andorra				376
+AE		阿拉伯联合酋长國			United Arab Emirates		971
 AF		阿富汗				Afghanistan			93
 AG		安提瓜和巴布达		        Antigua and Barbuda		1268
 AI		安圭拉岛				Anguilla			1264
@@ -497,7 +497,7 @@ AT		奥地利				Austria				43
 AU		澳大利亚				Australia			61
 AZ		阿塞拜疆				Azerbaijan			994
 BB		巴巴多斯				Barbados			1246
-BD		孟加拉国				Bangladesh			880
+BD		孟加拉國				Bangladesh			880
 BE		比利时				Belgium				32
 BF		布基纳法索			Burkina-faso			226
 BG		保加利亚				Bulgaria			359
@@ -515,7 +515,7 @@ BY		白俄罗斯				Belarus				375
 BZ		伯利兹				Belize				501
 CA		加拿大				Canada				1
 NAN		开曼群岛				Cayman Islands			1345
-CF		中非共和国			Central African Republic	236
+CF		中非共和國			Central African Republic	236
 CG		刚果				Congo				242
 CH		瑞士				Switzerland			41
 CK		库克群岛				Cook Is.			682
@@ -527,10 +527,10 @@ CR		哥斯达黎加			Costa Rica			506
 CU		古巴				Cuba				53
 CY		塞浦路斯				Cyprus				357
 CZ		捷克				The Czech Republic		420
-DE		德国				Germany				49
+DE		德國				Germany				49		捷门里
 DJ		吉布提				Djibouti			253
 DK		丹麦				Denmark				45
-DO		多米尼加共和国			Dominican Republic		1890
+DO		多米尼加共和國			Dominican Republic		1890
 DZ		阿尔及利亚			Algeria				213
 EC		厄瓜多尔				Ecuador				593
 EE		爱沙尼亚				Estonia				372
@@ -541,7 +541,7 @@ FI		芬兰				Finland				358
 FJ		斐济				Fiji				679
 FR		法国				France				33
 GA		加蓬				Gabon				241
-GB		英国				United Kingdom			44
+GB		英國				United Kingdom			44
 GD		格林纳达				Grenada				1809
 GE		格鲁吉亚				Georgia				995
 GF		法属圭亚那			French Guiana			594
@@ -574,8 +574,8 @@ KE		肯尼亚				Kenya				254
 KG		吉尔吉斯坦			Kyrgyzstan			331
 KH		柬埔寨				Kampuchea			855
 KP		朝鲜				North Korea			850
-KR		韩国				Korea				82
-KT		科特迪瓦共和国			Republic of Ivory Coast		225
+KR		韩國				Korea				82
+KT		科特迪瓦共和國			Republic of Ivory Coast		225
 KW		科威特				Kuwait				965
 KZ		哈萨克斯坦			Kazakhstan			327
 LA		老挝				Laos				856
@@ -653,7 +653,7 @@ SY		叙利亚				Syria				963
 SZ		斯威士兰				Swaziland			268
 TD		乍得				Chad				235
 TG		多哥				Togo				228
-TH		泰国				Thailand			66
+TH		泰國				Thailand			66
 TJ		塔吉克斯坦			Tajikistan			992
 TM		土库曼斯坦			Turkmenistan			993
 TN		突尼斯				Tunisia				216
@@ -683,7 +683,7 @@ FILM:       INTO THE WILD
 
 美国        5   4
 
-英国        0   2
+英國        0   2
 
 巴西        1   1
 
@@ -713,7 +713,7 @@ FILM:       INTO THE WILD
 
 西班牙      0   1
 
-德国        1   0
+德國        1   0
 
 葡萄牙      0   1
 
