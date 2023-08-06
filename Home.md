@@ -1,3 +1,3 @@
 3D空间 【P】【S】【N】
 
-[02_DECODE_DEVIL_BEASTS](https://github.com/yunhanch/hello-world/wiki/02_DECODE_DEVIL_BEASTS)
+但凡一个男人能跑3000圈(400m) 他们就不用交王权 因为它们在不停地加码
